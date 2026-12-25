@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,2,1,cd.lexical,phase that recognises language keywords
+2,2,1,cn.security,what a transport-level firewall cannot block
+3,2,1,em.probability,both heads given at least one head
+4,2,1,cn.web,protocols for sending fetching and browsing mail
+5,2,1,other,equating software project costs of two languages
+6,2,1,os.processes,mode switch versus process switch time
+7,3,1,other,effort estimate with basic COCOMO
+8,3,1,toc.classes,deterministic versus nondeterministic machine power
+9,3,1,other,actions impossible in pure HTML
+10,3,1,other,what does not belong in an SRS
+11,3,1,coa.io,highest priority among interrupt sources
+12,4,1,db.normalization,candidate keys and superkeys of student table
+13,4,1,dl.boolean,gate network not equal to XNOR
+14,4,1,dl.boolean,simplify product of sums to SOP
+15,4,1,dl.sequential,flip-flop count for mod-258 counter
+16,4,1,os.processes,state kept by OS per thread
+17,5,1,dm.graphs,planarity of K4 and cube graph
+18,5,1,em.probability,sign of variance of random variable
+19,5,1,cd.lexical,machine model sufficient for lexical analysis
+20,5,1,os.memory,effective access time with page faults
+21,5,1,coa.instructions,addressing mode of load with offset
+22,5,1,pds.c,string printed after pointer arithmetic
+23,6,1,pds.heaps,identify valid max-heap among trees
+24,6,1,toc.classes,closure of regular languages under complement
+25,6,1,algo.design,paradigm used for longest increasing run
+26,7,2,toc.classes,classify three languages as regular or context-free
+27,7,2,cd.parsing,parse tree from operator precedence and associativity
+28,8,2,coa.io,speedup of DMA over interrupt-driven transfer
+29,8,2,pds.trees,ways to fill fixed shape as BST
+30,8,2,dm.logic,meaning of predicate describing primes
+31,8,2,em.calculus,definite integral of complex exponential ratio
+32,9,2,db.queries,row value after repeated MAX-based inserts
+33,9,2,em.probability,mean and deviation under linear scaling
+34,9,2,em.probability,first card one higher than second
+35,9,2,os.scheduling,average waiting time under preemptive SJF
+36,10,2,cd.optimization,minimum registers to evaluate expression tree
+37,10,2,algo.complexity,order four functions by growth
+38,10,2,algo.design,cheapest order for multiplying four matrices
+39,10,2,db.indexing,hashing versus ordered index for two queries
+40,11,2,em.linear,eigenvalues of upper triangular matrix
+41,11,2,coa.pipeline,speedup of four-stage pipeline with registers
+42,11,2,toc.regular,minimum DFA states for multiples length
+43,11,2,coa.memory,tag storage size of direct-mapped cache
+44,11,2,coa.io,seek plus rotation time for 100 loads
+45,12,2,toc.regular,minimal DFA equivalent to given one
+46,12,2,db.queries,row count of natural join of projections
+47,13,2,other,equivalence class partitioning in black box tests
+48,14,2,pds.c,recursive digit sum in base ten
+49,14,2,pds.c,recursive digit sum in base two
+50,14,2,dl.sequential,next state of three flip-flop circuit
+51,14,2,dl.sequential,distinct states of flip-flop counter
+52,15,2,cn.routing,distance vector after link cost drop
+53,15,2,cn.routing,distance vector after link failure
+54,15,2,algo.graph,MST cost of a banded weighted graph
+55,15,2,algo.graph,path length between vertices inside MST
+56,16,1,ga,synonym of a word
+57,16,1,ga,relation between logarithms
+58,16,1,ga,sentence completion with verb form
+59,16,1,ga,sentence completion with adjective
+60,16,1,ga,antonym of a word
+61,16,2,ga,inference from short passage
+62,17,2,ga,most dangerous microbe from bubble chart
+63,17,2,ga,quantity that minimises total cost
+64,17,2,ga,trucks needed to clear order backlog
+65,17,2,ga,spirit left after repeated replacement

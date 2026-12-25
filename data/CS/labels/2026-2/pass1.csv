@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,1,1,ga,word with similar meaning
+2,2,1,ga,missing part of a cut square
+3,3,1,ga,probability of three cloudy days
+4,4,1,ga,profit from selling two stocks
+5,4,1,ga,necessary conclusion from a conditional
+6,5,2,ga,complete the food and water analogy
+7,6,2,ga,choose the missing pattern tiles
+8,7,2,ga,round trip visiting every city once
+9,8,2,ga,grid shaded to match given counts
+10,9,2,ga,dice sum being a prime number
+11,10,1,dm.logic,translate known-by-everyone sentence into predicate logic
+12,11,1,pds.trees,match traversal names with visiting orders
+13,12,1,toc.decidability,meaning of Turing machine deciding language
+14,12,1,em.probability,identify distribution from its density function
+15,13,1,other,match three database schema levels
+16,14,1,dl.boolean,which identity is not Boolean algebra
+17,14,1,cd.runtime,what C stores on the heap
+18,15,1,coa.io,vectored and daisy-chain interrupt statements
+19,16,1,pds.c,which variable redeclarations compile in C
+20,17,1,db.transactions,when two transactions do not conflict
+21,17,1,cn.layers,file transfer time over three links
+22,18,1,cn.web,application protocol that needs broadcast
+23,18,1,os.scheduling,scheduling policy that cannot be preemptive
+24,19,1,algo.complexity,order functions by growth rate
+25,20,1,algo.complexity,recurrences that solve to linear time
+26,20,1,dm.sets,properties of square-product relation
+27,21,1,em.calculus,definite integral dependence on a parameter
+28,21,1,dl.numbers,overflow in 4-bit two's complement
+29,22,1,toc.contextfree,which grammars are ambiguous
+30,22,1,algo.hashing,longest chain after hashed insertions
+31,22,1,em.linear,parameters giving infinitely many solutions
+32,22,1,algo.sorting,merge sort merges that change nothing
+33,23,1,cn.ip,usable host addresses under subnet mask
+34,23,1,dl.numbers,decimal value of IEEE single precision
+35,23,1,cd.lexical,count tokens produced from a string
+36,24,2,dm.graphs,least overlap between spanning trees
+37,25,2,algo.graph,fastest shortest paths in weighted DAG
+38,25,2,algo.complexity,fastest check for increasing consecutive differences
+39,26,2,algo.design,correct fill order for DP table
+40,27,2,dl.boolean,minimal sum-of-products from minterms
+41,28,2,cd.parsing,count LR(0) shift-reduce conflicts
+42,29,2,db.normalization,axioms needed to prove union rule
+43,30,2,cn.datalink,CRC remainder for given data bits
+44,30,2,coa.instructions,maximum opcodes with variable-size encoding
+45,31,2,cd.optimization,live variables at basic block exits
+46,32,2,db.indexing,dense or sparse hash and B+ indexes
+47,33,2,toc.regular,compare languages of two automata
+48,34,2,toc.classes,exponent constraints keeping language context-free
+49,35,2,pds.trees,inserting keys after each BST leaf
+50,36,2,pds.linear,assign elements to stack or queue
+51,37,2,os.sync,possible outputs with two binary semaphores
+52,38,2,coa.memory,hits and misses in direct-mapped cache
+53,38,2,os.files,blocks needed for free block list
+54,39,2,os.memory,TLB size from its reach
+55,39,2,os.memory,small holes left after best-fit allocation
+56,39,2,coa.memory,largest cache consistent with block mapping
+57,39,2,coa.pipeline,speedup of pipelined over non-pipelined unit
+58,40,2,cn.transport,rounds before TCP congestion avoidance
+59,40,2,dl.combinational,inputs giving one through decoder and multiplexer
+60,40,2,pds.c,output of pointer assignments
+61,41,2,pds.c,largest return value of recursive function
+62,41,2,em.linear,determinant of a scaled matrix
+63,41,2,em.probability,conditional probability on coin tosses
+64,41,2,em.calculus,discontinuities of digit-based function
+65,42,2,cn.datalink,sequence number bits for link protocol

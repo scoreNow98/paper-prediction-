@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,23,1,ga,article choice in a sentence
+GA2,23,1,ga,meaning of a phrasal verb
+GA3,23,1,ga,odd word out
+GA4,23,1,ga,odd letter group out
+GA5,23,1,ga,ratio of power sums of roots
+GA6,23,2,ga,set counting of messaging accounts
+GA7,24,2,ga,inference from a passage on computers
+GA8,24,2,ga,logical inference from two statements
+GA9,24,2,ga,count rectangles in a grid
+GA10,25,2,ga,identify function from its graph
+1,26,1,dm.logic,formulas implied by modus ponens premise
+2,26,1,em.calculus,degree of derivative of odd part
+3,26,1,dm.graphs,chromatic bound for planar graphs
+4,26,1,em.linear,solvability of m by n linear systems
+5,27,1,em.probability,total probability of bulb lifetime
+6,27,1,em.linear,determinant from eigenvalues of inverse transpose
+7,27,1,dl.combinational,worst case carry delay in ripple adder
+8,27,1,dl.boolean,consequence of a zero XOR constraint
+9,27,1,dl.numbers,distinct values in two signed formats
+10,27,1,coa.instructions,immediate field width in instruction word
+11,28,1,pds.trees,largest level order index at depth four
+12,28,1,pds.c,output with pointer and value parameters
+13,28,1,algo.sorting,sorting run times on sorted input
+14,29,1,algo.design,paradigm behind Floyd Warshall
+15,29,1,pds.linear,cost of operations on sorted linked list
+16,29,1,toc.regular,minimum DFA states for regular expression
+17,29,1,toc.classes,regularity of two grammar languages
+18,30,1,toc.classes,closure across language classes
+19,30,1,cd.lexical,match compiler phases to concepts
+20,30,1,os.memory,page replacement with Belady anomaly
+21,31,1,db.indexing,why B plus trees are balanced
+22,31,1,db.transactions,serial order from precedence graph
+23,31,1,cn.security,key used to verify a signature
+24,31,1,cn.mac,true statement about Ethernet collisions
+25,32,1,cn.web,packet order when loading a web page
+26,32,2,dm.sets,reflexivity and transitivity of a relation
+27,32,2,dm.logic,find the invalid predicate formula
+28,33,2,dm.graphs,parity of degrees in reaction graph
+29,33,2,dm.algebra,large power modulo a prime
+30,33,2,coa.pipeline,minimum time using duplicated functional units
+31,33,2,coa.instructions,program size from byte aligned instructions
+32,33,2,coa.memory,tag bits of set associative cache
+33,34,2,coa.pipeline,clock rate after splitting longest stage
+34,34,2,pds.heaps,deepest position of ninth smallest key
+35,34,2,pds.c,loop invariant of fast exponentiation
+36,35,2,pds.trees,custom traversal of an expression tree
+37,35,2,pds.c,output of recursive max difference program
+38,35,2,algo.design,optimal matrix chain multiplication cost
+39,36,2,algo.complexity,worst case recurrence from a flowchart
+40,36,2,pds.trees,insertion orders giving maximum height BST
+41,37,2,algo.graph,cost of linking twin adjacency entries
+42,37,2,toc.regular,claims about NFA and regular intersection
+43,37,2,toc.classes,which counting languages are context free
+44,38,2,toc.decidability,recursiveness of Turing machine languages
+45,38,2,cd.parsing,grammar without left recursion
+46,39,2,toc.contextfree,grammars generating array declarations
+47,39,2,os.scheduling,turnaround under shortest remaining time
+48,40,2,os.sync,properties of turn variable solution
+49,40,2,os.sync,semaphore initial value leaving one blocked
+50,41,2,os.files,disk block cache size for latency
+51,41,2,db.transactions,recoverability of an aborted schedule
+52,42,2,db.queries,rows from aggregate SQL query
+53,42,2,cn.mac,minimum frame size for collision detection
+54,43,2,cn.mac,statements about wireless MAC protocol
+55,43,2,cn.datalink,sequence bits for selective repeat

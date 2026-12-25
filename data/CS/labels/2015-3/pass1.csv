@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,53,1,ga,fill blank with suitable word
+2,53,1,ga,analogy between word pairs
+3,53,1,ga,fill several grammar blanks
+4,54,1,ga,letter shift coding
+5,54,1,ga,extrapolate a linear function
+6,54,2,ga,inference from one sentence
+7,55,2,ga,inference from a short passage
+8,55,2,ga,highest growth year from chart
+9,56,2,ga,equation matching a plotted line
+10,56,2,ga,valid assignment under constraints
+11,57,1,pds.c,output after pointer edits string
+12,57,1,dm.sets,identities on subsets and complements
+13,57,1,db.normalization,identify trivial functional dependency
+14,58,1,os.processes,limit on ready state processes
+15,58,1,cd.parsing,compare power of LR methods
+16,58,1,dl.boolean,associativity and commutativity of NAND
+17,59,1,other,compute function point metric
+18,59,1,other,HTML base tag for relative links
+19,59,1,cn.transport,true statements about TCP connections
+20,60,1,algo.complexity,asymptotic bounds for sum of cubes
+21,60,1,pds.trees,two-child nodes from leaf count
+22,60,1,algo.hashing,load factor of hash table
+23,61,1,em.linear,eigenvectors for a given eigenvalue
+24,61,1,em.calculus,limit with exponential exponent
+25,61,1,dm.counting,count numbers with non-decreasing digits
+26,61,1,dm.logic,truth teller and coin puzzle
+27,62,1,pds.trees,deepest element after BST insertions
+28,62,1,pds.linear,evaluate a postfix expression
+29,62,1,db.queries,SQL condition for maximum capacity
+30,63,1,pds.heaps,swaps to build a max-heap
+31,63,1,os.sync,check two-process mutual exclusion attempt
+32,64,1,toc.regular,DFA states for complement language
+33,64,1,other,estimate remaining faults by seeding
+34,65,1,coa.memory,tag and line of direct-mapped address
+35,65,1,cn.mac,signal speed from minimum CSMA/CD frame
+36,65,2,em.numerical,distance by Simpson's rule
+37,65,2,algo.sorting,scale mergesort running time
+38,66,2,algo.complexity,number of calls in recursive function
+39,66,2,db.indexing,keys per B+ internal node
+40,66,2,dl.boolean,minterm and maxterm forms of function
+41,67,2,algo.complexity,consequences of polynomial-time reductions
+42,67,2,pds.c,output with static and global variables
+43,68,2,pds.c,output with pointer to pointer array
+44,68,2,toc.classes,which languages are context-free
+45,69,2,os.deadlock,policies that prevent deadlock
+46,69,2,cn.ip,last host address in subnet
+47,69,2,cn.datalink,sequence bits for Go-Back-N
+48,70,2,coa.pipeline,minimum average latency from reservation table
+49,70,2,coa.pipeline,anti-dependences between instructions
+50,71,2,pds.linear,row and column access of 2D array
+51,72,2,db.transactions,recoverability of a partial schedule
+52,73,2,em.linear,condition for non-trivial solutions
+53,74,2,pds.c,count prints with switch fall-through
+54,74,2,em.calculus,integral from a functional equation
+55,75,2,algo.graph,spanning tree weight after uniform increase
+56,75,2,cn.layers,store-and-forward transfer time via switch
+57,75,2,os.scheduling,policy with lowest average turnaround
+58,75,2,other,cyclomatic complexity of three programs
+59,76,2,dl.numbers,solutions of an equation across bases
+60,77,2,dm.sets,reflexive and symmetric check of relation
+61,77,2,em.probability,conditional probability of XOR variable
+62,77,2,dl.boolean,count prime implicants
+63,77,2,pds.c,output of modular exponentiation pseudocode
+64,78,2,algo.complexity,compare growth with oscillating exponent
+65,78,2,cd.parsing,LL(1) and LR(1) on ambiguous grammar

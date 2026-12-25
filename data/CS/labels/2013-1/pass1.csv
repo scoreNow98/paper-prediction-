@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,3,1,dm.algebra,commutativity and associativity of binary operation
+2,3,1,em.probability,Poisson chance of fewer than three cars
+3,3,1,em.linear,determinant not equal to given one
+4,3,1,dl.numbers,smallest 8-bit two's complement integer
+5,3,1,dl.combinational,identify priority encoder from truth table
+6,3,1,algo.sorting,swap bound for selection sort
+7,3,1,pds.trees,insertion cost in binary search tree
+8,4,1,toc.regular,simplify expression with empty language star
+9,4,1,cd.parsing,maximum reduce moves in bottom-up parsing
+10,4,1,os.scheduling,priority by waiting time equals which policy
+11,4,1,other,match web service concepts to technologies
+12,4,1,cn.transport,TCP or UDP under four applications
+13,4,1,cn.security,key order for signing and encrypting
+14,5,1,cn.layers,layer visits through two routers
+15,5,1,db.indexing,definition of a clustered index
+16,5,1,os.deadlock,semaphore order that avoids deadlock
+17,5,1,toc.decidability,closure of Turing recognizable and decidable languages
+18,5,1,algo.complexity,cycle detection and P NP membership
+19,6,1,algo.graph,Bellman-Ford time on complete graph
+20,6,1,coa.memory,cache lines for block under set mapping
+21,6,1,dl.boolean,expression that is not XNOR
+22,6,1,em.calculus,function continuous at a point
+23,6,1,em.numerical,integral from table by trapezoidal rule
+24,6,1,em.probability,expected triangles in a random graph
+25,6,1,dm.graphs,parity of vertex degrees
+26,7,2,dm.graphs,which graph families line graphs preserve
+27,7,2,dm.logic,quantified translation of a negative sentence
+28,7,2,coa.control,operation performed by given micro-operations
+29,7,2,coa.io,cylinder holding last sector of file
+30,7,2,algo.complexity,input size heapsort handles in logarithmic time
+31,8,2,algo.complexity,growth of value from nested loops
+32,8,2,toc.classes,class of two languages and complements
+33,8,2,toc.regular,statements about language of given DFA
+34,8,2,os.sync,maximum shared value under counting semaphore
+35,9,2,db.queries,equivalent SQL algebra and calculus queries
+36,9,2,cn.mac,maximum Ethernet cable length from frame size
+37,9,2,cn.ip,fragment position and payload byte range
+38,9,2,other,cohesion and coupling after moving method
+39,10,2,os.sync,semaphore code for alternating producer and consumer
+40,10,2,cd.parsing,merging LR(1) item sets for LALR
+41,10,2,toc.decidability,which language problems are undecidable
+42,11,2,pds.c,recursion with reference and value parameters
+43,11,2,pds.trees,postorder from preorder of BST
+44,11,2,pds.linear,cost of queue operations with multi-dequeue
+45,11,2,coa.pipeline,program time with one taken branch
+46,11,2,dl.combinational,small decoders needed for bigger RAM
+47,11,2,dm.logic,formula not equivalent to negated quantifiers
+48,12,2,cd.optimization,minimum spills with two registers
+49,12,2,cd.optimization,minimum registers to avoid spills
+50,12,2,pds.c,tests exposing flawed character replacement code
+51,12,2,pds.c,tests exposing flaw on fixed string
+52,13,2,os.memory,page size from three-level page table
+53,13,2,os.memory,page colours for virtually indexed cache synonyms
+54,13,2,db.normalization,number of candidate keys from dependencies
+55,13,2,db.normalization,highest normal form of relation
+56,14,1,ga,closest meaning of a word
+57,14,1,ga,word pair analogy
+58,14,1,ga,maximum sum of decreasing series
+59,14,1,ga,sentence completion with conditional verb
+60,14,1,ga,spot the ungrammatical sentence
+61,14,2,ga,telescoping sum of surd fractions
+62,14,2,ga,chance two-digit number not multiple of seven
+63,15,2,ga,moral best supported by a story
+64,15,2,ga,average speed over three modes
+65,15,2,ga,new erection cost after wage changes

@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,2,1,ga,class size matching a ratio
+GA2,3,1,ga,spotting the non-convex polygon
+GA3,4,1,ga,grammar and ambiguity of sentences
+GA4,5,1,ga,unfolding a punched paper circle
+GA5,6,1,ga,profession and output word analogy
+GA6,7,2,ga,cylinder to cube volume ratio
+GA7,8,2,ga,discount percentage on marked price
+GA8,9,2,ga,chance of matching chocolates
+GA9,10,2,ga,syllogism on bacteria and pathogens
+GA10,11,2,ga,summary of passage on obesity
+1,12,1,toc.classes,closure when mixing regular with context-free
+2,12,1,algo.sorting,comparisons to find minimum and maximum
+3,13,1,algo.complexity,ordering functions by growth rate
+4,13,1,cd.runtime,activation tree and call return order
+5,14,1,cd.parsing,SLR grammar ambiguity and general parsing time
+6,14,1,dl.numbers,base three to hexadecimal conversion
+7,15,1,dm.logic,checking two propositional tautologies
+8,15,1,cn.support,broadcast use in ARP messages
+9,16,1,algo.sorting,sort with fewest comparisons on sorted input
+10,16,1,pds.trees,cost of picking non-maximum BST element
+11,17,1,os.memory,true statements about paging
+12,17,1,toc.decidability,undecidable question on DFA or PDA
+13,18,1,db.transactions,crash during recovery without checkpoints
+14,18,1,os.processes,library functions always making system calls
+15,19,1,os.files,directory operations needing full list scan
+16,20,1,dm.graphs,edges of planar graph by Euler formula
+17,20,1,algo.graph,number of minimum spanning trees
+18,20,1,em.probability,exponential lifetime beyond its mean
+19,20,1,dm.counting,constrained assignments of jobs to computers
+20,21,1,em.calculus,limit with square root expression
+21,21,1,pds.linear,tracing stack and queue operations
+22,21,1,coa.memory,tag bits of direct-mapped cache
+23,21,1,db.queries,estimated size of a selection result
+24,22,1,dl.numbers,decimal value of IEEE single float
+25,22,1,os.scheduling,minimum average waiting without preemption
+26,23,2,cd.translation,type checking power of semantic actions
+27,24,2,db.queries,meaning of relational algebra self join
+28,25,2,dl.sequential,next states of T flip-flop counter
+29,25,2,cn.datalink,missing bits of Hamming codeword
+30,26,2,algo.complexity,solving unequal split recurrence
+31,27,2,cd.parsing,filling cells of LL(1) table
+32,28,2,db.transactions,conflict serializability of two schedules
+33,28,2,db.normalization,lossless check of two decompositions
+34,29,2,dm.algebra,cyclic nature of order six group
+35,29,2,em.probability,covariance and variance inequality statements
+36,30,2,algo.graph,diameter after joining distance two vertices
+37,31,2,pds.c,short circuit and post-increment in loop
+38,32,2,toc.regular,DFA for strings with given ending
+39,33,2,toc.decidability,decidability of Turing machine step bounds
+40,34,2,algo.design,rod cutting optimum by dynamic programming
+41,34,2,algo.graph,articulation points in a DFS tree
+42,35,2,dl.boolean,equivalent forms of complemented expression
+43,35,2,dm.sets,circular relations and equivalence
+44,36,2,cn.transport,TCP behaviour after server reboot
+45,36,2,cn.ip,IP fragmentation and loss of fragment
+46,37,2,os.sync,outcomes of threads sharing counting semaphore
+47,38,2,algo.hashing,insertions giving a dynamic hash state
+48,39,2,pds.c,value from Horner style loop
+49,39,2,cn.datalink,sliding window size for half utilization
+50,39,2,cd.intermediate,node count of expression DAG
+51,40,2,toc.contextfree,strings accepted by pushdown automaton
+52,40,2,em.linear,largest eigenvalue of symmetric matrix
+53,40,2,coa.pipeline,total time on five-stage pipeline
+54,41,2,em.probability,Bayes rule on noisy channel
+55,41,2,coa.instructions,memory content after assembly loop

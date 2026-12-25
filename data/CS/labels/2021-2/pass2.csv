@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,46,1,ga,choose comparison phrase in sentence
+GA2,47,1,ga,fold transparent sheet shape
+GA3,48,1,ga,cosine of cube diagonal angle
+GA4,48,1,ga,solve algebraic equation for x
+GA5,49,1,ga,word analogy tool and action
+GA6,50,2,ga,infer from passage about music
+GA7,51,2,ga,matching jigsaw puzzle piece
+GA8,52,2,ga,class sizes from changing ratios
+GA9,53,2,ga,selling price ratio from chart
+GA10,54,2,ga,order students by height
+1,55,1,algo.graph,truth of minimum spanning tree claims
+2,55,1,pds.heaps,cost to find maximum in min-heap
+3,56,1,cd.lexical,compiler phase reporting undeclared type
+4,56,1,dl.numbers,smallest normalized IEEE single value
+5,57,1,dl.combinational,multiplexer circuit matching minterm function
+6,58,1,db.normalization,statements about foreign keys
+7,58,1,cn.transport,fields in TCP handshake reply
+8,59,1,algo.sorting,worst case operations of binary search
+9,59,1,toc.regular,language keeping same minimal DFA size
+10,60,1,pds.linear,pointer offset into two dimensional array
+11,61,1,dm.sets,mappings between matrix and function sets
+12,61,1,toc.classes,closure giving context free languages
+13,62,1,cd.intermediate,which is not intermediate representation
+14,62,1,os.scheduling,statements about CPU scheduling
+15,63,1,dm.logic,tautology check of implication formula
+16,64,1,algo.graph,compare BFS and DFS visit sets
+17,64,1,toc.regular,count strings accepted by DFA
+18,64,1,dl.numbers,binary fraction to decimal digits
+19,64,1,coa.memory,associativity from cache tag width
+20,65,1,coa.io,DMA cycle stealing transfer rate
+21,65,1,db.indexing,number of dense index blocks
+22,65,1,em.probability,standard deviation of binomial tosses
+23,65,1,pds.c,value of recursive subtraction function
+24,66,1,em.linear,matrix rank from null space
+25,66,1,em.calculus,bound function value by derivative
+26,67,2,algo.design,prefix code minimum encoded length
+27,68,2,coa.memory,statements about cache write policies
+28,69,2,dl.sequential,Mealy machine next state expressions
+29,70,2,em.probability,expected marks by question order
+30,71,2,cd.optimization,operation counts after subexpression elimination
+31,72,2,db.queries,meaning of grouped SQL query
+32,73,2,db.transactions,serializability and recoverability of schedule
+33,73,2,em.probability,probability of red in urn process
+34,74,2,cn.datalink,compute CRC check bits
+35,75,2,pds.linear,behaviour of linked list program
+36,76,2,toc.decidability,claims about infinite and finite languages
+37,76,2,em.linear,maximum set of orthogonal vectors
+38,77,2,cd.optimization,liveness sets between two statements
+39,77,2,algo.complexity,master theorem recurrence cases
+40,78,2,db.normalization,infer functional dependencies
+41,78,2,toc.classes,which string languages are context free
+42,79,2,os.processes,values printed by threads in processes
+43,80,2,os.deadlock,properties of preemptive resource scheme
+44,81,2,coa.instructions,integer values under byte order
+45,82,2,cn.routing,distance vector table update
+46,83,2,algo.graph,DFS and connectivity of directed grid
+47,84,2,toc.regular,expressions for binary multiples of three
+48,85,2,os.memory,minimum size of multilevel page table
+49,85,2,pds.c,output of doubly recursive function
+50,86,2,dm.sets,count nested subset pairs
+51,86,2,cd.parsing,size of LR item set
+52,86,2,dl.boolean,literals in minimal sum of products
+53,87,2,coa.pipeline,speedup from operand forwarding
+54,87,2,cn.mac,pure ALOHA throughput
+55,88,2,algo.graph,best product paths in DAG

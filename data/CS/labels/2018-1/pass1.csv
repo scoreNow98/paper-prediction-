@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,1,1,ga,homophones filling sentence blanks
+GA2,1,1,ga,adjective completing a sentence
+GA3,1,1,ga,circle area from square area
+GA4,1,1,ga,smallest number with common remainder
+GA5,1,1,ga,missing term of number sequence
+GA6,2,2,ga,gift total from claimed fractions
+GA7,2,2,ga,product of exponents from equations
+GA8,2,2,ga,male to female attendee ratio
+GA9,2,2,ga,angle sum in quadrilateral figure
+GA10,3,2,ga,likeliest colour split of die rolls
+1,4,1,dm.counting,closed form of generating function
+2,4,1,pds.c,struct bytes read through char pointer
+3,4,1,pds.linear,queue costs on reversed linked list
+4,5,1,dl.boolean,false identity on XOR and XNOR
+5,5,1,coa.instructions,design traits of RISC processors
+6,5,1,toc.regular,state bound when converting NFA to DFA
+7,5,1,toc.classes,closure property of recursively enumerable languages
+8,5,1,cd.lexical,false statement about compiler phases
+9,6,1,coa.io,order of interrupt handling events
+10,6,1,os.memory,page fault rate from average access time
+11,6,1,db.er,meaning of total many-to-one relationship
+12,7,1,db.queries,SQL join giving superset output
+13,7,1,cn.transport,matching protocol header fields to sizes
+14,8,1,cn.transport,congestion window growth in slow start
+15,8,1,em.probability,dice game decided on third trial
+16,8,1,em.calculus,definite integral by substitution
+17,8,1,em.linear,largest eigenvalue of rank one matrix
+18,8,1,dm.graphs,chromatic number of drawn graph
+19,9,1,dm.algebra,largest proper subgroup by Lagrange theorem
+20,9,1,pds.trees,height from postorder and inorder lists
+21,9,1,pds.c,global counter after recursive calls
+22,9,1,dl.sequential,self loop states of two flip-flop circuit
+23,10,1,coa.memory,time left after DRAM refresh
+24,10,1,os.deadlock,largest per-process demand without deadlock
+25,10,1,cn.transport,time until sequence number wraps around
+26,10,2,em.linear,diagonalizability from a single eigenvector direction
+27,11,2,dm.sets,which infinite sets are countable
+28,11,2,dm.logic,small model of quantified first-order sentence
+29,12,2,pds.c,swapping strings by pointer versus double pointer
+30,12,2,algo.graph,edge properties of DFS and BFS trees
+31,13,2,algo.design,optimal matrix chain and direct pairs
+32,13,2,pds.c,value returned by two halving loops
+33,13,2,dl.numbers,decimals exactly representable in fixed point
+34,14,2,coa.memory,tag length of set-associative cache
+35,14,2,toc.classes,which four-letter languages are context-free
+36,14,2,toc.decidability,which grammar and machine problems are undecidable
+37,15,2,cd.lexical,token sequence under longest match rule
+38,15,2,cd.parsing,operator precedence and associativity from tree
+39,16,2,os.deadlock,safe state check by Banker's algorithm
+40,17,2,os.sync,placing semaphores in producer consumer code
+41,17,2,db.queries,non-equivalent query using left outer join
+42,18,2,db.normalization,schema in 3NF yet not BCNF
+43,18,2,dm.graphs,degree and components of permutation graph
+44,19,2,em.probability,Bayes rule on two city temperatures
+45,19,2,algo.complexity,executions of print in recursive pseudocode
+46,19,2,pds.heaps,number of min-heaps on seven keys
+47,20,2,algo.graph,maximum count of minimum spanning trees
+48,20,2,algo.design,optimal versus greedy 0-1 knapsack value
+49,20,2,dl.boolean,essential prime implicants with don't cares
+50,21,2,coa.pipeline,cycles with variable execute stage time
+51,21,2,coa.instructions,opcode space left by expanding encoding
+52,21,2,toc.regular,smallest power where language stops growing
+53,22,2,os.files,head movement power under SSTF
+54,22,2,cn.ip,offset value of third IP fragment
+55,23,2,cn.mac,carrier sensing distance that avoids collision

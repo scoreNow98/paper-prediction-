@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,2,1,dm.logic,validity of two rain inferences
+2,2,1,db.normalization,relation between 3NF and BCNF
+3,2,1,pds.c,output of switch without break
+4,2,1,algo.complexity,NP complete and P relation
+5,2,1,pds.trees,search cost in large balanced BST
+6,3,1,dl.boolean,function given by truth table
+7,3,1,dl.numbers,floating point encoding of one half
+8,3,1,os.processes,children created by three forks
+9,3,1,em.calculus,local minima of sine on interval
+10,3,1,cn.layers,data unit name at application layer
+11,3,1,em.linear,eigenvalues of a matrix power
+12,3,1,toc.regular,complement of small NFA language
+13,4,1,dm.logic,translate some reals are rational
+14,4,1,db.er,wrong claim on attribute values
+15,4,1,db.queries,HAVING and GROUP BY rules
+16,4,1,algo.complexity,recurrence for towers of Hanoi
+17,4,1,dm.graphs,bounded faces of planar graph
+18,4,1,algo.complexity,average versus worst case bounds
+19,4,1,dl.combinational,ROM bits for four bit multiplier
+20,4,1,coa.pipeline,purpose of register renaming
+21,4,1,em.probability,distribution function values of binary variable
+22,5,1,cn.transport,transport protocol carrying email
+23,5,1,cn.ip,number of class C networks
+24,5,1,toc.decidability,which language problems are decidable
+25,5,1,toc.regular,strings belonging to Kleene closure
+26,6,2,dm.graphs,identify the isomorphic graph
+27,6,2,db.transactions,serializability of two interleaved transactions
+28,6,2,em.numerical,iterations of bisection method
+29,6,2,algo.graph,spanning tree after squaring weights
+30,7,2,dl.boolean,minimize K-map with dont cares
+31,7,2,os.scheduling,completion order FCFS and round robin
+32,7,2,os.sync,correctness of fetch and add lock
+33,7,2,em.probability,dice sum with conditional reroll
+34,8,2,cn.ip,split CIDR block between organizations
+35,8,2,pds.linear,circular queue full and empty tests
+36,9,2,cd.runtime,access links in nested procedures
+37,10,2,dm.sets,count onto functions to two elements
+38,10,2,dm.graphs,count four cycles in complete graph
+39,10,2,algo.sorting,merge sort cost on long strings
+40,10,2,algo.graph,path reported by Dijkstra
+41,10,2,os.files,maximum file size with indirect blocks
+42,10,2,os.memory,page faults under three policies
+43,10,2,db.normalization,property implied by foreign key
+44,11,2,cn.layers,total delay for packets across routers
+45,11,2,cn.transport,congestion window after timeout
+46,11,2,toc.regular,missing arcs of substring DFA
+47,12,2,pds.trees,fill blanks in tree height code
+48,13,2,pds.c,output with static local variables
+49,13,2,pds.c,output with auto and register variables
+50,14,2,db.queries,tuple count of theta join
+51,14,2,db.queries,SQL ALL over empty subquery
+52,15,2,cd.parsing,FIRST and FOLLOW sets
+53,15,2,cd.parsing,fill LL(1) table entries
+54,15,2,coa.memory,tag bits of set associative cache
+55,15,2,coa.memory,size of cache tag directory
+56,16,1,ga,general aptitude
+57,16,1,ga,general aptitude
+58,16,1,ga,general aptitude
+59,16,1,ga,general aptitude
+60,16,1,ga,general aptitude
+61,16,2,ga,general aptitude
+62,16,2,ga,general aptitude
+63,17,2,ga,general aptitude
+64,17,2,ga,general aptitude
+65,17,2,ga,general aptitude

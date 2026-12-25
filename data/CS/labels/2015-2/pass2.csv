@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,27,1,ga,verb phrase fill in blank
+2,27,1,ga,correct usage of a word
+3,28,1,ga,generic term for clothing
+4,28,1,ga,data sufficiency on pole weights
+5,28,1,ga,maximum of absolute value function
+6,28,2,ga,best grammatical sentence choice
+7,29,2,ga,angle bisector length in triangle
+8,29,2,ga,evaluate custom defined operations
+9,29,2,ga,which sequences remain arithmetic
+10,30,2,ga,distance from compass directions
+11,30,1,dm.logic,valid inference from two implications
+12,31,1,dm.sets,size of a power set
+13,31,1,dm.sets,properties of common divisor relation
+14,31,1,dm.counting,count divisors of a number
+15,31,1,em.linear,larger eigenvalue of small matrix
+16,32,1,algo.sorting,find element neither max nor min
+17,32,1,dl.sequential,flip flops for repeating count sequence
+18,32,1,coa.memory,average read time with cache
+19,32,1,os.memory,TLB tag bit length
+20,33,1,toc.decidability,decidable languages and NP statements
+21,33,1,pds.c,output of recursive string printing
+22,33,1,pds.heaps,cost of fixing heap at root
+23,34,1,pds.trees,two child nodes from leaf count
+24,34,1,pds.c,return value of recursive function
+25,34,1,other,content to omit from requirements document
+26,34,1,algo.complexity,reductions with 3SAT and NP hardness
+27,35,1,cd.lexical,match compiler phases to techniques
+28,35,1,cd.intermediate,syntax tree versus control flow graph
+29,36,1,other,form of basic COCOMO equations
+30,36,1,os.deadlock,process count that can deadlock
+31,36,1,db.transactions,which ACID property is sum invariant
+32,36,1,db.indexing,nodes fetched for B+ range query
+33,37,1,cn.transport,order of server socket calls
+34,37,1,cn.datalink,propagation delay from stop-and-wait efficiency
+35,37,1,cn.web,false statement about HTTP cookies
+36,38,2,cn.ip,next hop lookup in routing table
+37,38,2,cn.ip,UDP datagram fragmentation count and offset
+38,39,2,cn.transport,TCP window scale threshold and maximum
+39,39,2,db.transactions,undo and redo lists after crash
+40,40,2,db.queries,tuples in full outer join
+41,40,2,os.memory,best fit partition allocation
+42,40,2,coa.io,average disk sector access time
+43,40,2,os.memory,virtual address length from page table
+44,41,2,cd.intermediate,flow graph nodes and edges count
+45,41,2,toc.regular,minimal DFA states for expression
+46,41,2,toc.classes,which languages are regular
+47,42,2,algo.design,match algorithms to design paradigms
+48,42,2,pds.heaps,shifts to delete from Young tableau
+49,43,2,algo.sorting,fill arguments of quickselect
+50,44,2,algo.hashing,most uniform hash function
+51,45,2,em.numerical,missing expression in secant method
+52,45,2,pds.c,output of static stack program
+53,46,2,coa.pipeline,cycles with forwarding and multicycle stages
+54,47,2,coa.instructions,stack pointer after CALL instruction
+55,47,2,dl.boolean,minterms after minimising expression
+56,48,2,em.calculus,continuity and area of reciprocal root
+57,48,2,em.linear,determinant after row column operations
+58,48,2,dm.sets,count onto functions
+59,49,2,em.probability,probability random function is injective
+60,49,2,toc.regular,solve regular grammar equations
+61,49,2,dm.graphs,vertex count of self complementary graphs
+62,50,2,dm.graphs,true property of graph bridges
+63,50,2,dm.logic,which first order formula is tautology
+64,50,2,other,code inspection versus walkthrough
+65,50,2,dl.combinational,delay of ripple carry adder

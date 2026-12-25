@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,53,1,ga,sentence completion vocabulary
+2,53,1,ga,word pair analogy
+3,53,1,ga,fill blanks about film release
+4,54,1,ga,letter shift coding
+5,54,1,ga,value of linear function
+6,54,2,ga,logical inference about Alexander
+7,55,2,ga,inferences from passage on batsman
+8,55,2,ga,year of highest trade growth
+9,56,2,ga,equation matching a plotted line
+10,56,2,ga,valid portfolio assignment puzzle
+11,57,1,pds.c,string modified through a pointer
+12,57,1,dm.sets,true statement about power set
+13,57,1,db.normalization,identify trivial functional dependency
+14,58,1,os.processes,maximum processes in ready state
+15,58,1,cd.parsing,easiest and most powerful LR methods
+16,58,1,dl.boolean,associativity and commutativity of NAND
+17,59,1,other,compute function point metric
+18,59,1,cn.web,base tag for relative URLs
+19,59,1,cn.transport,true statements about TCP
+20,60,1,algo.complexity,asymptotic bounds of cube sum
+21,60,1,pds.trees,two child nodes from leaf count
+22,60,1,algo.hashing,load factor of hash table
+23,61,1,em.linear,eigenvectors for a given eigenvalue
+24,61,1,em.calculus,limit at infinity
+25,61,1,dm.counting,non decreasing digit strings count
+26,61,1,dm.logic,truth teller liar coin puzzle
+27,62,1,pds.trees,deepest node after BST insertions
+28,62,1,pds.linear,evaluate postfix expression
+29,62,1,db.queries,SQL condition for maximum capacity
+30,63,1,pds.heaps,swaps to make max heap
+31,63,1,os.sync,flawed two process critical section
+32,64,1,toc.regular,minimal DFA states of complement
+33,64,1,other,fault seeding estimate
+34,65,1,coa.memory,tag and line of direct mapped cache
+35,65,1,cn.mac,signal speed from minimum CSMA/CD frame
+36,65,2,em.numerical,distance by Simpson rule
+37,65,2,algo.sorting,input size for mergesort time budget
+38,66,2,pds.c,number of recursive calls made
+39,66,2,db.indexing,maximum keys in B+ internal node
+40,66,2,dl.boolean,minterm and maxterm forms of function
+41,67,2,algo.complexity,consequences of polynomial reductions
+42,67,2,pds.c,output with static and local variables
+43,68,2,pds.c,pointer to pointer array output
+44,68,2,toc.classes,which languages are context free
+45,69,2,os.deadlock,which resource policies prevent deadlock
+46,69,2,cn.ip,last host address in subnet
+47,69,2,cn.datalink,sequence bits for Go-Back-N
+48,70,2,coa.pipeline,minimum average latency from reservation table
+49,70,2,coa.pipeline,anti dependence statements
+50,71,2,pds.linear,contiguity of row and column access
+51,72,2,db.transactions,recoverability of partial schedule
+52,73,2,em.linear,condition for nontrivial homogeneous solution
+53,73,2,pds.c,count printf executions in switch
+54,74,2,em.calculus,definite integral from functional equation
+55,74,2,algo.graph,spanning tree weight after adding constant
+56,75,2,cn.layers,packet switched transfer total delay
+57,75,2,os.scheduling,policy with lowest average turnaround
+58,75,2,other,cyclomatic complexity of programs
+59,76,2,dl.numbers,solve equation across number bases
+60,76,2,dm.sets,reflexive symmetric check of relation
+61,77,2,em.probability,conditional probability with XOR variable
+62,77,2,dl.boolean,count prime implicants
+63,77,2,pds.c,trace modular exponentiation pseudocode
+64,78,2,algo.complexity,compare growth with oscillating exponent
+65,78,2,cd.parsing,LL1 and LR1 on ambiguous grammar

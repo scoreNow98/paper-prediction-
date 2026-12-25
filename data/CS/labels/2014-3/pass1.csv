@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,51,1,ga,find inappropriate part of sentence
+GA2,51,1,ga,conditional verb forms for blanks
+GA3,51,1,ga,antonym of a word
+GA4,51,1,ga,odd number out in series
+GA5,51,1,ga,average exam marks from table
+GA6,51,2,ga,clearest instruction for dance programme
+GA7,52,2,ga,inference from passage on universe
+GA8,52,2,ga,GDP change after currency conversion
+GA9,52,2,ga,ratio of males from line graph
+GA10,52,2,ga,octal subtraction for unknown
+1,53,1,dm.logic,contrapositive sentences and their equivalence
+2,53,1,dm.sets,images and preimages under a function
+3,53,1,dm.algebra,possible order of proper subgroup
+4,53,1,em.linear,eigenvalue signs from trace and determinant
+5,54,1,em.linear,least dimension of subspace intersection
+6,54,1,em.calculus,integral of absolute x sine x
+7,54,1,dl.boolean,minimal sum of products with dont cares
+8,54,1,dl.combinational,block implementing two way selection
+9,54,1,coa.pipeline,highest clock among pipelines by stage latency
+10,55,1,pds.c,output of matrix double swap pseudocode
+11,55,1,algo.complexity,fewest arithmetic operations to evaluate polynomial
+12,55,1,pds.trees,in-order traversal of rooted tree
+13,56,1,algo.graph,deepest DFS recursion on given graph
+14,56,1,algo.sorting,worst case quicksort with central pivot
+15,56,1,toc.regular,shortest string outside regular expression
+16,56,1,dm.sets,countability of strings and their power set
+17,56,1,cd.intermediate,why compilers use intermediate code
+18,57,1,cd.runtime,storage allocation needed for recursion
+19,57,1,other,desirable cohesion and coupling
+20,57,1,os.memory,LRU page faults with three frames
+21,57,1,db.queries,simplify nested projections and selections
+22,57,1,db.normalization,definition of prime attribute
+23,58,1,cn.layers,wrong pairing of OSI layer and function
+24,58,1,cn.datalink,recover input before bit stuffing
+25,58,1,cn.ip,IP header fields that change in transit
+26,58,2,cn.ip,longest prefix match output interface
+27,59,2,cn.ip,wrap time of identifiers using host address
+28,59,2,cn.ip,header fields of third fragment
+29,59,2,db.transactions,conflict serializability of two schedules
+30,59,2,db.queries,meaning of relational algebra difference query
+31,60,2,os.deadlock,least tape units to avoid deadlock
+32,60,2,os.scheduling,average waiting under shortest remaining time
+33,60,2,os.memory,effective access time with TLB
+34,60,2,cd.intermediate,nodes and edges in basic block DAG
+35,60,2,toc.decidability,undecidable problem about context-free grammars
+36,61,2,toc.classes,which languages are deterministic context-free
+37,61,2,algo.design,recurrence for fewest steps with shortcuts
+38,61,2,algo.complexity,complexity class of two literal satisfiability
+39,61,2,pds.trees,range sum time in balanced search tree
+40,62,2,em.probability,chance first slots stay empty when hashing
+41,62,2,pds.trees,recursive function counting leaves of tree
+42,63,2,pds.c,what the array search function does
+43,63,2,coa.pipeline,time ratio after splitting pipeline stages
+44,63,2,coa.memory,average access time of reads and writes
+45,64,2,dl.sequential,state sequence of JK flip-flop circuit
+46,64,2,em.numerical,trapezoidal and Simpson errors on quadratic
+47,64,2,em.calculus,definite integral by parts
+48,64,2,em.probability,maximum product of complementary event probabilities
+49,65,2,dm.sets,properties of self-inverse functions
+50,65,2,dm.algebra,largest group from two generators
+51,65,2,dm.graphs,edges in forest with k components
+52,65,2,dm.graphs,face count of planar graphs
+53,66,2,dm.logic,translate sentence on rainy days
+54,66,2,db.queries,meaning of NOT EXISTS query
+55,66,2,dl.boolean,simplify nested exclusive OR expression

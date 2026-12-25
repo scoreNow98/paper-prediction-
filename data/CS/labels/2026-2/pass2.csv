@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,1,1,ga,general aptitude question
+2,2,1,ga,general aptitude question
+3,3,1,ga,general aptitude question
+4,4,1,ga,general aptitude question
+5,4,1,ga,general aptitude question
+6,5,2,ga,general aptitude question
+7,6,2,ga,general aptitude question
+8,7,2,ga,general aptitude question
+9,8,2,ga,general aptitude question
+10,9,2,ga,general aptitude question
+11,10,1,dm.logic,translate sentence about knowing to predicate logic
+12,11,1,pds.trees,match traversal names to visit order
+13,12,1,toc.decidability,meaning of a machine deciding language
+14,12,1,em.probability,identify distribution from density
+15,13,1,db.er,match schema levels to contents
+16,14,1,dl.boolean,find invalid Boolean algebra law
+17,14,1,cd.runtime,which item lives on the heap
+18,15,1,coa.io,statements on interrupt mechanisms
+19,16,1,pds.c,which redeclarations compile
+20,17,1,db.transactions,when two operations do not conflict
+21,17,1,cn.layers,file transfer time over bottleneck links
+22,18,1,cn.web,which protocol broadcasts messages
+23,18,1,os.scheduling,scheduling policy that cannot preempt
+24,19,1,algo.complexity,order functions by growth rate
+25,20,1,algo.complexity,recurrences with linear solution
+26,20,1,dm.sets,properties of square product relation
+27,21,1,em.calculus,definite integral depending on parameter
+28,21,1,dl.numbers,overflow in two's complement operations
+29,22,1,toc.contextfree,identify ambiguous grammars
+30,22,1,algo.hashing,longest chain after insertions
+31,22,1,em.linear,parameters giving infinitely many solutions
+32,22,1,algo.sorting,merges leaving order unchanged in mergesort
+33,23,1,cn.ip,usable host addresses for subnet mask
+34,23,1,dl.numbers,decode IEEE single precision value
+35,23,1,cd.lexical,count tokens in input string
+36,24,2,dm.graphs,minimum overlap of two spanning trees
+37,25,2,algo.graph,shortest path time on weighted DAG
+38,25,2,algo.complexity,fastest check of increasing differences
+39,26,2,algo.design,valid fill order for DP table
+40,27,2,dl.boolean,minimize four variable function
+41,28,2,cd.parsing,count shift reduce conflicts in LR0
+42,29,2,db.normalization,axioms needed to derive union rule
+43,30,2,cn.datalink,compute CRC remainder
+44,30,2,coa.instructions,expanding opcode count
+45,31,2,cd.optimization,live variables at block exits
+46,32,2,db.indexing,dense versus sparse index statements
+47,33,2,toc.regular,compare languages of two automata
+48,34,2,toc.classes,which constraints give context free language
+49,35,2,pds.trees,inserting keys between leaf and successor
+50,36,2,pds.linear,stack or queue assignment for output
+51,37,2,os.sync,possible outputs of semaphore processes
+52,38,2,coa.memory,hits and misses in direct mapped cache
+53,38,2,os.files,blocks needed for free list
+54,39,2,os.memory,TLB size from reach and widths
+55,39,2,os.memory,best fit holes after allocation
+56,39,2,coa.memory,largest cache consistent with block mapping
+57,39,2,coa.pipeline,speedup over non pipelined with stalls
+58,40,2,cn.transport,rounds until congestion avoidance
+59,40,2,dl.combinational,count inputs giving one in decoder mux circuit
+60,40,2,pds.c,pointer assignments program output
+61,41,2,pds.c,maximum return of recursive function
+62,41,2,em.linear,determinant of scaled matrix
+63,41,2,em.probability,conditional probability of coin events
+64,41,2,em.calculus,count discontinuities of digit function
+65,42,2,cn.datalink,sequence number bits for long link

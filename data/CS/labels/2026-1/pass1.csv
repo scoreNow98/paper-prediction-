@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,1,1,ga,antonym of a given word
+2,2,1,ga,pattern not buildable from tiles
+3,3,1,ga,games needed in knockout tournament
+4,4,1,ga,maximum elective credits under limits
+5,4,1,ga,statement not implied by a conditional
+6,5,2,ga,inference from passage on combinatorics
+7,6,2,ga,3D structure matching front and top views
+8,7,2,ga,express plotted function using max functions
+9,8,2,ga,deduce round of best javelin throw
+10,9,2,ga,second die multiple of first die
+11,10,1,em.probability,equal colours after two urn draws
+12,10,1,dm.counting,count binary matrices with even parity
+13,11,1,em.linear,maximum multiplicity of matrix eigenvalue
+14,11,1,coa.instructions,match addressing modes with data elements
+15,12,1,coa.instructions,load-store code for an addition statement
+16,13,1,coa.pipeline,register dependency causing a data hazard
+17,14,1,algo.complexity,solve two coupled divide recurrences
+18,15,1,cn.transport,facts about TCP connection opening and closing
+19,15,1,cn.web,persistent connections and pipelining in HTTP 1.1
+20,16,1,em.linear,consequences of a given null space vector
+21,16,1,dl.boolean,expressions equivalent to XOR of terms
+22,17,1,dl.numbers,overflow in 8-bit sign-magnitude operations
+23,18,1,pds.heaps,array indices of non-leaf heap nodes
+24,19,1,algo.hashing,empty slots after linear probing
+25,20,1,toc.contextfree,ambiguity and derivations of a grammar
+26,20,1,toc.regular,impossible minimal DFA size for NFA
+27,21,1,cd.lexical,which compiler phase catches each error
+28,21,1,cd.parsing,facts about LL(1) parsers and grammars
+29,22,1,os.deadlock,false statements about deadlock handling
+30,22,1,db.normalization,valid inferences from functional dependencies
+31,23,1,db.normalization,existence of dependency-preserving decompositions
+32,23,1,em.calculus,constants making piecewise function continuous
+33,23,1,pds.trees,maximum height of full binary tree
+34,24,1,pds.c,output with shadowed loop variable
+35,24,1,os.deadlock,fewest resource instances avoiding deadlock
+36,25,2,dl.numbers,sum of two IEEE single precision values
+37,26,2,dl.sequential,D flip-flop inputs for saturating counter
+38,27,2,coa.memory,tag length in direct versus set-associative cache
+39,28,2,pds.linear,complete recursive linked list length function
+40,29,2,pds.trees,impossible third insertion for complete BST
+41,30,2,algo.graph,shortest path weights with bounded edge count
+42,31,2,cd.optimization,common subexpressions in control flow graph
+43,32,2,db.queries,relational algebra equal to calculus expression
+44,33,2,cn.transport,slow start time to reach a segment
+45,34,2,cn.datalink,window size for full link utilization
+46,35,2,em.calculus,extrema and differentiability of piecewise quadratic
+47,35,2,dm.graphs,conditions forcing vertex into minimum cover
+48,36,2,dl.boolean,minimal sum-of-products from minterms
+49,37,2,algo.graph,extreme weight edges in minimum spanning trees
+50,38,2,algo.graph,impossible DFS time order in DAG
+51,39,2,toc.classes,deductions from regular intersection of languages
+52,40,2,toc.contextfree,symbol count bounds in generated strings
+53,41,2,cd.translation,compare two type declaration SDDs
+54,42,2,os.memory,impossible TLB page table cache events
+55,43,2,dm.graphs,two-colourable graph cycles and testing time
+56,43,2,cn.ip,valid CIDR block for client
+57,44,2,dm.graphs,number of matchings in path graph
+58,44,2,em.probability,expected value of discrete variable
+59,44,2,coa.io,total disk time for random sectors
+60,44,2,coa.pipeline,stall cycles from slow EX stage
+61,45,2,pds.c,smallest input giving recursive function value
+62,45,2,pds.trees,postorder position of key in BST
+63,46,2,os.processes,print count after fork in loop
+64,46,2,os.scheduling,average waiting time under FCFS
+65,46,2,db.normalization,count superkeys from two candidate keys

@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,1,1,ga,general aptitude question
+GA2,1,1,ga,general aptitude question
+GA3,1,1,ga,general aptitude question
+GA4,1,1,ga,general aptitude question
+GA5,1,1,ga,general aptitude question
+GA6,2,2,ga,general aptitude question
+GA7,2,2,ga,general aptitude question
+GA8,2,2,ga,general aptitude question
+GA9,2,2,ga,general aptitude question
+GA10,3,2,ga,general aptitude question
+1,4,1,dm.counting,generating function of linear sequence
+2,4,1,pds.c,struct members read via char pointer
+3,4,1,pds.linear,queue operations on singly linked list
+4,5,1,dl.boolean,XOR and XNOR identity check
+5,5,1,coa.instructions,design features of RISC processors
+6,5,1,toc.regular,DFA size bound from NFA
+7,5,1,toc.decidability,property of recursively enumerable language set
+8,5,1,cd.lexical,false statement about compiler phases
+9,6,1,coa.io,order of interrupt handling steps
+10,6,1,os.memory,page fault rate from access times
+11,6,1,db.er,total participation in many-to-one relationship
+12,7,1,db.queries,join type giving superset output
+13,7,1,cn.transport,protocol header field bit lengths
+14,8,1,cn.transport,window growth during TCP slow start
+15,8,1,em.probability,dice game decided on third trial
+16,8,1,em.calculus,definite integral by substitution
+17,8,1,em.linear,largest eigenvalue of outer product
+18,8,1,dm.graphs,chromatic number of drawn graph
+19,9,1,dm.algebra,largest proper subgroup order
+20,9,1,pds.trees,tree height from two traversals
+21,9,1,pds.c,count of recursive calls printed
+22,9,1,dl.sequential,self loop states in flip flop circuit
+23,10,1,coa.memory,DRAM time left after refresh
+24,10,1,os.deadlock,maximum demand avoiding deadlock
+25,10,1,cn.transport,sequence number wraparound time
+26,10,2,em.linear,matrix with single eigenvector direction
+27,11,2,dm.sets,countability of several sets
+28,11,2,dm.logic,model size for quantified sentence
+29,12,2,pds.c,swapping string pointers by value and reference
+30,12,2,algo.graph,edge properties of DFS and BFS trees
+31,13,2,algo.design,matrix chain optimal parenthesization
+32,13,2,pds.c,return value of halving loops
+33,13,2,dl.numbers,fixed point exact representability
+34,14,2,coa.memory,tag bits in set associative cache
+35,14,2,toc.classes,which languages are context free
+36,14,2,toc.decidability,undecidable problems about grammars and machines
+37,15,2,cd.lexical,longest prefix tokenization of string
+38,15,2,cd.parsing,precedence and associativity from parse tree
+39,16,2,os.deadlock,safe state check with Bankers method
+40,17,2,os.sync,semaphore assignment for producer consumer
+41,17,2,db.queries,equivalence of join expressions with selection
+42,18,2,db.normalization,schema in 3NF but not BCNF
+43,18,2,dm.graphs,degree and components of permutation graph
+44,19,2,em.probability,Bayes rule on city temperatures
+45,19,2,algo.complexity,number of prints in recursive pseudocode
+46,19,2,pds.heaps,counting min heaps of seven keys
+47,20,2,algo.graph,maximum count of minimum spanning trees
+48,20,2,algo.design,knapsack optimal versus greedy value
+49,20,2,dl.boolean,essential prime implicants with dont cares
+50,21,2,coa.pipeline,cycles with variable execute stage latency
+51,21,2,coa.instructions,opcode space for instruction types
+52,21,2,toc.regular,order of unary automaton language
+53,22,2,os.files,head movement power under SSTF
+54,22,2,cn.ip,fragment offset of third fragment
+55,23,2,cn.mac,maximum distance for carrier sensing

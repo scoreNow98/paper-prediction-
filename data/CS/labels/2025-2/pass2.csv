@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,1,1,ga,general aptitude question
+2,2,1,ga,general aptitude question
+3,3,1,ga,general aptitude question
+4,4,1,ga,general aptitude question
+5,5,1,ga,general aptitude question
+6,6,2,ga,general aptitude question
+7,7,2,ga,general aptitude question
+8,8,2,ga,general aptitude question
+9,9,2,ga,general aptitude question
+10,10,2,ga,general aptitude question
+11,11,1,em.linear,power of a 2x2 matrix
+12,11,1,em.calculus,solve definite integral for limit
+13,12,1,pds.trees,internal node count in full tree
+14,13,1,em.linear,determinant using matrix power identities
+15,13,1,dm.logic,which induction style implication holds
+16,14,1,cn.support,statements on ARP and TCP piggybacking
+17,15,1,cn.routing,match routing methods to algorithms
+18,16,1,cn.ip,protocol carried in IP header field
+19,17,1,pds.c,overlapping string copy output
+20,18,1,algo.sorting,comparisons to find non maximum element
+21,18,1,cd.intermediate,backpatching for one pass code generation
+22,19,1,cd.translation,classify rules as S or L attributed
+23,20,1,cn.ip,fragment count of large UDP datagram
+24,20,1,toc.classes,which language family a DPDA accepts
+25,21,1,toc.decidability,decidable question about grammars
+26,21,1,os.scheduling,average turnaround under SRTF
+27,22,1,db.transactions,violated ACID property in transfer
+28,22,1,coa.instructions,what belongs to instruction set architecture
+29,23,1,algo.graph,properties of BFS and DFS trees
+30,24,1,toc.classes,match language classes with closure properties
+31,25,1,dl.boolean,output of a small gate network
+32,25,1,dl.numbers,operation count in Booth multiplication
+33,26,1,pds.c,result of subtractive GCD loop
+34,26,1,dl.sequential,ripple counter input frequency
+35,26,1,pds.trees,depth of a key in BST
+36,27,2,cn.datalink,stop and wait channel utilization
+37,28,2,algo.graph,adding constant to edge weights
+38,29,2,pds.linear,cost of merging two data structures
+39,30,2,coa.memory,memory and cache size from address bits
+40,30,2,cd.parsing,which LR class a grammar is
+41,31,2,algo.sorting,searching in a bitonic array
+42,31,2,dm.sets,properties of pointwise order on functions
+43,32,2,dl.boolean,expressions matching a Karnaugh map
+44,33,2,em.linear,statements on LU decomposition
+45,34,2,pds.linear,stack supporting constant time minimum
+46,35,2,db.normalization,check third normal form of relations
+47,36,2,os.memory,identify page replacement policy from trace
+48,37,2,os.deadlock,which abort removes deadlock
+49,38,2,dl.numbers,relations among IEEE single precision values
+50,38,2,dl.boolean,verify Boolean identities
+51,39,2,cd.parsing,LL1 property of dangling else grammars
+52,40,2,toc.classes,which described languages are regular
+53,41,2,db.transactions,conflict serializable schedules
+54,42,2,db.queries,SQL for students in a course
+55,43,2,coa.memory,average access time two level cache
+56,43,2,coa.pipeline,pipeline time for many instructions
+57,43,2,db.indexing,B plus tree insertion with split
+58,44,2,os.memory,outer page table index bits
+59,44,2,algo.graph,double BFS on a tree diameter
+60,45,2,toc.regular,minimal DFA states for product modulo
+61,45,2,coa.performance,clock cycle time from CPI mix
+62,46,2,pds.c,pointer arithmetic on array output
+63,47,2,pds.c,nested function calls in loop
+64,47,2,em.probability,chance square invariant roots are equal
+65,48,2,em.probability,expected length of piece holding point

@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,1,1,ga,word intensity analogy
+2,1,1,ga,ratio from proportional sums
+3,2,1,ga,median of ten numbers
+4,2,1,ga,share of coin denominations
+5,3,1,ga,logarithm identity to ratio
+6,4,2,ga,fill prepositions in passage
+7,5,2,ga,cylinder and cube volume ratio
+8,6,2,ga,fat grams from pie chart
+9,7,2,ga,perimeter after folding paper
+10,7,2,ga,squares needed for symmetry
+11,8,1,em.calculus,nondifferentiable points of a maximum function
+12,8,1,em.linear,product of eigenvalues via determinant
+13,9,1,dl.numbers,overflow in 5-bit two's complement
+14,9,1,em.probability,independence of permutation order events
+15,10,1,coa.io,false claim on DMA and interrupts
+16,11,1,cn.web,packet order while fetching a page
+17,11,1,algo.complexity,bounds for single-pass sortedness check
+18,12,1,pds.c,while loop with integer division
+19,13,1,pds.c,recursive character reading prints reversed
+20,14,1,db.er,ER diagram matching a specification
+21,15,1,db.indexing,B+ tree occupancy exception
+22,15,1,db.normalization,keys and attributes under 1NF
+23,16,1,toc.classes,closure facts for regular and nonregular
+24,16,1,os.processes,true facts about threads
+25,17,1,os.processes,impossible process state changes
+26,17,1,cd.parsing,identify bottom-up parsers
+27,18,1,em.probability,union and complement of two events
+28,18,1,dl.boolean,glitch in inverter and AND gates
+29,19,1,cn.transport,sequence numbers in TCP handshake
+30,19,1,coa.pipeline,facts about operand forwarding
+31,20,1,cn.ip,header fields changed by NAT
+32,20,1,dm.sets,set size from two bijections
+33,20,1,cd.parsing,evaluate expression under custom operator precedence
+34,21,1,dm.graphs,count spanning trees of K4
+35,21,1,db.queries,tuples from join with selection
+36,22,2,cn.layers,store-and-forward delay for file chunks
+37,23,2,cd.translation,evaluate SDD on Roman-like string
+38,24,2,cd.parsing,complete grammar from FIRST and FOLLOW
+39,25,2,cd.intermediate,basic blocks in three-address code
+40,26,2,os.sync,possible results of interleaved thread updates
+41,26,2,pds.heaps,first elements after building max-heap
+42,27,2,algo.complexity,solve recurrence with square root
+43,27,2,pds.heaps,positions of maximum in min-heap
+44,28,2,db.normalization,inference rules for functional dependencies
+45,28,2,algo.graph,tree that is both DFS and BFS
+46,29,2,db.transactions,serial orders conflict equivalent to schedule
+47,29,2,dl.boolean,equivalent forms of majority function
+48,30,2,pds.c,return value bounds of doubling loop
+49,30,2,em.linear,solutions of underdetermined homogeneous system
+50,31,2,toc.regular,distinguishable states in a DFA
+51,32,2,dm.graphs,consequences of chromatic number
+52,32,2,dm.algebra,associativity and distributivity of custom operators
+53,33,2,coa.memory,write-back versus write-through behaviour
+54,33,2,coa.io,cylinders from disk capacity
+55,33,2,coa.performance,best core count with overhead
+56,33,2,coa.performance,speedup from CPI with perfect cache
+57,34,2,os.processes,prints from fork inside loop
+58,34,2,cn.ip,longest prefix match packet count
+59,34,2,toc.contextfree,derivation length in Chomsky normal form
+60,35,2,algo.graph,components from DFS forest edges
+61,35,2,toc.regular,short strings outside two expressions
+62,35,2,os.memory,virtual to physical address by paging
+63,35,2,em.probability,both balls red given first
+64,36,2,dl.combinational,select settings of a multiplexer tree
+65,36,2,cn.ip,fragments over two links

@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,2,1,ga,determiner in negative question
+2,2,1,ga,sentence with closest meaning
+3,2,1,ga,incorrect word meaning pair
+4,3,1,ga,data sufficiency on stair steps
+5,3,1,ga,probability of sum from two sets
+6,3,2,ga,meaning of an idiom
+7,4,2,ga,courses of action for water shortage
+8,4,2,ga,female student difference from pie chart
+9,5,2,ga,relations among pass probabilities
+10,5,2,ga,average marks from table
+11,6,1,dm.sets,ratio of composed functions
+12,6,1,em.calculus,limit of x to reciprocal power
+13,7,1,algo.design,match algorithms with design techniques
+14,7,1,algo.complexity,worst case recurrence of quicksort
+15,7,1,pds.trees,node bounds for binary tree height
+16,8,1,other,match testing terms with categories
+17,8,1,pds.trees,valid inorder sequences of search trees
+18,8,1,cd.parsing,viable prefixes on parser stack
+19,8,1,dm.logic,formula not equivalent to biconditional
+20,9,1,dm.sets,membership and subset in power set
+21,9,1,dl.sequential,counting sequence of Johnson counter
+22,9,1,coa.instructions,operands allowed in three address format
+23,10,1,cn.transport,false statements about TCP connection
+24,10,1,cn.security,number of symmetric keys needed
+25,10,1,other,false statements comparing XML and HTML
+26,11,1,cn.ip,header field unchanged by router
+27,11,1,cn.web,protocols using multiple TCP connections
+28,11,1,toc.classes,closure of complements and unions
+29,11,1,os.memory,page table size
+30,12,1,os.sync,outcomes of interleaved shared variable updates
+31,12,1,db.queries,SQL SELECT versus relational algebra
+32,12,1,db.indexing,name of index matching record order
+33,12,1,em.linear,entry in LU decomposition
+34,13,1,pds.c,output with value and pointer parameters
+35,13,1,pds.trees,worst case BST insert and delete
+36,14,2,cn.datalink,frame size for stop-and-wait utilization
+37,14,2,pds.heaps,max heap after insertion
+38,14,2,other,cyclomatic complexity of code segment
+39,15,2,em.probability,probability of collision free slot
+40,15,2,dl.boolean,commutativity and associativity of XOR
+41,15,2,dm.counting,telescoping series sum
+42,15,2,em.probability,chance distributive law holds in lattice
+43,16,2,dl.boolean,functional completeness of two functions
+44,16,2,dm.graphs,edges in triangulated planar graph
+45,17,2,dm.counting,recurrence for strings with consecutive ones
+46,17,2,cd.optimization,live variables in flow graph
+47,17,2,cd.intermediate,temporaries needed in SSA code
+48,18,2,db.er,minimum relations from ER model
+49,18,2,toc.regular,minimal DFA states for intersection
+50,18,2,toc.contextfree,string completion accepted by pushdown automaton
+51,19,2,algo.graph,depth difference across non-tree edges
+52,19,2,os.scheduling,completion time under rate priority preemption
+53,20,2,dl.sequential,output sequence of D and JK pair
+54,20,2,coa.io,disk time to read file
+55,20,2,coa.pipeline,speedup over non-pipelined processor
+56,21,2,os.files,SSTF versus SCAN head movement
+57,21,2,os.memory,compare FIFO and LRU faults
+58,21,2,em.calculus,definite integral by substitution
+59,22,2,em.linear,matrix entries from eigenvalues
+60,22,2,pds.linear,best structure for operation mix
+61,22,2,db.queries,rows returned by grouped query
+62,23,2,pds.c,pointer arithmetic on two dimensional array
+63,23,2,algo.graph,minimum total weight given spanning tree
+64,24,2,algo.complexity,return value of nested loop code
+65,24,2,pds.c,postcondition of division loop

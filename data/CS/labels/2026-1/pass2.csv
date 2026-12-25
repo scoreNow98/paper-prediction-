@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,1,1,ga,general aptitude question
+2,2,1,ga,general aptitude question
+3,3,1,ga,general aptitude question
+4,4,1,ga,general aptitude question
+5,4,1,ga,general aptitude question
+6,5,2,ga,general aptitude question
+7,6,2,ga,general aptitude question
+8,7,2,ga,general aptitude question
+9,8,2,ga,general aptitude question
+10,9,2,ga,general aptitude question
+11,10,1,em.probability,urn process equal colour probability
+12,10,1,dm.counting,count binary matrices with even parity
+13,11,1,em.linear,maximum eigenvalue multiplicity
+14,11,1,coa.instructions,match addressing modes to data constructs
+15,12,1,coa.instructions,load store code for addition
+16,13,1,coa.pipeline,dependency causing data hazard
+17,14,1,algo.complexity,solve chained recurrences
+18,15,1,cn.transport,true statement on TCP connection
+19,15,1,cn.web,persistent connection behaviour in HTTP
+20,16,1,em.linear,consequences of a null space vector
+21,16,1,dl.boolean,simplify XOR expression
+22,17,1,dl.numbers,overflow in sign magnitude arithmetic
+23,18,1,pds.heaps,non leaf indices in min heap
+24,19,1,algo.hashing,empty slots after linear probing
+25,20,1,toc.contextfree,ambiguity and derivations of grammar
+26,20,1,toc.regular,impossible DFA sizes from six state NFA
+27,21,1,cd.lexical,classify errors in C declarations by phase
+28,21,1,cd.parsing,true facts about LL1 parsers
+29,22,1,os.deadlock,false statements about deadlock handling
+30,22,1,db.normalization,valid functional dependency inferences
+31,23,1,db.normalization,dependency preservation across normal forms
+32,23,1,em.calculus,constants making function continuous
+33,23,1,pds.trees,maximum height of full binary tree
+34,24,1,pds.c,variable shadowing output
+35,24,1,os.deadlock,minimum resource instances avoiding deadlock
+36,25,2,dl.numbers,add two IEEE floating point values
+37,26,2,dl.sequential,D input equations for saturating counter
+38,27,2,coa.memory,tag bits direct versus set associative
+39,28,2,pds.linear,recursive length of linked list
+40,29,2,pds.trees,insertion order forming complete BST
+41,30,2,algo.graph,bounded length shortest path statements
+42,31,2,cd.optimization,common subexpressions in flow graph
+43,32,2,db.queries,relational algebra for tuple calculus
+44,33,2,cn.transport,slow start time to send segment
+45,34,2,cn.datalink,window size for full utilization
+46,35,2,em.calculus,extrema and derivative of absolute function
+47,35,2,dm.graphs,vertex forced into minimum vertex cover
+48,36,2,dl.boolean,minimal sum of products from minterms
+49,37,2,algo.graph,MST edge properties with unique weights
+50,38,2,algo.graph,DFS timestamps on acyclic graph edges
+51,39,2,toc.classes,inferences from regular intersection
+52,40,2,toc.contextfree,symbol count bounds in grammar language
+53,41,2,cd.translation,compare two type declaration definitions
+54,42,2,os.memory,impossible TLB page table cache events
+55,43,2,dm.graphs,properties and test of bipartite graphs
+56,43,2,cn.ip,valid CIDR block for client
+57,44,2,dm.graphs,count matchings in a path
+58,44,2,em.probability,expected value of discrete variable
+59,44,2,coa.io,disk transfer time across tracks
+60,44,2,coa.pipeline,structural stall cycles in execute stage
+61,45,2,pds.c,smallest input for recursive function value
+62,45,2,pds.trees,postorder position from BST preorder
+63,46,2,os.processes,print count with fork loop
+64,46,2,os.scheduling,average waiting time under FCFS
+65,46,2,db.normalization,count superkeys from candidate keys

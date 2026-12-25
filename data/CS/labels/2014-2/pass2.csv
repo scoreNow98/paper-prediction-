@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,28,1,ga,sentence completion on post-colonial meaning
+GA2,28,1,ga,grammar of embedded question
+GA3,28,1,ga,matching words with meanings
+GA4,28,1,ga,average of multiples of ten
+GA5,28,1,ga,value of nested square root
+GA6,28,2,ga,inference from passage about Kaliningrad
+GA7,29,2,ga,statement consistent with dengue conclusion
+GA8,29,2,ga,absolute value quadratic equation
+GA9,29,2,ga,male student increase from ratio graph
+GA10,29,2,ga,clock hands angle time
+1,30,1,em.probability,probability system deemed functional by sampling
+2,30,1,em.probability,expected length of random word
+3,30,1,dm.graphs,maximum edges in bipartite graph
+4,30,1,em.linear,determinant of outer product matrix
+5,30,1,em.calculus,sign of cubic values around roots
+6,30,1,dl.boolean,count of self-dual functions
+7,31,1,dl.sequential,counter feeding decoder equivalent circuit
+8,31,1,dl.numbers,solutions of base conversion equation
+9,31,1,coa.memory,tag bits in set-associative cache
+10,31,1,pds.c,return value of bit counting loop
+11,31,1,pds.c,overflow-safe order of binomial computation
+12,32,1,pds.heaps,max heap after two insertions
+13,32,1,algo.complexity,solving divide recurrence with log term
+14,32,1,algo.graph,what BFS tree computes
+15,32,1,toc.regular,concatenation of two unary-letter languages
+16,32,1,toc.decidability,properties of mapping reductions
+17,33,1,cd.parsing,operator associativity implied by grammar
+18,33,1,cd.runtime,task not done at compile time
+19,33,1,other,true statement on requirements engineering
+20,33,1,os.files,maximum file size under FAT
+21,33,1,db.normalization,number of superkeys with one key
+22,34,1,db.normalization,value breaking composite key in instance
+23,34,1,cn.routing,routing method of RIP and OSPF
+24,34,1,cn.transport,socket call making socket passive
+25,34,1,cn.ip,remaining TTL across network path
+26,35,2,cn.layers,packet splitting effect on transfer time
+27,35,2,cn.layers,information visible to sniffer under encryption
+28,36,2,cn.web,HTTP requests and connections for page
+29,36,2,db.transactions,serializability and recoverability of schedule
+30,37,2,db.indexing,outer relation choice in nested loop join
+31,37,2,os.sync,deadlock in producer consumer semaphores
+32,38,2,os.scheduling,round robin with I/O completion time
+33,38,2,os.memory,replacement policy matching optimal faults
+34,38,2,pds.linear,array declaration from index calculation
+35,39,2,toc.decidability,decidability of machine accepting some long string
+36,39,2,toc.classes,regularity of substring count comparisons
+37,39,2,algo.design,length and count of common subsequences
+38,39,2,algo.design,worst comparisons in optimal merge pattern
+39,40,2,pds.trees,maximum value of expression tree
+40,40,2,pds.c,fixed point of recursive square root
+41,40,2,pds.linear,queue built from reversible stack
+42,41,2,pds.c,behaviour of recursion with static variable
+43,41,2,coa.memory,effect of smaller cache block size
+44,41,2,coa.memory,effect of doubling cache associativity
+45,41,2,dl.numbers,IEEE single precision hex encoding
+46,42,2,em.numerical,Newton-Raphson iterations that oscillate
+47,42,2,em.linear,product of nonzero eigenvalues
+48,42,2,em.probability,probability not divisible by small primes
+49,42,2,dm.counting,number of divisors of an integer
+50,42,2,dm.sets,extreme elements in ordering of subsets
+51,43,2,dm.graphs,self-complementary cycle size
+52,43,2,algo.graph,number of minimum spanning trees
+53,43,2,dm.logic,identify formula that is not tautology
+54,43,2,db.queries,SQL equivalent of nested IN query
+55,44,2,coa.memory,maximum stores with interleaved memory modules

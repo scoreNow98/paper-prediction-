@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,1,1,ga,fill in adverb
+2,1,1,ga,synonym word analogy
+3,2,1,ga,backtrack additive number series
+4,3,1,ga,inference from medical care survey
+5,3,1,ga,surface convexity of smooth object
+6,4,2,ga,inference about bicycle incentive
+7,5,2,ga,compare quadratic and linear functions
+8,6,2,ga,order sentences into narrative
+9,6,2,ga,equal functions of separate variables
+10,7,2,ga,rotation and reflection of figure
+11,8,1,cd.lexical,front end and back end phases
+12,9,1,pds.heaps,identify array forming max heap
+13,10,1,pds.linear,deletion cost in linked lists
+14,11,1,toc.regular,expression for given DFA
+15,12,1,dm.counting,closed form of Lucas recurrence
+16,13,1,db.normalization,meaning of relation degree
+17,14,1,cn.datalink,lowest stop and wait utilization
+18,15,1,em.linear,compare determinants of permuted matrices
+19,16,1,toc.regular,NFA accepting identifier token
+20,18,1,algo.hashing,hashing against adversarial keys
+21,19,1,dl.combinational,multiplexer with feedback equivalence
+22,20,1,os.processes,state saved on thread switch
+23,21,1,os.processes,events entering kernel mode
+24,22,1,toc.classes,closure under intersection
+25,23,1,cn.routing,incorrect statements about OSPF
+26,24,1,dm.logic,formulas implying quantified conjecture
+27,25,1,os.scheduling,schedulers that may starve
+28,26,1,em.calculus,local extrema of cubic
+29,27,1,algo.complexity,asymptotic relation of linear and quadratic
+30,28,1,em.linear,sum of adjacency eigenvalues
+31,29,1,em.calculus,evaluate triple integral
+32,30,1,dl.numbers,convert between radix bases
+33,31,1,coa.pipeline,pipeline execution time
+34,32,1,coa.io,polling versus interrupt overhead ratio
+35,33,1,pds.c,output with static variable
+36,35,2,cd.runtime,activation tree of calls
+37,37,2,cd.optimization,live variables at block exits
+38,39,2,os.sync,minimum shared value with semaphores
+39,40,2,toc.contextfree,language of given grammar
+40,41,2,toc.contextfree,language of pushdown automaton
+41,42,2,coa.instructions,fill operands in assembly loop
+42,43,2,coa.memory,start addresses of memory chips
+43,45,2,dl.sequential,unreachable state of flip flop circuit
+44,46,2,dl.combinational,multiplexer inputs realising function
+45,48,2,dl.numbers,product of IEEE encoded numbers
+46,49,2,pds.heaps,cost of heap extract and insert
+47,50,2,pds.trees,printed subtree sums in traversal
+48,51,2,dm.counting,permutations separating two subsets
+49,52,2,dm.sets,induced map on equivalence classes
+50,53,2,cn.transport,valid sequence number field sizes
+51,54,2,dm.algebra,symmetric difference group properties
+52,55,2,cn.web,round trips to load page
+53,56,2,em.probability,independence of coin toss events
+54,57,2,algo.complexity,growth of loop execution counts
+55,58,2,dm.graphs,bounds of greedy vertex colouring
+56,59,2,algo.graph,number of BFS orderings
+57,60,2,os.memory,page faults in column traversal
+58,61,2,os.memory,levels of multilevel page table
+59,62,2,pds.linear,stack and queue operation trace
+60,63,2,cd.translation,binary fraction by attribute grammar
+61,64,2,db.queries,rows returned by selection query
+62,65,2,db.indexing,block accesses with primary index
+63,67,2,toc.regular,minimum DFA states avoiding three ones
+64,68,2,coa.memory,tag bits of set associative cache
+65,69,2,cn.ip,longest prefix forwarding interface

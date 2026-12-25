@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,1,1,ga,word intensity analogy
+2,1,1,ga,orderings of four elements
+3,2,1,ga,two-set overlap of students
+4,2,1,ga,logarithm mean gives ratio
+5,3,1,ga,missing term in sequence
+6,4,2,ga,ordering sentences into passage
+7,5,2,ga,profit and loss combined
+8,6,2,ga,renewable share from pie charts
+9,7,2,ga,fewest cuts for eight cubes
+10,8,2,ga,neighbour counts in grid
+11,9,1,coa.io,DMA rate from stolen cycles
+12,9,1,dm.logic,translate sentence to implication
+13,10,1,pds.c,output with right-to-left argument evaluation
+14,11,1,dl.numbers,largest IEEE single-precision value
+15,12,1,algo.complexity,growth of a linear recurrence
+16,12,1,em.calculus,integral using function symmetry
+17,13,1,dm.graphs,graph whose adjacency matrix is self-inverse
+18,13,1,em.probability,six dice all different
+19,14,1,db.transactions,property that survives a crash
+20,14,1,db.er,participation of weak entity sets
+21,15,1,cd.lexical,match compiler phases to outputs
+22,16,1,toc.regular,expression for a two-state DFA
+23,17,1,cn.ip,destination addresses on packet leaving host
+24,17,1,os.memory,duties of the MMU
+25,18,1,os.processes,events that force context switch
+26,18,1,db.indexing,file organizations good for scans
+27,19,1,db.transactions,facts about two-phase locking
+28,19,1,cn.ip,where fragmentation and reassembly happen
+29,20,1,cd.translation,false claims on attributed definitions
+30,20,1,dl.boolean,false single-variable identities
+31,21,1,coa.pipeline,data dependences among four instructions
+32,22,1,cn.ip,header fields routers always change
+33,22,1,pds.c,string length by pointer difference
+34,23,1,dm.sets,linear extensions of a partial order
+35,23,1,algo.design,fewest replacements to sort array
+36,24,2,pds.c,pointer difference on double array
+37,25,2,os.scheduling,average waiting in SRTF and SJF
+38,25,2,cn.ip,prefix covering an address range
+39,26,2,pds.trees,traversal known from BST keys alone
+40,27,2,cd.parsing,fill entries in LL(1) table
+41,28,2,toc.regular,expression for NFA with epsilon moves
+42,29,2,pds.c,complete code for longest two-value subarray
+43,30,2,cd.intermediate,missing triples for array expression
+44,31,2,em.probability,mean of product of dependent variables
+45,31,2,db.queries,fewest cross products for a query
+46,32,2,os.sync,outcomes of two threads using semaphores
+47,32,2,em.linear,effect of swapping two rows
+48,33,2,pds.linear,output orders possible with two stacks
+49,34,2,dl.numbers,equal values in other bases
+50,35,2,dl.boolean,minterms at output of gate network
+51,36,2,dm.graphs,parity of edges when spanning trees even
+52,36,2,toc.contextfree,symbol counts in grammar's strings
+53,37,2,coa.io,time to read randomly placed sectors
+54,37,2,cn.transport,congestion window after timeout
+55,37,2,cn.mac,smallest frame for collision detection
+56,37,2,dm.counting,count disjoint nonempty attribute set pairs
+57,37,2,coa.instructions,opcodes left by instruction format
+58,38,2,coa.pipeline,speedup with data and control stalls
+59,38,2,algo.graph,count minimum spanning trees
+60,38,2,dm.graphs,chromatic number of drawn graph
+61,39,2,coa.instructions,field widths of two instruction formats
+62,39,2,toc.regular,short strings matching an expression
+63,39,2,dm.algebra,self-inverse elements in product group
+64,40,2,os.memory,page-table pages at best and worst
+65,40,2,cd.parsing,items in an SLR goto set

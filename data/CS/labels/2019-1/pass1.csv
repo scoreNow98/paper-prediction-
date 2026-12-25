@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,1,1,ga,verb phrase completing a sentence
+GA2,1,1,ga,verb completing a sentence
+GA3,1,1,ga,time until cars are apart
+GA4,1,1,ga,gift cost from changed shares
+GA5,1,1,ga,workplace word analogy
+GA6,1,2,ga,culprit when one statement is true
+GA7,2,2,ga,administrator percentage from Venn figure
+GA8,2,2,ga,inference from passage on begging
+GA9,2,2,ga,student total from club overlaps
+GA10,3,2,ga,room plan meeting three requests
+1,4,1,coa.memory,tag and index bits fully associative cache
+2,4,1,coa.memory,address range enabled by chip select
+3,4,1,cd.parsing,derivation order used by LR parsers
+4,4,1,dl.numbers,two's complement form of negative number
+5,4,1,dm.counting,counting element and subset pairs
+6,5,1,dl.boolean,invalid identity mixing XOR and OR
+7,5,1,toc.classes,operation that fails to preserve regularity
+8,5,1,dl.numbers,bits needed for sign-magnitude subtraction
+9,5,1,em.linear,invertibility versus nonzero determinant
+10,5,1,dm.sets,equivalence relations defined on a group
+11,6,1,db.transactions,strict locking and Thomas write rule
+12,6,1,dm.graphs,Hamiltonian cycles in complete graph
+13,6,1,em.calculus,limit of rational function at three
+14,6,1,db.indexing,false property of B+ tree index
+15,6,1,toc.classes,valid pumping length for regular language
+16,6,1,cn.mail,protocols for sending and fetching mail
+17,7,1,os.processes,child processes made by looped fork
+18,7,1,pds.c,value printed after pass by value calls
+19,7,1,cd.parsing,FOLLOW set of a grammar symbol
+20,8,1,em.probability,chance of worst quicksort pivot
+21,8,1,dm.algebra,modular power of small integer
+22,8,1,em.probability,chance two numbers share leading bit
+23,8,1,os.sync,range of results from racing updates
+24,8,1,pds.c,array indexing through offset pointer
+25,9,1,algo.design,maximum contiguous subsequence sum
+26,9,2,pds.c,behaviour of recursion lacking proper base case
+27,9,2,pds.c,static variable changing inside for loop
+28,10,2,cn.ip,which hosts share a subnet
+29,10,2,cn.support,how ARP finds a local MAC address
+30,10,2,dl.boolean,minterms from AND and XOR gates
+31,10,2,toc.classes,which language is not context-free
+32,11,2,db.normalization,BCNF and losslessness of a decomposition
+33,11,2,os.memory,addresses covered by TLB entries
+34,11,2,dm.sets,which sets of languages are uncountable
+35,11,2,dm.logic,domains satisfying a formula about primes
+36,12,2,cd.translation,inherited type attributes in declaration grammar
+37,12,2,algo.sorting,cost of median of many medians
+38,12,2,algo.graph,conditions for unique minimum spanning tree
+39,13,2,os.deadlock,condition blocking all but two processes
+40,13,2,pds.heaps,true statements on max-heaps and conversion
+41,13,2,os.scheduling,burst time from SRTF average waiting
+42,13,2,os.files,maximum file size from inode pointers
+43,14,2,cd.parsing,item count in an LR GOTO set
+44,14,2,em.linear,eigenvalue product by Vandermonde determinant
+45,14,2,coa.memory,peak bandwidth when servicing cache misses
+46,14,2,em.probability,expected distance between random tree leaves
+47,14,2,em.probability,chance that random quadratic has real roots
+48,14,2,toc.regular,minimum DFA states tracking permutation products
+49,15,2,cn.mac,Ethernet switches needed to join machines
+50,15,2,dl.boolean,fewest NOR gates for minterm function
+51,15,2,db.queries,row count of grouped SQL cross product
+52,15,2,algo.complexity,times a loop's print statement runs
+53,16,2,pds.c,sum built with pointer arithmetic
+54,16,2,cn.security,RSA prime factor from totient
+55,16,2,db.queries,tuples from relational algebra difference

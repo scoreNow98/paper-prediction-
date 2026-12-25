@@ -1,0 +1,86 @@
+q,page,marks,topic,note
+1,2,1,em.calculus,continuity and differentiability of absolute value
+2,2,1,dm.sets,sizes of largest and smallest equivalence relations
+3,2,1,dl.boolean,count of Boolean functions on n variables
+4,2,1,dm.graphs,smallest non-planar graph by edges
+5,2,1,algo.graph,spot the invalid topological order
+6,2,1,toc.decidability,which grammar or automaton problem is undecidable
+7,3,1,toc.classes,closure facts about regular and non-regular sets
+8,3,1,dl.combinational,building a large decoder from small ones
+9,3,1,dl.boolean,how many variables the function depends on
+10,3,1,coa.memory,address fields for a set associative cache
+11,3,1,coa.io,disk pack capacity and sector address bits
+12,3,1,pds.trees,most nodes for a given tree height
+13,3,1,pds.trees,count shapes of three node binary trees
+14,3,1,algo.sorting,sort with best worst-case time
+15,4,1,algo.complexity,exact comparisons in a doubling loop
+16,4,1,os.scheduling,match scheduling policies to their uses
+17,4,1,os.processes,user threads versus kernel threads
+18,4,1,cd.parsing,identify the top-down parser
+19,4,1,cn.mac,bit rate versus baud under Manchester
+20,4,1,cn.web,which application protocol runs over UDP
+21,5,2,dm.algebra,count abelian groups of order four
+22,5,2,dm.logic,first-order translation of a negated universal
+23,5,2,dm.graphs,which graph has an Eulerian circuit
+24,5,2,em.probability,chance one even number comes first
+25,5,2,em.linear,eigenvalue of a block matrix
+26,6,2,dm.sets,Hasse diagram of partitions under refinement
+27,6,2,em.linear,basis of a plane in three dimensions
+28,6,2,em.numerical,limit of a Newton-Raphson iteration
+29,6,2,toc.regular,minimum DFA states for two divisibility conditions
+30,7,2,toc.classes,classify a marked matching-count language
+31,7,2,toc.classes,pick the regular one among reversal languages
+32,7,2,dl.boolean,expressions not equal to given minterms
+33,7,2,dl.boolean,identities of the XNOR connective
+34,7,2,dl.combinational,smallest multiplexer for any n-variable function
+35,8,2,dl.combinational,gate count of a carry look-ahead generator
+36,8,2,dl.sequential,counting sequence with feedback to clear
+37,9,2,coa.pipeline,cycles with forwarding and slow multiply
+38,9,2,pds.linear,stack contents while evaluating postfix
+39,9,2,pds.trees,postorder from inorder and preorder
+40,9,2,algo.hashing,table contents after closed hashing inserts
+41,10,2,algo.graph,fastest unweighted single-source shortest paths
+42,10,2,pds.c,result of recursion with static variable
+43,10,2,pds.trees,leaves and internal nodes in n-ary tree
+44,10,2,algo.complexity,number of recursive calls in Euclid gcd
+45,10,2,algo.complexity,time of recursion on square root
+46,11,2,pds.trees,recursive function counting leaves
+47,11,2,pds.heaps,binary search on path during heap insert
+48,11,2,dm.logic,satisfiable fraction of clauses in CNF
+49,12,2,algo.graph,lightest edge and minimum spanning trees
+50,12,2,algo.sorting,comparisons to find minimum and maximum
+51,12,2,algo.complexity,bounds on trial division loop count
+52,12,2,cd.parsing,why an if-else grammar fails LL(1)
+53,13,2,toc.classes,regular grammars versus LL(1) and LR(1)
+54,13,2,cd.optimization,fewest moves generating code with two registers
+55,13,2,os.scheduling,waiting time under shortest remaining time
+56,14,2,os.memory,FIFO anomaly and locality statements
+57,14,2,os.deadlock,safe finishing order from allocation table
+58,14,2,os.sync,flags-only mutual exclusion between two processes
+59,15,2,db.queries,meaning of a relational algebra expression
+60,15,2,db.queries,meaning of a tuple calculus query
+61,15,2,db.queries,compare two SQL queries on salaries
+62,15,2,db.normalization,false claim about normal forms
+63,16,2,db.indexing,order of a B+ tree leaf
+64,16,2,db.transactions,conflict serializability of two schedules
+65,16,2,em.probability,chance exactly one station transmits
+66,16,2,cn.mac,one bit delay as token ring cable length
+67,16,2,cn.ip,subnets and hosts from class B split
+68,16,2,cn.datalink,append CRC remainder to a message
+69,17,2,cn.datalink,sequence bits for full sliding window use
+70,17,2,cn.layers,match protocols to their layers
+71,18,2,coa.instructions,data memory references in assembly loop
+72,18,2,coa.instructions,memory value after assembly loop ends
+73,18,2,coa.instructions,return address from instruction sizes at interrupt
+74,19,2,toc.regular,regular expression for a drawn automaton
+75,19,2,toc.regular,states after minimizing the drawn automaton
+76,19,2,algo.design,Huffman code for given letter probabilities
+77,19,2,algo.design,average length of the Huffman code
+78,20,2,toc.contextfree,string derivable from the given grammar
+79,20,2,toc.contextfree,number of parse trees for that string
+80,20,2,coa.memory,misses scanning an array twice direct mapped
+81,20,2,coa.memory,cache lines replaced on second scan
+82,20,2,os.memory,page faults under optimal replacement
+83,20,2,os.memory,extra faults of LRU over optimal
+84,21,2,dm.counting,count monotone lattice paths
+85,21,2,dm.counting,lattice paths avoiding one segment

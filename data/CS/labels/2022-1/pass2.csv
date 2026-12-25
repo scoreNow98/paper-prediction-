@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,1,1,ga,choose correct homophone pair
+2,2,1,ga,area under step function
+3,3,1,ga,evaluate expression at quadratic root
+4,4,1,ga,contradictory quantified statements
+5,5,1,ga,plates forming a palindrome
+6,6,2,ga,logical inference about metrics
+7,7,2,ga,inference from exam gender percentages
+8,8,2,ga,probability of drawing orange ball
+9,9,2,ga,letter placement on triangle points
+10,10,2,ga,ropes to divide land
+11,11,1,algo.complexity,asymptotic claims about squared functions
+12,11,1,toc.regular,regular expression of given automaton
+13,12,1,cd.parsing,statements on parsers and compiler parts
+14,12,1,db.normalization,true statement about BCNF
+15,13,1,pds.linear,cost of reversing linked list
+16,13,1,algo.hashing,expected keys per slot
+17,14,1,coa.io,fastest bulk disk transfer method
+18,14,1,dl.numbers,detect two's complement overflow
+19,15,1,os.sync,semaphore initial values for print order
+20,16,1,em.linear,trace of matrix products
+21,17,1,pds.c,output of pointer assignment program
+22,18,1,cn.ip,count subnets in network figure
+23,19,1,toc.decidability,claims on recursive and other languages
+24,19,1,coa.memory,write back versus write through claims
+25,20,1,db.queries,relational algebra for division
+26,20,1,os.deadlock,statements about deadlock conditions
+27,21,1,dm.algebra,commutativity of groups
+28,22,1,pds.trees,array index of third largest key
+29,22,1,cd.parsing,items in LR goto closure
+30,22,1,dm.graphs,maximum edges in disconnected graph
+31,22,1,db.normalization,count superkeys from dependencies
+32,22,1,dm.counting,identical balls into identical bins
+33,23,1,coa.memory,hit rate needed to keep access time
+34,23,1,em.calculus,limit with exponential
+35,23,1,cn.web,iterative DNS message pair count
+36,24,2,dm.counting,generating function closed form
+37,24,2,dm.graphs,triangle count from adjacency trace
+38,25,2,os.memory,false statement on TLB and page tables
+39,25,2,db.transactions,conflict equivalent serial schedule
+40,26,2,dl.combinational,identify decoder and multiplexer blocks
+41,27,2,dl.numbers,compare IEEE encoded values
+42,27,2,os.scheduling,burst times fitting round robin switches
+43,28,2,pds.c,output of three dimensional array loop
+44,29,2,pds.c,output of bitwise character operations
+45,30,2,em.linear,LU decomposition of linear system
+46,31,2,toc.decidability,undecidable Turing machine problems
+47,31,2,toc.classes,class of two string languages
+48,32,2,toc.classes,context free status of languages
+49,32,2,algo.graph,MST edges with distinct weights
+50,33,2,dm.graphs,properties of Petersen graph
+51,34,2,dm.counting,solve split recurrence for values
+52,34,2,dm.graphs,adjacency matrix properties
+53,35,2,em.linear,identify eigenvectors of matrix
+54,36,2,coa.memory,direct mapped cache access trace
+55,37,2,cn.ip,aggregate routing table prefixes
+56,38,2,db.queries,rows from correlated SQL division
+57,38,2,em.probability,chance of distance vector routing loop
+58,39,2,dm.graphs,count rooted directed spanning trees
+59,39,2,cn.layers,satellite link total packet delay
+60,39,2,cn.transport,sequence bits to avoid wraparound
+61,39,2,coa.pipeline,speedup from branch predictor
+62,40,2,pds.linear,enqueues to reverse using queues
+63,40,2,os.files,disk accesses for block insertion
+64,40,2,os.memory,LRU page fault rate
+65,41,2,cd.translation,evaluate translation scheme on expression

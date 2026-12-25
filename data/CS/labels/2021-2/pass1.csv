@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,46,1,ga,sentence completion with comparison phrase
+GA2,47,1,ga,folded transparent sheet appearance
+GA3,48,1,ga,angle between cube diagonal and edge
+GA4,48,1,ga,solve simple algebraic equation
+GA5,49,1,ga,word analogy of tool and use
+GA6,50,2,ga,inference from passage on music
+GA7,51,2,ga,missing jigsaw piece completing rectangle
+GA8,52,2,ga,class sizes from changing ratios
+GA9,53,2,ga,selling price ratio from bar chart
+GA10,54,2,ga,ordering students by height clues
+1,55,1,algo.graph,two claims about minimum spanning trees
+2,55,1,pds.heaps,cost of finding maximum in min-heap
+3,56,1,cd.lexical,compiler phase that reports undeclared type
+4,56,1,dl.numbers,smallest normalized IEEE single precision value
+5,57,1,dl.combinational,multiplexer circuit realising given minterms
+6,58,1,db.normalization,two claims about foreign keys
+7,58,1,cn.transport,header fields in TCP handshake reply
+8,59,1,algo.sorting,operation count of recursive binary search
+9,59,1,toc.regular,operation preserving minimal DFA state count
+10,60,1,pds.c,pointer arithmetic on two-dimensional array output
+11,61,1,dm.sets,bijection between matrix set and functions
+12,61,1,toc.classes,closure of regular and context-free combinations
+13,62,1,cd.intermediate,which item is not intermediate representation
+14,62,1,os.scheduling,true statements on CPU scheduling goals
+15,63,1,dm.logic,tautology check of propositional formula
+16,64,1,algo.graph,first vertices in BFS versus DFS
+17,64,1,toc.regular,count fixed-length strings accepted by DFA
+18,64,1,dl.numbers,convert binary fraction to decimal digits
+19,64,1,coa.memory,associativity from cache size and tag
+20,65,1,coa.io,DMA cycle stealing transfer rate
+21,65,1,db.indexing,block count of dense index file
+22,65,1,em.probability,standard deviation of binomial variable
+23,65,1,pds.c,value returned by recursive subtraction function
+24,66,1,em.linear,matrix rank from its null space
+25,66,1,em.calculus,mean value theorem bound on function
+26,67,2,algo.design,shortest prefix code with ordering constraint
+27,68,2,coa.memory,write policies in two-level inclusive caches
+28,69,2,dl.sequential,next-state and output of Mealy machine
+29,70,2,em.probability,question order maximizing expected marks
+30,71,2,cd.optimization,operation counts after common subexpression elimination
+31,72,2,db.queries,meaning of SQL grouping with subquery
+32,73,2,db.transactions,conflict serializability and recoverability of schedule
+33,73,2,em.probability,red ball chance in reinforcement urn
+34,74,2,cn.datalink,CRC check bits for given message
+35,75,2,pds.linear,bug in program building linked list
+36,76,2,toc.classes,undecidable subsets and finite regular languages
+37,76,2,em.linear,maximum number of mutually orthogonal vectors
+38,77,2,cd.optimization,liveness equation for consecutive statements
+39,77,2,algo.complexity,master theorem cases for divide recurrence
+40,78,2,db.normalization,inferring implied functional dependencies
+41,78,2,toc.classes,which reversal-pattern languages are context-free
+42,79,2,os.processes,thread shared and local variables across processes
+43,80,2,os.deadlock,preemptive resource scheme and deadlock freedom
+44,81,2,coa.instructions,integer value under little versus big endian
+45,82,2,cn.routing,distance vector table update at router
+46,83,2,algo.graph,DFS back edges and topological order
+47,84,2,toc.regular,expressions for binary multiples of three
+48,85,2,os.memory,space needed by three-level page table
+49,85,2,pds.c,output of two-argument recursive function
+50,86,2,dm.sets,count of nested subset pairs
+51,86,2,cd.parsing,item count in LR goto set
+52,86,2,dl.boolean,literals in minimal sum of products
+53,87,2,coa.pipeline,speedup gained from operand forwarding
+54,87,2,cn.mac,pure ALOHA throughput calculation
+55,88,2,algo.graph,maximum product paths in acyclic graph

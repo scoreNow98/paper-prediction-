@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,1,1,ga,word completing sentence about determination
+2,2,1,ga,animal and home analogy
+3,3,1,ga,exponential identity holding for all reals
+4,4,1,ga,folding paper net into cube
+5,5,1,ga,statements about arbitrary prime numbers
+6,6,2,ga,inference from a spoken conditional sentence
+7,7,2,ga,letter coding of words
+8,8,2,ga,recurrences matching an iteration table
+9,9,2,ga,area of rectangle drawn on square
+10,10,2,ga,fewest bridges joining river zones
+11,11,1,em.linear,eighth power of 2x2 matrix
+12,11,1,em.calculus,solve for limit of log integral
+13,12,1,pds.trees,internal nodes in full binary tree
+14,13,1,em.linear,determinant of difference of matrix powers
+15,13,1,dm.logic,valid induction formula over natural numbers
+16,14,1,cn.support,ARP mapping and TCP piggybacking statements
+17,15,1,cn.routing,match routing protocols with algorithms
+18,16,1,cn.ip,protocol not carried directly in IPv4
+19,17,1,pds.c,output of overlapping string copy
+20,18,1,algo.sorting,fewest comparisons to find a non-maximum
+21,18,1,cd.intermediate,uses of backpatching in one pass
+22,19,1,cd.translation,S-attributed versus L-attributed rules
+23,20,1,cn.ip,fragment count and last fragment size
+24,20,1,toc.classes,language class accepted by deterministic PDA
+25,21,1,toc.decidability,which grammar question is decidable
+26,21,1,os.scheduling,average turnaround time under SRTF
+27,22,1,db.transactions,ACID property broken by simultaneous transfers
+28,22,1,coa.instructions,what belongs to instruction set architecture
+29,23,1,algo.graph,properties of BFS and DFS trees
+30,24,1,toc.classes,match language classes with closure properties
+31,25,1,dl.boolean,output function of small gate network
+32,25,1,dl.numbers,add and subtract count in Booth multiplication
+33,26,1,pds.c,output of subtraction loop computing gcd
+34,26,1,dl.sequential,ripple counter clock frequency from last stage
+35,26,1,pds.trees,depth of key after BST insertions
+36,27,2,cn.datalink,stop-and-wait channel utilization
+37,28,2,algo.graph,adding constant weight: MSTs versus shortest paths
+38,29,2,pds.linear,worst-case meld cost of list heap BST
+39,30,2,coa.memory,memory and cache size from address fields
+40,30,2,cd.parsing,whether grammar is SLR or LALR
+41,31,2,algo.sorting,comparisons to search a bitonic array
+42,31,2,dm.sets,pointwise order on binary functions
+43,32,2,dl.boolean,expressions equal to given K-map
+44,33,2,em.linear,truths about LU decomposition of system
+45,34,2,pds.linear,stack with constant-time minimum
+46,35,2,db.normalization,check two relations for 3NF
+47,36,2,os.memory,identify page replacement policy from trace
+48,37,2,os.deadlock,which process abort removes deadlock
+49,38,2,dl.numbers,relations among IEEE single precision values
+50,38,2,dl.boolean,verify Boolean algebra identities
+51,39,2,cd.parsing,LL(1) status of if-else grammars
+52,40,2,toc.classes,which defined languages are regular
+53,41,2,db.transactions,which schedules are conflict serializable
+54,42,2,db.queries,correct SQL for students in a course
+55,43,2,coa.memory,average access time with two-level cache
+56,43,2,coa.pipeline,time for 1000 instructions in pipeline
+57,43,2,db.indexing,parent key after B+ tree insertion
+58,44,2,os.memory,outer index bits in two-level paging
+59,44,2,algo.graph,double BFS giving tree diameter
+60,45,2,toc.regular,minimal DFA states for product modulo seven
+61,45,2,coa.performance,clock cycle duration from instruction mix
+62,46,2,pds.c,output of pointer arithmetic on array
+63,47,2,pds.c,output of nested function calls
+64,47,2,em.probability,equal roots among square invariant quadratics
+65,48,2,em.probability,expected length of subinterval containing point

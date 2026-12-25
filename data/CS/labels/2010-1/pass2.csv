@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,2,1,dm.graphs,degree sum compares two trees
+2,2,1,em.numerical,one Newton Raphson iteration
+3,2,1,dm.sets,count reflexive relations
+4,2,1,dm.algebra,structure of cube roots of unity
+5,2,1,em.calculus,limit of a power expression
+6,2,1,dl.boolean,minterms of a Boolean function
+7,2,1,coa.memory,total DRAM refresh time
+8,2,1,dl.numbers,multiply a twos complement value
+9,3,1,dl.combinational,output expression of a multiplexer
+10,3,1,pds.trees,one child nodes with odd descendants
+11,3,1,pds.c,output after pointer parameter reassignment
+12,3,1,algo.complexity,crossover size between two running times
+13,3,1,cd.lexical,structure holding variable information
+14,3,1,cd.runtime,which languages require heap allocation
+15,4,1,cn.ip,purpose of time to live
+16,4,1,cn.web,application that is not client server
+17,4,1,toc.decidability,closure of recursively enumerable languages
+18,4,1,db.indexing,minimum keys in B plus node
+19,4,1,db.queries,result of correlated EXISTS query
+20,5,1,db.transactions,protocols free of deadlock and serializable
+21,5,1,other,cyclomatic complexity of sequential modules
+22,5,1,other,match life cycle phases to activities
+23,5,1,os.sync,properties of shared boolean entry code
+24,5,1,os.memory,FIFO faults for forward and reverse access
+25,6,1,os.scheduling,true statements on starvation and response
+26,6,2,em.probability,chance computer is declared faulty
+27,6,2,em.probability,chance divisor is a given multiple
+28,6,2,dm.graphs,which degree sequences are impossible
+29,6,2,em.linear,matrix entries from given eigenvalues
+30,6,2,dm.logic,meaning of a quantified formula
+31,7,2,dl.boolean,output of NOR gate network
+32,7,2,dl.sequential,states of two toggle flip flops
+33,8,2,coa.pipeline,cycles with forwarding and long operations
+34,8,2,algo.design,recurrence for best subsequence weight
+35,8,2,pds.c,value from recursive array function
+36,9,2,pds.linear,move last list node to front
+37,9,2,cd.optimization,minimum registers without spilling
+38,9,2,cd.parsing,whether grammar is LL and LR
+39,9,2,toc.regular,expression for even count of ones
+40,10,2,toc.classes,which languages are context free
+41,10,2,toc.regular,NFA states for all substrings
+42,10,2,db.transactions,equivalent serial order of schedule
+43,10,2,db.normalization,largest natural join under dependencies
+44,11,2,other,test suite for statement coverage
+45,11,2,os.sync,print count with binary semaphores
+46,11,2,os.deadlock,when resource request pattern can deadlock
+47,11,2,cn.ip,netmask separating two hosts
+48,12,2,coa.memory,block transfer time between cache levels
+49,12,2,coa.memory,total transfer time on double miss
+50,12,2,algo.graph,lightest spanning tree with leaf constraint
+51,12,2,algo.graph,shortest path with limited edges
+52,13,2,algo.hashing,possible insertion order for probed table
+53,13,2,algo.hashing,count insertion orders giving table
+54,14,2,cn.routing,unused links under distance vector
+55,14,2,cn.routing,unused links after weight change
+56,15,1,ga,sentence completion about casual remarks
+57,15,1,ga,synonym of a word
+58,15,1,ga,sentence completion about resources
+59,15,1,ga,players of neither sport
+60,15,1,ga,word pair analogy
+61,15,2,ga,addition in an unknown base
+62,16,2,ga,order siblings by age
+63,16,2,ga,best summary of passage
+64,16,2,ga,work days for mixed team
+65,16,2,ga,count four digit numbers from digits

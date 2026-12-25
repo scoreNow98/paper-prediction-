@@ -1,0 +1,61 @@
+q,page,marks,topic,note
+1,2,1,dm.algebra,property not required of groups
+2,2,1,dm.graphs,chromatic number without odd cycles
+3,2,1,dm.graphs,repeated degrees in a simple graph
+4,2,1,dm.sets,symmetry and antisymmetry of a relation
+5,2,1,dl.numbers,convert octal to another base
+6,2,1,dl.boolean,fewest NOR gates for an expression
+7,2,1,coa.memory,RAM chips needed for a capacity
+8,2,1,coa.io,when the CPU checks for interrupts
+9,2,1,os.memory,policy that shows Belady anomaly
+10,2,1,os.memory,essential content of page table entry
+11,2,1,algo.sorting,worst-case swaps in selection sort
+12,3,1,toc.contextfree,language of a palindrome grammar
+13,3,1,algo.graph,Bellman-Ford and negative cycles
+14,3,1,algo.complexity,true statement about an NP problem
+15,3,1,toc.regular,language of a given regular expression
+16,3,1,toc.classes,false claim relating automata classes
+17,3,1,cd.lexical,match formal models to compiler phases
+18,4,1,pds.c,output of recursion through a pointer
+19,4,1,other,rank software module coupling types
+20,4,1,other,rows and columns of HTML table
+21,5,2,em.probability,biased die with conditional probability
+22,5,2,dm.algebra,generators of a four element cyclic group
+23,5,2,dm.logic,first-order formula for an English sentence
+24,5,2,dm.logic,express disjunction with a new connective
+25,5,2,em.calculus,definite integral of a tangent ratio
+26,6,2,dm.logic,equivalent negated quantifier formulas
+27,6,2,dl.sequential,shortest input reaching state from table
+28,6,2,coa.pipeline,loop cycles with uneven stage times
+29,6,2,coa.memory,block evicted under set associative LRU
+30,7,2,os.deadlock,trace timed requests for deadlock
+31,7,2,os.files,seek time with shortest seek first
+32,7,2,os.processes,statements on process state diagram
+33,8,2,os.sync,properties of test-and-set lock
+34,8,2,os.memory,why multilevel page tables are used
+35,8,2,algo.complexity,solve a one-branch recurrence
+36,8,2,algo.hashing,table after linear probing inserts
+37,9,2,pds.trees,tallest AVL tree with seven nodes
+38,9,2,algo.graph,invalid edge order for Kruskal
+39,9,2,algo.complexity,quicksort recurrence with fixed fraction pivot
+40,9,2,toc.classes,class of an intersection of languages
+41,9,2,toc.regular,language accepted by a drawn DFA
+42,9,2,cd.parsing,mixed statements on parsing and compiling
+43,10,2,db.transactions,which schedules are conflict serializable
+44,10,2,db.indexing,leaf splits during B+ tree inserts
+45,10,2,db.queries,equivalent algebra calculus and SQL queries
+46,10,2,cn.security,correct equations of RSA
+47,11,2,cn.transport,initial sequence number rate from clock
+48,11,2,cn.datalink,CRC generator that catches odd errors
+49,11,2,other,rules for data flow diagrams
+50,11,2,other,statements on cyclomatic complexity
+51,11,2,coa.io,disk address triple to sector number
+52,12,2,coa.io,sector number to disk address triple
+53,12,2,algo.design,recurrence for longest common subsequence
+54,12,2,algo.design,fill order of the LCS table
+55,13,2,db.queries,meaning of nested NOT IN query
+56,13,2,db.normalization,highest normal form of supplier schema
+57,13,2,cn.datalink,sequence bits to fill the link
+58,13,2,cn.datalink,sender waiting time with sliding window
+59,14,2,pds.heaps,which array is a max-heap
+60,14,2,pds.heaps,heap array after two deletions

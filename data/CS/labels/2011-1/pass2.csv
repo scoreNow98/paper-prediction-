@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,2,1,cd.lexical,keywords recognized in which phase
+2,2,1,cn.security,limits of a transport layer firewall
+3,2,1,em.probability,two heads given at least one
+4,2,1,cn.web,protocols used in email activities
+5,2,1,other,break even lines of code cost
+6,2,1,os.processes,mode switch versus process switch time
+7,3,1,other,effort estimate with basic COCOMO
+8,3,1,toc.classes,automata pairs with unequal power
+9,3,1,other,feature pure HTML cannot do
+10,3,1,other,item not wanted in requirements document
+11,3,1,coa.io,highest priority interrupt source
+12,4,1,db.normalization,wrong claim about candidate keys
+13,4,1,dl.boolean,gate circuit not equal to XNOR
+14,4,1,dl.boolean,simplify product of sums expression
+15,4,1,dl.sequential,flip flops for mod 258 counter
+16,4,1,os.processes,per thread state kept by OS
+17,5,1,dm.graphs,planarity of K4 and cube
+18,5,1,em.probability,sign of variance expression
+19,5,1,cd.lexical,machine model for lexical analysis
+20,5,1,os.memory,effective access time with page faults
+21,5,1,coa.instructions,addressing mode of load instruction
+22,5,1,pds.c,output of pointer arithmetic on string
+23,6,1,pds.heaps,identify the valid max heap
+24,6,1,toc.classes,which combination is always regular
+25,6,1,algo.design,paradigm of increasing run algorithm
+26,7,2,toc.classes,classify three zero one languages
+27,7,2,cd.parsing,parse tree from precedence and associativity
+28,8,2,coa.io,speedup of DMA over interrupt transfer
+29,8,2,pds.trees,ways to fill tree as BST
+30,8,2,dm.logic,meaning of predicate defining primes
+31,8,2,em.calculus,definite integral of complex ratio
+32,9,2,db.queries,SQL result after repeated inserts
+33,9,2,em.probability,mean and deviation under linear transform
+34,9,2,em.probability,chance first card is one higher
+35,9,2,os.scheduling,average waiting time preemptive SJF
+36,10,2,cd.optimization,minimum registers for expression tree
+37,10,2,algo.complexity,order four functions by growth
+38,10,2,algo.design,minimum matrix chain multiplications
+39,10,2,db.indexing,hashing versus ordered index for queries
+40,11,2,em.linear,eigenvalues of triangular matrix
+41,11,2,coa.pipeline,speedup from stage and register delays
+42,11,2,toc.regular,minimum DFA states for multiples
+43,11,2,coa.memory,total tag metadata bits in cache
+44,11,2,coa.io,time for random disk accesses
+45,12,2,toc.regular,pick equivalent minimal DFA
+46,12,2,db.queries,row count of natural join
+47,13,2,other,non redundant equivalence class test cases
+48,14,2,pds.c,recursive digit sum return value
+49,14,2,pds.c,recursive bit count return value
+50,14,2,dl.sequential,next state of flip flop counter
+51,14,2,dl.sequential,number of distinct counter states
+52,15,2,cn.routing,distance vector after cost drop
+53,15,2,cn.routing,distance vector after link failure
+54,15,2,algo.graph,cost of minimum spanning tree
+55,15,2,algo.graph,path length within spanning tree
+56,16,1,ga,general aptitude
+57,16,1,ga,general aptitude
+58,16,1,ga,general aptitude
+59,16,1,ga,general aptitude
+60,16,1,ga,general aptitude
+61,16,2,ga,general aptitude
+62,17,2,ga,general aptitude
+63,17,2,ga,general aptitude
+64,17,2,ga,general aptitude
+65,17,2,ga,general aptitude

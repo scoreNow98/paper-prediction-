@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,1,1,ga,general aptitude question
+GA2,1,1,ga,general aptitude question
+GA3,1,1,ga,general aptitude question
+GA4,1,1,ga,general aptitude question
+GA5,1,1,ga,general aptitude question
+GA6,1,2,ga,general aptitude question
+GA7,2,2,ga,general aptitude question
+GA8,2,2,ga,general aptitude question
+GA9,2,2,ga,general aptitude question
+GA10,3,2,ga,general aptitude question
+1,4,1,coa.memory,tag and index bits fully associative
+2,4,1,coa.memory,address range enabled by chip select
+3,4,1,cd.parsing,derivation produced by LR parsers
+4,4,1,dl.numbers,twos complement of negative number
+5,4,1,dm.counting,count element and subset pairs
+6,5,1,dl.boolean,invalid XOR identity
+7,5,1,toc.classes,operation yielding non regular language
+8,5,1,dl.numbers,bits for sign magnitude subtraction
+9,5,1,em.linear,invertibility versus nonzero determinant
+10,5,1,dm.sets,equivalence relations defined on group
+11,6,1,db.transactions,strict 2PL and Thomas write rule
+12,6,1,dm.graphs,Hamiltonian cycles in complete graph
+13,6,1,em.calculus,limit of rational function
+14,6,1,db.indexing,incorrect property of B+ tree
+15,6,1,toc.classes,valid pumping length of language
+16,6,1,cn.mail,protocols to send and fetch mail
+17,7,1,os.processes,child processes from forks in loop
+18,7,1,pds.c,output after calls passing by value
+19,7,1,cd.parsing,FOLLOW set of nonterminal
+20,8,1,em.probability,chance of worst quicksort pivot
+21,8,1,dm.algebra,power of three modulo five
+22,8,1,em.probability,same leading bit of random numbers
+23,8,1,os.sync,range of shared value under races
+24,8,1,pds.c,array element through offset pointer
+25,9,1,algo.design,maximum contiguous subarray sum
+26,9,2,pds.c,behaviour of recursive binary print
+27,9,2,pds.c,output with static variable in loop
+28,10,2,cn.ip,hosts sharing subnet under mask
+29,10,2,cn.support,finding MAC address using ARP
+30,10,2,dl.boolean,minterms of AND XOR network
+31,10,2,toc.classes,language that is not context free
+32,11,2,db.normalization,BCNF decomposition lossless and preserving
+33,11,2,os.memory,addresses covered by TLB entries
+34,11,2,dm.sets,which sets are uncountable
+35,11,2,dm.logic,domains satisfying first order formula
+36,12,2,cd.translation,inherited attribute rules for declarations
+37,12,2,algo.sorting,cost of median of medians of arrays
+38,12,2,algo.graph,conditions for unique spanning tree
+39,13,2,os.deadlock,condition blocking all other processes
+40,13,2,pds.heaps,statements about max heaps
+41,13,2,os.scheduling,unknown burst under SRTF
+42,13,2,os.files,maximum file size from inode
+43,14,2,cd.parsing,items in LR GOTO set
+44,14,2,em.linear,product of eigenvalues of matrix
+45,14,2,coa.memory,memory bandwidth for block transfers
+46,14,2,em.probability,expected distance between random leaves
+47,14,2,em.probability,chance quadratic has real roots
+48,14,2,toc.regular,DFA states for permutation product language
+49,15,2,cn.mac,switches needed to connect machines
+50,15,2,dl.boolean,minimum NOR gates for function
+51,15,2,db.queries,row count of grouped cross join
+52,15,2,algo.complexity,iterations of float loop printing sum
+53,16,2,pds.c,pointer arithmetic sum in loop
+54,16,2,cn.security,prime factor of RSA modulus
+55,16,2,db.queries,tuples from relational algebra difference

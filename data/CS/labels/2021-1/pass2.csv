@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,2,1,ga,general aptitude question
+GA2,3,1,ga,general aptitude question
+GA3,4,1,ga,general aptitude question
+GA4,5,1,ga,general aptitude question
+GA5,6,1,ga,general aptitude question
+GA6,7,2,ga,general aptitude question
+GA7,8,2,ga,general aptitude question
+GA8,9,2,ga,general aptitude question
+GA9,10,2,ga,general aptitude question
+GA10,11,2,ga,general aptitude question
+1,12,1,toc.classes,closure of regular with context free
+2,12,1,algo.sorting,comparisons to find minimum and maximum
+3,13,1,algo.complexity,order functions by growth rate
+4,13,1,cd.runtime,activation tree order of calls and returns
+5,14,1,cd.parsing,SLR ambiguity and general parsing time
+6,14,1,dl.numbers,convert base three to hexadecimal
+7,15,1,dm.logic,tautology check of two formulas
+8,15,1,cn.support,destination address of ARP messages
+9,16,1,algo.sorting,fewest comparisons on sorted array
+10,16,1,pds.trees,cost of picking non maximum in BST
+11,17,1,os.memory,true statements about paging
+12,17,1,toc.decidability,non recursive automaton languages
+13,18,1,db.transactions,crash during recovery without checkpoints
+14,18,1,os.processes,library functions that always trap
+15,19,1,os.files,directory operations needing full scan
+16,20,1,dm.graphs,edges of planar graph by Euler
+17,20,1,algo.graph,count minimum spanning trees of grid
+18,20,1,em.probability,exponential lifetime beyond its mean
+19,20,1,dm.counting,constrained assignment of jobs to computers
+20,21,1,em.calculus,limit with square root
+21,21,1,pds.linear,values popped from stack and queue
+22,21,1,coa.memory,tag bits of direct mapped cache
+23,21,1,db.queries,estimated size of disjunctive selection
+24,22,1,dl.numbers,decode IEEE single precision value
+25,22,1,os.scheduling,minimum average waiting without preemption
+26,23,2,cd.translation,limits of type checking actions
+27,24,2,db.queries,meaning of self join algebra expression
+28,25,2,dl.sequential,state sequence of T flip flop counter
+29,25,2,cn.datalink,missing bits in Hamming codeword
+30,26,2,algo.complexity,solve recurrence with unequal splits
+31,27,2,cd.parsing,fill LL1 parsing table cells
+32,28,2,db.transactions,conflict serializability of two schedules
+33,28,2,db.normalization,lossless check of two decompositions
+34,29,2,dm.algebra,cyclicity of order six group and subgroup
+35,29,2,em.probability,statements about covariance and variance
+36,30,2,algo.graph,diameter after adding two step edges
+37,31,2,pds.c,output of loop with short circuit
+38,32,2,toc.regular,DFA for strings ending in suffix
+39,33,2,toc.decidability,decidability of step count languages
+40,34,2,algo.design,rod cutting maximum revenue
+41,34,2,algo.graph,articulation points in DFS tree
+42,35,2,dl.boolean,expressions equal to complement
+43,35,2,dm.sets,circular relations and equivalence
+44,36,2,cn.transport,TCP behaviour after server reboot
+45,36,2,cn.ip,fragmentation of TCP segment at router
+46,37,2,os.sync,counter outcomes under counting semaphore
+47,38,2,algo.hashing,insertion order giving dynamic hash state
+48,39,2,pds.c,value of polynomial evaluation loop
+49,39,2,cn.datalink,window size for half utilization
+50,39,2,cd.intermediate,number of DAG nodes
+51,40,2,toc.contextfree,strings accepted by pushdown automaton
+52,40,2,em.linear,largest eigenvalue of symmetric matrix
+53,40,2,coa.pipeline,total time on five stage pipeline
+54,41,2,em.probability,Bayes on noisy signal channel
+55,41,2,coa.instructions,trace assembly loop memory result

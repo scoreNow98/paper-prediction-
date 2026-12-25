@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,2,1,dm.logic,validity of two rain and cricket inferences
+2,2,1,db.normalization,relation between 3NF and BCNF
+3,2,1,pds.c,switch output with missing breaks
+4,2,1,algo.complexity,relations among P NP and NP-complete
+5,2,1,pds.trees,search time in huge balanced BST
+6,3,1,dl.boolean,Boolean function from two-variable truth table
+7,3,1,dl.numbers,IEEE single precision form of one half
+8,3,1,os.processes,children created by three forks
+9,3,1,em.calculus,local minima of sine on closed interval
+10,3,1,cn.layers,name of application layer data unit
+11,3,1,em.linear,eigenvalues of a high matrix power
+12,3,1,toc.regular,complement of language of small NFA
+13,4,1,dm.logic,quantified translation of an English sentence
+14,4,1,db.er,attribute rules in ER and relational models
+15,4,1,db.queries,rules for HAVING and GROUP BY
+16,4,1,algo.complexity,running-time recurrence for Towers of Hanoi
+17,4,1,dm.graphs,bounded faces using Euler formula
+18,4,1,algo.complexity,asymptotic relation of average and worst case
+19,4,1,dl.combinational,ROM size realising a 4-bit multiplier
+20,4,1,coa.pipeline,why pipelines rename registers
+21,4,1,em.probability,distribution function of two-valued variable
+22,5,1,cn.transport,transport protocol underneath electronic mail
+23,5,1,cn.ip,number of class C networks
+24,5,1,toc.decidability,which complement and output problems are decidable
+25,5,1,toc.regular,membership of strings in Kleene closure
+26,6,2,dm.graphs,find isomorphic graph among drawings
+27,6,2,db.transactions,serializability of interleavings of two transactions
+28,6,2,em.numerical,iterations needed by bisection method
+29,6,2,algo.graph,MST after squaring edge weights
+30,7,2,dl.boolean,minimise K-map with don't cares
+31,7,2,os.scheduling,completion order under FCFS and round robin
+32,7,2,os.sync,correctness of fetch-and-add busy-wait lock
+33,7,2,em.probability,dice total with conditional second roll
+34,8,2,cn.ip,splitting a CIDR block between organisations
+35,8,2,pds.linear,full and empty tests for circular queue
+36,9,2,cd.runtime,access links in nested procedure activation records
+37,10,2,dm.sets,count onto functions to two-element set
+38,10,2,dm.graphs,count four-cycles in complete labelled graph
+39,10,2,algo.sorting,merge sort cost on long strings
+40,10,2,algo.graph,path reported by Dijkstra among ties
+41,10,2,os.files,maximum file size with indirect blocks
+42,10,2,os.memory,compare page faults of three replacement policies
+43,10,2,db.normalization,consequence of foreign-key referential integrity
+44,11,2,cn.layers,packet delay over three store-and-forward links
+45,11,2,cn.transport,TCP congestion window after timeout
+46,11,2,toc.regular,missing arcs in partial DFA
+47,12,2,pds.trees,complete recursive binary tree height function
+48,13,2,pds.c,output with static and shadowed variables
+49,13,2,pds.c,output after changing storage classes
+50,14,2,db.queries,tuples from union and conditional join
+51,14,2,db.queries,rows from ALL with empty subquery
+52,15,2,cd.parsing,FIRST and FOLLOW of two nonterminals
+53,15,2,cd.parsing,fill missing LL(1) table entries
+54,15,2,coa.memory,tag bits in set associative cache
+55,15,2,coa.memory,total size of cache tag directory
+56,16,1,ga,output that maximises profit
+57,16,1,ga,sentence completion with noun
+58,16,1,ga,synonym of a word
+59,16,1,ga,spot the ungrammatical sentence
+60,16,1,ga,sentence completion with relative pronoun
+61,16,2,ga,inference from a job advertisement
+62,16,2,ga,maximum height of parabolic arch
+63,17,2,ga,supplier probability given reliable part
+64,17,2,ga,mean and deviation after list changes
+65,17,2,ga,next term in letter sequence

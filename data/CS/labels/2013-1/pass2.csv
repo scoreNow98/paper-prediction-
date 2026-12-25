@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,3,1,dm.algebra,commutativity and associativity of operation
+2,3,1,em.probability,Poisson chance of under three
+3,3,1,em.linear,determinant not preserved by transformation
+4,3,1,dl.numbers,smallest eight bit twos complement
+5,3,1,dl.combinational,identify block from truth table
+6,3,1,algo.sorting,swaps made by selection sort
+7,3,1,pds.trees,insertion cost in binary search tree
+8,4,1,toc.regular,concatenation and star with empty set
+9,4,1,cd.parsing,maximum reductions by bottom up parser
+10,4,1,os.scheduling,policy equivalent to waiting time priority
+11,4,1,other,match software service technologies
+12,4,1,cn.web,transport used by application protocols
+13,4,1,cn.security,keys for signing and encrypting
+14,5,1,cn.layers,layer visits across two routers
+15,5,1,db.indexing,meaning of clustered index
+16,5,1,os.deadlock,deadlock free semaphore acquisition order
+17,5,1,toc.decidability,false claims on Turing language closure
+18,5,1,algo.complexity,cycle detection membership in P and NP
+19,6,1,algo.graph,Bellman Ford cost on complete graph
+20,6,1,coa.memory,cache lines for a memory block
+21,6,1,dl.boolean,expression not equal to XNOR
+22,6,1,em.calculus,which piecewise function is continuous
+23,6,1,em.numerical,trapezoidal rule integral value
+24,6,1,em.probability,expected triangles in random graph
+25,6,1,dm.graphs,parity of degrees
+26,7,2,dm.graphs,properties preserved by line graphs
+27,7,2,dm.logic,translate no friend is perfect
+28,7,2,coa.control,operation performed by micro operations
+29,7,2,coa.io,last cylinder of contiguous file
+30,7,2,algo.sorting,elements heap sorted in log time
+31,8,2,algo.complexity,growth of nested loop return value
+32,8,2,toc.classes,closure facts about two languages
+33,8,2,toc.regular,false claims about given DFA
+34,8,2,os.sync,maximum value with counting semaphore
+35,9,2,db.queries,equivalent queries for high scorers
+36,9,2,cn.mac,maximum Ethernet cable length
+37,9,2,cn.ip,fragment position and byte range
+38,9,2,other,cohesion and coupling after method move
+39,10,2,os.sync,semaphore code for producer consumer order
+40,10,2,cd.parsing,merging LR(1) item sets for LALR
+41,10,2,toc.decidability,which grammar and machine problems undecidable
+42,11,2,pds.c,recursion with reference parameter value
+43,11,2,pds.trees,postorder from BST preorder
+44,11,2,pds.linear,cost of multi dequeue sequences
+45,11,2,coa.pipeline,execution time with taken branch
+46,11,2,dl.combinational,decoders needed to build larger RAM
+47,11,2,dm.logic,formula not equivalent to negation
+48,12,2,cd.optimization,spills with two registers and motion
+49,12,2,cd.optimization,registers needed without spilling
+50,12,2,pds.c,test cases catching replacement bug
+51,12,2,pds.c,which tests expose flaw on string
+52,13,2,os.memory,page size for three level paging
+53,13,2,os.memory,page colours to avoid synonyms
+54,13,2,db.normalization,number of candidate keys
+55,13,2,db.normalization,highest normal form of relation
+56,14,1,ga,general aptitude
+57,14,1,ga,general aptitude
+58,14,1,ga,general aptitude
+59,14,1,ga,general aptitude
+60,14,1,ga,general aptitude
+61,14,2,ga,general aptitude
+62,14,2,ga,general aptitude
+63,15,2,ga,general aptitude
+64,15,2,ga,general aptitude
+65,15,2,ga,general aptitude

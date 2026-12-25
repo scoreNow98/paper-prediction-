@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,51,1,ga,find inappropriate part of sentence
+GA2,51,1,ga,conditional tense completion
+GA3,51,1,ga,antonym of coherent
+GA4,51,1,ga,odd number in series
+GA5,51,1,ga,average marks from table
+GA6,52,2,ga,clearest instruction for programme arrival
+GA7,52,2,ga,inferences from paradigm shift passage
+GA8,52,2,ga,GDP change after exchange rate shift
+GA9,52,2,ga,male student ratio from line graph
+GA10,52,2,ga,missing value in octal subtraction
+1,53,1,dm.logic,relation between two implications in English
+2,53,1,dm.sets,image and preimage set identities
+3,53,1,dm.algebra,subgroup order in group of fifteen
+4,53,1,em.linear,eigenvalue signs from trace and determinant
+5,54,1,em.linear,smallest intersection of two subspaces
+6,54,1,em.calculus,definite integral of absolute product
+7,54,1,dl.boolean,minimal SOP with dont cares
+8,54,1,dl.combinational,block implementing conditional selection
+9,54,1,coa.pipeline,highest clock frequency among pipelines
+10,55,1,pds.c,output of matrix swapping pseudocode
+11,55,1,algo.complexity,minimum operations to evaluate polynomial
+12,55,1,pds.trees,inorder traversal of general rooted tree
+13,56,1,algo.graph,maximum DFS recursion depth
+14,56,1,algo.sorting,quicksort worst case with central pivot
+15,56,1,toc.regular,shortest string outside regular expression
+16,56,1,dm.sets,countability of strings and languages
+17,56,1,cd.intermediate,purpose of intermediate code
+18,57,1,cd.runtime,allocation needed to support recursion
+19,57,1,other,desirable cohesion and coupling
+20,57,1,os.memory,page faults under LRU
+21,57,1,db.queries,simplifying relational algebra expression
+22,57,1,db.normalization,definition of prime attribute
+23,58,1,cn.layers,mismatched layer and function pair
+24,58,1,cn.datalink,recover input from bit stuffed output
+25,58,1,cn.ip,header fields that change in transit
+26,58,2,cn.ip,longest prefix match forwarding interface
+27,59,2,cn.ip,wraparound period of address based identifier
+28,59,2,cn.ip,third fragment header field values
+29,59,2,db.transactions,conflict serializability of two schedules
+30,59,2,db.queries,meaning of difference with join expression
+31,60,2,os.deadlock,minimum tape units avoiding deadlock
+32,60,2,os.scheduling,average waiting time under SRTF
+33,60,2,os.memory,effective access time with TLB
+34,60,2,cd.intermediate,DAG node and edge counts
+35,60,2,toc.decidability,undecidable problem on context-free grammars
+36,61,2,toc.classes,which languages are deterministic context-free
+37,61,2,algo.design,recurrence for fewest steps with shortcuts
+38,61,2,algo.complexity,complexity class of 2SAT
+39,61,2,pds.trees,range sum cost in balanced BST
+40,62,2,em.probability,first slots empty after hashing insertions
+41,62,2,pds.trees,what recursive sibling tree function counts
+42,63,2,pds.c,correctness of modified binary search code
+43,63,2,coa.pipeline,speedup ratio after splitting pipeline stages
+44,63,2,coa.memory,average access time with reads and writes
+45,64,2,dl.sequential,state sequence of JK flip-flop circuit
+46,64,2,em.numerical,accuracy of trapezoidal and Simpson rules
+47,64,2,em.calculus,definite integral by parts
+48,64,2,em.probability,maximum product of complementary event probabilities
+49,65,2,dm.sets,properties of self-inverse functions
+50,65,2,dm.algebra,maximum order of two generator group
+51,65,2,dm.graphs,edges in forest with components
+52,65,2,dm.graphs,face bound for planar graphs
+53,66,2,dm.logic,predicate formula for negated universal
+54,66,2,db.queries,meaning of NOT EXISTS SQL query
+55,66,2,dl.boolean,simplify nested XOR expression

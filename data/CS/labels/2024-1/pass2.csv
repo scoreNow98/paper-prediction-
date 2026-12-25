@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,1,1,ga,general aptitude reasoning question
+2,1,1,ga,general aptitude reasoning question
+3,2,1,ga,general aptitude reasoning question
+4,2,1,ga,general aptitude reasoning question
+5,3,1,ga,general aptitude reasoning question
+6,4,2,ga,general aptitude reasoning question
+7,5,2,ga,general aptitude reasoning question
+8,6,2,ga,general aptitude reasoning question
+9,7,2,ga,general aptitude reasoning question
+10,7,2,ga,general aptitude reasoning question
+11,8,1,em.calculus,points where max function not differentiable
+12,8,1,em.linear,product of eigenvalues of small matrix
+13,9,1,dl.numbers,overflow in five bit complement arithmetic
+14,9,1,em.probability,independence of orderings in random permutation
+15,10,1,coa.io,false statement on DMA and interrupts
+16,11,1,cn.web,packet order when browsing a webpage
+17,11,1,algo.complexity,worst case bounds of sortedness check
+18,12,1,pds.c,output of while loop program
+19,13,1,pds.c,output of recursive character reversal
+20,14,1,db.er,pick diagram matching university specification
+21,15,1,db.indexing,node exempt from half full rule
+22,15,1,db.normalization,properties of first normal form relation
+23,16,1,toc.classes,closure facts on regular and nonregular
+24,16,1,os.processes,true statements about threads
+25,17,1,os.processes,impossible process state transitions
+26,17,1,cd.parsing,identify bottom up parsers
+27,18,1,em.probability,union and complement of two events
+28,18,1,dl.boolean,AND with inverter and transient glitches
+29,19,1,cn.transport,sequence numbers in TCP handshake
+30,19,1,coa.pipeline,statements about operand forwarding
+31,20,1,cn.ip,header fields changed by NAT
+32,20,1,dm.sets,set size from two bijections
+33,20,1,cd.parsing,evaluate expression with custom precedence
+34,21,1,dm.graphs,count spanning trees of complete graph
+35,21,1,db.queries,tuples after join and selection
+36,22,2,cn.layers,file transfer delay over two links
+37,23,2,cd.translation,attribute value computed for input string
+38,24,2,cd.parsing,complete grammar from FIRST and FOLLOW
+39,25,2,cd.intermediate,basic blocks in three address code
+40,26,2,os.sync,final values from interleaved threads
+41,26,2,pds.heaps,first elements after building heap
+42,27,2,algo.complexity,solve square root recurrence
+43,27,2,pds.heaps,possible positions of maximum in min-heap
+44,28,2,db.normalization,valid functional dependency inferences
+45,28,2,algo.graph,edge types when DFS tree is BFS
+46,29,2,db.transactions,conflict equivalent serial orders of schedule
+47,29,2,dl.boolean,equivalent forms of minterm function
+48,30,2,pds.c,return value of loop function
+49,30,2,em.linear,solutions of underdetermined homogeneous system
+50,31,2,toc.regular,state distinguishability in given DFA
+51,32,2,dm.graphs,facts implied by chromatic number
+52,32,2,dm.algebra,associativity and distributivity of custom operators
+53,33,2,coa.memory,write back versus write through behaviour
+54,33,2,coa.io,number of disk cylinders
+55,33,2,coa.performance,optimal core count with parallel overhead
+56,33,2,coa.memory,speedup with perfect cache from CPI
+57,34,2,os.processes,print count with fork and wait
+58,34,2,cn.ip,packets forwarded by longest prefix match
+59,34,2,toc.contextfree,derivation length in Chomsky normal form
+60,35,2,algo.graph,components from DFS forest edges
+61,35,2,toc.regular,short strings outside two expressions
+62,35,2,os.memory,virtual to physical address translation
+63,35,2,em.probability,conditional probability of two red balls
+64,36,2,dl.combinational,select inputs giving one in mux tree
+65,36,2,cn.ip,fragments delivered across two MTUs

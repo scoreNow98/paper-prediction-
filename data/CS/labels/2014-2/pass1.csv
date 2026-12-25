@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,28,1,ga,why a country is called post-colonial
+GA2,28,1,ga,complete the question sentence
+GA3,28,1,ga,match words with meanings
+GA4,28,1,ga,average of multiples of ten
+GA5,28,1,ga,value of infinite nested square root
+GA6,28,2,ga,inference from passage on Kaliningrad
+GA7,29,2,ga,statement consistent with dengue conclusion
+GA8,29,2,ga,cubic values from modulus quadratic equation
+GA9,29,2,ga,percent rise in males from ratio graph
+GA10,29,2,ga,clock hands nearest sixty degrees
+1,30,1,em.probability,chance three or more sampled computers work
+2,30,1,em.probability,expected length of random word
+3,30,1,dm.graphs,most edges in bipartite graph
+4,30,1,em.linear,determinant of column times row matrix
+5,30,1,em.calculus,sign of cubic outside its roots
+6,30,1,dl.boolean,count of self-dual Boolean functions
+7,31,1,dl.sequential,counter feeding decoder acts as ring counter
+8,31,1,dl.numbers,unknown digit and base in equality
+9,31,1,coa.memory,tag bits in set associative cache
+10,31,1,pds.c,value returned by right shift loop
+11,31,1,pds.c,integer expression order avoiding overflow and truncation
+12,32,1,pds.heaps,level order after two max-heap insertions
+13,32,1,algo.complexity,solve halving recurrence with log term
+14,32,1,algo.graph,what a BFS tree computes
+15,32,1,toc.classes,is concatenation of two languages regular
+16,32,1,toc.decidability,false claim about mapping reducibility
+17,33,1,cd.parsing,operator associativity implied by grammar
+18,33,1,cd.runtime,task done at run time not compilation
+19,33,1,other,software requirements and prototyping facts
+20,33,1,os.files,largest file on FAT disk
+21,33,1,db.normalization,count superkeys given one key
+22,34,1,db.normalization,value that breaks key in instance
+23,34,1,cn.routing,RIP and OSPF algorithm types
+24,34,1,cn.transport,socket call making TCP socket passive
+25,34,1,cn.ip,TTL left after routers on path
+26,35,2,cn.layers,store and forward time versus packet count
+27,35,2,cn.layers,header fields visible to sniffer at router
+28,36,2,cn.web,HTTP requests and connections for embedded image
+29,36,2,db.transactions,conflict serializability and recoverability of schedule
+30,37,2,db.indexing,block accesses in nested loop join
+31,37,2,os.sync,producer consumer with wrong semaphore order
+32,38,2,os.scheduling,round robin with I/O completion time
+33,38,2,os.memory,replacement policy matching optimal page faults
+34,38,2,pds.linear,array declaration from address calculation code
+35,39,2,toc.decidability,machines accepting some string of fixed length
+36,39,2,toc.classes,regularity of substring count comparison languages
+37,39,2,algo.design,length and number of longest common subsequences
+38,39,2,algo.design,optimal merging of sorted sequences
+39,40,2,pds.trees,maximum value of expression tree
+40,40,2,pds.c,input that recursive function returns unchanged
+41,40,2,pds.linear,queue from stack with reverse operation
+42,41,2,pds.c,recursion with static variable never ending
+43,41,2,coa.memory,effect of smaller cache block size
+44,41,2,coa.memory,cache hardware unaffected by doubled associativity
+45,41,2,dl.numbers,single precision hex of negative decimal
+46,42,2,em.numerical,Newton-Raphson iterates and convergence
+47,42,2,em.linear,product of nonzero eigenvalues
+48,42,2,em.probability,chance integer avoids three prime divisors
+49,42,2,dm.counting,number of divisors of an integer
+50,42,2,dm.sets,largest and smallest subset under ordering
+51,43,2,dm.graphs,cycle isomorphic to its complement
+52,43,2,algo.graph,count distinct minimum spanning trees
+53,43,2,dm.logic,formula that is not a tautology
+54,43,2,db.queries,join equivalent to nested IN query
+55,44,2,coa.memory,stores per millisecond with overlapping modules
