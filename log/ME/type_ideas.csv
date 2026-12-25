@@ -2,3 +2,4 @@ n,date,failed_year,cause,idea,mean_before,mean_after,wins,years,kept
 1,2026-12-26,2008,types seen often in a few papers were given 75% and appeared 36% of the time; past counts are mostly luck,shrunk,202.640,189.119,14,15,yes
 2,2026-12-26,2009,2007 and 2008 papers had more questions so every rate was too high for the shorter papers that followed,sized,189.119,184.458,15,15,yes
 3,2026-12-26,2012,topics common in earlier papers came out less common than forecast in 12 of 12 years; topic averages were trusted too much,learned,184.458,183.532,11,15,yes
+4,2026-12-26,2020,eigenvalues appeared in 19 of 27 papers but got 39%; every type was pulled back equally hard however strong its evidence,standouts,183.532,182.750,10,15,no

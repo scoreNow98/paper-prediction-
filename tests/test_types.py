@@ -78,8 +78,12 @@ class Scores(unittest.TestCase):
 
     def test_standouts_keeps_one_truly_common_type_high(self):
         ids, rng = [f"a.one.{n}" for n in range(60)], np.random.default_rng(5)
-        rates = np.array([0.8] + [0.2] * 59)
-        past = {y: (rng.random((2, 60)) < rates).astype(int) for y in range(2007, 2019)}
+        def paper():  # always 12 ordinary types, so papers stay about the same size, as real ones do
+            row = np.zeros(60, int)
+            row[rng.choice(np.arange(1, 60), 12, replace=False)] = 1
+            row[0] = rng.random() < 0.8
+            return row
+        past = {y: np.array([paper(), paper()]) for y in range(2007, 2019)}
         p = standouts(past, ids)
         self.assertGreater(p[0], 0.6)
         self.assertLess(np.ptp(p[1:]), 0.2)
