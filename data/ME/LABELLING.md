@@ -33,4 +33,20 @@ A CSV with the header `q,page,marks,topic,note` and one row per question in `key
 7. Ignore `status` when labelling. `new` topics also fit older papers.
 8. Use `other` only if no topic fits at all.
 
+## Close calls
+
+- Pipe flow with friction, head loss, pumping power against pipe resistance, or developing flow: `fm.viscous`. `fm.control` is for flow where losses are absent or simply given.
+- Pressure or acceleration found from a given velocity field: `fm.kinematics`.
+- One rigid rod or link moving, even if its ends slide on surfaces: `mech.dynamics`. Several connected links forming a mechanism: `tom.mechanisms`.
+- Force in a pin-jointed member: `mech.statics`. Stress or strain in it as the answer: `som.stress`.
+- Finding stresses, or the most stressed point, under combined loads: `som.bending` (`som.mohr` if principal or maximum shear stress is asked). Choosing a size or safety factor: `md`.
+- Support reactions of a loaded beam: `som.bending`. Of any other body or frame: `mech.statics`.
+- Friction: whether a body slips or tips, or the friction force or coefficient itself: `mech.friction`. Time, distance or speed of a body already moving, even with friction: `mech.dynamics`.
+- True stress and strain, elastic recovery: `mat.properties`. Loads, power or reductions in a forming process: `mfg.forming`.
+- Milling, turning, drilling or shaping geometry, removal rate, time and power from removal rate: `mach.tools`. Forces, angles, wear, life, chip formation: `mach.cutting`.
+- A heat engine driving a heat pump, or any answer that uses Carnot limits: `th.second`. Enthalpy or internal energy change of an ideal gas: `th.properties`.
+- Work or flow of one turbine, compressor or nozzle from an energy balance: `th.first`. Velocity triangles, stage behaviour, or isentropic efficiency of one machine: `app.turbo`. A machine as part of a cycle: `app.power`.
+- Work in process and throughput time (Little's law): `ie.queue`. Lot sizing within material requirement planning: `ie.planning`. Economic order quantity: `ie.inventory`.
+- Electroplating and other coatings: `mach.advanced`.
+
 Before finishing, check that your row count equals `key.csv` and that every topic id exists.
