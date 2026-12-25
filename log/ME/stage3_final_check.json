@@ -1,0 +1,68 @@
+{
+ "papers": 4,
+ "mean": {
+  "bets": 0.7667,
+  "bets_random": 0.6664,
+  "top": 0.85,
+  "top_random": 0.7861,
+  "said": 0.7949,
+  "hits": 3.1946,
+  "hits_random": 0.7278,
+  "cover": 0.0581,
+  "ceiling": 0.3364
+ },
+ "years": {
+  "2023": {
+   "bets": 0.8,
+   "bets_random": 0.634,
+   "top": 1.0,
+   "top_random": 0.7681,
+   "said": 0.7957,
+   "hits": 2.8182,
+   "hits_random": 0.3934,
+   "cover": 0.0512,
+   "ceiling": 0.1818
+  },
+  "2024": {
+   "bets": 0.8,
+   "bets_random": 0.6548,
+   "top": 1.0,
+   "top_random": 0.8187,
+   "said": 0.7886,
+   "hits": 4.7442,
+   "hits_random": 0.7868,
+   "cover": 0.0863,
+   "ceiling": 0.3636
+  },
+  "2025": {
+   "bets": 0.8,
+   "bets_random": 0.6625,
+   "top": 0.8,
+   "top_random": 0.7337,
+   "said": 0.8031,
+   "hits": 3.9767,
+   "hits_random": 0.9835,
+   "cover": 0.0723,
+   "ceiling": 0.4545
+  },
+  "2026": {
+   "bets": 0.6667,
+   "bets_random": 0.7142,
+   "top": 0.6,
+   "top_random": 0.824,
+   "said": 0.7921,
+   "hits": 1.2391,
+   "hits_random": 0.7474,
+   "cover": 0.0225,
+   "ceiling": 0.3455
+  }
+ },
+ "exam": "ME",
+ "date": "2026-12-26",
+ "bets": {
+  "passed": false
+ },
+ "questions": {
+  "beat_random": true
+ }
+}
