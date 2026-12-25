@@ -1,2 +1,3 @@
 n,date,failed_year,cause,idea,mean_before,mean_after,wins,years,kept
 1,2026-12-26,2008,types seen often in a few papers were given 75% and appeared 36% of the time; past counts are mostly luck,shrunk,202.640,189.119,14,15,yes
+2,2026-12-26,2009,2007 and 2008 papers had more questions so every rate was too high for the shorter papers that followed,sized,189.119,184.458,15,15,yes

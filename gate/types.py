@@ -153,17 +153,39 @@ def _sizes(past: dict) -> np.ndarray:
     return np.concatenate(counts) / counts[-1].mean()
 
 
-def sized(past: dict, ids: list[str]) -> np.ndarray:
-    """Like shrunk, but a paper with more questions counts as more than one paper."""
+def _rates(past: dict, ids: list[str]) -> tuple[np.ndarray, float, np.ndarray, np.ndarray]:
+    """Hits, papers after allowing for their length, each type's rate and its topic's average rate."""
     hits, topics = np.vstack(list(past.values())).sum(axis=0), np.array([topic_of(t) for t in ids])
     papers = max(_sizes(past).sum(), hits.max() + 0.5)
     rate = (hits + 0.5) / (papers + 1)
-    centre = np.array([rate[topics == t].mean() for t in topics])
+    return hits, papers, rate, np.array([rate[topics == t].mean() for t in topics])
+
+
+def sized(past: dict, ids: list[str]) -> np.ndarray:
+    """Like shrunk, but a paper with more questions counts as more than one paper."""
+    hits, papers, _, centre = _rates(past, ids)
     s = _strength(hits, papers, centre)
     return (hits + s * centre) / (papers + s)
 
 
-IDEAS = {"shrunk": shrunk, "sized": sized}
+def learned(past: dict, ids: list[str]) -> np.ndarray:
+    """Learn from earlier years' forecasts how far to trust topic history and type history."""
+    def parts(p):
+        _, _, rate, topic = _rates(p, ids)
+        return rate.mean(), np.column_stack([topic - rate.mean(), rate - topic])
+    years, xs, ys = list(past), [], []
+    for i in range(1, len(years)):
+        average, x = parts({y: past[y] for y in years[:i]})
+        xs.append(x)
+        ys.append(past[years[i]].mean(axis=0) - average)
+    if not xs:
+        return sized(past, ids)
+    trust = np.clip(np.linalg.lstsq(np.vstack(xs), np.concatenate(ys), rcond=None)[0], 0, 1)
+    average, x = parts(past)
+    return np.clip(average + x @ trust, 0, 1)
+
+
+IDEAS = {"shrunk": shrunk, "sized": sized, "learned": learned}
 
 
 def method(name: str):

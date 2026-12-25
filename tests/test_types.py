@@ -11,7 +11,7 @@ import numpy as np
 import likely
 from gate import types
 from gate.rules import run_final_check
-from gate.types import brier, check_types, how_often, load_seen, merge_types, passes, run_type_check, same_for_all, shrunk, sized, topic_only, try_type_idea, walk
+from gate.types import brier, check_types, how_often, load_seen, merge_types, passes, run_type_check, learned, same_for_all, shrunk, sized, topic_only, try_type_idea, walk
 from tests.fixtures import make_exam, write
 
 TYPES = ["a.one.x", "a.one.y", "a.two.x", "b.one.x"]
@@ -67,6 +67,18 @@ class Scores(unittest.TestCase):
         self.assertGreater(shrunk(past, ids).mean(), 0.5)
         same = {2007: short, 2008: short}
         np.testing.assert_allclose(sized(same, ids).mean(), shrunk(same, ids).mean(), atol=0.02)
+
+    def test_learned_trusts_history_that_held_and_drops_history_that_did_not(self):
+        ids, rng = [f"{t}.{n}" for t in ("a.one", "a.two") for n in range(30)], np.random.default_rng(3)
+        steady = np.where(np.arange(60) % 2, 0.8, 0.1)
+        holds = {y: (rng.random((2, 60)) < steady).astype(int) for y in range(2007, 2015)}
+        luck = {y: (rng.random((2, 60)) < 0.4).astype(int) for y in range(2007, 2015)}
+        self.assertGreater(np.ptp(learned(holds, ids)), 0.5)
+        self.assertLess(np.ptp(learned(luck, ids)), 0.2)
+
+    def test_learned_starts_as_sized(self):
+        ids = ["a.one.x", "a.one.y", "b.one.x"]
+        np.testing.assert_allclose(learned({2007: self.PAST[2007]}, ids), sized({2007: self.PAST[2007]}, ids))
 
     def test_brier_averages_types_and_papers(self):
         self.assertAlmostEqual(brier(np.array([0.5, 0.0]), np.array([[1, 0], [1, 1]])), 1000 * (0.25 + 0 + 0.25 + 1) / 4)
