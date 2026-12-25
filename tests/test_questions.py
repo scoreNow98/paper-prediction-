@@ -50,10 +50,16 @@ class Bets(unittest.TestCase):
         bets = [(("a.one.x", "a.one.y"), 0.9), (("b.one.x",), 0.5)]
         self.assertEqual(q.came_true(bets, IDS, np.array([[1, 1, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 1, 0]])).tolist(), [[1, 0], [0, 1]])
 
-    def test_random_bets_reference_is_exact(self):
-        # subject b has 2 types: a bet names both, so it is true when either appears; subject a: 4 of 5 types
-        paper = np.array([[0, 0, 0, 0, 1, 1, 0]])
-        self.assertAlmostEqual(q.random_bets(IDS, paper), (5 * 4 / 5 + 2 * 1) / 7)
+    def test_fair_reference_draws_from_types_already_seen_in_the_same_subject(self):
+        past = {2007: np.array([[1, 1, 1, 0, 0, 0, 0]])}
+        paper = np.array([[1, 0, 0, 1, 1, 0, 0]])
+        # one of the three seen types of subject a appears, so a random pair of them comes true 2 times in 3
+        self.assertAlmostEqual(q.fair_random([(("a.one.x", "a.two.y"), 0.9)], past, IDS, paper)[0][0], 2 / 3)
+        # more types named than ever seen: all seen ones are drawn; none seen in subject b: nothing to draw
+        self.assertEqual(q.fair_random([(("a.one.x", "a.one.y", "a.two.x", "a.two.y"), 0.9), (("b.one.x",), 0.5)], past, IDS, paper).tolist(), [[1.0, 0.0]])
+
+    def test_strong_bets_are_the_counted_ones_in_order_of_stated_chance(self):
+        self.assertEqual(q.strong_bets(self.PAST, IDS), q.stated(q.by_count(self.PAST, IDS), self.PAST, IDS))
 
 
 class Patterns(unittest.TestCase):
@@ -122,6 +128,23 @@ class OnDisk(unittest.TestCase):
         path.write_text(path.read_text().replace("a.one.x.p", "b.one.x.p").replace("a.one.y.p", "b.one.x.p"))
         with self.assertRaisesRegex(ValueError, "2010-1"):
             q.load_asked("FIXTURE", root=self.root / "data")
+
+    def test_report_uses_only_earlier_papers_for_each_year(self):
+        root = self.root / "data"
+        before = q.report("FIXTURE", 2014, 2018, root)
+        for pid in json.loads((root / "FIXTURE/papers.json").read_text()):
+            if 2018 < int(pid[:4]) <= 2022:
+                for name, column in (("final.csv", "type"), ("patterns.csv", "pattern")):
+                    path = root / "FIXTURE/types" / pid / name
+                    write(path, ("q", column), [(r["q"], "none") for r in read_rows(path)])
+        self.assertEqual(before, q.report("FIXTURE", 2014, 2018, root))
+        self.assertEqual(before["papers"], 5)
+
+    def test_final_check_runs_once(self):
+        first = q.run_final_check("FIXTURE", self.root)
+        self.assertIn("passed", first["bets"])
+        with self.assertRaisesRegex(ValueError, "already"):
+            q.run_final_check("FIXTURE", self.root)
 
 
 if __name__ == "__main__":

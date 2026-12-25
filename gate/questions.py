@@ -1,5 +1,7 @@
 """Stage 3: strong bets and predicted questions. Rules: docs/superpowers/specs/2026-12-26-stage-3-predicted-questions-design.md"""
+import json
 from collections import Counter, defaultdict
+from datetime import date
 from math import comb
 from pathlib import Path
 
@@ -7,9 +9,10 @@ import numpy as np
 
 from gate.data import DATA, LAST_PRACTICE_YEAR, read_rows
 from gate.types import _papers as _papers_of
-from gate.types import how_often, learned
+from gate.rules import ROOT
+from gate.types import how_often, learned, load_seen
 
-BETS, NAMED, SHOWN, FIRST_JUDGED = 15, 4, 50, 2014
+BETS, STRONGEST, NAMED, SHOWN, FIRST_JUDGED = 15, 5, 4, 50, 2014
 
 
 def better(new: list[float], old: list[float]) -> bool:
@@ -115,15 +118,20 @@ def came_true(bets: list, ids: list[str], papers: np.ndarray) -> np.ndarray:
     return np.array([[int(row[[ids.index(t) for t in types]].any()) for types, _ in bets] for row in papers])
 
 
-def random_bets(ids: list[str], papers: np.ndarray) -> float:
-    """Expected share true when each bet names four random types of one subject, subjects weighted by their size."""
-    total = 0.0
-    for row in papers:
-        for members in _subjects(ids).values():
-            n, hit = len(members), int(row[members].sum())
-            size = min(NAMED, n)
-            total += n * (1 - comb(n - hit, size) / comb(n, size))
-    return total / len(ids) / len(papers)
+def strong_bets(past: dict, ids: list[str]) -> list:
+    """The method that won, strongest first."""
+    return stated(by_count(past, ids), past, ids)
+
+
+def fair_random(bets: list, past: dict, ids: list[str], papers: np.ndarray) -> np.ndarray:
+    """Each bet's chance if it named as many random types, seen before, of the same subject."""
+    old, subjects = _papers(past).any(axis=0), _subjects(ids)
+    out = []
+    for types, _ in bets:
+        pool = [i for i in subjects[types[0].split(".")[0]] if old[i]]
+        k = min(len(types), len(pool))
+        out.append([1 - comb(len(pool) - int(row[pool].sum()), k) / comb(len(pool), k) for row in papers])
+    return np.array(out).T
 
 
 def load_asked(exam: str, last: int = LAST_PRACTICE_YEAR, root: Path = DATA, first: int = 0, column: str = "pattern") -> dict:
@@ -221,3 +229,33 @@ def hits(scores: dict[str, float], papers: list, shown: int = SHOWN) -> tuple[fl
     got = [sum(weight.get(p, 0) for p in asked) for asked, _ in papers]
     cover = [sum(weight.get(p, 0) * n for p, n in asked.items()) / total for asked, total in papers]
     return float(np.mean(got)), float(np.mean(cover))
+
+
+def report(exam: str, first: int, last: int, root: Path = DATA) -> dict:
+    """Both predictions scored year by year, each year from earlier papers only. Years weigh the same."""
+    ids, seen = load_seen(exam, last, root)
+    asked = load_asked(exam, last, root)
+    years = {}
+    for y in (y for y in seen if y >= first):
+        past, old = {k: v for k, v in seen.items() if k < y}, count({k: v for k, v in asked.items() if k < y})
+        bets = strong_bets(past, ids)
+        true, fair = came_true(bets, ids, seen[y]).mean(axis=0), fair_random(bets, past, ids, seen[y]).mean(axis=0)
+        (hit, cover), (chance, _) = hits(old, asked[y]), hits(dict.fromkeys(old, 1.0), asked[y])
+        years[y] = {"bets": true.mean(), "bets_random": fair.mean(), "top": true[:STRONGEST].mean(), "top_random": fair[:STRONGEST].mean(),
+                    "said": np.mean([c for _, c in bets]), "hits": hit, "hits_random": chance, "cover": cover,
+                    "ceiling": hits(old, asked[y], 10**9)[1]}
+    mean = {k: round(float(np.mean([v[k] for v in years.values()])), 4) for k in next(iter(years.values()))}
+    return {"papers": sum(len(seen[y]) for y in years), "mean": mean,
+            "years": {str(y): {k: round(float(x), 4) for k, x in v.items()} for y, v in years.items()}}
+
+
+def run_final_check(exam: str, root: Path = ROOT) -> dict:
+    path = root / "log" / exam / "stage3_final_check.json"
+    if path.exists():
+        raise ValueError(f"the stage 3 test for {exam} was already run")
+    out = report(exam, LAST_PRACTICE_YEAR + 1, 9999, root / "data")
+    m = out["mean"]
+    out |= {"exam": exam, "date": str(date.today()), "bets": {"passed": m["bets"] >= 0.8}, "questions": {"beat_random": m["hits"] > m["hits_random"]}}
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(out, indent=1) + "\n")
+    return out

@@ -135,7 +135,7 @@ def backtest(exam: str) -> int:
 
 
 def uncommitted() -> list[str]:
-    git = ["git", "-C", str(ROOT), "status", "--porcelain", "data", "log", "gate", "predict.py", "likely.py"]
+    git = ["git", "-C", str(ROOT), "status", "--porcelain", "data", "log", "gate", "predict.py", "likely.py", "questions.py"]
     return ["commit the labels, logs and code first"] if subprocess.run(git, capture_output=True, text=True).stdout else []
 
 

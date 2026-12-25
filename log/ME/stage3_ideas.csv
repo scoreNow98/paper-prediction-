@@ -7,3 +7,6 @@ n,date,contest,idea,cause,mean_before,mean_after,years_won,years,kept
 6,2026-12-26,questions,type_share,patterns in common types should come back more,3.47,3.22,3,9,no
 7,2026-12-26,questions,repeaters,maths repeats 43% of its questions and other subjects 18-31%,3.47,3.42,4,9,no
 8,2026-12-26,questions,both,combine the last two,3.47,3.52,5,9,no
+9,2026-12-26,bets,critic: 8 ways to favour recent years,old papers may mislead,82.8,79.9,3,9,no
+10,2026-12-26,bets,critic: mark the strongest 5 of the same 15 (9 variants of fewer bets),the order of the bets meant little,82.8,86.5,6.5,9,as a label only
+11,2026-12-26,questions,critic: 22 variants (recent years; similar wording; learned chances),means are the best variant on the main grouping,3.47,3.51,5,9,no

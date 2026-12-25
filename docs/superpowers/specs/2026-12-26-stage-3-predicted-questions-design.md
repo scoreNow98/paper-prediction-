@@ -32,3 +32,12 @@ Claude may have seen these papers in training. So no language model picks a pred
 - 2023-2026 was already used once, for question types in stage 2. Patterns within types are new to it, but bets use the same types, so for bets it is only a partly fresh test.
 - The patterns were written knowing 2007-2022, as the types were.
 - All labellers and critics are Claude models.
+
+## Changed after the critic, before the 2023-2026 test (26 December 2026)
+- **Methods going into the test:** `strong_bets` (the counted fours, ordered by their stated chance) and `count` (the 50 patterns seen in the most earlier papers).
+- **Tougher comparison for bets.** The old reference (69%) included types never seen before. The new one draws the same number of already seen types from the same subject. It comes true 73% in 2014-2022, against 83% for the bets.
+- **The first five bets are marked "strongest".** In 2014-2022 they came true 86%, against 77% for the tougher comparison. The critic found this after scoring 39 variants, so expect less.
+- **Questions pass if they beat 50 random earlier patterns.** The rule above compared `count` with itself, because `count` won.
+- **The bets test is weak.** With four papers, a method that is really right 83% of the time still misses the 80% line about one time in five. The result is reported with that said.
+- **Same-type and same-topic hits are not quoted as skill.** Random old patterns get almost the same (13 against 16 types, 34 against 36 topics).
+- **Control for the matching.** The two readers also match the 2022 questions to patterns written from 2007-2021, without being told which set is which. The answer there is known, so it shows whether matching is more generous than the first grouping.
