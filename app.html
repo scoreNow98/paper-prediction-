@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Predictor</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --page: #f6f6f4; --surface: #ffffff; --ink: #191919; --muted: #666666; --line: #e3e3e0;
+  --predicted: #257de0; --range: #cce3fd; --real: #f47230; --hover: #f1f4f8;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --page: #111111; --surface: #191919; --ink: #efefef; --muted: #9c9c9c; --line: #333333;
+          --predicted: #338ced; --range: #17395f; --real: #e76624; --hover: #22262b; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 920px; margin: 0 auto; padding: 32px 20px 64px; }
+h1 { font-size: 1.1rem; margin: 0 0 16px; }
+h2 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 4px; text-wrap: balance; }
+h3 { font-size: 1.05rem; margin: 0 0 12px; }
+p { margin: 0 0 8px; max-width: 68ch; }
+.muted { color: var(--muted); }
+form { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin-bottom: 32px; }
+label { display: grid; gap: 4px; font-size: .875rem; color: var(--muted); }
+select, button { font: inherit; min-height: 44px; padding: 0 14px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); }
+button { cursor: pointer; font-weight: 600; }
+button.main { background: #1b64be; border-color: #1b64be; color: #fff; }
+button:disabled { opacity: .55; cursor: default; }
+:focus-visible { outline: 3px solid var(--predicted); outline-offset: 2px; }
+section { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px; margin-top: 20px; }
+#result[aria-busy="true"] { opacity: .5; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: .875rem; color: var(--muted); margin-bottom: 12px; }
+.legend span { display: inline-flex; align-items: center; gap: 8px; }
+.legend i { position: static; transform: none; margin: 0; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { padding: 7px 8px; text-align: right; border-top: 1px solid var(--line); font-weight: 400; }
+thead th { border-top: 0; font-size: .8125rem; color: var(--muted); vertical-align: bottom; }
+th:first-child { text-align: left; }
+td { white-space: nowrap; }
+tbody tr:hover { background: var(--hover); }
+td strong { font-weight: 650; }
+.plot { width: 38%; padding: 0 12px; }
+.track { position: relative; height: 24px; }
+.track i, .legend i { display: block; }
+.track i { position: absolute; top: 50%; }
+.band { height: 10px; border-radius: 5px; background: var(--range); transform: translateY(-50%); }
+.dot, .mark { width: 12px; height: 12px; box-shadow: 0 0 0 2px var(--surface); }
+.dot { border-radius: 50%; background: var(--predicted); transform: translate(-50%, -50%); }
+.mark { background: var(--real); transform: translate(-50%, -50%) rotate(45deg); border-radius: 2px; }
+.legend .band { width: 28px; }
+.legend .mark { transform: rotate(45deg); }
+.scale { display: flex; justify-content: space-between; }
+.actions { margin-top: 16px; }
+ul { margin: 0; padding-left: 20px; }
+li { margin-bottom: 6px; max-width: 68ch; }
+[hidden] { display: none !important; }
+@media (max-width: 640px) {
+  .plot { display: none; }
+  .legend { display: none; }
+  main { padding: 20px 12px 48px; }
+  section { padding: 14px 8px; }
+  section > p, section > ul, section > h3 { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<main>
+  <h1>Paper Predictor</h1>
+  <form id="pick">
+    <label>Exam <select id="exam"></select></label>
+    <label>Year <select id="year"></select></label>
+    <button class="main" id="go">Predict the paper</button>
+  </form>
+  <p id="message" role="status" class="muted">Pick an exam and a year.</p>
+  <div id="result" hidden>
+    <h2 id="title"></h2>
+    <p id="basis" class="muted"></p>
+    <div class="actions"><button id="compare" type="button">Compare with the real paper</button></div>
+
+    <section id="verdict" hidden>
+      <h3>How close was it?</h3>
+      <p id="summary"></p>
+      <table><thead><tr><th scope="col">Marks in the wrong place, out of 100</th><th scope="col">By topic</th><th scope="col">By subject</th></tr></thead><tbody id="missed"></tbody></table>
+    </section>
+
+    <section>
+      <h3>Marks per subject</h3>
+      <div class="legend" aria-hidden="true">
+        <span><i class="dot"></i>Predicted</span><span id="rangeKey"><i class="band"></i>Likely range (right about 8 times in 10)</span><span class="realOnly"><i class="mark"></i>Real paper</span>
+      </div>
+      <table><thead><tr><th scope="col">Subject</th><th class="plot" aria-hidden="true"><div class="scale" id="scale"></div></th><th scope="col">Predicted</th><th scope="col">Likely range</th><th scope="col" class="realOnly">Real</th></tr></thead><tbody id="subjects"></tbody></table>
+    </section>
+
+    <section>
+      <h3 id="topicsTitle">Likeliest topics</h3>
+      <table><thead><tr><th scope="col">Topic</th><th scope="col">Predicted</th><th scope="col" class="realOnly">Real</th></tr></thead><tbody id="topics"></tbody></table>
+      <div class="actions"><button id="more" type="button">Show all topics</button></div>
+    </section>
+
+    <section>
+      <h3>How far to trust this</h3>
+      <ul id="trust"></ul>
+    </section>
+  </div>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const one = x => x == null ? "–" : x.toFixed(1);
+let exams = [], shown = null, real = null, all = false, latest = 0;
+
+const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
+const head = text => { const e = el("th", text); e.scope = "row"; return e; };
+const strong = text => { const e = el("td"); e.append(el("strong", text)); return e; };
+
+async function get(path) {
+  let response;
+  try { response = await fetch(path); }
+  catch { throw new Error("The predictor isn't running. Start it again, then reload this page."); }
+  const body = await response.json();
+  if (!response.ok) throw new Error(body.error);
+  return body;
+}
+
+function years() {
+  const exam = exams.find(e => e.id === $("exam").value);
+  $("year").replaceChildren(...exam.years.map(y => new Option(y > exam.newest ? `${y} (upcoming)` : y, y)));
+}
+
+function draw() {
+  const f = shown, past = f.status === "replay";
+  $("title").textContent = `GATE ${f.exam_name} ${f.year}`;
+  $("basis").textContent = `Predicted from the ${[...new Set(f.years_used)].join("–")} papers` +
+    (past ? `. The ${f.year} paper was not used.` : f.sealed ? `. Sealed on ${f.sealed}, so it can't be changed.` : ".");
+  $("compare").hidden = !f.can_compare || !!real;
+  $("verdict").hidden = !real;
+  document.querySelectorAll(".realOnly").forEach(e => e.hidden = !real);
+
+  const rows = f.subjects.filter(s => s.marks > 0 || real?.subjects[s.id] > 0).sort((a, b) => b.marks - a.marks);
+  const top = 5 * Math.ceil(Math.max(...rows.flatMap(s => [s.high ?? s.marks, real?.subjects[s.id] ?? 0])) / 5);
+  const at = x => `${100 * x / top}%`;
+  $("rangeKey").hidden = f.subjects[0].low == null;
+  $("scale").replaceChildren(el("span", 0), el("span", `${top} marks`));
+  $("subjects").replaceChildren(...rows.map(s => {
+    const tr = el("tr"), plot = el("td", null, "plot"), track = el("div", null, "track");
+    plot.setAttribute("aria-hidden", "true");
+    if (s.low != null) { const b = el("i", null, "band"); b.style.left = at(s.low); b.style.width = at(s.high - s.low); track.append(b); }
+    if (real) { const m = el("i", null, "mark"); m.style.left = at(real.subjects[s.id]); track.append(m); }
+    const d = el("i", null, "dot"); d.style.left = at(s.marks); track.append(d); plot.append(track);
+    tr.append(head(s.name), plot, strong(one(s.marks)), el("td", s.low == null ? "–" : `${one(s.low)} to ${one(s.high)}`));
+    if (real) tr.append(strong(one(real.subjects[s.id])));
+    return tr;
+  }));
+  const ga = el("tr"); ga.append(head("General Aptitude (always 15)"), el("td", null, "plot"), strong("15.0"), el("td", "–"));
+  if (real) ga.append(strong(f.year < 2010 ? "0.0" : "15.0"));
+  $("subjects").append(ga);
+
+  const topics = [...f.topics].sort((a, b) => b.marks - a.marks);
+  $("topicsTitle").textContent = all ? "All topics" : "Likeliest topics";
+  $("more").textContent = all ? "Show only the likeliest" : `Show all ${topics.length} topics`;
+  $("topics").replaceChildren(...(all ? topics : topics.slice(0, 15)).map(t => {
+    const tr = el("tr"); tr.append(head(t.name), strong(one(t.marks)));
+    if (real) tr.append(strong(one(real.topics[t.id])));
+    return tr;
+  }));
+
+  const r = f.record, trust = [...f.notes];
+  if (r) trust.unshift(`Over ${r.years} earlier years, ${one(r.topics_misplaced)} of 100 marks landed on the wrong topic on average. Giving every topic equal marks would miss ${one(r.topics_equal)}.`);
+  else trust.unshift("There is only one earlier paper to learn from, so there is no track record yet.");
+  $("trust").replaceChildren(...trust.map(t => el("li", t)));
+
+  if (real) {
+    const [mine, ...others] = real.missed;
+    const beaten = others.filter(o => mine.topics < o.topics - 1e-9).map(o => o.name);
+    const subjectsWon = others.every(o => mine.subjects < o.subjects - 1e-9);
+    $("summary").textContent = `${one(mine.topics)} of every 100 marks were predicted on the wrong topic. ` +
+      (beaten.length === others.length ? "That is better than both simple guesses below." :
+       beaten.length ? `That is better than ${beaten[0]}, but not the other simple guess below.` : "Neither simple guess below did worse, so the method didn't help this year.") +
+      (subjectsWon ? " By subject it beat both." : " By subject it did not beat both.") + " One year can be luck; the record at the bottom covers more years." +
+      (real.sets > 1 ? ` The ${f.year} exam had ${real.sets} different papers; real marks are their average.` : "");
+    $("missed").replaceChildren(...real.missed.map(m => {
+      const tr = el("tr"); tr.append(head(m.name[0].toUpperCase() + m.name.slice(1)), strong(one(m.topics)), el("td", one(m.subjects))); return tr;
+    }));
+  }
+}
+
+async function run(message, work) {
+  const mine = ++latest;
+  $("message").textContent = message; $("message").hidden = false;
+  $("result").setAttribute("aria-busy", "true"); $("go").disabled = $("compare").disabled = true;
+  try { const done = await work(); if (mine === latest) { done(); draw(); $("result").hidden = false; $("message").hidden = true; } }
+  catch (e) { if (mine === latest) $("message").textContent = e.message; }
+  finally { if (mine === latest) { $("result").removeAttribute("aria-busy"); $("go").disabled = $("compare").disabled = false; } }
+}
+
+$("exam").onchange = years;
+$("more").onclick = () => { all = !all; draw(); };
+$("pick").onsubmit = event => {
+  event.preventDefault();
+  const query = new URLSearchParams({ exam: $("exam").value, year: $("year").value });
+  run("Predicting…", async () => { const f = await get(`/api/forecast?${query}`); return () => { shown = f; real = null; }; });
+};
+$("compare").onclick = () => run("Opening the real paper's marks…", async () => {
+  const c = await get(`/api/compare?${new URLSearchParams({ exam: shown.exam, year: shown.year })}`); return () => { real = c; };
+});
+
+get("/api/exams").then(list => {
+  exams = list;
+  $("exam").replaceChildren(...list.map(e => new Option(`GATE ${e.name}`, e.id)));
+  years();
+}).catch(e => { $("message").textContent = e.message; });
+</script>
+</body>
+</html>

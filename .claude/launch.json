@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "paper-predictor",
+      "runtimeExecutable": ".venv/bin/python",
+      "runtimeArgs": ["-c", "import app; app.make_server(8027).serve_forever()"],
+      "port": 8027
+    }
+  ]
+}
