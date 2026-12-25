@@ -1,0 +1,4 @@
+n,date,failed_year,cause,idea,mean_before,mean_after,wins,years,kept
+1,2026-12-25,2009,"Only two earlier papers, so the forecast copied their luck",equal_start,12.888,12.672,9,15,no
+2,2026-12-25,2016,Averages kept giving marks to software engineering and web topics after they stopped appearing,no_ghosts,12.888,12.724,9,15,no
+3,2026-12-25,2009,Both causes together: luck in a short history and marks for topics that stopped appearing,steady,12.888,12.489,13,15,yes
