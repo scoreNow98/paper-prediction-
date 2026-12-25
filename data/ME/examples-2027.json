@@ -1,0 +1,252 @@
+{
+ "em.complex.analytic.conjugate": {
+  "question": "The function u(x, y) = x³ − 3xy² + 4y is the real part of an analytic function of z = x + iy. Its harmonic conjugate v satisfies v(0, 0) = 0. Find v(1, 2).",
+  "answer": "-6",
+  "how": "The Cauchy-Riemann equations give v = 3x²y − y³ − 4x. At (1, 2) this is 6 − 8 − 4."
+ },
+ "mech.statics.truss.member": {
+  "question": "A plane truss has three pin-jointed members AB, BC and CA. A (0, 0) is hinged and B (8 m, 0) rests on a horizontal roller. A vertical load of 20 kN acts downwards at C (3 m, 4 m). Find the force in member AB and say whether it is tension or compression.",
+  "answer": "9.375 kN, tension",
+  "how": "The reaction at A is 20 × 5/8 = 12.5 kN. At joint A, AC carries 12.5 × 5/4 = 15.625 kN in compression, and AB balances its horizontal part, 15.625 × 3/5."
+ },
+ "em.calculus.limit.trig": {
+  "question": "Find the limit of (1 − cos 6x) / (x sin 3x) as x tends to 0.",
+  "answer": "6",
+  "how": "For small x, 1 − cos 6x ≈ 18x² and x sin 3x ≈ 3x²."
+ },
+ "em.vector.flux.closed": {
+  "question": "Find the outward flux of F = (2x + y) i + (5y − z) j + (x − 3z) k through the closed sphere of radius 3 centred at the origin.",
+  "answer": "452.39 (that is, 144π)",
+  "how": "The divergence is 2 + 5 − 3 = 4. Multiply by the volume, 36π."
+ },
+ "app.psych.humidity.specific": {
+  "question": "Moist air at 35 °C and a total pressure of 100 kPa has a relative humidity of 40%. The saturation pressure of water at 35 °C is 5.63 kPa. Find the specific humidity in grams of water vapour per kg of dry air.",
+  "answer": "14.33 g/kg",
+  "how": "The vapour pressure is 0.4 × 5.63 = 2.252 kPa. Then ω = 0.622 × 2.252 / (100 − 2.252)."
+ },
+ "mfg.casting.solidification.shapes": {
+  "question": "A cube of side 80 mm solidifies in 5 minutes. Find the solidification time of a 200 mm × 200 mm × 50 mm slab of the same metal in the same type of mould. Use Chvorinov's rule with exponent 2.",
+  "answer": "7.81 minutes",
+  "how": "Volume/area is 13.33 mm for the cube and 16.67 mm for the slab. The time is 5 × (16.67/13.33)²."
+ },
+ "em.complex.contour.pole": {
+  "question": "Evaluate the integral of (3z + 5) / ((z − 1)(z + 4)) around the circle |z| = 2, taken counterclockwise. Give the coefficient of i.",
+  "answer": "10.05 (the integral is 3.2πi)",
+  "how": "Only z = 1 is inside. Its residue is 8/5, and the integral is 2πi × 8/5."
+ },
+ "em.numerical.integration.trapezoidal": {
+  "question": "Estimate the integral of x³ + 1 from x = 0 to x = 2 by the trapezoidal rule with four equal intervals.",
+  "answer": "6.25",
+  "how": "With h = 0.5 the ordinates are 1, 1.125, 2, 4.375 and 9. The rule gives 0.5 × (5 + 7.5)."
+ },
+ "em.ode.first.separable": {
+  "question": "The function y(x) satisfies dy/dx = 2xy² with y(0) = 0.25. Find y(1).",
+  "answer": "0.333 (that is, 1/3)",
+  "how": "Separating and integrating gives −1/y = x² − 4, so y = 1/(4 − x²)."
+ },
+ "ht.radiation.view.outerself": {
+  "question": "A sphere of diameter 0.3 m is enclosed by a concentric spherical shell of inner diameter 0.5 m. Find the view factor of the shell's inner surface to itself.",
+  "answer": "0.64",
+  "how": "The view factor from shell to sphere is the area ratio (0.3/0.5)² = 0.36. The rest goes to the shell itself."
+ },
+ "ie.lp.nature.nature": {
+  "question": "Maximise Z = 4x + 6y subject to 2x + 3y ≤ 12, x ≤ 3, x ≥ 0 and y ≥ 0. The problem has: (A) no feasible solution, (B) an unbounded solution, (C) exactly one optimal solution, (D) infinitely many optimal solutions.",
+  "answer": "(D) infinitely many optimal solutions",
+  "how": "The objective is parallel to 2x + 3y = 12, which is an edge of the feasible region. Every point on that edge gives Z = 24."
+ },
+ "mach.cutting.shear.angle": {
+  "question": "In orthogonal cutting with a tool of 12° rake angle, the uncut chip thickness is 0.25 mm and the chip thickness is 0.60 mm. Find the shear angle in degrees.",
+  "answer": "24.05°",
+  "how": "With r = 0.25/0.60, tan φ = r cos 12° / (1 − r sin 12°)."
+ },
+ "md.clutch.shoe.torque": {
+  "question": "A short-shoe block brake acts on a drum of radius 150 mm. A force of 400 N is applied at right angles to the lever, 900 mm from its pivot, and the normal force on the shoe acts at 300 mm from the pivot. The line of the friction force passes through the pivot. The coefficient of friction is 0.3. Find the braking torque in N·m.",
+  "answer": "54 N·m",
+  "how": "Moments about the pivot give a normal force of 400 × 900/300 = 1200 N. The torque is 0.3 × 1200 × 0.15."
+ },
+ "th.second.entropy.states": {
+  "question": "Two kg of air, an ideal gas with cp = 1.005 kJ/kg·K and R = 0.287 kJ/kg·K, changes from 300 K and 100 kPa to 450 K and 200 kPa. Find its change in entropy in kJ/K.",
+  "answer": "0.417 kJ/K",
+  "how": "2 × (1.005 ln(450/300) − 0.287 ln(200/100))."
+ },
+ "tom.gears.epicyclic.arm": {
+  "question": "In an epicyclic gear train the sun has 30 teeth and the fixed ring gear has 90 teeth. The sun turns at 200 rpm. Find the speed of the arm in rpm.",
+  "answer": "50 rpm, in the same direction as the sun",
+  "how": "With the ring fixed, the arm speed is 200 × 30 / (30 + 90)."
+ },
+ "vib.free.spring.parallel": {
+  "question": "A 5 kg mass is supported by two springs of stiffness 800 N/m and 1200 N/m acting in parallel. Find its natural frequency in rad/s.",
+  "answer": "20 rad/s",
+  "how": "√((800 + 1200)/5)."
+ },
+ "ie.planning.forecast.smoothing": {
+  "question": "The forecast for May was 240 units and the actual demand was 270 units. Find the forecast for June by simple exponential smoothing with a smoothing constant of 0.3.",
+  "answer": "249 units",
+  "how": "240 + 0.3 × (270 − 240)."
+ },
+ "em.ode.second.bvp": {
+  "question": "The function y(x) satisfies y″ + 4y = 0 with y(0) = 3 and y(π/4) = 5. Find y(π/8).",
+  "answer": "5.657 (that is, 4√2)",
+  "how": "The solution is y = 3 cos 2x + 5 sin 2x. At x = π/8 both cosine and sine are 1/√2."
+ },
+ "em.probability.binomial.at-least-one": {
+  "question": "Each bolt from a machine is defective with probability 0.1, independently of the others. Find the probability that a sample of 5 bolts has at least one defective bolt.",
+  "answer": "0.4095",
+  "how": "1 − 0.9⁵."
+ },
+ "em.probability.draws.no-replacement": {
+  "question": "A box holds 6 steel and 4 brass washers. Three washers are drawn at random without replacement. Find the probability that exactly two of them are steel.",
+  "answer": "0.5",
+  "how": "There are C(6, 2) × C(4, 1) = 60 favourable draws out of C(10, 3) = 120."
+ },
+ "em.vector.divcurl.divergence": {
+  "question": "Find the divergence of F = x²y i + yz² j − 3xz k at the point (1, 2, 1).",
+  "answer": "2",
+  "how": "The divergence is 2xy + z² − 3x = 4 + 1 − 3."
+ },
+ "fm.kinematics.continuity.constants": {
+  "question": "The velocity field V = (ax + 3y − z) i + (2x − 5y) j + (x + 2z) k describes an incompressible flow. Find the constant a.",
+  "answer": "3",
+  "how": "The divergence must be zero: a − 5 + 2 = 0."
+ },
+ "som.bending.stress.max": {
+  "question": "A simply supported beam of 3 m span carries a central point load of 8 kN. Its rectangular section is 60 mm wide and 120 mm deep. Neglecting the beam's own weight, find the maximum bending stress in MPa.",
+  "answer": "41.67 MPa",
+  "how": "The maximum moment is 8 × 3/4 = 6 kN·m. The section modulus is 60 × 120²/6 = 144 000 mm³."
+ },
+ "app.power.rankine.consumption": {
+  "question": "In a Rankine cycle, steam enters the turbine with an enthalpy of 3300 kJ/kg and leaves with 2250 kJ/kg. The pump work is 5 kJ/kg. Find the specific steam consumption in kg/kWh.",
+  "answer": "3.445 kg/kWh",
+  "how": "The net work is 3300 − 2250 − 5 = 1045 kJ/kg. One kWh is 3600 kJ."
+ },
+ "ht.transient.lumped.time": {
+  "question": "A steel ball of diameter 12 mm at 430 °C is cooled in air at 30 °C with a heat transfer coefficient of 50 W/m²·K. The density is 7800 kg/m³ and the specific heat is 460 J/kg·K. Treating the ball as a lumped system, find the time in seconds to cool to 130 °C.",
+  "answer": "199 s",
+  "how": "The time constant is ρcD/(6h) = 143.5 s. Multiply by ln((430 − 30)/(130 − 30)) = ln 4."
+ },
+ "mach.cutting.economy.breakeven": {
+  "question": "Tool A follows VT^0.2 = 100 and tool B follows VT^0.4 = 200, with V in m/min and T in minutes. Find the cutting speed at which both tools have the same life.",
+  "answer": "50 m/min",
+  "how": "Equal speed and life means T^0.2 = 2, so T = 32 minutes. Then V = 100/2."
+ },
+ "mech.dynamics.rolling.point-velocity": {
+  "question": "A wheel of radius 0.4 m rolls without slipping on a level road. Its centre moves at 3 m/s. Find the speed of a point on the rim that is level with the centre.",
+  "answer": "4.243 m/s",
+  "how": "The point has 3 m/s along the road plus 3 m/s of rotation at right angles, so its speed is 3√2."
+ },
+ "th.first.boundary.isothermal": {
+  "question": "Half a kg of air expands reversibly at a constant 350 K from 0.1 m³ to 0.3 m³. Taking air as an ideal gas with R = 0.287 kJ/kg·K, find the work done by the air in kJ.",
+  "answer": "55.18 kJ",
+  "how": "W = mRT ln(V₂/V₁) = 0.5 × 0.287 × 350 × ln 3."
+ },
+ "tom.dynamics.flywheel.fluctuation": {
+  "question": "A flywheel runs at a mean speed of 300 rpm. The maximum fluctuation of energy is 2500 J and the coefficient of fluctuation of speed is 0.04. Find its moment of inertia in kg·m².",
+  "answer": "63.33 kg·m²",
+  "how": "I = ΔE/(C ω²) with ω = 2π × 300/60 = 31.42 rad/s."
+ },
+ "th.first.flow.turbinepower": {
+  "question": "Steam flows steadily through a turbine at 4 kg/s. Its enthalpy falls from 3200 to 2500 kJ/kg and its speed rises from 50 to 150 m/s. The turbine loses heat at 20 kW. Neglecting changes in height, find the power output in kW.",
+  "answer": "2740 kW",
+  "how": "4 × (700 − (150² − 50²)/2000) − 20 = 4 × 690 − 20."
+ },
+ "tom.mechanisms.velocity.four-bar": {
+  "question": "In a four-bar linkage the input crank is 60 mm long and the output link is 150 mm long. At one instant both are perpendicular to the fixed link and on the same side of it. The crank turns at 10 rad/s. Find the angular speed of the output link at that instant.",
+  "answer": "4 rad/s",
+  "how": "Both moving pins then have parallel velocities, so the coupler only translates and the pin speeds are equal: 10 × 60/150."
+ },
+ "em.calculus.limit.exponential": {
+  "question": "Find the limit of (e^(3x) − 1 − 3x) / x² as x tends to 0.",
+  "answer": "4.5",
+  "how": "The first remaining term of the series is (3x)²/2."
+ },
+ "em.complex.analytic.constants": {
+  "question": "The function f(z) = (ax² − 3y²) + i bxy, with z = x + iy and a and b real constants, is analytic everywhere. Find a + b.",
+  "answer": "9",
+  "how": "The Cauchy-Riemann equations give 2a = b and b = 6, so a = 3."
+ },
+ "em.numerical.integration.simpson": {
+  "question": "Estimate the integral of 1/(1 + x) from x = 0 to x = 2 by Simpson's 1/3 rule with four equal intervals.",
+  "answer": "1.1",
+  "how": "(0.5/3) × (1 + 4 × (0.6667 + 0.4) + 2 × 0.5 + 0.3333)."
+ },
+ "em.numerical.root.newton": {
+  "question": "The Newton-Raphson method is used to solve x³ + x − 12 = 0, starting from x = 2. Find the value after one iteration.",
+  "answer": "2.154",
+  "how": "2 − f(2)/f′(2) = 2 + 2/13."
+ },
+ "em.ode.first.linear": {
+  "question": "The function y(x) satisfies dy/dx + 2y = 4 with y(0) = 5. Find y(1).",
+  "answer": "2.406",
+  "how": "The solution is y = 2 + 3e^(−2x)."
+ },
+ "em.ode.laplace.inverse-fractions": {
+  "question": "The Laplace transform of f(t) is (5s + 7) / ((s + 1)(s + 2)). Find f(t) for t ≥ 0.",
+  "answer": "2e^(−t) + 3e^(−2t)",
+  "how": "Partial fractions give 2/(s + 1) + 3/(s + 2)."
+ },
+ "em.ode.second.euler": {
+  "question": "The function y(x) satisfies x²y″ + 2xy′ − 6y = 0 for x > 0. It stays finite as x tends to 0, and y(1) = 3. Find y(2).",
+  "answer": "12",
+  "how": "Trying y = x^m gives m = 2 or −3. Only x² stays finite, so y = 3x²."
+ },
+ "em.probability.binomial.at-least-k": {
+  "question": "A machine stops on any day with probability 0.2, independently of other days. Find the probability that it stops on at least 2 of 6 days.",
+  "answer": "0.3446",
+  "how": "1 − 0.8⁶ − 6 × 0.2 × 0.8⁵."
+ },
+ "em.vector.gradient.directional": {
+  "question": "Find the directional derivative of φ = x²y + z² at the point (1, 2, 1) in the direction of i + 2j + 2k.",
+  "answer": "3.333 (that is, 10/3)",
+  "how": "The gradient at the point is 4i + j + 2k. Its dot product with (i + 2j + 2k)/3 is 10/3."
+ },
+ "cam.cnc.codes.match": {
+  "question": "Match the CNC codes with their functions. Codes: P. G02, Q. G04, R. M03, S. M05. Functions: 1. dwell, 2. spindle stop, 3. clockwise circular interpolation, 4. spindle on, clockwise.",
+  "answer": "P-3, Q-1, R-4, S-2",
+  "how": "G codes prepare a motion or a pause. M codes switch machine functions such as the spindle."
+ },
+ "mat.properties.strain.compression": {
+  "question": "A solid cylinder is compressed uniformly from a height of 50 mm to 30 mm. Find the true strain along its axis, taking compression as negative.",
+  "answer": "-0.511",
+  "how": "ln(30/50). It is negative because the height falls."
+ },
+ "met.limits.fit.type": {
+  "question": "A hole is 40 mm with limits +0.025 and 0.000 mm, and its shaft is 40 mm with limits +0.042 and +0.026 mm. The fit is: (A) clearance, (B) transition, (C) interference. Also find the maximum interference.",
+  "answer": "(C) interference, at most 0.042 mm",
+  "how": "The smallest shaft, 40.026 mm, is larger than the largest hole, 40.025 mm. The largest shaft in the smallest hole gives 0.042 mm."
+ },
+ "cam.cnc.drive.interpolator": {
+  "question": "The interpolator in a CNC system: (A) stores the part program, (B) generates the intermediate reference positions that coordinate the axes along the path, (C) measures the actual table position, (D) selects the cutting tool.",
+  "answer": "(B) generates the intermediate reference positions that coordinate the axes along the path",
+  "how": "The program gives only the end points and the kind of path. The interpolator fills in the steps between them for each axis."
+ },
+ "fm.boundary.layer.thickness": {
+  "question": "The laminar boundary layer on a flat plate is 3 mm thick at 0.5 m from the leading edge. The free stream speed stays the same and the flow stays laminar. Find the thickness at 2 m from the leading edge.",
+  "answer": "6 mm",
+  "how": "Laminar thickness grows as √x, so it is 3 × √(2/0.5)."
+ },
+ "mat.structure.crystal.name": {
+  "question": "Which of these metals has a hexagonal close-packed structure at room temperature? (A) copper, (B) aluminium, (C) magnesium, (D) iron",
+  "answer": "(C) magnesium",
+  "how": "Copper and aluminium are face-centred cubic, and iron at room temperature is body-centred cubic."
+ },
+ "md.elements.spring.scaling": {
+  "question": "A close-coiled helical spring has a stiffness of 20 N/mm. A second spring of the same material and number of active coils has a wire diameter and a mean coil diameter that are both 1.5 times as large. Find its stiffness in N/mm.",
+  "answer": "30 N/mm",
+  "how": "Stiffness varies as d⁴/D³, so it changes by 1.5⁴/1.5³ = 1.5."
+ },
+ "mfg.casting.defects.match": {
+  "question": "Match the casting defects with their causes. Defects: P. cold shut, Q. misrun, R. blowhole, S. mould shift. Causes: 1. trapped gas, 2. misaligned mould halves, 3. two metal streams meet but are too cold to fuse, 4. the metal freezes before it fills the cavity.",
+  "answer": "P-3, Q-4, R-1, S-2",
+  "how": "Cold shuts and misruns both come from metal that is too cold, but only a cold shut has two streams that meet."
+ },
+ "som.columns.euler.pinned": {
+  "question": "A solid steel rod 30 mm in diameter and 2 m long is pinned at both ends. Taking E = 200 GPa, find its Euler buckling load in kN.",
+  "answer": "19.62 kN",
+  "how": "I = π × 30⁴/64 = 39 761 mm⁴ and P = π²EI/L²."
+ },
+ "vib.free.rod.massless": {
+  "question": "A massless rigid rod 0.6 m long is hinged at one end and carries a 2 kg point mass at the other. It is held horizontal in equilibrium by a vertical spring of stiffness 1800 N/m attached 0.2 m from the hinge. Find the natural frequency of small oscillations in rad/s.",
+  "answer": "10 rad/s",
+  "how": "The spring's stiffness about the hinge is 1800 × 0.2² = 72 N·m/rad and the inertia is 2 × 0.6² = 0.72 kg·m². The frequency is √(72/0.72)."
+ }
+}

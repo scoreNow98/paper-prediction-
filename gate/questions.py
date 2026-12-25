@@ -289,6 +289,7 @@ def build(exam: str, year: int, root: Path = ROOT) -> dict:
     if replay:
         notes.append(f"No {year} question was used to choose these, but the kinds of question were described from the 2007-{LAST_PRACTICE_YEAR} papers, so this is not a fair test.")
     return {"exam": exam, "year": year, "status": "replay" if replay else "upcoming", "years_used": [min(past), max(past)], "papers_used": papers,
+            "expected": m["hits"], "bets_came_true": m["bets"],
             "bets": [{"subject": subjects[_subject(t[0])], "types": [{"id": i, "name": kinds[i]} for i in t], "chance": round(c, 4), "strongest": n < STRONGEST}
                      for n, (t, c) in enumerate(strong_bets(past, ids))],
             "questions": [{"id": p, "name": names[p], "subject": subjects[_subject(p)], "seen": n, **({"example": examples[p]} if p in examples else {})}

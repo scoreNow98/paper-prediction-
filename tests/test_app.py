@@ -9,10 +9,12 @@ from unittest.mock import patch
 
 import app
 import likely
+from gate import questions
+from gate.data import read_rows
 from gate.rules import run_final_check
 from predict import build_forecast, seal
-from tests.fixtures import make_exam
-from tests.test_types import make_types
+from tests.fixtures import make_exam, write
+from tests.test_types import TYPES, make_types
 
 
 class Page(unittest.TestCase):
@@ -103,6 +105,32 @@ class Page(unittest.TestCase):
             status, body = self.get("/api/forecast?exam=KINDS&year=2027")
             self.assertEqual(status, 200)
             self.assertIn("error", json.loads(body)["likely"])
+
+    def make_patterns(self):
+        make_types(self.root, exam="KINDS")
+        for pid in json.loads((self.root / "data/KINDS/papers.json").read_text()):
+            folder = self.root / "data/KINDS/types" / pid
+            write(folder / "patterns.csv", ("q", "pattern"), [(r["q"], "none" if r["type"] == "none" else r["type"] + ".p") for r in read_rows(folder / "final.csv")])
+        (self.root / "data/KINDS/patterns.json").write_text(json.dumps({"patterns": [{"id": t + ".p", "name": f"about {t}"} for t in TYPES]}))
+
+    def test_predicted_questions_come_with_the_forecast_and_the_comparison(self):
+        self.assertIsNone(json.loads(self.get("/api/forecast?exam=TOP&year=2020")[1])["asked"])
+        self.make_patterns()
+        self.assertIn("test", json.loads(self.get("/api/forecast?exam=KINDS&year=2020")[1])["asked"]["error"])
+        questions.run_final_check("KINDS", self.root)
+        made = json.loads(self.get("/api/forecast?exam=KINDS&year=2020")[1])["asked"]
+        self.assertEqual(made, questions.build("KINDS", 2020, self.root))
+        self.assertEqual(len(json.loads(self.get("/api/compare?exam=KINDS&year=2020")[1])["asked"]["questions"]), len(made["questions"]))
+
+    def test_sealed_predicted_questions_are_shown_and_a_damaged_one_is_not(self):
+        self.make_patterns()
+        questions.run_final_check("KINDS", self.root)
+        path = self.root / "forecasts/KINDS-2027-questions.json"
+        seal({**questions.build("KINDS", 2027, self.root), "notes": ["sealed questions"]}, path)
+        ask = lambda: json.loads(self.get("/api/forecast?exam=KINDS&year=2027")[1])["asked"]
+        self.assertEqual(ask()["notes"], ["sealed questions"])
+        path.write_text(path.read_text() + " ")
+        self.assertIn("error", ask())
 
     def test_bad_requests_get_a_plain_reason(self):
         for path in ("/api/forecast?exam=TOP&year=2024", "/api/forecast?exam=TOP&year=soon", "/api/forecast?exam=../TOP&year=2020",

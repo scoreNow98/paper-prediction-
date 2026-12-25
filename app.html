@@ -56,6 +56,12 @@ td strong { font-weight: 650; }
 .actions { margin-top: 16px; }
 ul { margin: 0; padding-left: 20px; }
 li { margin-bottom: 6px; max-width: 68ch; }
+ol { margin: 0; padding-left: 32px; }
+ol > li { padding: 10px 0; border-top: 1px solid var(--line); margin: 0; }
+ol > li p { margin: 4px 0; overflow-wrap: break-word; }
+summary { cursor: pointer; padding: 10px 0; font-weight: 600; }
+#bets th { white-space: normal; }
+#bets small, #questions small { display: block; color: var(--muted); font-size: .875rem; }
 [hidden] { display: none !important; }
 @media (max-width: 640px) {
   .plot { display: none; }
@@ -63,7 +69,7 @@ li { margin-bottom: 6px; max-width: 68ch; }
   main { padding: 20px 12px 48px; }
   section { padding: 14px 8px; }
   th, td { padding: 7px 4px; }
-  section > p, section > ul, section > h3, section > h4 { margin-left: 8px; }
+  section > p, section > ul, section > h3, section > h4, #askedReady > p, #askedReady > h4, #askedReady > ul { margin-left: 8px; }
 }
 </style>
 </head>
@@ -111,6 +117,22 @@ li { margin-bottom: 6px; max-width: 68ch; }
       <ul id="kindsNotes"></ul>
     </section>
 
+    <section id="asked" hidden>
+      <h3>Predicted questions</h3>
+      <p id="askedBasis" class="muted"></p>
+      <div id="askedReady">
+        <h4>Strong bets</h4>
+        <p id="betsSummary"></p>
+        <table><thead><tr><th scope="col">At least one question on any of these</th><th scope="col">Chance</th><th scope="col" class="realOnly">Real</th></tr></thead><tbody id="bets"></tbody></table>
+        <h4>Questions to practise first</h4>
+        <p id="askedSummary"></p>
+        <ol id="questions"></ol>
+        <div class="actions"><button id="moreQuestions" type="button"></button></div>
+        <h4>How sure is this?</h4>
+        <ul id="askedNotes"></ul>
+      </div>
+    </section>
+
     <section>
       <h3>How far to trust this</h3>
       <ul id="trust"></ul>
@@ -120,7 +142,7 @@ li { margin-bottom: 6px; max-width: 68ch; }
 <script>
 const $ = id => document.getElementById(id);
 const one = x => x == null ? "–" : x.toFixed(1);
-let exams = [], shown = null, real = null, all = false, allKinds = false, latest = 0;
+let exams = [], shown = null, real = null, all = false, allKinds = false, allQuestions = false, latest = 0;
 
 const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
 const head = text => { const e = el("th", text); e.scope = "row"; return e; };
@@ -179,6 +201,7 @@ function draw() {
   }));
 
   drawKinds(f.likely, real?.likely);
+  drawQuestions(f.asked, real?.asked);
 
   const r = f.record, trust = [...f.notes];
   if (r) trust.unshift(`Over ${r.years} earlier year${r.years > 1 ? "s" : ""}, ${one(r.topics_misplaced)} of 100 marks landed on the wrong topic on average. Giving every topic equal marks would miss ${one(r.topics_equal)}.`);
@@ -226,6 +249,45 @@ function drawKinds(k, seen) {
   $("kindsNotes").replaceChildren(...k.notes.map(n => el("li", n)));
 }
 
+const upper = text => text[0].toUpperCase() + text.slice(1);
+
+function drawQuestions(a, seen) {
+  $("asked").hidden = !a;
+  if (!a) return;
+  $("askedReady").hidden = !!a.error;
+  if (a.error) { $("askedBasis").textContent = `Not available for this year yet: ${a.error}.`; return; }
+  $("askedBasis").textContent = `Made from the ${[...new Set(a.years_used)].join("–")} papers. ` + (a.sealed ? `Sealed on ${a.sealed}, so it can't be changed.` : a.status === "replay" ? "" : "Not sealed yet, so it can still change.");
+  const came = share => { const n = Math.round(share * seen.sets); return seen.sets > 1 ? (n ? `${n} of ${seen.sets}` : "No") : n ? "Yes" : "No"; };
+  const total = list => list.reduce((x, y) => x + y, 0), many = seen?.sets > 1, upcoming = a.status !== "replay";
+  const count = list => many ? one(total(list)) : Math.round(total(list)), per = many ? " per paper, on average" : "";
+  $("asked").querySelectorAll(".realOnly").forEach(e => e.hidden = !seen);
+
+  $("betsSummary").textContent = seen ? `${count(seen.bets)} of the ${a.bets.length} bets came true${per}.`
+    : `Each bet is right if the paper has at least one question on any of its types. The first ${a.bets.filter(b => b.strongest).length} are the strongest.` + (upcoming ? ` When tested on papers it had not seen, ${Math.round(100 * a.bets_came_true)}% of its bets came true.` : "");
+  $("bets").replaceChildren(...a.bets.map((b, i) => {
+    const tr = el("tr"), name = head(b.types.map(t => t.name).join("; "));
+    name.append(el("small", b.subject + (b.strongest ? " · strongest" : "")));
+    tr.append(name, strong(`${Math.round(100 * b.chance)}%`));
+    if (seen) tr.append(strong(came(seen.bets[i])));
+    return tr;
+  }));
+
+  $("askedSummary").textContent = seen ? `${count(seen.questions)} of these ${a.questions.length} came up ${many ? "per paper, on average" : "in the real paper"}, with other numbers or wording.`
+    : `The ${a.questions.length} questions seen in the most earlier papers.` + (upcoming ? ` Expect about ${Math.round(a.expected)} of them in the paper, with other numbers and wording.` : "");
+  $("questions").replaceChildren(...(allQuestions ? a.questions : a.questions.slice(0, 10)).map((q, i) => {
+    const li = el("li"); li.append(el("strong", upper(q.name)));
+    li.append(el("small", `${q.subject} · seen in ${q.seen} of ${a.papers_used} papers` + (seen ? ` · in the real paper: ${came(seen.questions[i])}` : "")));
+    if (q.example) {
+      const more = el("details"); more.append(el("summary", "Show answer"), el("p", `Answer: ${q.example.answer}`), el("p", q.example.how));
+      li.append(el("p", q.example.question), more);
+    }
+    return li;
+  }));
+  $("moreQuestions").hidden = a.questions.length <= 10;
+  $("moreQuestions").textContent = allQuestions ? "Show only the first 10" : `Show all ${a.questions.length} questions`;
+  $("askedNotes").replaceChildren(...a.notes.map(n => el("li", n)));
+}
+
 async function run(message, work) {
   const mine = ++latest;
   $("message").textContent = message;
@@ -238,6 +300,7 @@ async function run(message, work) {
 $("exam").onchange = years;
 $("more").onclick = () => { all = !all; draw(); };
 $("moreKinds").onclick = () => { allKinds = !allKinds; draw(); };
+$("moreQuestions").onclick = () => { allQuestions = !allQuestions; draw(); };
 $("pick").onsubmit = event => {
   event.preventDefault();
   const query = new URLSearchParams({ exam: $("exam").value, year: $("year").value });

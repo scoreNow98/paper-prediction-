@@ -3,6 +3,7 @@ import tempfile
 import unittest
 from collections import Counter
 from pathlib import Path
+from unittest.mock import patch
 
 import numpy as np
 
@@ -174,6 +175,18 @@ class OnDisk(unittest.TestCase):
         notes = " ".join(q.build("FIXTURE", 2027, self.root)["notes"])
         for text in ("77%", "67%", "did not pass", "3.2 of", "0.7"):
             self.assertIn(text, notes)
+
+    def test_scoring_before_there_is_a_list_or_a_paper_says_so(self):
+        import questions as tool
+        with patch.object(tool, "ROOT", self.root), patch("builtins.print") as said:
+            self.assertEqual(tool.main(["score", "FIXTURE", "2027"]), 1)
+        self.assertIn("no sealed", said.call_args[0][0])
+
+    def test_the_expected_number_is_the_one_measured_in_the_test(self):
+        self.ready()
+        log = json.loads((self.root / "log/FIXTURE/stage3_final_check.json").read_text())
+        self.assertEqual(q.build("FIXTURE", 2027, self.root)["expected"], log["mean"]["hits"])
+        self.assertEqual(q.build("FIXTURE", 2027, self.root)["bets_came_true"], log["mean"]["bets"])
 
     def test_compare_says_what_really_appeared(self):
         self.ready()

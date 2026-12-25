@@ -13,6 +13,7 @@ from urllib.parse import parse_qs, urlsplit
 
 import likely
 from evaluate import compare
+from gate import questions
 from gate.data import LAST_PRACTICE_YEAR
 from gate.rules import ROOT
 from predict import build_forecast, verify_seal
@@ -41,13 +42,13 @@ def ask(query: dict, root: Path) -> tuple[str, int, dict]:
     return exam, int(year), known[exam]
 
 
-def likely_questions(exam: str, year: int, root: Path) -> dict | None:
-    """None if the exam has no question types. A list that isn't ready must not hide the marks."""
-    if not (root / "data" / exam / "types.json").exists():
+def extra(kind: str, needs: str, build, exam: str, year: int, root: Path) -> dict | None:
+    """The sealed or fresh list, None if the exam has no such data. A list that isn't ready must not hide the marks."""
+    if not (root / "data" / exam / needs).exists():
         return None
-    sealed = root / f"forecasts/{exam}-{year}-likely.json"
+    sealed = root / f"forecasts/{exam}-{year}-{kind}.json"
     try:
-        return verify_seal(sealed) if sealed.with_suffix(".json.sha256").exists() or sealed.exists() else likely.build(exam, year, root)
+        return verify_seal(sealed) if sealed.with_suffix(".json.sha256").exists() or sealed.exists() else build(exam, year, root)
     except (ValueError, SystemExit, OSError) as e:
         return {"error": str(e)}
 
@@ -57,7 +58,8 @@ def forecast(query: dict, root: Path) -> dict:
     sealed = root / f"forecasts/{exam}-{year}.json"
     made = verify_seal(sealed) if sealed.exists() else build_forecast(exam, year, root)
     return {**made, "exam_name": about["name"], "can_compare": year <= about["newest"],
-            "likely": likely_questions(exam, year, root)}
+            "likely": extra("likely", "types.json", likely.build, exam, year, root),
+            "asked": extra("questions", "patterns.json", questions.build, exam, year, root)}
 
 
 def comparison(query: dict, root: Path) -> dict:
@@ -65,8 +67,13 @@ def comparison(query: dict, root: Path) -> dict:
     if year > about["newest"]:
         raise ValueError(f"The real {year} paper isn't out yet.")
     made = forecast(query, root)  # the forecast is finished before the real paper is opened
-    kinds = made["likely"]
-    return {**compare(made, exam, year, root), "likely": likely.compare(kinds, root) if kinds and "types" in kinds else kinds}
+    kinds, asked = made["likely"], made["asked"]
+    if asked and "questions" in asked:
+        try:
+            asked = questions.compare(asked, root)
+        except (ValueError, OSError):  # that year's questions haven't been matched yet
+            asked = None
+    return {**compare(made, exam, year, root), "likely": likely.compare(kinds, root) if kinds and "types" in kinds else kinds, "asked": asked}
 
 
 class Handler(BaseHTTPRequestHandler):
