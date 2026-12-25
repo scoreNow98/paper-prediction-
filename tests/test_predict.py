@@ -95,6 +95,7 @@ class Forecast(unittest.TestCase):
         run_final_check("FIXTURE", self.root)
         path = self.root / "log/FIXTURE/final_check.json"
         saved = json.loads(path.read_text())
+        saved["stage1"]["passed"] = True
         for method, said in (("simple", True), ("blend", False)):
             path.write_text(json.dumps({**saved, "method": method}))
             self.assertEqual("a simpler method on 2023-2026" in render(build_forecast("FIXTURE", 2027, self.root)), said)
@@ -211,6 +212,48 @@ class Replay(unittest.TestCase):
             build_forecast("TOP", 2024, self.root)
         self.assertEqual(build_forecast("TOP", 2020, self.root)["years_used"], [2007, 2019])
 
+    def edit_final(self, stage1_passed, **changes):
+        path = self.root / "log/TOP/final_check.json"
+        final = json.loads(path.read_text())
+        final["stage1"]["passed"] = stage1_passed
+        path.write_text(json.dumps(final | changes))
+
+    def test_replay_ignores_what_the_locked_years_decided(self):
+        self.edit_final(True, method="simple", simple="recent")
+        self.assertEqual(build_forecast("TOP", 2024, self.root)["method"], "blend")
+        self.edit_final(False, method="simple", simple="average")
+        with patch("predict.simple_name", return_value="recent"):  # what the practice years say
+            self.assertEqual(build_forecast("TOP", 2024, self.root)["method"], "recent")
+
+    def test_2027_syllabus_is_not_applied_to_past_years(self):
+        with patch("predict.apply_syllabus", side_effect=predict.apply_syllabus) as adjust:
+            build_forecast("TOP", 2024, self.root)
+            adjust.assert_not_called()
+            build_forecast("TOP", 2027, self.root)
+            adjust.assert_called_once()
+
+    def test_failed_stage_1_is_said_and_nothing_false_is_added(self):
+        self.edit_final(False, method="simple", blend_loss=1.0, simple_loss=2.0)
+        for year in (2024, 2027):
+            text = render(build_forecast("TOP", year, self.root))
+            self.assertIn("did not pass stage 1 on 2008-2022, so this forecast is", text)
+            self.assertNotIn("reliably beat", text)
+        (self.root / "log/TOP/final_check.json").unlink()
+        with patch("predict.practice_verdict", return_value={"passed": False}):
+            self.assertIn("did not pass stage 1", render(build_forecast("TOP", 2027, self.root)))
+
+    def test_fair_result_and_topic_list_limit_are_shown(self):
+        self.edit_final(True, method="blend", blend_loss=12.34, last_year_loss=23.45, equal_loss=34.56)
+        now, past = (render(build_forecast("TOP", y, self.root)) for y in (2027, 2024))
+        for number in ("12.3", "23.4", "34.6", "2023-2026"):
+            self.assertIn(number, now)
+        self.assertNotIn("12.3 of 100", past)
+        self.assertIn("topic list was written in 2026", past)
+
+    def test_weak_topic_record_is_said(self):
+        with patch("predict.beats", return_value=False):
+            self.assertIn("By topic, this method's past forecasts were not reliably better", render(build_forecast("TOP", 2027, self.root)))
+
     def test_first_year_and_far_future_are_refused(self):
         for year in (2006, 2007, 2028):
             with self.assertRaises(ValueError):
@@ -239,6 +282,12 @@ class CommandLine(unittest.TestCase):
         self.assertNotEqual(run.returncode, 0)
         self.assertIn("no labelled 2031 papers yet", run.stderr)
         self.assertNotIn("Traceback", run.stderr)
+
+    def test_a_year_has_one_spelling(self):
+        self.assertIn("fingerprint c41caf54", self.cli("CS", "02027").stdout)
+
+    def test_claudes_forecast_for_a_paper_already_out_is_refused(self):
+        self.assertIn("already out", self.cli("CS", "2024", "--seal-claude", "no-such-draft.json").stdout)
 
     def test_no_arguments_shows_usage(self):
         self.assertIn("predict.py CS 2027", self.cli().stdout)

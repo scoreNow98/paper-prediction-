@@ -76,6 +76,18 @@ class Page(unittest.TestCase):
             self.assertTrue(json.loads(body)["error"])
         self.assertEqual(self.get("/data/TOP/papers.json")[0], 404)
 
+    def test_unexpected_errors_are_answered_not_dropped(self):
+        with patch("app.build_forecast", side_effect=KeyError("marks")):
+            status, body = self.get("/api/forecast?exam=TOP&year=2020")
+        self.assertEqual(status, 500)
+        self.assertIn("Something went wrong", json.loads(body)["error"])
+
+    def test_starting_twice_opens_the_page_already_running(self):
+        port = int(self.base.rsplit(":", 1)[1])
+        with patch("app.webbrowser.open") as opened, patch("builtins.print"):
+            app.main(port)
+        opened.assert_called_once_with(self.base)
+
     def test_other_websites_cannot_use_it(self):
         self.assertEqual(self.get("/api/exams", Host="evil.example")[0], 403)
 

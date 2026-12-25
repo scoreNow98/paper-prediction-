@@ -70,6 +70,8 @@ class Handler(BaseHTTPRequestHandler):
             self.reply(200, routes[url.path]({k: v[0] for k, v in parse_qs(url.query).items()}, self.root))
         except (ValueError, SystemExit) as e:  # SystemExit: a sealed file was changed
             self.reply(400, {"error": str(e)})
+        except Exception as e:
+            self.reply(500, {"error": f"Something went wrong while making this ({e!r})."})
 
     def reply(self, status: int, body, kind: str = "application/json"):
         body = body if isinstance(body, bytes) else json.dumps(body).encode()
@@ -87,12 +89,21 @@ def make_server(port: int, root: Path = ROOT) -> ThreadingHTTPServer:
     return ThreadingHTTPServer(("127.0.0.1", port), type("Handler", (Handler,), {"root": root}))
 
 
-if __name__ == "__main__":
-    port = int(sys.argv[1]) if len(sys.argv) > 1 else 8027
-    server = make_server(port)
-    print(f"Paper Predictor is open at http://127.0.0.1:{port}  (press Ctrl+C to stop)")
-    threading.Timer(0.5, webbrowser.open, [f"http://127.0.0.1:{port}"]).start()
+def main(port: int = 8027) -> None:
+    url = f"http://127.0.0.1:{port}"
+    try:
+        server = make_server(port)
+    except OSError:
+        print(f"{url} is already in use, most likely by Paper Predictor itself; opening it.")
+        webbrowser.open(url)
+        return
+    print(f"Paper Predictor is open at {url}  (press Ctrl+C to stop)")
+    threading.Timer(0.5, webbrowser.open, [url]).start()
     try:
         server.serve_forever()
     except KeyboardInterrupt:
         pass
+
+
+if __name__ == "__main__":
+    main(*map(int, sys.argv[1:2]))

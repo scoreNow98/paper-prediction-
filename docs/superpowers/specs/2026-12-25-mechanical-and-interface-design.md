@@ -12,6 +12,8 @@ The Computer Science forecast had real skill on topics but none on subjects, and
 - **Ideas:** at most 10, until 31 January 2027, each logged with the failure that prompted it. An idea stays only if it lowers the average topic miss and wins at least 11 of 15 years.
   - *Tightened 25 December 2026, after the second ME idea:* an idea must also win, by the same test, against the contest with any one existing predictor counted twice. `by_paper` had passed the first test (38.62 to 38.44, 11 of 15 years), but it equals `average` until 2014 and beats a doubled `average` in only 5 of 15 years, so its win was mostly extra influence for `average`. The three ideas were then logged again from the start under the stricter rule. The one idea kept for CS (`steady`) also passes it, with 12 of 15 in every test.
 - **2023-2026** are scored once, after an independent review. Nothing changes afterwards. If the blend fails stage 1 or loses to the better plain average there, the plain average makes the 2027 forecast.
+  - *Settled 25 December 2026, before the check:* "better there" means better on 2023-2026, as written. The code had used the average that did better on 2008-2022; it was changed to match. CS is unaffected: `recent` was better on both. Forecasts for past years still use only what 2008-2022 decided.
+- **Known limits:** the topic list was written in 2026 from the 2026 and 2027 syllabuses, so past-year forecasts already know which topics exist. Auditors saw each label before the question, so the audit is not blind.
 - **2027 syllabus:** topics new for 2027 get 1 mark in 100 each, whatever their history.
 - ME has its own idea log and final check. CS rules, results and sealed files don't change.
 

@@ -68,9 +68,9 @@ def stage1(results: list[YearResult], papers: dict, equal: list[float] | None = 
     return out if equal is None else out | {"equal_loss": float(np.mean(equal)), "equal_wins": wins(blend, equal)}
 
 
-def simple_name(results: list[YearResult]) -> str:
-    """The plain average that did better on the practice years."""
-    return min(("average", "recent"), key=lambda n: np.mean([r.losses[n] for r in results if r.year <= LAST_PRACTICE_YEAR]))
+def simple_name(results: list[YearResult], locked: bool = False) -> str:
+    """The plain average that did better on the practice years, or on the locked ones."""
+    return min(("average", "recent"), key=lambda n: np.mean([r.losses[n] for r in results if (r.year > LAST_PRACTICE_YEAR) == locked]))
 
 
 def choose_method(stage1_passed: bool, blend_locked: float, simple_locked: float) -> str:
@@ -127,7 +127,7 @@ def run_final_check(exam: str, root: Path = ROOT) -> dict:
     predictors = current_predictors(exam, root)
     practice_result = practice_verdict(exam, predictors, root)
     names, papers, results, shown, shown_papers = compete(exam, predictors, True, root)
-    locked, simple = [r for r in results if r.year > LAST_PRACTICE_YEAR], simple_name(results)
+    locked, simple = [r for r in results if r.year > LAST_PRACTICE_YEAR], simple_name(results, locked=True)
     blend_loss, simple_loss, last_loss = (float(np.mean(x)) for x in (
         [r.loss for r in locked], [r.losses[simple] for r in locked], [r.losses["last_year"] for r in locked]))
     out = {"exam": exam, "date": str(date.today()), "years": [r.year for r in locked], "stage1": practice_result,

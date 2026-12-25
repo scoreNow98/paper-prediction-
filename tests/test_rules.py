@@ -10,7 +10,7 @@ import numpy as np
 from gate import rules
 from gate.contest import BASE, YearResult, average, recent
 from gate.data import read_rows
-from gate.rules import beats, choose_method, current_predictors, may_try_idea, min_wins, run_final_check, stage1, try_idea
+from gate.rules import beats, choose_method, current_predictors, may_try_idea, min_wins, practice_verdict, run_final_check, simple_name, stage1, try_idea
 from tests.fixtures import make_exam
 
 
@@ -55,6 +55,16 @@ class Stage1(unittest.TestCase):
         out = self.run_with(coverage_ok=True)
         self.assertEqual((out["passed"], out["coverage"]), (False, 1.0))
 
+
+    def test_ranges_shown_at_another_level_count(self):
+        results = [result(y, 10., 20., [0, 0], [100, 100]) for y in range(2008, 2023)]
+        for cov, passed in ((0.6, False), (0.8, True), (0.95, False), (None, False)):
+            self.assertEqual(stage1(results, self.PAPERS, cov=1.0 if cov is None else cov)["passed"], passed)
+
+    def test_plain_average_is_picked_on_the_years_asked_for(self):
+        results = [YearResult(y, None, 0., {"average": 1., "recent": 2.} if y < 2023 else {"average": 2., "recent": 1.}, None, None, {})
+                   for y in range(2008, 2027)]
+        self.assertEqual((simple_name(results), simple_name(results, locked=True)), ("average", "recent"))
 
     def test_losing_to_equal_marks_fails_when_that_rule_applies(self):
         papers = {y: [np.array([50., 50.])] for y in range(2007, 2023)}  # equal marks are never wrong here
@@ -109,6 +119,17 @@ class OnDisk(unittest.TestCase):
         with self.assertRaises(SystemExit):
             run_final_check("FIXTURE", self.root)
         self.assertEqual((self.root / "log/FIXTURE/final_check.json").read_text(), saved)
+
+    def test_topic_exam_is_held_to_the_ranges_it_shows(self):
+        make_exam(self.root / "data", judged_by="topic")
+        with patch("gate.rules.covered", return_value=0.123):
+            self.assertEqual(practice_verdict("FIXTURE", BASE, self.root)["coverage"], 0.123)
+
+    def test_final_check_compares_with_the_better_average_on_the_locked_years(self):
+        out = run_final_check("FIXTURE", self.root)
+        means = {n: np.mean([y[n] for y in out["by_year"].values()]) for n in ("average", "recent")}
+        self.assertAlmostEqual(out["simple_loss"], min(means.values()))
+        self.assertEqual(out["simple"], min(means, key=means.get))
 
     def test_final_check_scores_only_the_locked_years(self):
         self.assertEqual(run_final_check("FIXTURE", self.root)["years"], [2023, 2024, 2025, 2026])

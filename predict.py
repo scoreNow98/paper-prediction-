@@ -65,7 +65,7 @@ def build_forecast(exam: str, year: int, root: Path = ROOT) -> dict:
         practice = final["stage1"] if final else practice_verdict(exam, predictors, root)
         method = final["method"] if final else "blend" if practice["passed"] else "simple"
     if method == "simple":
-        method = final["simple"] if final else simple_name(compete(exam, predictors, root=root)[2])
+        method = final["simple"] if final and not replay else simple_name(compete(exam, predictors, root=root)[2])
         predictors = {method: BASE[method]}
 
     topic_results = walk_forward(topic_papers, predictors, tuple(topic_ids))
@@ -96,22 +96,34 @@ def build_forecast(exam: str, year: int, root: Path = ROOT) -> dict:
                   "topics_equal": float(np.mean(topics_equal)),
                   "locked": {k: final[k] for k in ("years", "blend_loss", "simple", "simple_loss", "last_year_loss")}
                   if final and not replay else None}
+    kind = {"average": "a plain average of past years", "recent": "an average of past years where recent ones count more"}.get(method)
+    if not practice["passed"]:
+        notes.append(f"The contest blend did not pass stage 1 on 2008-{LAST_PRACTICE_YEAR}, so this forecast is {kind}.")
     if replay:
+        notes.append(f"No {year} marks were used, but the topic list was written in 2026, so it already knew which topics exist.")
         if year <= LAST_PRACTICE_YEAR:
             notes.append(f"The method's settings were chosen on 2008-{LAST_PRACTICE_YEAR}, so {year} is not a fair test of it.")
         if year < 2010:
             notes.append(f"The {year} paper had no Aptitude section; marks are shown on today's 85 + 15 scale.")
     elif not final:
         notes.append("Draft: the locked years 2023-2026 have not been used or scored yet.")
-    if final and not replay and final["method"] == "simple":
-        kind = {"average": "a plain average of past years", "recent": "an average of past years where recent ones count more"}[method]
-        verdict = "passed stage 1 but did not beat" if practice["passed"] else "did not pass stage 1 or reliably beat"
-        notes.append(f"The contest blend {verdict} a simpler method on {final['years'][0]}-{final['years'][-1]}, so this forecast is {kind}.")
+    else:
+        span, level = f"{final['years'][0]}-{final['years'][-1]}", judged_by(exam, root)
+        if practice["passed"] and kind:
+            notes.append(f"The contest blend passed stage 1 but did not beat a simpler method on {span}, so this forecast is {kind}.")
+        fair = f"On {span}, years never used for tuning, "
+        fair += (f"the better of two plain averages put {final['simple_loss']:.1f} of 100 marks on the wrong {level} (slightly flattering, "
+                 f"because it was picked on those years); the blend {final['blend_loss']:.1f}" if kind else
+                 f"this method put {final['blend_loss']:.1f} of 100 marks on the wrong {level}; the better plain average {final['simple_loss']:.1f}")
+        fair += f"; copying last year {final['last_year_loss']:.1f}"
+        notes.append(fair + (f"; equal marks for all {final['equal_loss']:.1f}." if "equal_loss" in final else "."))
     if results and not beats(by_subject, equal):
         notes.append("By subject, this method's past forecasts were not reliably better than giving every subject equal marks, "
                      "so don't read much into the order of subjects.")
     if results and beats(by_topic, topics_equal):
         notes.append("By topic, its past forecasts were better than giving every topic equal marks.")
+    elif results:
+        notes.append("By topic, this method's past forecasts were not reliably better than giving every topic equal marks.")
     maths = scale * sum(m for s, m in zip(subjects, marks) if s in ("dm", "em"))
     if not replay and maths and abs(maths - OFFICIAL_MATHS) >= 1:
         notes.append(f"Mathematics comes to {maths:.1f} marks here; the official pattern says {OFFICIAL_MATHS}.")
@@ -214,9 +226,13 @@ def main(args: list[str]) -> int:
     if exam not in {p.parent.name for p in (ROOT / "data").glob("*/papers.json")} or not year.isdecimal():
         print(f"I can't forecast this yet: {exam} {year} has no checked past papers.")
         return 1
+    year = str(int(year))  # one spelling, so a year can't be sealed twice
     path = ROOT / f"forecasts/{exam}-{year}{'-claude' if draft else ''}.json"
     if path.with_suffix(".json.sha256").exists() and len(args) > 2:
         print(f"Not sealed: {path.name} is already sealed and can't be replaced.")
+        return 1
+    if draft and int(year) <= max(int(pid.split("-")[0]) for pid in json.loads((ROOT / "data" / exam / "papers.json").read_text())):
+        print("Not sealed: this paper is already out.")
         return 1
     if draft:
         return seal_checked({**json.loads(Path(draft).read_text()), "exam": exam, "year": int(year), "status": "unproven"}, path)

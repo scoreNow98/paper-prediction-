@@ -80,7 +80,7 @@ li { margin-bottom: 6px; max-width: 68ch; }
     <div class="actions"><button id="compare" type="button">Compare with the real paper</button></div>
 
     <section id="verdict" hidden>
-      <h3>How close was it?</h3>
+      <h3 id="close" tabindex="-1">How close was it?</h3>
       <p id="summary"></p>
       <table><thead><tr><th scope="col">Marks in the wrong place, out of 100</th><th scope="col">By topic</th><th scope="col">By subject</th></tr></thead><tbody id="missed"></tbody></table>
     </section>
@@ -152,7 +152,8 @@ function draw() {
     if (real) tr.append(strong(one(real.subjects[s.id])));
     return tr;
   }));
-  const ga = el("tr"); ga.append(head("General Aptitude (always 15)"), el("td", null, "plot"), strong("15.0"), el("td", "–"));
+  const blank = el("td", null, "plot"); blank.setAttribute("aria-hidden", "true");
+  const ga = el("tr"); ga.append(head("General Aptitude (always 15)"), blank, strong("15.0"), el("td", "–"));
   if (real) ga.append(strong(f.year < 2010 ? "0.0" : "15.0"));
   $("subjects").append(ga);
 
@@ -166,7 +167,7 @@ function draw() {
   }));
 
   const r = f.record, trust = [...f.notes];
-  if (r) trust.unshift(`Over ${r.years} earlier years, ${one(r.topics_misplaced)} of 100 marks landed on the wrong topic on average. Giving every topic equal marks would miss ${one(r.topics_equal)}.`);
+  if (r) trust.unshift(`Over ${r.years} earlier year${r.years > 1 ? "s" : ""}, ${one(r.topics_misplaced)} of 100 marks landed on the wrong topic on average. Giving every topic equal marks would miss ${one(r.topics_equal)}.`);
   else trust.unshift("There is only one earlier paper to learn from, so there is no track record yet.");
   $("trust").replaceChildren(...trust.map(t => el("li", t)));
 
@@ -177,7 +178,7 @@ function draw() {
     $("summary").textContent = `${one(mine.topics)} of every 100 marks were predicted on the wrong topic. ` +
       (beaten.length === others.length ? "That is better than both simple guesses below." :
        beaten.length ? `That is better than ${beaten[0]}, but not the other simple guess below.` : "Neither simple guess below did worse, so the method didn't help this year.") +
-      (subjectsWon ? " By subject it beat both." : " By subject it did not beat both.") + " One year can be luck; the record at the bottom covers more years." +
+      (subjectsWon ? " By subject it beat both." : " By subject it did not beat both.") + (shown.record ? " One year can be luck; the record at the bottom covers more years." : " One year can be luck.") +
       (real.sets > 1 ? ` The ${f.year} exam had ${real.sets} different papers; real marks are their average.` : "");
     $("missed").replaceChildren(...real.missed.map(m => {
       const tr = el("tr"); tr.append(head(m.name[0].toUpperCase() + m.name.slice(1)), strong(one(m.topics)), el("td", one(m.subjects))); return tr;
@@ -187,9 +188,9 @@ function draw() {
 
 async function run(message, work) {
   const mine = ++latest;
-  $("message").textContent = message; $("message").hidden = false;
+  $("message").textContent = message;
   $("result").setAttribute("aria-busy", "true"); $("go").disabled = $("compare").disabled = true;
-  try { const done = await work(); if (mine === latest) { done(); draw(); $("result").hidden = false; $("message").hidden = true; } }
+  try { const done = await work(); if (mine === latest) { done(); draw(); $("result").hidden = false; $("message").textContent = real ? "Compared with the real paper." : "Prediction ready."; if (real) $("close").focus(); } }
   catch (e) { if (mine === latest) $("message").textContent = e.message; }
   finally { if (mine === latest) { $("result").removeAttribute("aria-busy"); $("go").disabled = $("compare").disabled = false; } }
 }
