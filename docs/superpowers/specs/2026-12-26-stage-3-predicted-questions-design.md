@@ -23,7 +23,7 @@ Claude may have seen these papers in training. So no language model picks a pred
 - **Stated chances** are checked: things given 80% should happen about 80% of the time.
 
 ## Choosing a method
-- Stage 2's lesson: early years flatter clever methods. Ideas are judged on 2014-2022 only (9 years, 21 papers); 2018-2022 is shown separately.
+- Stage 2's lesson: early years flatter clever methods. Ideas are judged on 2014-2022 only (9 years, 22 papers); 2018-2022 is shown separately.
 - Bets and predicted questions are separate contests, at most 8 ideas each, all logged, kept or not. A new idea replaces the one in use only with a better mean and at least 6 of 9 years won, ties counting as half.
 - After the contests an independent critic looks for leaks, luck and overclaiming. Its fixes come before the test.
 - **Test:** 2023-2026 once, nothing tuned after. The chosen methods pass if they do at least as well as the comparison "count" (questions), and at least 80% of bets come true (bets). If the question method fails, "count" makes the 2027 list. If the bets fail, they are shown with the rate they really reached.
