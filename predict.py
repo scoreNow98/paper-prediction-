@@ -117,6 +117,7 @@ def build_forecast(exam: str, year: int, root: Path = ROOT) -> dict:
                  f"this method put {final['blend_loss']:.1f} of 100 marks on the wrong {level}; the better plain average {final['simple_loss']:.1f}")
         fair += f"; copying last year {final['last_year_loss']:.1f}"
         notes.append(fair + (f"; equal marks for all {final['equal_loss']:.1f}." if "equal_loss" in final else "."))
+        notes.append(f"The 80% ranges were right {final['coverage']:.0%} of the time on {span}.")
     if results and not beats(by_subject, equal):
         notes.append("By subject, this method's past forecasts were not reliably better than giving every subject equal marks, "
                      "so don't read much into the order of subjects.")
@@ -142,13 +143,14 @@ def render(f: dict) -> str:
     r = f["record"]
     title = {"passed": "passed stage 1" if f["method"] == "blend" else "simple average",
              "replay": f"replay, made only from {f['years_used'][0]}-{f['years_used'][1]} papers"}.get(f["status"], f"{f['status']} stage 1")
+    wide = max(38, *(len(s["name"]) + 2 for s in f["subjects"]))
     lines = [f"GATE {f['exam']} {f['year']} forecast ({title})", "",
-             f"{'Subject':<38}{'Marks':>6}  {'80% range':>12}  {'Usual miss':>10}"]
+             f"{'Subject':<{wide}}{'Marks':>6}  {'80% range':>12}  {'Usual miss':>10}"]
     for s in sorted(f["subjects"], key=lambda s: -s["marks"]):
         span = "-" if s["low"] is None else f"{s['low']:>4.1f} to {s['high']:>4.1f}"
         miss = "-" if s["past_error"] is None else f"{s['past_error']:.1f}"
-        lines.append(f"{s['name']:<38}{s['marks']:>6.1f}  {span:>12}  {miss:>10}")
-    lines += [f"{'General Aptitude (fixed)':<38}{15:>6.1f}", "", "Likeliest topics"]
+        lines.append(f"{s['name']:<{wide}}{s['marks']:>6.1f}  {span:>12}  {miss:>10}")
+    lines += [f"{'General Aptitude (fixed)':<{wide}}{15:>6.1f}", "", "Likeliest topics"]
     lines += [f"  {t['name']:<44}{t['marks']:>5.1f}" for t in sorted(f["topics"], key=lambda t: -t["marks"])[:15]]
     if r:
         best = f"{r['best_realistic']:.1f}" if r["best_realistic"] is not None else "unknown"

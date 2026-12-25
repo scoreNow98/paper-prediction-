@@ -243,9 +243,9 @@ class Replay(unittest.TestCase):
             self.assertIn("did not pass stage 1", render(build_forecast("TOP", 2027, self.root)))
 
     def test_fair_result_and_topic_list_limit_are_shown(self):
-        self.edit_final(True, method="blend", blend_loss=12.34, last_year_loss=23.45, equal_loss=34.56)
+        self.edit_final(True, method="blend", blend_loss=12.34, last_year_loss=23.45, equal_loss=34.56, coverage=0.706)
         now, past = (render(build_forecast("TOP", y, self.root)) for y in (2027, 2024))
-        for number in ("12.3", "23.4", "34.6", "2023-2026"):
+        for number in ("12.3", "23.4", "34.6", "2023-2026", "right 71% of the time"):
             self.assertIn(number, now)
         self.assertNotIn("12.3 of 100", past)
         self.assertIn("topic list was written in 2026", past)
