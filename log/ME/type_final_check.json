@@ -1,0 +1,220 @@
+{
+ "exam": "ME",
+ "date": "2026-12-26",
+ "commit": "d67dd2bd0f49c845b88712f28b350d836cd1fb73",
+ "practice": {
+  "method": "learned",
+  "passed": true,
+  "wins": 14,
+  "years": 15,
+  "score": 183.53180591296103,
+  "how_often": 202.63976821949456,
+  "topic_only": 189.44654952035253,
+  "same_for_all": 188.651465575064,
+  "record": {
+   "mine": {
+    "shown": 30,
+    "appeared": 9.866666666666667,
+    "expected": 10.14835934742549,
+    "by_chance": 7.300000000000001,
+    "stated": [
+     {
+      "said": 0.18,
+      "happened": 0.156,
+      "cases": 436
+     },
+     {
+      "said": 0.251,
+      "happened": 0.23,
+      "cases": 4471
+     },
+     {
+      "said": 0.333,
+      "happened": 0.312,
+      "cases": 1047
+     },
+     {
+      "said": 0.434,
+      "happened": 0.362,
+      "cases": 58
+     },
+     {
+      "said": 0.5,
+      "happened": 0.0,
+      "cases": 6
+     },
+     {
+      "said": 0.6,
+      "happened": 0.5,
+      "cases": 2
+     }
+    ]
+   },
+   "how_often": {
+    "shown": 30,
+    "appeared": 10.055555555555554,
+    "expected": 16.974246679246676,
+    "by_chance": 7.300000000000001,
+    "stated": [
+     {
+      "said": 0.062,
+      "happened": 0.166,
+      "cases": 530
+     },
+     {
+      "said": 0.155,
+      "happened": 0.196,
+      "cases": 1426
+     },
+     {
+      "said": 0.245,
+      "happened": 0.236,
+      "cases": 1450
+     },
+     {
+      "said": 0.338,
+      "happened": 0.255,
+      "cases": 1412
+     },
+     {
+      "said": 0.439,
+      "happened": 0.296,
+      "cases": 513
+     },
+     {
+      "said": 0.529,
+      "happened": 0.308,
+      "cases": 425
+     },
+     {
+      "said": 0.646,
+      "happened": 0.38,
+      "cases": 100
+     },
+     {
+      "said": 0.738,
+      "happened": 0.319,
+      "cases": 119
+     },
+     {
+      "said": 0.838,
+      "happened": 0.39,
+      "cases": 41
+     },
+     {
+      "said": 0.904,
+      "happened": 0.25,
+      "cases": 4
+     }
+    ]
+   }
+  }
+ },
+ "locked": {
+  "mine": 176.18492622947412,
+  "how_often": 174.27084191330158,
+  "topic_only": 178.86673333988062,
+  "same_for_all": 180.0031115325964
+ },
+ "by_year": {
+  "mine": {
+   "2023": 171.60485602113403,
+   "2024": 182.82636453824554,
+   "2025": 179.3868473792985,
+   "2026": 170.92163697921842
+  },
+  "how_often": {
+   "2023": 166.07622739018086,
+   "2024": 181.34089974106428,
+   "2025": 176.14348655523256,
+   "2026": 173.5227539667286
+  },
+  "topic_only": {
+   "2023": 174.2066322136089,
+   "2024": 185.97633279287558,
+   "2025": 183.0932806443799,
+   "2026": 172.19068770865812
+  },
+  "same_for_all": {
+   "2023": 176.57689441740274,
+   "2024": 185.77201502175987,
+   "2025": 183.46023716366955,
+   "2026": 174.20329952755336
+  }
+ },
+ "locked_record": {
+  "mine": {
+   "shown": 30,
+   "appeared": 11.0,
+   "expected": 9.350545415389469,
+   "by_chance": 7.046511627906977,
+   "stated": [
+    {
+     "said": 0.185,
+     "happened": 0.163,
+     "cases": 80
+    },
+    {
+     "said": 0.245,
+     "happened": 0.233,
+     "cases": 707
+    },
+    {
+     "said": 0.324,
+     "happened": 0.338,
+     "cases": 71
+    },
+    {
+     "said": 0.412,
+     "happened": 0.0,
+     "cases": 2
+    }
+   ]
+  },
+  "how_often": {
+   "shown": 30,
+   "appeared": 11.75,
+   "expected": 13.325940860215052,
+   "by_chance": 7.046511627906977,
+   "stated": [
+    {
+     "said": 0.08,
+     "happened": 0.171,
+     "cases": 41
+    },
+    {
+     "said": 0.153,
+     "happened": 0.153,
+     "cases": 268
+    },
+    {
+     "said": 0.248,
+     "happened": 0.224,
+     "cases": 290
+    },
+    {
+     "said": 0.341,
+     "happened": 0.337,
+     "cases": 163
+    },
+    {
+     "said": 0.43,
+     "happened": 0.351,
+     "cases": 77
+    },
+    {
+     "said": 0.532,
+     "happened": 0.353,
+     "cases": 17
+    },
+    {
+     "said": 0.667,
+     "happened": 0.25,
+     "cases": 4
+    }
+   ]
+  }
+ },
+ "passed": false,
+ "method": "how_often"
+}
