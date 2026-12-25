@@ -1,17 +1,22 @@
+import io
 import json
+import shutil
 import subprocess
 import sys
 import tempfile
 import unittest
+from contextlib import redirect_stdout
 from pathlib import Path
+from unittest.mock import patch
 
 import numpy as np
 
+import evaluate
 import predict
 from evaluate import score_forecast
-from gate.data import load_years
+from gate.data import load_topics, load_years
 from gate.rules import run_final_check
-from predict import apply_syllabus, build_forecast, equal_marks, render, seal, split_topics, verify_seal
+from predict import apply_syllabus, build_forecast, check_forecast, equal_marks, render, seal, split_topics, verify_seal
 from tests.fixtures import make_exam
 
 REPO = Path(predict.__file__).parent
@@ -92,7 +97,7 @@ class Forecast(unittest.TestCase):
         saved = json.loads(path.read_text())
         for method, said in (("simple", True), ("blend", False)):
             path.write_text(json.dumps({**saved, "method": method}))
-            self.assertEqual("did not beat it on 2023-2026" in render(build_forecast("FIXTURE", 2027, self.root)), said)
+            self.assertEqual("a simpler method on 2023-2026" in render(build_forecast("FIXTURE", 2027, self.root)), said)
 
     def test_track_record_shows_the_equal_marks_baseline(self):
         f = build_forecast("FIXTURE", 2027, self.root)
@@ -107,6 +112,56 @@ class Forecast(unittest.TestCase):
         self.assertAlmostEqual(score_forecast(real, "FIXTURE", 2022, self.root, "topic"), 0)
         real["topics"].reverse()
         self.assertAlmostEqual(score_forecast(real, "FIXTURE", 2022, self.root, "topic"), 0)
+
+    def test_a_year_with_three_papers_counts_once(self):
+        before = build_forecast("FIXTURE", 2027, self.root)["record"]
+        exam = self.root / "data/FIXTURE"
+        metas = json.loads((exam / "papers.json").read_text())
+        for copy in ("2021-2", "2021-3"):
+            shutil.copytree(exam / "labels/2021-1", exam / "labels" / copy)
+            metas[copy] = metas["2021-1"]
+        (exam / "papers.json").write_text(json.dumps(metas))
+        after = build_forecast("FIXTURE", 2027, self.root)["record"]
+        for key in ("misplaced", "equal_marks", "topics_misplaced", "topics_equal"):
+            self.assertAlmostEqual(before[key], after[key], msg=key)
+
+    def test_forecast_says_when_it_does_not_beat_equal_marks(self):
+        for better, said in ((True, False), (False, True)):
+            with patch("predict.beats", return_value=better):
+                out = render(build_forecast("FIXTURE", 2027, self.root))
+            self.assertEqual("not reliably better than giving every subject equal marks" in out, said)
+
+    def test_pass_is_credited_to_the_blend_only(self):
+        run_final_check("FIXTURE", self.root)
+        path = self.root / "log/final_check.json"
+        saved = json.loads(path.read_text())
+        saved["stage1"]["passed"], saved["method"] = True, "simple"
+        path.write_text(json.dumps(saved))
+        out = render(build_forecast("FIXTURE", 2027, self.root))
+        self.assertNotIn("passed stage 1", out.splitlines()[0])
+        self.assertIn("The contest blend passed stage 1", out)
+
+    def test_only_complete_forecasts_pass_the_check(self):
+        listing = load_topics("FIXTURE", self.root / "data")
+        good = build_forecast("FIXTURE", 2027, self.root)
+        self.assertEqual(check_forecast(good, listing), [])
+        short = {**good, "subjects": good["subjects"][:-1]}
+        heavy = {**good, "subjects": [{**x, "marks": x["marks"] + 1} for x in good["subjects"]]}
+        moved = {**good, "topics": [{**t, "marks": 0} for t in good["topics"]]}
+        negative = {**good, "topics": [{**t, "marks": -1} for t in good["topics"]]}
+        blank = {**good, "subjects": [{**x, "marks": None} for x in good["subjects"]]}
+        for bad in (short, heavy, moved, negative, blank, {}):
+            self.assertTrue(check_forecast(bad, listing))
+
+    def test_one_bad_file_does_not_stop_the_others_being_scored(self):
+        good = build_forecast("FIXTURE", 2027, self.root)
+        seal(good, self.root / "forecasts/FIXTURE-2026.json")
+        seal({**good, "subjects": good["subjects"][:-1]}, self.root / "forecasts/FIXTURE-2026-claude.json")
+        out = io.StringIO()
+        with redirect_stdout(out):
+            evaluate.score("FIXTURE", "2026", self.root)
+        self.assertIn("FIXTURE-2026-claude: can't be scored", out.getvalue())
+        self.assertRegex(out.getvalue(), r"FIXTURE-2026: \d")
 
     def test_score_compares_a_forecast_with_the_real_paper(self):
         run_final_check("FIXTURE", self.root)

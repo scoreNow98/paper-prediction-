@@ -18,7 +18,7 @@ from gate.data import DATA, agreement, audit_sample, check_folder, load_papers, 
 from gate.ideas import IDEAS
 from gate.rules import ROOT, current_predictors, run_final_check, stage1, try_idea
 from gate.score import misplaced
-from predict import equal_marks, verify_seal
+from predict import check_forecast, equal_marks, verify_seal
 
 
 def check(exam: str) -> int:
@@ -84,18 +84,28 @@ def score_forecast(forecast: dict, exam: str, year: int, root: Path = ROOT, leve
     return float(np.mean([misplaced(100 * f / f.sum(), paper) for paper in papers[year]]))
 
 
-def score(exam: str, year: str) -> int:
-    if not any(pid.startswith(f"{year}-") for pid in json.loads((DATA / exam / "papers.json").read_text())):
+def score(exam: str, year: str, root: Path = ROOT) -> int:
+    if not any(pid.startswith(f"{year}-") for pid in json.loads((root / "data" / exam / "papers.json").read_text())):
         sys.exit(f"There are no labelled {year} papers yet.")
     simple = {"copying last year": {}, "equal marks for all": {}}
     for level in ("subject", "topic"):
-        names, last = load_years(exam, level, int(year) - 1, int(year) - 1)
+        names, last = load_years(exam, level, int(year) - 1, int(year) - 1, root / "data")
         for name, marks in zip(simple, (np.mean(last[int(year) - 1], axis=0), equal_marks(names))):
             simple[name][f"{level}s"] = [{"id": n, "marks": m} for n, m in zip(names, marks)]
-    sealed = {path.stem: verify_seal(path) for path in sorted((ROOT / "forecasts").glob(f"{exam}-{year}*.json"))}
     print("Marks misplaced out of 100 (lower is better)")
+    sealed = {}
+    for path in sorted((root / "forecasts").glob(f"{exam}-{year}*.json")):
+        try:
+            forecast = verify_seal(path)
+            problems = check_forecast(forecast, load_topics(exam, root / "data"))
+        except SystemExit as e:
+            problems = [str(e)]
+        if problems:
+            print(f"{path.stem}: can't be scored: {'; '.join(problems)}")
+        else:
+            sealed[path.stem] = forecast
     for name, forecast in (sealed | simple).items():
-        by = [score_forecast(forecast, exam, int(year), level=level) for level in ("subject", "topic")]
+        by = [score_forecast(forecast, exam, int(year), root, level) for level in ("subject", "topic")]
         print(f"{name}: {by[0]:.1f} by subject, {by[1]:.1f} by topic")
     return 0
 

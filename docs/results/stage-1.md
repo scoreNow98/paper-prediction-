@@ -20,7 +20,7 @@
 
 "Best realistic" is what a perfect forecast would still miss, estimated from papers set in the same year.
 
-The 15 likeliest topics carried 44 of 100 marks on average, against 25 for 15 topics picked at random. Each of them appeared in a given paper 87% of the time, against 63% for any topic.
+The 15 likeliest topics carried 44 of 100 marks on average, against 25 for 15 topics picked at random. On average, 87% of them appeared in a given paper, against 63% of all topics. These figures count every paper once, while the table counts every year once.
 
 The topic scores were worked out after the final check and nothing was tuned on them.
 
@@ -46,7 +46,7 @@ Without any ideas the blend scored 12.89 on 2008–2022.
 | `no_ghosts`: drop out-of-syllabus subjects after a year without them | 2016 on: marks kept going to software engineering and web topics | 12.72 | 9 of 15 | no |
 | `steady`: both together | both | 12.49 | 13 of 15 | yes |
 
-**Not tried:** fixing mathematics at the official 13 marks. Real maths was never below that and averaged about 16, because questions are labelled by the method they need.
+**Not tried:** fixing mathematics at the official 13 marks. Real maths averaged about 16 marks on 2007–2022 and never averaged less than 13 in any of those years, because questions are labelled by the method they need. (A single 2025 paper had 12.)
 
 **Why tuning stopped early:** no subject was consistently over- or under-predicted, and scrambling the order of the years did not hurt the score. More ideas would have fitted luck.
 
