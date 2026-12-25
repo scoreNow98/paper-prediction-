@@ -1,5 +1,6 @@
 """Check labels and score forecasts.
 
+evaluate.py merge CS                                     settle the passes, list what is split and what to audit
 evaluate.py check CS                                     are all labels complete and correct?
 evaluate.py backtest CS                                  score every practice year
 evaluate.py try-idea CS NAME FAILED_YEAR "CAUSE"         test and log one new predictor
@@ -13,7 +14,7 @@ from pathlib import Path
 import numpy as np
 
 from gate.contest import walk_forward
-from gate.data import DATA, check_folder, load_papers, load_topics, load_years
+from gate.data import DATA, agreement, audit_sample, check_folder, load_papers, load_topics, load_years, merge_folder, read_labels
 from gate.ideas import IDEAS
 from gate.rules import ROOT, current_predictors, run_final_check, stage1, try_idea
 from gate.score import misplaced
@@ -30,6 +31,23 @@ def check(exam: str) -> int:
             print(f"{pid}: {p}")
     print(f"{len(papers)} papers, {count} problems")
     return 1 if count else 0
+
+
+def merge(exam: str) -> int:
+    split = 0
+    for pid in json.loads((DATA / exam / "papers.json").read_text()):
+        folder = DATA / exam / "labels" / pid
+        if not ((folder / "pass1.csv").exists() and (folder / "pass2.csv").exists()):
+            print(f"{pid}: waiting for both passes")
+            split += 1
+            continue
+        first = read_labels(folder / "pass1.csv")
+        subject, topic = agreement(first, read_labels(folder / "pass2.csv"))
+        undecided = merge_folder(folder)
+        split += bool(undecided)
+        print(f"{pid}: agree on subject {subject:.1%}, topic {topic:.1%}; "
+              + (f"split on {', '.join(undecided)}" if undecided else f"settled; audit {', '.join(audit_sample(pid, first))}"))
+    return 1 if split else 0
 
 
 def backtest(exam: str) -> int:
@@ -75,7 +93,7 @@ def score(exam: str, year: str) -> int:
     return 0
 
 
-COMMANDS = {"check": (check, 1), "backtest": (backtest, 1), "try-idea": (idea, 4), "final-check": (final_check, 1), "score": (score, 2)}
+COMMANDS = {"merge": (merge, 1), "check": (check, 1), "backtest": (backtest, 1), "try-idea": (idea, 4), "final-check": (final_check, 1), "score": (score, 2)}
 
 if __name__ == "__main__":
     name, args = sys.argv[1] if len(sys.argv) > 1 else "", sys.argv[2:]

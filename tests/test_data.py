@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from gate.data import Question, agreement, check_folder, check_paper, load_topics, merge, read_labels
+from gate.data import Question, agreement, audit_sample, check_folder, check_paper, load_topics, merge, merge_folder, read_labels
 
 TOPICS = {
     "subjects": {"os": "Operating Systems", "db": "Databases", "other": "Outside the topic list"},
@@ -104,6 +104,22 @@ class Files(unittest.TestCase):
         d = self.folder()
         (d / "audit.csv").unlink()
         self.assertEqual(check_folder(d, META, TOPICS), ["missing audit.csv"])
+
+    def test_merge_folder_writes_final_only_when_every_question_is_settled(self):
+        d = self.folder(rows((1, 1, 1, "os.memory"), (2, 2, 2, "os.memory"), (3, 3, 2, "db.er")))
+        (d / "final.csv").unlink()
+        self.assertEqual(merge_folder(d), ["2"])
+        self.assertFalse((d / "final.csv").exists())
+        write(d / "pass3.csv", ("q", "page", "marks", "topic"), [(2, 2, 2, "os.memory")])
+        self.assertEqual(merge_folder(d), [])
+        self.assertEqual([r.topic for r in read_labels(d / "final.csv")], ["os.memory", "os.memory", "db.er"])
+
+    def test_audit_sample_is_ten_core_questions_and_repeatable(self):
+        labels = rows(*[(f"GA{n}", 1, 1, "ga") for n in range(1, 11)], *[(n, 1, 1, "os.sync") for n in range(1, 56)])
+        sample = audit_sample("2014-1", labels)
+        self.assertEqual((len(set(sample)), sample), (10, audit_sample("2014-1", labels)))
+        self.assertFalse(any(q.startswith("GA") for q in sample))
+        self.assertNotEqual(sample, audit_sample("2014-2", labels))
 
     def test_real_topic_list_loads(self):
         topics = load_topics("CS")

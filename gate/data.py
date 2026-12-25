@@ -1,6 +1,7 @@
 """Load topics and labels, and refuse any paper that fails its checks."""
 import csv
 import json
+import random
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -59,6 +60,22 @@ def merge(p1: list[Question], p2: list[Question], p3: list[Question] | None = No
                 undecided.append(row.q)
         final.append(row)
     return final, undecided
+
+
+def merge_folder(folder: Path) -> list[str]:
+    """Write final.csv once every question is settled; until then return the questions still split."""
+    third = folder / "pass3.csv"
+    final, undecided = merge(read_labels(folder / "pass1.csv"), read_labels(folder / "pass2.csv"),
+                             read_labels(third) if third.exists() else None)
+    if not undecided:
+        with (folder / "final.csv").open("w", newline="") as f:
+            csv.writer(f).writerows([("q", "page", "marks", "topic"), *((r.q, r.page, f"{r.marks:g}", r.topic) for r in final)])
+    return undecided
+
+
+def audit_sample(pid: str, rows: list[Question]) -> list[str]:
+    """The same 10 random core questions every time, so a bad draw can't be swapped for a better one."""
+    return random.Random(pid).sample([r.q for r in rows if r.topic != "ga"], MIN_AUDITED)
 
 
 def check_paper(meta: dict, rows: list[Question], topics: dict, key_marks: dict[str, float] | None) -> list[str]:
