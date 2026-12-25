@@ -4,7 +4,10 @@ import json
 from dataclasses import dataclass
 from pathlib import Path
 
+import numpy as np
+
 DATA = Path(__file__).resolve().parent.parent / "data"
+LAST_PRACTICE_YEAR, LAST_LOCKED_YEAR = 2022, 2026
 MIN_SUBJECT_AGREEMENT, MIN_TOPIC_AGREEMENT, MIN_AUDITED = 0.95, 0.85, 10
 
 
@@ -103,3 +106,34 @@ def check_folder(folder: Path, meta: dict, topics: dict) -> list[str]:
     if sum(r["ok"] == "yes" for r in audited) < MIN_AUDITED or any(r["ok"] != "yes" for r in audited):
         problems.append(f"needs {MIN_AUDITED} audited questions with no errors")
     return problems
+
+
+@dataclass(frozen=True)
+class History:
+    """All a predictor may see: one row per earlier year, the mean of that year's papers."""
+    years: tuple[int, ...]
+    shares: np.ndarray
+
+
+def load_years(exam: str, level: str, first: int, last: int, root: Path = DATA) -> tuple[list[str], dict[int, list[np.ndarray]]]:
+    """Marks out of 100 per subject or topic, without aptitude, for every paper from first to last."""
+    topics, metas = load_topics(exam, root), json.loads((root / exam / "papers.json").read_text())
+    names = list(topics["subjects"]) if level == "subject" else [t["id"] for t in topics["topics"]]
+    papers = {}
+    for pid, meta in metas.items():
+        year = int(pid.split("-")[0])
+        if not first <= year <= last:
+            continue
+        folder = root / exam / "labels" / pid
+        if problems := check_folder(folder, meta, topics):
+            raise ValueError(f"{pid}: {'; '.join(problems)}")
+        marks = np.zeros(len(names))
+        for r in read_labels(folder / "final.csv"):
+            if r.topic != "ga":
+                marks[names.index(r.subject if level == "subject" else r.topic)] += r.marks
+        papers.setdefault(year, []).append(100 * marks / marks.sum())
+    return names, papers
+
+
+def load_papers(exam: str, level: str, unlocked: bool = False, root: Path = DATA) -> tuple[list[str], dict[int, list[np.ndarray]]]:
+    return load_years(exam, level, 0, LAST_LOCKED_YEAR if unlocked else LAST_PRACTICE_YEAR, root)
