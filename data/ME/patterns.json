@@ -1,0 +1,5089 @@
+{
+ "written_from": "2007-2022",
+ "patterns": [
+  {
+   "id": "app.ic.diesel.change",
+   "name": "diesel efficiency change with compression ratio"
+  },
+  {
+   "id": "app.ic.diesel.efficiency",
+   "name": "diesel efficiency from compression and cutoff or expansion data"
+  },
+  {
+   "id": "app.ic.diesel.mep",
+   "name": "mean effective pressure of diesel engine from intake and power"
+  },
+  {
+   "id": "app.ic.diesel.processes",
+   "name": "heat addition and rejection processes in diesel cycle"
+  },
+  {
+   "id": "app.ic.diesel.rank",
+   "name": "rank otto dual and diesel cycle efficiencies"
+  },
+  {
+   "id": "app.ic.diesel.temperatures",
+   "name": "diesel efficiency expression in terms of temperatures"
+  },
+  {
+   "id": "app.ic.engine.mep",
+   "name": "mean effective pressure from engine power"
+  },
+  {
+   "id": "app.ic.engine.ottopower",
+   "name": "brake power from otto efficiency and mechanical efficiency"
+  },
+  {
+   "id": "app.ic.engine.swept",
+   "name": "swept volume from bore and crank radius"
+  },
+  {
+   "id": "app.ic.engine.torque",
+   "name": "engine torque from brake power and speed"
+  },
+  {
+   "id": "app.ic.otto.assumption",
+   "name": "assumptions of air standard otto cycle"
+  },
+  {
+   "id": "app.ic.otto.dimensions",
+   "name": "otto efficiency from bore stroke and clearance"
+  },
+  {
+   "id": "app.ic.otto.fuelratio",
+   "name": "compression ratio from power and fuel consumption"
+  },
+  {
+   "id": "app.ic.otto.heat",
+   "name": "heat supplied in otto cycle"
+  },
+  {
+   "id": "app.ic.otto.mep",
+   "name": "mean effective pressure of otto cycle"
+  },
+  {
+   "id": "app.ic.otto.pressure",
+   "name": "maximum pressure in otto cycle"
+  },
+  {
+   "id": "app.ic.otto.temperature",
+   "name": "maximum temperature of otto cycle"
+  },
+  {
+   "id": "app.ic.otto.work",
+   "name": "otto net work from efficiency and mean pressure"
+  },
+  {
+   "id": "app.power.brayton.airflow",
+   "name": "air mass flow from brayton heat supply rate"
+  },
+  {
+   "id": "app.power.brayton.compressor",
+   "name": "compressor work in brayton cycle"
+  },
+  {
+   "id": "app.power.brayton.efficiency",
+   "name": "thermal efficiency of brayton cycle with component losses"
+  },
+  {
+   "id": "app.power.brayton.expression",
+   "name": "brayton efficiency expression in pressure ratio"
+  },
+  {
+   "id": "app.power.brayton.intercooling",
+   "name": "optimum intercooling pressure"
+  },
+  {
+   "id": "app.power.brayton.regenerative",
+   "name": "efficiency ratio of simple to regenerative brayton cycle"
+  },
+  {
+   "id": "app.power.brayton.temperatures",
+   "name": "end temperatures of brayton compression and expansion"
+  },
+  {
+   "id": "app.power.concept.gasturbine",
+   "name": "statements on gas turbine versus steam plant"
+  },
+  {
+   "id": "app.power.concept.isothermal",
+   "name": "cycles containing isothermal processes"
+  },
+  {
+   "id": "app.power.concept.modification",
+   "name": "rankine modification raising efficiency and dryness"
+  },
+  {
+   "id": "app.power.concept.regeneration",
+   "name": "incorrect statement on rankine regeneration"
+  },
+  {
+   "id": "app.power.concept.reheat",
+   "name": "statements on effects of reheat in steam plant"
+  },
+  {
+   "id": "app.power.rankine.consumption",
+   "name": "specific steam consumption of rankine cycle"
+  },
+  {
+   "id": "app.power.rankine.efficiency",
+   "name": "efficiency of ideal rankine cycle"
+  },
+  {
+   "id": "app.power.rankine.extraction",
+   "name": "turbine work with partial steam extraction"
+  },
+  {
+   "id": "app.power.rankine.heat",
+   "name": "heat supplied in rankine cycle"
+  },
+  {
+   "id": "app.power.rankine.net",
+   "name": "net work of rankine cycle with turbine efficiency"
+  },
+  {
+   "id": "app.power.rankine.pump",
+   "name": "specific pump work in rankine cycle"
+  },
+  {
+   "id": "app.power.rankine.reheatcondenser",
+   "name": "condenser heat rejection in reheat rankine cycle"
+  },
+  {
+   "id": "app.power.rankine.reheatefficiency",
+   "name": "efficiency of ideal reheat rankine cycle"
+  },
+  {
+   "id": "app.power.rankine.reheatquality",
+   "name": "turbine exit quality in reheat rankine cycle"
+  },
+  {
+   "id": "app.power.rankine.reheatwork",
+   "name": "total turbine work in reheat rankine cycle"
+  },
+  {
+   "id": "app.power.regeneration.bleed",
+   "name": "bleed steam fraction or flow for open feedwater heater"
+  },
+  {
+   "id": "app.power.regeneration.enthalpy",
+   "name": "enthalpy leaving open feedwater heater from mixing balance"
+  },
+  {
+   "id": "app.psych.humidity.closed",
+   "name": "humidity change on heating moist air in closed vessel"
+  },
+  {
+   "id": "app.psych.humidity.compression",
+   "name": "inlet vapour pressure before air compression and cooling"
+  },
+  {
+   "id": "app.psych.humidity.drybulb",
+   "name": "dry bulb temperature from relative humidity and vapour pressure"
+  },
+  {
+   "id": "app.psych.humidity.masses",
+   "name": "relative humidity from vapour and air masses in room"
+  },
+  {
+   "id": "app.psych.humidity.partial",
+   "name": "vapour pressure from relative humidity"
+  },
+  {
+   "id": "app.psych.humidity.relative",
+   "name": "relative humidity from specific humidity"
+  },
+  {
+   "id": "app.psych.humidity.specific",
+   "name": "specific humidity from relative humidity"
+  },
+  {
+   "id": "app.psych.humidity.vapourpressure",
+   "name": "humidity ratio from vapour pressure"
+  },
+  {
+   "id": "app.psych.process.adding",
+   "name": "humidity ratio after adding steam to air"
+  },
+  {
+   "id": "app.psych.process.coil",
+   "name": "cooling coil capacity with condensate removal"
+  },
+  {
+   "id": "app.psych.process.condensed",
+   "name": "water condensed over cooling coil"
+  },
+  {
+   "id": "app.psych.process.device",
+   "name": "name psychrometric device cooling saturated moist air"
+  },
+  {
+   "id": "app.psych.process.washer",
+   "name": "exit dry bulb temperature of air washer"
+  },
+  {
+   "id": "app.ref.cop.carnotpump",
+   "name": "cop of carnot heat pump between two temperatures"
+  },
+  {
+   "id": "app.ref.cop.heatwork",
+   "name": "cop of heat pump or refrigerator from heat and work"
+  },
+  {
+   "id": "app.ref.cop.power",
+   "name": "power of reversed carnot refrigerator"
+  },
+  {
+   "id": "app.ref.cop.ratio",
+   "name": "refrigerator to heat pump cop ratio of reversed carnot"
+  },
+  {
+   "id": "app.ref.vapour.capacity",
+   "name": "refrigeration capacity of vapour compression cycle"
+  },
+  {
+   "id": "app.ref.vapour.compressor",
+   "name": "compressor power of vapour compression cycle"
+  },
+  {
+   "id": "app.ref.vapour.compressoreff",
+   "name": "compressor power with isentropic efficiency"
+  },
+  {
+   "id": "app.ref.vapour.condensercop",
+   "name": "condenser heat from cop and capacity"
+  },
+  {
+   "id": "app.ref.vapour.cop",
+   "name": "vapour compression cop from cycle enthalpies"
+  },
+  {
+   "id": "app.ref.vapour.difference",
+   "name": "enthalpy difference between two refrigeration cycle states"
+  },
+  {
+   "id": "app.ref.vapour.discharge",
+   "name": "heat pump compressor discharge enthalpy"
+  },
+  {
+   "id": "app.ref.vapour.dryness",
+   "name": "evaporator inlet dryness from cycle cop"
+  },
+  {
+   "id": "app.ref.vapour.expander",
+   "name": "effect of replacing throttle by isentropic expansion"
+  },
+  {
+   "id": "app.ref.vapour.rejection",
+   "name": "condenser heat rejection rate of vapour compression cycle"
+  },
+  {
+   "id": "app.turbo.classify.cavitation",
+   "name": "meaning of zero cavitation parameter"
+  },
+  {
+   "id": "app.turbo.classify.kaplan",
+   "name": "flow and head conditions for kaplan turbine"
+  },
+  {
+   "id": "app.turbo.classify.match",
+   "name": "match hydraulic machines with features"
+  },
+  {
+   "id": "app.turbo.classify.nonrotating",
+   "name": "identify the non rotating pump"
+  },
+  {
+   "id": "app.turbo.classify.order",
+   "name": "order hydraulic turbines by flow rate"
+  },
+  {
+   "id": "app.turbo.classify.types",
+   "name": "true statement on hydraulic turbine types"
+  },
+  {
+   "id": "app.turbo.efficiency.compressor",
+   "name": "compressor enthalpy rise with isentropic efficiency"
+  },
+  {
+   "id": "app.turbo.efficiency.exittemperature",
+   "name": "gas turbine exit temperature with isentropic efficiency"
+  },
+  {
+   "id": "app.turbo.efficiency.hydraulic",
+   "name": "hydraulic efficiency of francis turbine from head losses"
+  },
+  {
+   "id": "app.turbo.efficiency.isentropicpump",
+   "name": "isentropic specific work of liquid pump"
+  },
+  {
+   "id": "app.turbo.efficiency.newratio",
+   "name": "turbine isentropic efficiency at new pressure ratio"
+  },
+  {
+   "id": "app.turbo.efficiency.pump",
+   "name": "pump specific work with isentropic efficiency"
+  },
+  {
+   "id": "app.turbo.pelton.bestspeed",
+   "name": "pelton bucket speed or ratio for maximum power"
+  },
+  {
+   "id": "app.turbo.pelton.power",
+   "name": "power developed by pelton wheel"
+  },
+  {
+   "id": "app.turbo.pelton.torque",
+   "name": "pelton wheel torque per mass flow from jet deflection"
+  },
+  {
+   "id": "app.turbo.specific.modelspeed",
+   "name": "model turbine speed from head and diameter similarity"
+  },
+  {
+   "id": "app.turbo.specific.powerratio",
+   "name": "turbine power ratio at equal specific speed"
+  },
+  {
+   "id": "app.turbo.specific.prototypepower",
+   "name": "prototype turbine power from model test"
+  },
+  {
+   "id": "app.turbo.specific.reducedhead",
+   "name": "hydraulic turbine power at reduced head"
+  },
+  {
+   "id": "app.turbo.velocity.francis",
+   "name": "blade efficiency of francis runner from velocity triangles"
+  },
+  {
+   "id": "app.turbo.velocity.half",
+   "name": "statement on fifty percent reaction stage"
+  },
+  {
+   "id": "app.turbo.velocity.impulsemax",
+   "name": "maximum blade efficiency of impulse stage"
+  },
+  {
+   "id": "app.turbo.velocity.kaplan",
+   "name": "outlet blade angle of kaplan turbine"
+  },
+  {
+   "id": "app.turbo.velocity.pump",
+   "name": "pump mass flow from blade speed and power"
+  },
+  {
+   "id": "app.turbo.velocity.reactionenthalpy",
+   "name": "degree of reaction from stage enthalpies"
+  },
+  {
+   "id": "app.turbo.velocity.reactiontriangles",
+   "name": "degree of reaction from velocity triangles"
+  },
+  {
+   "id": "app.turbo.velocity.work",
+   "name": "turbine specific work from velocity triangles"
+  },
+  {
+   "id": "cam.additive.match.materials",
+   "name": "match additive processes with input materials"
+  },
+  {
+   "id": "cam.additive.match.wire",
+   "name": "additive processes using wire feedstock"
+  },
+  {
+   "id": "cam.cnc.codes.arcblock",
+   "name": "program block for a circular arc"
+  },
+  {
+   "id": "cam.cnc.codes.arccentre",
+   "name": "arc centre from part program"
+  },
+  {
+   "id": "cam.cnc.codes.cutterpath",
+   "name": "cutter centre path around rectangular island"
+  },
+  {
+   "id": "cam.cnc.codes.incremental",
+   "name": "incremental coordinates of drill target"
+  },
+  {
+   "id": "cam.cnc.codes.match",
+   "name": "match program codes with functions"
+  },
+  {
+   "id": "cam.cnc.codes.meaning",
+   "name": "meaning of two given g codes"
+  },
+  {
+   "id": "cam.cnc.drive.antibacklash",
+   "name": "part eliminating backlash"
+  },
+  {
+   "id": "cam.cnc.drive.backlash",
+   "name": "total table backlash from leadscrew"
+  },
+  {
+   "id": "cam.cnc.drive.blu",
+   "name": "table movement per stepper motor pulse"
+  },
+  {
+   "id": "cam.cnc.drive.interpolator",
+   "name": "function of cnc interpolator"
+  },
+  {
+   "id": "cam.cnc.drive.linear",
+   "name": "element that cannot give linear motion"
+  },
+  {
+   "id": "cam.cnc.drive.motor",
+   "name": "motor type not used in cnc drives"
+  },
+  {
+   "id": "cam.cnc.drive.pulserate",
+   "name": "stepper motor pulse rate for table feed"
+  },
+  {
+   "id": "cam.cnc.drive.resolution",
+   "name": "change drive resolution keeping table speed"
+  },
+  {
+   "id": "cam.cnc.drive.time",
+   "name": "rapid positioning time with stepper motors"
+  },
+  {
+   "id": "cam.cnc.model.coons",
+   "name": "inputs needed for coons surface patch"
+  },
+  {
+   "id": "cam.cnc.model.planning",
+   "name": "name the computer aided process planning approach"
+  },
+  {
+   "id": "cam.cnc.model.solid",
+   "name": "data structure of solid models"
+  },
+  {
+   "id": "cam.cnc.transform.combined",
+   "name": "translate then rotate a point"
+  },
+  {
+   "id": "cam.cnc.transform.mirrormatrix",
+   "name": "mirror matrix about diagonal line"
+  },
+  {
+   "id": "cam.cnc.transform.mirrorpoint",
+   "name": "mirror image of point about inclined line"
+  },
+  {
+   "id": "cam.cnc.transform.rotate",
+   "name": "coordinates of point after rotation by given angle"
+  },
+  {
+   "id": "cam.cnc.transform.rotateabout",
+   "name": "rotate a triangle vertex about another point"
+  },
+  {
+   "id": "em.calculus.continuity.integral-mvt",
+   "name": "integral form of the mean value theorem"
+  },
+  {
+   "id": "em.calculus.continuity.meaning",
+   "name": "limit condition for continuity at a point"
+  },
+  {
+   "id": "em.calculus.continuity.modulus",
+   "name": "continuity and differentiability of the modulus function"
+  },
+  {
+   "id": "em.calculus.continuity.mvt-point",
+   "name": "point satisfying the mean value theorem"
+  },
+  {
+   "id": "em.calculus.continuity.rational",
+   "name": "points where a rational function is discontinuous"
+  },
+  {
+   "id": "em.calculus.extremum.cubic-nature",
+   "name": "nature of stationary point of cubic at origin"
+  },
+  {
+   "id": "em.calculus.extremum.damped-sine",
+   "name": "minimum of a decaying sine function"
+  },
+  {
+   "id": "em.calculus.extremum.distance",
+   "name": "shortest distance from origin to a surface"
+  },
+  {
+   "id": "em.calculus.extremum.interval",
+   "name": "minimum of a polynomial on a closed interval"
+  },
+  {
+   "id": "em.calculus.extremum.modulus",
+   "name": "nature of modulus function at origin"
+  },
+  {
+   "id": "em.calculus.extremum.quadratic-form",
+   "name": "stationary point of a quadratic matrix function"
+  },
+  {
+   "id": "em.calculus.geometry.arc-power",
+   "name": "arc length of a power curve"
+  },
+  {
+   "id": "em.calculus.geometry.arc-time",
+   "name": "time to travel along a circular arc"
+  },
+  {
+   "id": "em.calculus.geometry.area-between",
+   "name": "area enclosed between line and parabola or two parabolas"
+  },
+  {
+   "id": "em.calculus.geometry.helix",
+   "name": "arc length of a helical space curve"
+  },
+  {
+   "id": "em.calculus.geometry.revolution-surface",
+   "name": "surface area of revolution of a parametric curve"
+  },
+  {
+   "id": "em.calculus.geometry.revolution-volume",
+   "name": "volume of revolution of a parabolic curve"
+  },
+  {
+   "id": "em.calculus.integral.double",
+   "name": "double integral over region with variable limits"
+  },
+  {
+   "id": "em.calculus.integral.even",
+   "name": "integral of even function over symmetric interval"
+  },
+  {
+   "id": "em.calculus.integral.gaussian",
+   "name": "shifted and scaled gaussian integral"
+  },
+  {
+   "id": "em.calculus.integral.improper-rational",
+   "name": "improper integral of rational function over real line"
+  },
+  {
+   "id": "em.calculus.integral.log",
+   "name": "definite integral involving a logarithm by parts"
+  },
+  {
+   "id": "em.calculus.integral.odd",
+   "name": "definite integral by odd symmetry about midpoint"
+  },
+  {
+   "id": "em.calculus.integral.order",
+   "name": "change the order of a double integral"
+  },
+  {
+   "id": "em.calculus.integral.polar",
+   "name": "double integral in polar coordinates"
+  },
+  {
+   "id": "em.calculus.integral.unbounded",
+   "name": "identify the unbounded improper integral"
+  },
+  {
+   "id": "em.calculus.limit.constant",
+   "name": "unknown constant and value for a finite limit"
+  },
+  {
+   "id": "em.calculus.limit.cuberoot",
+   "name": "limit of a cube root quotient"
+  },
+  {
+   "id": "em.calculus.limit.exponential",
+   "name": "limit of indeterminate quotient with exponentials at zero"
+  },
+  {
+   "id": "em.calculus.limit.infinity-root",
+   "name": "limit at infinity of a square root difference"
+  },
+  {
+   "id": "em.calculus.limit.trig",
+   "name": "limit of a trigonometric quotient at zero"
+  },
+  {
+   "id": "em.calculus.series.cosine-coefficient",
+   "name": "fourier cosine coefficient of cosine squared"
+  },
+  {
+   "id": "em.calculus.series.exp-coefficient",
+   "name": "taylor coefficient of an exponential function"
+  },
+  {
+   "id": "em.calculus.series.odd-terms",
+   "name": "kind of fourier terms of an odd function"
+  },
+  {
+   "id": "em.calculus.series.sine",
+   "name": "taylor series expansion of sine"
+  },
+  {
+   "id": "em.calculus.series.square-wave",
+   "name": "constant fourier term of a square wave"
+  },
+  {
+   "id": "em.complex.analytic.conditions",
+   "name": "cauchy riemann conditions for an analytic function"
+  },
+  {
+   "id": "em.complex.analytic.conjugate",
+   "name": "harmonic conjugate of a given real or imaginary part"
+  },
+  {
+   "id": "em.complex.analytic.constants",
+   "name": "constants making a complex function analytic"
+  },
+  {
+   "id": "em.complex.analytic.not-analytic",
+   "name": "identify the function not analytic everywhere"
+  },
+  {
+   "id": "em.complex.contour.choose",
+   "name": "closed path giving a stated contour integral value"
+  },
+  {
+   "id": "em.complex.contour.pole",
+   "name": "contour integral around one enclosed simple pole"
+  },
+  {
+   "id": "em.complex.contour.real",
+   "name": "real integral by the residue theorem"
+  },
+  {
+   "id": "em.complex.contour.reciprocal",
+   "name": "complex integral of reciprocal between two points"
+  },
+  {
+   "id": "em.complex.number.argument",
+   "name": "argument of a quotient of complex numbers"
+  },
+  {
+   "id": "em.complex.number.modulus",
+   "name": "modulus of a complex quotient"
+  },
+  {
+   "id": "em.complex.number.power",
+   "name": "power of a complex number"
+  },
+  {
+   "id": "em.complex.number.product",
+   "name": "product of two complex numbers"
+  },
+  {
+   "id": "em.linear.eigen.action",
+   "name": "geometric effect of a matrix on its eigenvector"
+  },
+  {
+   "id": "em.linear.eigen.components",
+   "name": "sum of eigenvector components of a triangular matrix"
+  },
+  {
+   "id": "em.linear.eigen.distinct",
+   "name": "number of distinct eigenvalues of diagonal or triangular matrix"
+  },
+  {
+   "id": "em.linear.eigen.entry",
+   "name": "unknown matrix entry from eigenvalue sum and product"
+  },
+  {
+   "id": "em.linear.eigen.independent",
+   "name": "number of linearly independent eigenvectors of a matrix"
+  },
+  {
+   "id": "em.linear.eigen.orthogonal",
+   "name": "inner product of eigenvectors of a symmetric matrix"
+  },
+  {
+   "id": "em.linear.eigen.other-det",
+   "name": "other eigenvalue from the determinant and one eigenvalue"
+  },
+  {
+   "id": "em.linear.eigen.positive",
+   "name": "parameter condition for positive eigenvalues"
+  },
+  {
+   "id": "em.linear.eigen.product",
+   "name": "product of eigenvalues from the determinant"
+  },
+  {
+   "id": "em.linear.eigen.singular",
+   "name": "eigenvalue of a singular matrix"
+  },
+  {
+   "id": "em.linear.eigen.squared",
+   "name": "eigenvalue of a squared matrix"
+  },
+  {
+   "id": "em.linear.eigen.symmetric-nature",
+   "name": "nature of eigenvalues of a real symmetric matrix"
+  },
+  {
+   "id": "em.linear.eigen.trace",
+   "name": "sum of remaining eigenvalues from the trace"
+  },
+  {
+   "id": "em.linear.eigen.value",
+   "name": "eigenvalue of a given small numerical matrix"
+  },
+  {
+   "id": "em.linear.eigen.vector2x2",
+   "name": "eigenvector of a two by two matrix"
+  },
+  {
+   "id": "em.linear.matrix.complex-inverse",
+   "name": "inverse of a complex matrix"
+  },
+  {
+   "id": "em.linear.matrix.det-inverse",
+   "name": "determinant of an inverse matrix"
+  },
+  {
+   "id": "em.linear.matrix.det-scaled",
+   "name": "determinant of a scaled matrix"
+  },
+  {
+   "id": "em.linear.matrix.form",
+   "name": "matrix form of two linear equations"
+  },
+  {
+   "id": "em.linear.matrix.identity",
+   "name": "identify valid identity for arbitrary matrices"
+  },
+  {
+   "id": "em.linear.matrix.multiplication",
+   "name": "property of matrix multiplication"
+  },
+  {
+   "id": "em.linear.matrix.orthogonal-entry",
+   "name": "unknown entry of an orthogonal matrix"
+  },
+  {
+   "id": "em.linear.matrix.orthogonal-statement",
+   "name": "incorrect statement about an orthogonal matrix"
+  },
+  {
+   "id": "em.linear.matrix.skew",
+   "name": "definition of a skew symmetric matrix"
+  },
+  {
+   "id": "em.linear.matrix.split",
+   "name": "matrix from its symmetric and skew parts"
+  },
+  {
+   "id": "em.linear.matrix.swap",
+   "name": "effect of swapping two columns on determinant"
+  },
+  {
+   "id": "em.linear.matrix.symmetric-entry",
+   "name": "unknown entry making a matrix symmetric"
+  },
+  {
+   "id": "em.linear.system.count",
+   "name": "number of solutions of a given linear equation system"
+  },
+  {
+   "id": "em.linear.system.functions",
+   "name": "identify linearly dependent set of functions"
+  },
+  {
+   "id": "em.linear.system.homogeneous",
+   "name": "number or nature of solutions of a homogeneous system"
+  },
+  {
+   "id": "em.linear.system.nontrivial",
+   "name": "parameter giving nontrivial solutions of homogeneous equations"
+  },
+  {
+   "id": "em.linear.system.parameter",
+   "name": "constant making linear system consistent or infinitely solvable"
+  },
+  {
+   "id": "em.linear.system.rank",
+   "name": "rank of a three by three matrix"
+  },
+  {
+   "id": "em.linear.system.solve",
+   "name": "solve two linear equations"
+  },
+  {
+   "id": "em.linear.system.vectors",
+   "name": "linear dependence of three vectors"
+  },
+  {
+   "id": "em.numerical.integration.flywheel",
+   "name": "flywheel energy from torque data by simpson rule"
+  },
+  {
+   "id": "em.numerical.integration.match-order",
+   "name": "match integration rules with polynomial order"
+  },
+  {
+   "id": "em.numerical.integration.simpson",
+   "name": "simpson rule value of integral of given function"
+  },
+  {
+   "id": "em.numerical.integration.simpson-error",
+   "name": "percentage error of simpson rule against exact integral"
+  },
+  {
+   "id": "em.numerical.integration.trap-error",
+   "name": "error of trapezoidal rule against exact integral"
+  },
+  {
+   "id": "em.numerical.integration.trap-suited",
+   "name": "function type best integrated by trapezoidal rule"
+  },
+  {
+   "id": "em.numerical.integration.trap-table",
+   "name": "trapezoidal rule on tabulated data"
+  },
+  {
+   "id": "em.numerical.integration.trap-vs-simpson",
+   "name": "difference between trapezoidal and simpson results"
+  },
+  {
+   "id": "em.numerical.integration.trapezoidal",
+   "name": "trapezoidal rule value of integral of given function"
+  },
+  {
+   "id": "em.numerical.root.newton",
+   "name": "newton raphson iterate after one or two steps"
+  },
+  {
+   "id": "em.numerical.root.real-root",
+   "name": "real root of a transcendental equation"
+  },
+  {
+   "id": "em.numerical.step.central-error",
+   "name": "error of central difference derivative"
+  },
+  {
+   "id": "em.numerical.step.euler-stability",
+   "name": "stable step size of explicit euler scheme"
+  },
+  {
+   "id": "em.numerical.step.euler-value",
+   "name": "forward euler value after several steps"
+  },
+  {
+   "id": "em.numerical.step.gauss-seidel",
+   "name": "values after one gauss seidel iteration"
+  },
+  {
+   "id": "em.numerical.step.rk",
+   "name": "runge kutta increment for one step"
+  },
+  {
+   "id": "em.ode.classify.name",
+   "name": "name a given partial differential equation"
+  },
+  {
+   "id": "em.ode.classify.order-degree",
+   "name": "order and degree of a partial differential equation"
+  },
+  {
+   "id": "em.ode.classify.order-linearity",
+   "name": "order and linearity of a differential equation"
+  },
+  {
+   "id": "em.ode.first.bounded",
+   "name": "interval where separable equation solution stays bounded"
+  },
+  {
+   "id": "em.ode.first.exact",
+   "name": "solve an exact first order equation"
+  },
+  {
+   "id": "em.ode.first.linear",
+   "name": "solve linear first order equation with a condition"
+  },
+  {
+   "id": "em.ode.first.separable",
+   "name": "solve a separable first order equation"
+  },
+  {
+   "id": "em.ode.first.substitution",
+   "name": "solve first order equation by substitution"
+  },
+  {
+   "id": "em.ode.laplace.at-point",
+   "name": "laplace transform evaluated at a point"
+  },
+  {
+   "id": "em.ode.laplace.complex-exp",
+   "name": "laplace transform of a complex exponential"
+  },
+  {
+   "id": "em.ode.laplace.cosine",
+   "name": "laplace transform of a cosine"
+  },
+  {
+   "id": "em.ode.laplace.definition",
+   "name": "definition of the laplace transform"
+  },
+  {
+   "id": "em.ode.laplace.delta",
+   "name": "laplace transform of a shifted delta function"
+  },
+  {
+   "id": "em.ode.laplace.initial",
+   "name": "initial value of function from its laplace transform"
+  },
+  {
+   "id": "em.ode.laplace.integral",
+   "name": "laplace transform of an integral"
+  },
+  {
+   "id": "em.ode.laplace.inverse-fractions",
+   "name": "inverse laplace transform by partial fractions"
+  },
+  {
+   "id": "em.ode.laplace.inverse-sine",
+   "name": "inverse laplace transform giving a sine"
+  },
+  {
+   "id": "em.ode.laplace.ode",
+   "name": "laplace transform of solution of differential equation"
+  },
+  {
+   "id": "em.ode.laplace.pulse",
+   "name": "laplace transform of a rectangular pulse"
+  },
+  {
+   "id": "em.ode.laplace.shift",
+   "name": "laplace transform of function multiplied by an exponential"
+  },
+  {
+   "id": "em.ode.pde.harmonic-name",
+   "name": "name for solutions of the laplace equation"
+  },
+  {
+   "id": "em.ode.pde.laplace-square",
+   "name": "solution of laplace equation in square domain"
+  },
+  {
+   "id": "em.ode.pde.transport",
+   "name": "general solution of first order wave equation"
+  },
+  {
+   "id": "em.ode.second.bvp",
+   "name": "solve constant coefficient second order boundary value problem"
+  },
+  {
+   "id": "em.ode.second.count",
+   "name": "number of solutions of a boundary value problem"
+  },
+  {
+   "id": "em.ode.second.euler",
+   "name": "solve an euler cauchy equation"
+  },
+  {
+   "id": "em.ode.second.ivp",
+   "name": "solve constant coefficient second order initial value problem"
+  },
+  {
+   "id": "em.ode.second.wronskian",
+   "name": "wronskian of two solutions of oscillator equation"
+  },
+  {
+   "id": "em.probability.binomial.at-least-k",
+   "name": "probability of at least several successes in repeated trials"
+  },
+  {
+   "id": "em.probability.binomial.at-least-one",
+   "name": "probability of at least one success in repeated trials"
+  },
+  {
+   "id": "em.probability.binomial.exact",
+   "name": "probability of an exact number of successes in tosses"
+  },
+  {
+   "id": "em.probability.binomial.moments",
+   "name": "mean and variance formulas of binomial distribution"
+  },
+  {
+   "id": "em.probability.draws.at-least-one",
+   "name": "chance of at least one of a kind selected"
+  },
+  {
+   "id": "em.probability.draws.bayes",
+   "name": "probability student knew answer given correct response"
+  },
+  {
+   "id": "em.probability.draws.conditional",
+   "name": "conditional probability from joint and marginal probabilities"
+  },
+  {
+   "id": "em.probability.draws.no-replacement",
+   "name": "probability of specified items drawn without replacement"
+  },
+  {
+   "id": "em.probability.draws.total",
+   "name": "probability random person is employed by total probability"
+  },
+  {
+   "id": "em.probability.draws.vendors",
+   "name": "at least one success with unequal independent probabilities"
+  },
+  {
+   "id": "em.probability.moments.correlation",
+   "name": "correlation coefficient from zero variance of sum"
+  },
+  {
+   "id": "em.probability.moments.defectives",
+   "name": "mean and variance of number of defectives"
+  },
+  {
+   "id": "em.probability.moments.discrete-sd",
+   "name": "standard deviation of a discrete variable"
+  },
+  {
+   "id": "em.probability.moments.expected",
+   "name": "expected value of a discrete variable from its probabilities"
+  },
+  {
+   "id": "em.probability.moments.false-relation",
+   "name": "false relation of expectation and variance for independent variables"
+  },
+  {
+   "id": "em.probability.moments.mode",
+   "name": "mode of sample data"
+  },
+  {
+   "id": "em.probability.moments.mode-from-mean",
+   "name": "mode of data given its mean"
+  },
+  {
+   "id": "em.probability.moments.sum-sd",
+   "name": "standard deviation of a sum of dimensions"
+  },
+  {
+   "id": "em.probability.moments.uniform-sd",
+   "name": "standard deviation of a uniform variable"
+  },
+  {
+   "id": "em.probability.normal.above-mean",
+   "name": "share of normal population above the mean"
+  },
+  {
+   "id": "em.probability.normal.combination",
+   "name": "distribution of sum or difference of normal variables"
+  },
+  {
+   "id": "em.probability.normal.curves",
+   "name": "lowest variance among four normal density curves"
+  },
+  {
+   "id": "em.probability.normal.limit",
+   "name": "limiting distribution of sum of many samples"
+  },
+  {
+   "id": "em.probability.normal.negative",
+   "name": "probability that a normal variable is negative"
+  },
+  {
+   "id": "em.probability.normal.within",
+   "name": "percentage of normal distribution within given limits"
+  },
+  {
+   "id": "em.probability.poisson.equal-terms",
+   "name": "poisson probability from two equal probability terms"
+  },
+  {
+   "id": "em.probability.poisson.few",
+   "name": "poisson probability of fewer than a given count"
+  },
+  {
+   "id": "em.probability.poisson.interarrival",
+   "name": "probability of time to next arrival within given range"
+  },
+  {
+   "id": "em.probability.poisson.minimum",
+   "name": "distribution of minimum of two exponential variables"
+  },
+  {
+   "id": "em.probability.poisson.sd",
+   "name": "standard deviation of poisson distribution from its mean"
+  },
+  {
+   "id": "em.vector.algebra.orthogonal",
+   "name": "component of a vector orthogonal to another"
+  },
+  {
+   "id": "em.vector.algebra.triangle",
+   "name": "triangle area from position of its vertices"
+  },
+  {
+   "id": "em.vector.algebra.triple",
+   "name": "scalar triple product of given vectors"
+  },
+  {
+   "id": "em.vector.divcurl.curl",
+   "name": "curl of a given vector field"
+  },
+  {
+   "id": "em.vector.divcurl.divcurl",
+   "name": "divergence of the curl of a vector field"
+  },
+  {
+   "id": "em.vector.divcurl.divergence",
+   "name": "divergence of a given vector field"
+  },
+  {
+   "id": "em.vector.divcurl.identity",
+   "name": "identify valid identity involving divergence and curl"
+  },
+  {
+   "id": "em.vector.flux.closed",
+   "name": "flux through closed surface by divergence theorem"
+  },
+  {
+   "id": "em.vector.flux.curl",
+   "name": "surface integral of curl over a hemisphere"
+  },
+  {
+   "id": "em.vector.flux.shell",
+   "name": "flux of radial field over two concentric spheres"
+  },
+  {
+   "id": "em.vector.gradient.directional",
+   "name": "directional derivative of scalar field at a point"
+  },
+  {
+   "id": "em.vector.gradient.log-radius",
+   "name": "gradient of log of position vector magnitude"
+  },
+  {
+   "id": "em.vector.gradient.normal",
+   "name": "unit normal to a spherical surface"
+  },
+  {
+   "id": "em.vector.line.arc",
+   "name": "line integral along a quarter circle arc"
+  },
+  {
+   "id": "em.vector.line.closed",
+   "name": "line integral of vector field around a closed curve"
+  },
+  {
+   "id": "em.vector.line.potential",
+   "name": "line integral of a gradient field along curve"
+  },
+  {
+   "id": "fm.boundary.drag.carpower",
+   "name": "car speed at equal drag power after drag change"
+  },
+  {
+   "id": "fm.boundary.drag.terminal",
+   "name": "terminal velocity of a small sinking sphere"
+  },
+  {
+   "id": "fm.boundary.layer.blasius",
+   "name": "order and type of the blasius equation"
+  },
+  {
+   "id": "fm.boundary.layer.displacement",
+   "name": "displacement thickness from a sine velocity profile"
+  },
+  {
+   "id": "fm.boundary.layer.drag",
+   "name": "drag force on flat plate from friction coefficient"
+  },
+  {
+   "id": "fm.boundary.layer.halves",
+   "name": "drag ratio of front and rear plate halves"
+  },
+  {
+   "id": "fm.boundary.layer.massleaving",
+   "name": "mass leaving across boundary layer edge from mass balance"
+  },
+  {
+   "id": "fm.boundary.layer.shearvariation",
+   "name": "variation of wall shear along flat plate"
+  },
+  {
+   "id": "fm.boundary.layer.thickness",
+   "name": "laminar layer thickness after changing distance or speed"
+  },
+  {
+   "id": "fm.compressible.nozzle.choked",
+   "name": "effect of raised inlet pressure on choked convergent nozzle"
+  },
+  {
+   "id": "fm.compressible.nozzle.density",
+   "name": "exit density of converging diverging nozzle in isentropic flow"
+  },
+  {
+   "id": "fm.compressible.nozzle.massflow",
+   "name": "mass flow rate through a nozzle"
+  },
+  {
+   "id": "fm.compressible.stagnation.machspeed",
+   "name": "object speed from mach number and temperature"
+  },
+  {
+   "id": "fm.compressible.stagnation.supersonic",
+   "name": "cause of pressure rise in supersonic diverging flow"
+  },
+  {
+   "id": "fm.compressible.stagnation.temperature",
+   "name": "stagnation temperature of moving air"
+  },
+  {
+   "id": "fm.control.bernoulli.bent-tube",
+   "name": "flow through bent tube immersed in stream"
+  },
+  {
+   "id": "fm.control.bernoulli.cavitation",
+   "name": "maximum discharge through reducer without cavitation"
+  },
+  {
+   "id": "fm.control.bernoulli.contraction",
+   "name": "pressure change across reducing pipe or nozzle"
+  },
+  {
+   "id": "fm.control.bernoulli.drain",
+   "name": "time to drain tank to a level"
+  },
+  {
+   "id": "fm.control.bernoulli.euler",
+   "name": "pressure gradient from frictionless velocity field"
+  },
+  {
+   "id": "fm.control.bernoulli.falling",
+   "name": "diameter of falling water stream"
+  },
+  {
+   "id": "fm.control.bernoulli.jet-range",
+   "name": "striking distance of jet from tank hole"
+  },
+  {
+   "id": "fm.control.bernoulli.layered",
+   "name": "discharge velocity from tank with layered fluids"
+  },
+  {
+   "id": "fm.control.bernoulli.piston",
+   "name": "piston velocity as water drains through hole"
+  },
+  {
+   "id": "fm.control.bernoulli.siphon",
+   "name": "exit velocity of a siphon"
+  },
+  {
+   "id": "fm.control.bernoulli.stagnation",
+   "name": "stagnation pressure of nozzle jet on plate"
+  },
+  {
+   "id": "fm.control.bernoulli.validity",
+   "name": "validity of bernoulli within boundary layer"
+  },
+  {
+   "id": "fm.control.jet.diameter",
+   "name": "jet diameter from force on plate"
+  },
+  {
+   "id": "fm.control.jet.hole",
+   "name": "force holding plate with hole in jet"
+  },
+  {
+   "id": "fm.control.jet.pipe",
+   "name": "force on pipe by momentum balance"
+  },
+  {
+   "id": "fm.control.jet.spring",
+   "name": "jet velocity from plate spring deflection"
+  },
+  {
+   "id": "fm.control.jet.sprinkler",
+   "name": "steady rotation speed of a sprinkler"
+  },
+  {
+   "id": "fm.control.jet.wall",
+   "name": "force of tank jet on wall"
+  },
+  {
+   "id": "fm.control.mass.branch",
+   "name": "branch velocity in dividing channel from continuity"
+  },
+  {
+   "id": "fm.control.mass.entrain",
+   "name": "entrained flow rate into pipe from mass balance"
+  },
+  {
+   "id": "fm.control.mass.squeeze",
+   "name": "outflow velocity of fluid squeezed out by a moving plate"
+  },
+  {
+   "id": "fm.control.meter.pitot",
+   "name": "flow velocity from pitot tube reading"
+  },
+  {
+   "id": "fm.control.meter.pitot-head",
+   "name": "manometer head of pitot tube from velocity"
+  },
+  {
+   "id": "fm.control.meter.venturi",
+   "name": "inlet velocity from venturimeter pressures"
+  },
+  {
+   "id": "fm.dimensional.groups.count",
+   "name": "number of dimensionless groups from variables"
+  },
+  {
+   "id": "fm.dimensional.groups.froude",
+   "name": "meaning of froude number"
+  },
+  {
+   "id": "fm.dimensional.groups.match",
+   "name": "match flow types with dimensionless numbers"
+  },
+  {
+   "id": "fm.dimensional.model.force",
+   "name": "drag force on similar sphere under dynamic similarity"
+  },
+  {
+   "id": "fm.dimensional.model.velocity",
+   "name": "model velocity from reynolds similarity"
+  },
+  {
+   "id": "fm.kinematics.acceleration.convective",
+   "name": "flow type with only convective acceleration"
+  },
+  {
+   "id": "fm.kinematics.acceleration.particle",
+   "name": "total particle acceleration from given velocity field"
+  },
+  {
+   "id": "fm.kinematics.acceleration.plates",
+   "name": "radial acceleration of fluid between closing plates"
+  },
+  {
+   "id": "fm.kinematics.acceleration.pressure",
+   "name": "pressure gradient from inviscid velocity field"
+  },
+  {
+   "id": "fm.kinematics.acceleration.statements",
+   "name": "true statements on incompressibility and acceleration of velocity field"
+  },
+  {
+   "id": "fm.kinematics.acceleration.stream",
+   "name": "particle acceleration from stream function"
+  },
+  {
+   "id": "fm.kinematics.acceleration.temperature",
+   "name": "material derivative of temperature field"
+  },
+  {
+   "id": "fm.kinematics.continuity.choose",
+   "name": "choose incompressible irrotational velocity fields"
+  },
+  {
+   "id": "fm.kinematics.continuity.component",
+   "name": "velocity component satisfying incompressible continuity"
+  },
+  {
+   "id": "fm.kinematics.continuity.constants",
+   "name": "condition on velocity field coefficients for incompressible flow"
+  },
+  {
+   "id": "fm.kinematics.continuity.forced-vortex",
+   "name": "true statements on forced vortex flow"
+  },
+  {
+   "id": "fm.kinematics.continuity.match",
+   "name": "match velocity field equations with meanings"
+  },
+  {
+   "id": "fm.kinematics.continuity.momentum",
+   "name": "simplify momentum terms using incompressibility"
+  },
+  {
+   "id": "fm.kinematics.continuity.statements",
+   "name": "statements about properties of given plane velocity field"
+  },
+  {
+   "id": "fm.kinematics.continuity.vorticity",
+   "name": "vorticity of a given velocity field"
+  },
+  {
+   "id": "fm.kinematics.lines.angle",
+   "name": "angle between streamline and equipotential line"
+  },
+  {
+   "id": "fm.kinematics.lines.classify",
+   "name": "classify flow from particle paths"
+  },
+  {
+   "id": "fm.kinematics.lines.flow-rate",
+   "name": "flow rate between two streamlines from stream function"
+  },
+  {
+   "id": "fm.kinematics.lines.potential-slope",
+   "name": "slope of a potential line"
+  },
+  {
+   "id": "fm.kinematics.lines.statements",
+   "name": "true statements on streamlines"
+  },
+  {
+   "id": "fm.kinematics.lines.streamline",
+   "name": "streamline equation from velocity field"
+  },
+  {
+   "id": "fm.statics.buoyancy.balloon",
+   "name": "allowable weight of helium balloon"
+  },
+  {
+   "id": "fm.statics.buoyancy.floating",
+   "name": "metacentre stability condition of a floating body"
+  },
+  {
+   "id": "fm.statics.buoyancy.lift-cube",
+   "name": "liquid height to float a cube"
+  },
+  {
+   "id": "fm.statics.buoyancy.point",
+   "name": "point where the buoyant force acts"
+  },
+  {
+   "id": "fm.statics.buoyancy.rod-ball",
+   "name": "ball radius holding submerged hinged rod"
+  },
+  {
+   "id": "fm.statics.buoyancy.submerged",
+   "name": "stability condition of a submerged body"
+  },
+  {
+   "id": "fm.statics.buoyancy.two-liquids",
+   "name": "density of body floating between two liquids"
+  },
+  {
+   "id": "fm.statics.gate.mass",
+   "name": "minimum gate mass to stay closed against water"
+  },
+  {
+   "id": "fm.statics.gate.plug",
+   "name": "force to hold a semicylindrical plug"
+  },
+  {
+   "id": "fm.statics.pressure.barometer",
+   "name": "gauge pressure above barometer mercury column"
+  },
+  {
+   "id": "fm.statics.pressure.bubble",
+   "name": "pressure difference across an air bubble"
+  },
+  {
+   "id": "fm.statics.pressure.isothermal",
+   "name": "pressure variation with height in isothermal atmosphere"
+  },
+  {
+   "id": "fm.statics.pressure.manometer",
+   "name": "pressure difference by inverted manometer"
+  },
+  {
+   "id": "fm.statics.pressure.submarine",
+   "name": "submarine depth from absolute pressure"
+  },
+  {
+   "id": "fm.viscous.couette.bearing",
+   "name": "viscous friction force in a bearing gap"
+  },
+  {
+   "id": "fm.viscous.couette.definition",
+   "name": "definition of couette flow"
+  },
+  {
+   "id": "fm.viscous.couette.interface",
+   "name": "interface velocity of two fluid layers between plates"
+  },
+  {
+   "id": "fm.viscous.couette.shear",
+   "name": "shear stress between fixed and moving plates"
+  },
+  {
+   "id": "fm.viscous.laminar.ductdrop",
+   "name": "laminar pressure drop in a rectangular duct"
+  },
+  {
+   "id": "fm.viscous.laminar.flowratio",
+   "name": "laminar flow rate ratio of pipes at equal head loss"
+  },
+  {
+   "id": "fm.viscous.laminar.friction",
+   "name": "darcy friction factor for laminar pipe flow"
+  },
+  {
+   "id": "fm.viscous.laminar.inertia",
+   "name": "inertia to viscous force ratio in fully developed flow"
+  },
+  {
+   "id": "fm.viscous.laminar.lossratio",
+   "name": "laminar head loss ratio after velocity and diameter change"
+  },
+  {
+   "id": "fm.viscous.laminar.pipedrop",
+   "name": "laminar pressure drop in a long pipe"
+  },
+  {
+   "id": "fm.viscous.laminar.pipemean",
+   "name": "average velocity from laminar pipe velocity profile"
+  },
+  {
+   "id": "fm.viscous.laminar.platemean",
+   "name": "mean velocity between fixed plates from peak velocity"
+  },
+  {
+   "id": "fm.viscous.laminar.radiusvel",
+   "name": "velocity at a given radius in laminar pipe flow"
+  },
+  {
+   "id": "fm.viscous.laminar.wallshear",
+   "name": "wall shear from velocity at a radius in laminar pipe"
+  },
+  {
+   "id": "fm.viscous.loss.devcore",
+   "name": "core velocity ratio in developing channel flow from continuity"
+  },
+  {
+   "id": "fm.viscous.loss.devdrop",
+   "name": "pressure drop in developing channel flow"
+  },
+  {
+   "id": "fm.viscous.loss.devmean",
+   "name": "average velocity in developing pipe flow"
+  },
+  {
+   "id": "fm.viscous.loss.friction",
+   "name": "pipe head loss from given friction factor"
+  },
+  {
+   "id": "fm.viscous.loss.parallel",
+   "name": "flow and head loss in parallel pipes"
+  },
+  {
+   "id": "fm.viscous.loss.powerdrop",
+   "name": "pumping power from pipe pressure drop"
+  },
+  {
+   "id": "fm.viscous.loss.powerfriction",
+   "name": "pumping power from given friction factor"
+  },
+  {
+   "id": "fm.viscous.loss.scaling",
+   "name": "head loss ratio after changing pipe length and diameter"
+  },
+  {
+   "id": "fm.viscous.loss.sections",
+   "name": "head loss between pipe sections from energy balance"
+  },
+  {
+   "id": "fm.viscous.loss.series",
+   "name": "turbulent pressure drop ratio of pipes in series"
+  },
+  {
+   "id": "fm.viscous.turbulence.fluctuation",
+   "name": "time average of turbulent velocity fluctuation"
+  },
+  {
+   "id": "fm.viscous.turbulence.reynolds",
+   "name": "reynolds number of pipe flow from flow data"
+  },
+  {
+   "id": "fm.viscous.turbulence.statements",
+   "name": "statements on features of turbulent pipe flow"
+  },
+  {
+   "id": "ht.conduction.fin.configuration",
+   "name": "fin arrangement with highest effectiveness"
+  },
+  {
+   "id": "ht.conduction.fin.doubledk",
+   "name": "infinite fin heat ratio when conductivity doubles"
+  },
+  {
+   "id": "ht.conduction.fin.ideal",
+   "name": "fin heat loss from efficiency and effectiveness"
+  },
+  {
+   "id": "ht.conduction.fin.pinloss",
+   "name": "heat loss from a pin fin"
+  },
+  {
+   "id": "ht.conduction.generation.peak",
+   "name": "peak temperature in heat generating plate"
+  },
+  {
+   "id": "ht.conduction.generation.peaklocation",
+   "name": "location of peak temperature in heat generating plate"
+  },
+  {
+   "id": "ht.conduction.generation.rodrise",
+   "name": "centre to surface temperature difference in heated rod"
+  },
+  {
+   "id": "ht.conduction.generation.statements",
+   "name": "statements on wall with uniform heat generation"
+  },
+  {
+   "id": "ht.conduction.generation.surface",
+   "name": "surface temperature with uniform heat generation and convection"
+  },
+  {
+   "id": "ht.conduction.generation.threeslab",
+   "name": "outer face temperature of three slabs with generation"
+  },
+  {
+   "id": "ht.conduction.generation.variablek",
+   "name": "midplane temperature with generation and variable conductivity"
+  },
+  {
+   "id": "ht.conduction.generation.varying",
+   "name": "mid rod temperature with varying heat generation"
+  },
+  {
+   "id": "ht.conduction.radius.conductivity",
+   "name": "insulation conductivity on a heated wire"
+  },
+  {
+   "id": "ht.conduction.radius.critical",
+   "name": "critical radius of pipe insulation"
+  },
+  {
+   "id": "ht.conduction.radius.effect",
+   "name": "effect of added insulation on thin wire heat loss"
+  },
+  {
+   "id": "ht.conduction.radius.resistance",
+   "name": "radial thermal resistance of hollow cylinder"
+  },
+  {
+   "id": "ht.conduction.wall.area",
+   "name": "temperature profile with linearly varying area"
+  },
+  {
+   "id": "ht.conduction.wall.condensation",
+   "name": "wall thickness to prevent condensation"
+  },
+  {
+   "id": "ht.conduction.wall.effective",
+   "name": "effective conductivity of rods in series"
+  },
+  {
+   "id": "ht.conduction.wall.gradient",
+   "name": "temperature gradient in wall with variable conductivity"
+  },
+  {
+   "id": "ht.conduction.wall.heatloss",
+   "name": "heat loss through wall with convection"
+  },
+  {
+   "id": "ht.conduction.wall.interface",
+   "name": "interface temperature of composite wall"
+  },
+  {
+   "id": "ht.conduction.wall.layerk",
+   "name": "conductivity of one composite wall layer from heat flux"
+  },
+  {
+   "id": "ht.conduction.wall.radiation",
+   "name": "slab surface temperature with convection and radiation"
+  },
+  {
+   "id": "ht.conduction.wall.surface",
+   "name": "wall surface temperature with convection"
+  },
+  {
+   "id": "ht.conduction.wall.thickness",
+   "name": "wall thickness for given heat flux"
+  },
+  {
+   "id": "ht.convection.numbers.diffusivity",
+   "name": "name of momentum to thermal diffusivity ratio"
+  },
+  {
+   "id": "ht.convection.numbers.grashof",
+   "name": "meaning of grashof number"
+  },
+  {
+   "id": "ht.convection.numbers.match",
+   "name": "match dimensionless numbers with definitions"
+  },
+  {
+   "id": "ht.convection.numbers.nusselt",
+   "name": "physical meaning of nusselt number"
+  },
+  {
+   "id": "ht.convection.numbers.ratios",
+   "name": "prandtl and nusselt numbers from layer thickness ratios"
+  },
+  {
+   "id": "ht.convection.numbers.stanton",
+   "name": "stanton number in terms of other numbers"
+  },
+  {
+   "id": "ht.convection.plate.compare",
+   "name": "compare thermal and velocity layer thickness for air"
+  },
+  {
+   "id": "ht.convection.plate.cylinder",
+   "name": "location of minimum local coefficient around heated cylinder"
+  },
+  {
+   "id": "ht.convection.plate.height",
+   "name": "natural convection coefficient ratio for taller vertical plate"
+  },
+  {
+   "id": "ht.convection.plate.isothermal",
+   "name": "thermal boundary layer when plate and fluid temperatures equal"
+  },
+  {
+   "id": "ht.convection.plate.profile",
+   "name": "coefficient or nusselt number from wall temperature profile"
+  },
+  {
+   "id": "ht.convection.plate.slabgradient",
+   "name": "slab wall temperature gradient from air temperature profile"
+  },
+  {
+   "id": "ht.convection.plate.thickness",
+   "name": "thermal boundary layer thickness from prandtl number"
+  },
+  {
+   "id": "ht.convection.plate.velocity",
+   "name": "laminar plate coefficient change with free stream velocity"
+  },
+  {
+   "id": "ht.convection.tube.bulk",
+   "name": "bulk mean temperature from velocity and temperature profiles"
+  },
+  {
+   "id": "ht.convection.tube.correlation",
+   "name": "tube heat transfer coefficient from nusselt correlation"
+  },
+  {
+   "id": "ht.convection.tube.developed",
+   "name": "locations where pipe flow is thermally developed"
+  },
+  {
+   "id": "ht.convection.tube.exitwall",
+   "name": "exit wall temperature of tube under constant flux"
+  },
+  {
+   "id": "ht.convection.tube.nusselt",
+   "name": "compare laminar developed pipe nusselt numbers"
+  },
+  {
+   "id": "ht.convection.tube.varyingflux",
+   "name": "outlet bulk temperature with varying wall flux"
+  },
+  {
+   "id": "ht.exchangers.lmtd.area",
+   "name": "counterflow exchanger area from log mean difference"
+  },
+  {
+   "id": "ht.exchangers.lmtd.arearatio",
+   "name": "area ratio of counter to parallel flow exchanger"
+  },
+  {
+   "id": "ht.exchangers.lmtd.condenserheat",
+   "name": "condenser heat transfer rate from log mean difference"
+  },
+  {
+   "id": "ht.exchangers.lmtd.condensing",
+   "name": "log mean temperature difference with condensing steam"
+  },
+  {
+   "id": "ht.exchangers.lmtd.counter",
+   "name": "log mean temperature difference of counterflow exchanger"
+  },
+  {
+   "id": "ht.exchangers.lmtd.equalends",
+   "name": "flow arrangement with equal end temperature differences"
+  },
+  {
+   "id": "ht.exchangers.lmtd.fromeffectiveness",
+   "name": "counterflow log mean difference from given effectiveness"
+  },
+  {
+   "id": "ht.exchangers.lmtd.outlet",
+   "name": "cold outlet temperature from given log mean difference"
+  },
+  {
+   "id": "ht.exchangers.lmtd.parallel",
+   "name": "log mean temperature difference of parallel flow exchanger"
+  },
+  {
+   "id": "ht.exchangers.ntu.balanced",
+   "name": "outlet temperature of balanced counterflow exchanger"
+  },
+  {
+   "id": "ht.exchangers.ntu.condenserexpression",
+   "name": "condenser effectiveness expression in terms of ntu"
+  },
+  {
+   "id": "ht.exchangers.ntu.condenseroutlet",
+   "name": "condenser coolant outlet temperature by ntu"
+  },
+  {
+   "id": "ht.exchangers.ntu.effectiveness",
+   "name": "counterflow exchanger effectiveness from operating data"
+  },
+  {
+   "id": "ht.exchangers.ntu.flowrate",
+   "name": "tube flow rate from exchanger effectiveness"
+  },
+  {
+   "id": "ht.exchangers.ntu.maximum",
+   "name": "expression for maximum possible heat transfer"
+  },
+  {
+   "id": "ht.exchangers.ntu.relationoutlet",
+   "name": "cold outlet temperature from given effectiveness relation"
+  },
+  {
+   "id": "ht.radiation.exchange.furnace",
+   "name": "net radiation on black furnace wall"
+  },
+  {
+   "id": "ht.radiation.exchange.greyplates",
+   "name": "net radiation exchange between parallel grey plates"
+  },
+  {
+   "id": "ht.radiation.exchange.hemisphere",
+   "name": "net radiation exchange in hemispherical furnace"
+  },
+  {
+   "id": "ht.radiation.exchange.irradiation",
+   "name": "irradiation on black plate facing grey plate"
+  },
+  {
+   "id": "ht.radiation.exchange.plateflux",
+   "name": "heat flux through plate between black surfaces"
+  },
+  {
+   "id": "ht.radiation.exchange.shield",
+   "name": "heat reduction from one radiation shield"
+  },
+  {
+   "id": "ht.radiation.exchange.surroundings",
+   "name": "net radiation from black surface to surroundings"
+  },
+  {
+   "id": "ht.radiation.laws.opaque",
+   "name": "relation of radiative properties for opaque surface"
+  },
+  {
+   "id": "ht.radiation.laws.peakemissivity",
+   "name": "temperature for highest total emissivity by wien law"
+  },
+  {
+   "id": "ht.radiation.laws.powerscaling",
+   "name": "black body emissive power and temperature ratio"
+  },
+  {
+   "id": "ht.radiation.laws.solar",
+   "name": "plate equilibrium temperature under solar flux"
+  },
+  {
+   "id": "ht.radiation.laws.wien",
+   "name": "temperature from peak emission wavelength by wien law"
+  },
+  {
+   "id": "ht.radiation.view.hemisphere",
+   "name": "view factor of hemisphere to enclosed sphere"
+  },
+  {
+   "id": "ht.radiation.view.outerself",
+   "name": "self view factor of outer surface enclosing inner body"
+  },
+  {
+   "id": "ht.radiation.view.plates",
+   "name": "view factor between unequal parallel plates by symmetry"
+  },
+  {
+   "id": "ht.radiation.view.spheres",
+   "name": "view factor between enclosed and enclosing spheres"
+  },
+  {
+   "id": "ht.transient.lumped.coefficient",
+   "name": "convection coefficient from lumped cooling time"
+  },
+  {
+   "id": "ht.transient.lumped.rate",
+   "name": "convection coefficient from plate cooling rate"
+  },
+  {
+   "id": "ht.transient.lumped.temperature",
+   "name": "body temperature after given lumped cooling time"
+  },
+  {
+   "id": "ht.transient.lumped.time",
+   "name": "lumped cooling time of a solid body"
+  },
+  {
+   "id": "ht.transient.numbers.biot",
+   "name": "physical meaning of biot number"
+  },
+  {
+   "id": "ht.transient.numbers.fourier",
+   "name": "heating time ratio of shafts by equal fourier number"
+  },
+  {
+   "id": "ht.transient.numbers.gradient",
+   "name": "internal temperature gradient of cooling ball from resistance ratio"
+  },
+  {
+   "id": "ht.transient.numbers.heisler",
+   "name": "dimensionless parameters needed for heisler chart"
+  },
+  {
+   "id": "ie.inventory.eoq.annualcost",
+   "name": "annual ordering and holding cost"
+  },
+  {
+   "id": "ie.inventory.eoq.cycle",
+   "name": "time between orders from economic order quantity"
+  },
+  {
+   "id": "ie.inventory.eoq.holding",
+   "name": "annual holding cost at economic order quantity"
+  },
+  {
+   "id": "ie.inventory.eoq.orders",
+   "name": "number of economic orders per year"
+  },
+  {
+   "id": "ie.inventory.eoq.quantity",
+   "name": "economic order quantity from demand and costs"
+  },
+  {
+   "id": "ie.inventory.eoq.saving",
+   "name": "saving by changing to economic order quantity"
+  },
+  {
+   "id": "ie.inventory.eoq.vendors",
+   "name": "annual cost comparison of two vendors"
+  },
+  {
+   "id": "ie.inventory.reorder.point",
+   "name": "reorder point from demand and lead time"
+  },
+  {
+   "id": "ie.inventory.reorder.safety",
+   "name": "safety stock for normal lead time demand"
+  },
+  {
+   "id": "ie.inventory.variant.backorder",
+   "name": "maximum inventory with planned backorders"
+  },
+  {
+   "id": "ie.inventory.variant.batch",
+   "name": "economic batch quantity with finite production rate"
+  },
+  {
+   "id": "ie.inventory.variant.discount",
+   "name": "order quantity with quantity discounts"
+  },
+  {
+   "id": "ie.inventory.variant.interval",
+   "name": "production run frequency with finite rate"
+  },
+  {
+   "id": "ie.inventory.variant.peak",
+   "name": "maximum inventory with finite production rate"
+  },
+  {
+   "id": "ie.lp.dual.price",
+   "name": "dual price of a resource"
+  },
+  {
+   "id": "ie.lp.dual.slack",
+   "name": "shadow price of unused resource"
+  },
+  {
+   "id": "ie.lp.dual.write",
+   "name": "write dual of linear programme"
+  },
+  {
+   "id": "ie.lp.nature.nature",
+   "name": "nature or number of optimal solutions of linear programme"
+  },
+  {
+   "id": "ie.lp.nature.tableau",
+   "name": "optimality and uniqueness from final simplex tableau"
+  },
+  {
+   "id": "ie.lp.solve.difference",
+   "name": "difference between two optimal revenues"
+  },
+  {
+   "id": "ie.lp.solve.maximum",
+   "name": "maximum of linear objective under constraints"
+  },
+  {
+   "id": "ie.lp.solve.minimum",
+   "name": "minimum of linear objective under constraints"
+  },
+  {
+   "id": "ie.lp.solve.mix",
+   "name": "product mix giving maximum profit"
+  },
+  {
+   "id": "ie.lp.solve.points",
+   "name": "points examined by simplex method"
+  },
+  {
+   "id": "ie.lp.solve.profit",
+   "name": "maximum profit from two products"
+  },
+  {
+   "id": "ie.lp.solve.tableau",
+   "name": "objective value after one simplex iteration"
+  },
+  {
+   "id": "ie.lp.transport.assignment",
+   "name": "minimum total time of job machine assignment"
+  },
+  {
+   "id": "ie.lp.transport.basic",
+   "name": "number of basic variables in transportation problem"
+  },
+  {
+   "id": "ie.lp.transport.constant",
+   "name": "assignment optimum after constant added to row"
+  },
+  {
+   "id": "ie.lp.transport.northwest",
+   "name": "north west corner cost minus optimum cost"
+  },
+  {
+   "id": "ie.lp.transport.variables",
+   "name": "number of decision variables in assignment problem"
+  },
+  {
+   "id": "ie.network.crash.cost",
+   "name": "total cost after crashing project"
+  },
+  {
+   "id": "ie.network.crash.slope",
+   "name": "crashing cost slope formula"
+  },
+  {
+   "id": "ie.network.float.free",
+   "name": "free float and project duration"
+  },
+  {
+   "id": "ie.network.float.latest",
+   "name": "latest finish time of activity or node"
+  },
+  {
+   "id": "ie.network.float.maxduration",
+   "name": "longest activity duration without delaying project"
+  },
+  {
+   "id": "ie.network.float.slack",
+   "name": "slack of one activity in network"
+  },
+  {
+   "id": "ie.network.float.total",
+   "name": "total float of two activities"
+  },
+  {
+   "id": "ie.network.graph.length",
+   "name": "shortest path length in directed graph"
+  },
+  {
+   "id": "ie.network.graph.recursion",
+   "name": "recursive equation for shortest path"
+  },
+  {
+   "id": "ie.network.graph.spanning",
+   "name": "property of minimal spanning tree"
+  },
+  {
+   "id": "ie.network.path.duration",
+   "name": "project duration from activity network or precedence table"
+  },
+  {
+   "id": "ie.network.path.identify",
+   "name": "identify critical path from activity table"
+  },
+  {
+   "id": "ie.network.path.longer",
+   "name": "effect of longer activity on project duration"
+  },
+  {
+   "id": "ie.network.path.threetimes",
+   "name": "critical path duration from three time estimates"
+  },
+  {
+   "id": "ie.network.pert.deviation",
+   "name": "standard deviation of critical path"
+  },
+  {
+   "id": "ie.network.pert.distribution",
+   "name": "distribution assumed for activity time"
+  },
+  {
+   "id": "ie.network.pert.expected",
+   "name": "expected activity time formula"
+  },
+  {
+   "id": "ie.network.pert.probability",
+   "name": "probability of finishing project within given time"
+  },
+  {
+   "id": "ie.network.pert.project",
+   "name": "expected project time from three estimates"
+  },
+  {
+   "id": "ie.planning.aggregate.constraints",
+   "name": "capacity and inventory constraints of planning model"
+  },
+  {
+   "id": "ie.planning.aggregate.layout",
+   "name": "layout type of vehicle assembly line"
+  },
+  {
+   "id": "ie.planning.aggregate.outside",
+   "name": "decision not in aggregate planning"
+  },
+  {
+   "id": "ie.planning.aggregate.overtime",
+   "name": "overtime production in minimum cost plan"
+  },
+  {
+   "id": "ie.planning.aggregate.process",
+   "name": "most economical process for a batch size"
+  },
+  {
+   "id": "ie.planning.aggregate.profit",
+   "name": "monthly profit at partial capacity"
+  },
+  {
+   "id": "ie.planning.forecast.coefficient",
+   "name": "smoothing constant from forecast data"
+  },
+  {
+   "id": "ie.planning.forecast.compare",
+   "name": "compare forecasting methods on sales data"
+  },
+  {
+   "id": "ie.planning.forecast.constantrecent",
+   "name": "smoothing constant favouring recent demand"
+  },
+  {
+   "id": "ie.planning.forecast.constantstatements",
+   "name": "statements on smoothing constant choice"
+  },
+  {
+   "id": "ie.planning.forecast.equalweights",
+   "name": "name forecasting method with equal recent weights"
+  },
+  {
+   "id": "ie.planning.forecast.errormethod",
+   "name": "name forecasting method using forecast error"
+  },
+  {
+   "id": "ie.planning.forecast.mape",
+   "name": "mean absolute percentage error of forecast"
+  },
+  {
+   "id": "ie.planning.forecast.movingaverage",
+   "name": "moving average forecast over recent months"
+  },
+  {
+   "id": "ie.planning.forecast.smoothing",
+   "name": "next period forecast by exponential smoothing"
+  },
+  {
+   "id": "ie.planning.forecast.step",
+   "name": "moving average response to demand step"
+  },
+  {
+   "id": "ie.planning.mrp.capacity",
+   "name": "smallest capacity for component demand from product structure"
+  },
+  {
+   "id": "ie.planning.mrp.kanban",
+   "name": "concept associated with kanban"
+  },
+  {
+   "id": "ie.planning.mrp.leastunit",
+   "name": "plan cost by least unit cost lot sizing"
+  },
+  {
+   "id": "ie.planning.mrp.lotrule",
+   "name": "lot sizing rule for zero setup cost"
+  },
+  {
+   "id": "ie.planning.mrp.net",
+   "name": "net component requirement from product structure"
+  },
+  {
+   "id": "ie.planning.sequence.flowtime",
+   "name": "average flow time under shortest processing time rule"
+  },
+  {
+   "id": "ie.planning.sequence.holding",
+   "name": "job sequence minimising holding cost"
+  },
+  {
+   "id": "ie.planning.sequence.johnson",
+   "name": "two machine job sequence for minimum makespan"
+  },
+  {
+   "id": "ie.planning.sequence.late",
+   "name": "number of late jobs under earliest due date"
+  },
+  {
+   "id": "ie.planning.sequence.makespan",
+   "name": "two machine minimum makespan value"
+  },
+  {
+   "id": "ie.planning.sequence.tardiness",
+   "name": "tardiness under shortest processing time rule"
+  },
+  {
+   "id": "ie.queue.concept.arrivals",
+   "name": "distribution of number of random arrivals"
+  },
+  {
+   "id": "ie.queue.concept.interarrival",
+   "name": "inter arrival time density for poisson arrivals"
+  },
+  {
+   "id": "ie.queue.concept.little",
+   "name": "quantities related by little law"
+  },
+  {
+   "id": "ie.queue.concept.notation",
+   "name": "meaning of letters in queue notation"
+  },
+  {
+   "id": "ie.queue.concept.wip",
+   "name": "work in process change by little law"
+  },
+  {
+   "id": "ie.queue.single.finite",
+   "name": "service rate for finite queue"
+  },
+  {
+   "id": "ie.queue.single.idle",
+   "name": "facility idle time per shift"
+  },
+  {
+   "id": "ie.queue.single.number",
+   "name": "expected number of jobs in single server system"
+  },
+  {
+   "id": "ie.queue.single.wait",
+   "name": "average waiting time in single server queue"
+  },
+  {
+   "id": "mach.advanced.ecm.alloy",
+   "name": "alloy composition from electrochemical removal rate"
+  },
+  {
+   "id": "mach.advanced.ecm.current",
+   "name": "current needed for electrochemical hole"
+  },
+  {
+   "id": "mach.advanced.ecm.feed",
+   "name": "largest feed rate with rough electrodes"
+  },
+  {
+   "id": "mach.advanced.ecm.gap",
+   "name": "electrochemical removal rate from gap and voltage"
+  },
+  {
+   "id": "mach.advanced.ecm.principle",
+   "name": "governing principle of electrochemical machining"
+  },
+  {
+   "id": "mach.advanced.ecm.rate",
+   "name": "electrochemical removal rate of a pure metal"
+  },
+  {
+   "id": "mach.advanced.ecm.second",
+   "name": "electrochemical removal rate of second metal by comparison"
+  },
+  {
+   "id": "mach.advanced.edm.capacitance",
+   "name": "capacitance of relaxation circuit from average spark power"
+  },
+  {
+   "id": "mach.advanced.edm.conductivity",
+   "name": "conductivity conditions for wire cut process"
+  },
+  {
+   "id": "mach.advanced.edm.energy",
+   "name": "energy per spark from capacitance"
+  },
+  {
+   "id": "mach.advanced.edm.time",
+   "name": "time to machine a hole by electric discharge"
+  },
+  {
+   "id": "mach.advanced.edm.trends",
+   "name": "effect of thermal properties on wear and removal"
+  },
+  {
+   "id": "mach.advanced.grinding.energy",
+   "name": "specific grinding energy from tangential force"
+  },
+  {
+   "id": "mach.advanced.grinding.force",
+   "name": "tangential grinding force from specific energy"
+  },
+  {
+   "id": "mach.advanced.grinding.ratio",
+   "name": "meaning of grinding ratio"
+  },
+  {
+   "id": "mach.advanced.grinding.wheel",
+   "name": "choose grinding wheel specification for brass"
+  },
+  {
+   "id": "mach.advanced.match.ablation",
+   "name": "process that works by ablation"
+  },
+  {
+   "id": "mach.advanced.match.horn",
+   "name": "process using a tapered horn"
+  },
+  {
+   "id": "mach.advanced.match.matchfeatures",
+   "name": "match non traditional processes with characteristics"
+  },
+  {
+   "id": "mach.advanced.match.matchmechanism",
+   "name": "match non traditional processes with removal mechanisms"
+  },
+  {
+   "id": "mach.advanced.match.matchparts",
+   "name": "match parts with non traditional processes"
+  },
+  {
+   "id": "mach.advanced.match.mechanism",
+   "name": "removal mechanism of a named non traditional process"
+  },
+  {
+   "id": "mach.advanced.match.melting",
+   "name": "processes that melt the workpiece"
+  },
+  {
+   "id": "mach.advanced.match.squarehole",
+   "name": "process for deep square hole"
+  },
+  {
+   "id": "mach.advanced.match.thermal",
+   "name": "identify process removing material by heat"
+  },
+  {
+   "id": "mach.advanced.match.vacuum",
+   "name": "process requiring vacuum"
+  },
+  {
+   "id": "mach.advanced.usm.feedforce",
+   "name": "ultrasonic removal rate against feed force"
+  },
+  {
+   "id": "mach.advanced.usm.standoff",
+   "name": "abrasive jet removal rate against standoff distance"
+  },
+  {
+   "id": "mach.advanced.usm.statement",
+   "name": "true statement on ultrasonic machining"
+  },
+  {
+   "id": "mach.cutting.economy.breakeven",
+   "name": "cutting speed giving equal life of two tools"
+  },
+  {
+   "id": "mach.cutting.economy.maxproduction",
+   "name": "tool life for maximum production rate"
+  },
+  {
+   "id": "mach.cutting.economy.mincost",
+   "name": "cutting speed for minimum total cost"
+  },
+  {
+   "id": "mach.cutting.economy.toolcost",
+   "name": "tool cost at maximum production rate"
+  },
+  {
+   "id": "mach.cutting.energy.friction",
+   "name": "ratio of friction energy to total cutting energy"
+  },
+  {
+   "id": "mach.cutting.energy.pressure",
+   "name": "specific cutting pressure in turning"
+  },
+  {
+   "id": "mach.cutting.energy.thrust",
+   "name": "cutting power from thrust force and friction"
+  },
+  {
+   "id": "mach.cutting.energy.tube",
+   "name": "power to turn thin tube from specific energy"
+  },
+  {
+   "id": "mach.cutting.finish.edge",
+   "name": "cutting edge angle from rake angles"
+  },
+  {
+   "id": "mach.cutting.finish.rake",
+   "name": "why large rake angle improves finish"
+  },
+  {
+   "id": "mach.cutting.finish.roughness",
+   "name": "turned surface roughness from feed and tool angles"
+  },
+  {
+   "id": "mach.cutting.finish.wear",
+   "name": "reason hard cutting tools wear"
+  },
+  {
+   "id": "mach.cutting.force.edge",
+   "name": "cutting force change with edge angle"
+  },
+  {
+   "id": "mach.cutting.force.friction",
+   "name": "tool chip friction coefficient from measured forces"
+  },
+  {
+   "id": "mach.cutting.force.frictionangle",
+   "name": "effect of friction angle on cutting force"
+  },
+  {
+   "id": "mach.cutting.force.fromstrength",
+   "name": "cutting force from shear strength and angles"
+  },
+  {
+   "id": "mach.cutting.force.merchantforces",
+   "name": "cutting and friction forces by merchant theory"
+  },
+  {
+   "id": "mach.cutting.force.merchantfriction",
+   "name": "friction coefficient by merchant minimum force relation"
+  },
+  {
+   "id": "mach.cutting.force.milling",
+   "name": "maximum force per tooth in slab milling"
+  },
+  {
+   "id": "mach.cutting.force.normal",
+   "name": "normal force at chip tool interface"
+  },
+  {
+   "id": "mach.cutting.force.rakedirection",
+   "name": "rake angle from force directions"
+  },
+  {
+   "id": "mach.cutting.force.reduce",
+   "name": "how to reduce tool chip friction"
+  },
+  {
+   "id": "mach.cutting.force.shear",
+   "name": "shear force from cutting force components"
+  },
+  {
+   "id": "mach.cutting.force.shearboth",
+   "name": "shear plane angle and shear force"
+  },
+  {
+   "id": "mach.cutting.force.specific",
+   "name": "main cutting force from specific energy"
+  },
+  {
+   "id": "mach.cutting.force.strengthcutting",
+   "name": "shear strength from measured cutting forces"
+  },
+  {
+   "id": "mach.cutting.force.strengthshear",
+   "name": "shear strength from shear force in orthogonal turning"
+  },
+  {
+   "id": "mach.cutting.life.another",
+   "name": "tool life at another speed from test data"
+  },
+  {
+   "id": "mach.cutting.life.constants",
+   "name": "taylor exponent and constant from two tests"
+  },
+  {
+   "id": "mach.cutting.life.exponent",
+   "name": "taylor exponent from tool life ratio on speed doubling"
+  },
+  {
+   "id": "mach.cutting.life.extended",
+   "name": "tool life after changing speed feed and depth"
+  },
+  {
+   "id": "mach.cutting.life.halved",
+   "name": "tool life ratio when cutting speed is halved"
+  },
+  {
+   "id": "mach.cutting.life.holes",
+   "name": "holes per drill at another speed"
+  },
+  {
+   "id": "mach.cutting.life.speed",
+   "name": "cutting speed for given tool life"
+  },
+  {
+   "id": "mach.cutting.shear.angle",
+   "name": "shear angle from chip thickness ratio"
+  },
+  {
+   "id": "mach.cutting.shear.angleratio",
+   "name": "ratio of shear angles from chip thickness range"
+  },
+  {
+   "id": "mach.cutting.shear.length",
+   "name": "shear angle from chip length ratio"
+  },
+  {
+   "id": "mach.cutting.shear.minimum",
+   "name": "minimum shear strain at zero rake"
+  },
+  {
+   "id": "mach.cutting.shear.rate",
+   "name": "shear strain rate in orthogonal cutting"
+  },
+  {
+   "id": "mach.cutting.shear.strain",
+   "name": "shear strain from chip thickness ratio"
+  },
+  {
+   "id": "mach.cutting.shear.uncut",
+   "name": "uncut chip thickness from cutting edge angle"
+  },
+  {
+   "id": "mach.tools.removal.drilling",
+   "name": "drilling power from specific energy"
+  },
+  {
+   "id": "mach.tools.removal.shaping",
+   "name": "average shaping power from specific energy"
+  },
+  {
+   "id": "mach.tools.removal.turning",
+   "name": "material removal rate in turning"
+  },
+  {
+   "id": "mach.tools.select.gearbox",
+   "name": "lathe feed gearbox placement for thread cutting"
+  },
+  {
+   "id": "mach.tools.select.generatrix",
+   "name": "surface formed by generatrix and directrix"
+  },
+  {
+   "id": "mach.tools.select.holding",
+   "name": "holding an odd shaped workpiece on lathe"
+  },
+  {
+   "id": "mach.tools.select.internalgear",
+   "name": "process for making internal gears"
+  },
+  {
+   "id": "mach.tools.select.knurling",
+   "name": "identify the knurling operation"
+  },
+  {
+   "id": "mach.tools.select.leadscrew",
+   "name": "lead screw speed for thread cutting"
+  },
+  {
+   "id": "mach.tools.select.match",
+   "name": "match machine tools with operations"
+  },
+  {
+   "id": "mach.tools.select.sequence",
+   "name": "sequence of operations for large finished hole"
+  },
+  {
+   "id": "mach.tools.time.drilling",
+   "name": "drilling time with approach and overrun"
+  },
+  {
+   "id": "mach.tools.time.feedrate",
+   "name": "expression for feed rate in slab milling"
+  },
+  {
+   "id": "mach.tools.time.shaping",
+   "name": "shaping time ratio of two machines"
+  },
+  {
+   "id": "mach.tools.time.slab",
+   "name": "slab milling time with approach"
+  },
+  {
+   "id": "mach.tools.time.slot",
+   "name": "slot milling time"
+  },
+  {
+   "id": "mach.tools.time.turning",
+   "name": "turning time from speed and feed"
+  },
+  {
+   "id": "mat.properties.curve.brittle",
+   "name": "stress strain curve of brittle materials"
+  },
+  {
+   "id": "mat.properties.curve.compliance",
+   "name": "failure strain corrected for machine compliance"
+  },
+  {
+   "id": "mat.properties.curve.label",
+   "name": "label points on mild steel stress strain curve"
+  },
+  {
+   "id": "mat.properties.curve.toughness",
+   "name": "meaning of toughness"
+  },
+  {
+   "id": "mat.properties.curve.toughnessarea",
+   "name": "toughness from area under stress strain curve"
+  },
+  {
+   "id": "mat.properties.curve.uts",
+   "name": "meaning of ultimate tensile strength"
+  },
+  {
+   "id": "mat.properties.strain.compression",
+   "name": "true strain of compressed cylinder from height change"
+  },
+  {
+   "id": "mat.properties.strain.convert",
+   "name": "true strain from engineering strain"
+  },
+  {
+   "id": "mat.properties.strain.exponent",
+   "name": "range of strain hardening exponent"
+  },
+  {
+   "id": "mat.properties.strain.linear",
+   "name": "true stress behaviour under linear hardening"
+  },
+  {
+   "id": "mat.properties.strain.necking",
+   "name": "cross sectional area at onset of necking"
+  },
+  {
+   "id": "mat.properties.strain.rate",
+   "name": "true strain rate of elongating rod"
+  },
+  {
+   "id": "mat.properties.strain.stages",
+   "name": "total true strain after stretching and compressing"
+  },
+  {
+   "id": "mat.properties.unload.partial",
+   "name": "strain after partial elastic unloading"
+  },
+  {
+   "id": "mat.properties.unload.reload",
+   "name": "yield stress on reloading after strain hardening"
+  },
+  {
+   "id": "mat.properties.unload.split",
+   "name": "elastic and plastic strain from unloading"
+  },
+  {
+   "id": "mat.properties.unload.thickness",
+   "name": "final thickness after elastic recovery"
+  },
+  {
+   "id": "mat.structure.crystal.fccslip",
+   "name": "atoms per cell and slip systems of fcc"
+  },
+  {
+   "id": "mat.structure.crystal.latticepoints",
+   "name": "lattice points per cubic unit cell"
+  },
+  {
+   "id": "mat.structure.crystal.name",
+   "name": "crystal structure of a named metal or phase"
+  },
+  {
+   "id": "mat.structure.crystal.packing",
+   "name": "packing factor of body centred cubic structure"
+  },
+  {
+   "id": "mat.structure.crystal.property",
+   "name": "property governed only by crystal structure"
+  },
+  {
+   "id": "mat.structure.phase.castiron",
+   "name": "name cast iron with all carbon combined"
+  },
+  {
+   "id": "mat.structure.phase.eutectoid",
+   "name": "identify the eutectoid reaction"
+  },
+  {
+   "id": "mat.structure.phase.ferrite",
+   "name": "proeutectoid ferrite fraction by lever rule"
+  },
+  {
+   "id": "mat.structure.phase.freezing",
+   "name": "solidification range from binary phase diagram"
+  },
+  {
+   "id": "mat.structure.phase.lever",
+   "name": "solid and liquid fractions by lever rule"
+  },
+  {
+   "id": "mat.structure.phase.lowcarbon",
+   "name": "name of steel below eutectoid carbon"
+  },
+  {
+   "id": "mat.structure.phase.solutionizing",
+   "name": "fastest solutionizing temperature from phase diagram"
+  },
+  {
+   "id": "mat.structure.phase.statement",
+   "name": "incorrect statement on phase diagrams"
+  },
+  {
+   "id": "mat.structure.treatment.hardenability",
+   "name": "meaning of hardenability of steel"
+  },
+  {
+   "id": "mat.structure.treatment.jominy",
+   "name": "purpose of jominy end quench test"
+  },
+  {
+   "id": "mat.structure.treatment.match",
+   "name": "match heat treatments with effects"
+  },
+  {
+   "id": "mat.structure.treatment.normalizing",
+   "name": "heating and cooling of steel in normalizing"
+  },
+  {
+   "id": "mat.structure.treatment.surface",
+   "name": "identify surface hardening processes"
+  },
+  {
+   "id": "mat.structure.treatment.tempering",
+   "name": "heat treatment reducing martensite brittleness"
+  },
+  {
+   "id": "md.bearings.journal.power",
+   "name": "friction power loss in journal bearing"
+  },
+  {
+   "id": "md.bearings.journal.sommerfeld",
+   "name": "sommerfeld number of a journal bearing"
+  },
+  {
+   "id": "md.bearings.journal.torque",
+   "name": "viscous friction torque in journal bearing"
+  },
+  {
+   "id": "md.bearings.rolling.life",
+   "name": "ball bearing life from load and load rating"
+  },
+  {
+   "id": "md.bearings.rolling.life-ratio",
+   "name": "ball bearing life ratio from load ratio"
+  },
+  {
+   "id": "md.bearings.rolling.load",
+   "name": "bearing load for a new life"
+  },
+  {
+   "id": "md.bearings.rolling.thrust",
+   "name": "bearing not suited to thrust load"
+  },
+  {
+   "id": "md.clutch.band.tension",
+   "name": "maximum tension in band brake"
+  },
+  {
+   "id": "md.clutch.band.torque",
+   "name": "braking torque of a band brake"
+  },
+  {
+   "id": "md.clutch.clutch.pressure",
+   "name": "clutch torque with uniform pressure"
+  },
+  {
+   "id": "md.clutch.clutch.ratio",
+   "name": "clutch force ratio between uniform pressure and wear"
+  },
+  {
+   "id": "md.clutch.clutch.varying",
+   "name": "clutch pressure with radially varying friction"
+  },
+  {
+   "id": "md.clutch.clutch.wear",
+   "name": "clutch torque by uniform wear"
+  },
+  {
+   "id": "md.clutch.shoe.dimension",
+   "name": "block brake dimension for given torque"
+  },
+  {
+   "id": "md.clutch.shoe.self-energizing",
+   "name": "rotation direction for self energizing shoe brake"
+  },
+  {
+   "id": "md.clutch.shoe.torque",
+   "name": "braking torque of a short shoe or block brake"
+  },
+  {
+   "id": "md.elements.gear.lewis-power",
+   "name": "gear power from lewis bending stress"
+  },
+  {
+   "id": "md.elements.gear.radial",
+   "name": "radial force on a spur gear"
+  },
+  {
+   "id": "md.elements.gear.resultant",
+   "name": "total tooth force on gear from transmitted power"
+  },
+  {
+   "id": "md.elements.gear.stress",
+   "name": "gear tooth bending stress with form or geometry factor"
+  },
+  {
+   "id": "md.elements.gear.tangential",
+   "name": "tangential tooth force from power and speed"
+  },
+  {
+   "id": "md.elements.shaft.diameter",
+   "name": "shaft diameter under bending and torsion"
+  },
+  {
+   "id": "md.elements.shaft.helical",
+   "name": "stresses in shaft carrying helical gear"
+  },
+  {
+   "id": "md.elements.shaft.property",
+   "name": "strength property used with bending torsion formula"
+  },
+  {
+   "id": "md.elements.spring.distribution",
+   "name": "identify shear stress distribution in spring wire"
+  },
+  {
+   "id": "md.elements.spring.factors",
+   "name": "what helical spring stiffness does not depend on"
+  },
+  {
+   "id": "md.elements.spring.scaling",
+   "name": "spring stiffness change with wire or coil diameter"
+  },
+  {
+   "id": "md.elements.spring.stress-scaling",
+   "name": "spring shear stress after doubling diameters"
+  },
+  {
+   "id": "md.failure.concept.energy",
+   "name": "energy basis of von mises stress"
+  },
+  {
+   "id": "md.failure.concept.incorrect",
+   "name": "incorrect statement on failure theories"
+  },
+  {
+   "id": "md.failure.concept.match",
+   "name": "match failure theories with yield loci"
+  },
+  {
+   "id": "md.failure.concept.two-states",
+   "name": "compare yielding of two stress states by distortion energy"
+  },
+  {
+   "id": "md.failure.safety.compare",
+   "name": "compare tresca and von mises safety factors"
+  },
+  {
+   "id": "md.failure.safety.mises-torsion",
+   "name": "von mises safety factor in torsion"
+  },
+  {
+   "id": "md.failure.safety.mises-yield",
+   "name": "yield stress by von mises criterion"
+  },
+  {
+   "id": "md.failure.safety.plane-strain",
+   "name": "stress at yielding by tresca in plane strain"
+  },
+  {
+   "id": "md.failure.safety.shear-yield",
+   "name": "shear yield stress by von mises"
+  },
+  {
+   "id": "md.failure.safety.specimens",
+   "name": "which loaded bars fail by tresca"
+  },
+  {
+   "id": "md.failure.safety.tresca",
+   "name": "safety factor by maximum shear stress theory"
+  },
+  {
+   "id": "md.failure.safety.yield-load",
+   "name": "load at yield by distortion energy"
+  },
+  {
+   "id": "md.fatigue.concept.amplitude",
+   "name": "stress amplitude from extreme stresses"
+  },
+  {
+   "id": "md.fatigue.concept.factors",
+   "name": "surface and size effect on endurance limit"
+  },
+  {
+   "id": "md.fatigue.concept.graph",
+   "name": "stress amplitude and ratio from a graph"
+  },
+  {
+   "id": "md.fatigue.concept.improve",
+   "name": "ways to improve shaft fatigue strength"
+  },
+  {
+   "id": "md.fatigue.concept.ratio",
+   "name": "stress ratio from mean and minimum stress"
+  },
+  {
+   "id": "md.fatigue.concept.residual",
+   "name": "effect of residual compression on fatigue life"
+  },
+  {
+   "id": "md.fatigue.criterion.allowable",
+   "name": "allowable reversed stress from endurance limit and safety factor"
+  },
+  {
+   "id": "md.fatigue.criterion.conservative",
+   "name": "most conservative fatigue failure criterion"
+  },
+  {
+   "id": "md.fatigue.criterion.goodman",
+   "name": "safety factor by goodman criterion"
+  },
+  {
+   "id": "md.fatigue.criterion.goodman-size",
+   "name": "square bar size by modified goodman"
+  },
+  {
+   "id": "md.fatigue.criterion.reversed",
+   "name": "safety factor under fully reversed stress from endurance limit"
+  },
+  {
+   "id": "md.fatigue.criterion.soderberg",
+   "name": "soderberg safety factor under fluctuating axial load"
+  },
+  {
+   "id": "md.fatigue.criterion.soderberg-area",
+   "name": "bar area by soderberg criterion"
+  },
+  {
+   "id": "md.fatigue.sn.life",
+   "name": "cycles to failure at given alternating stress"
+  },
+  {
+   "id": "md.fatigue.sn.stress",
+   "name": "stress amplitude for given finite life"
+  },
+  {
+   "id": "md.joints.direct.bolt-size",
+   "name": "bolt size in direct shear"
+  },
+  {
+   "id": "md.joints.direct.crushing",
+   "name": "crushing load of riveted joint"
+  },
+  {
+   "id": "md.joints.direct.pretension",
+   "name": "purpose of pretensioning a bolted joint"
+  },
+  {
+   "id": "md.joints.direct.rivet-shear",
+   "name": "direct shear stress in bracket rivets"
+  },
+  {
+   "id": "md.joints.direct.stiffness",
+   "name": "effective stiffness of a clamping bolt"
+  },
+  {
+   "id": "md.joints.direct.tearing",
+   "name": "tearing load of riveted plates"
+  },
+  {
+   "id": "md.joints.direct.thickness",
+   "name": "plate thickness against tearing in riveted joint"
+  },
+  {
+   "id": "md.joints.eccentric.components",
+   "name": "primary and secondary shear loads on bolt"
+  },
+  {
+   "id": "md.joints.eccentric.resultant",
+   "name": "resultant shear load on bolt in eccentric joint"
+  },
+  {
+   "id": "md.joints.eccentric.rivet-area",
+   "name": "rivet area for eccentric bracket load"
+  },
+  {
+   "id": "md.joints.eccentric.stress",
+   "name": "shear stress in bolt of eccentric joint"
+  },
+  {
+   "id": "md.joints.eccentric.torque",
+   "name": "bolt shear stress from applied torque"
+  },
+  {
+   "id": "md.joints.weld.butt",
+   "name": "butt weld load capacity with undercut"
+  },
+  {
+   "id": "md.joints.weld.size",
+   "name": "fillet weld size for a loaded cantilever"
+  },
+  {
+   "id": "md.joints.weld.transverse",
+   "name": "allowable load on transverse fillet weld"
+  },
+  {
+   "id": "mech.dynamics.energy.annular",
+   "name": "kinetic energy of a rolling annular disc"
+  },
+  {
+   "id": "mech.dynamics.energy.bowl",
+   "name": "speed at bottom of a smooth bowl"
+  },
+  {
+   "id": "mech.dynamics.energy.brake",
+   "name": "energy absorbed in stopping a lowered mass"
+  },
+  {
+   "id": "mech.dynamics.energy.cord",
+   "name": "block speed when elastic cord stretches"
+  },
+  {
+   "id": "mech.dynamics.energy.incline",
+   "name": "distance slid down a rough incline"
+  },
+  {
+   "id": "mech.dynamics.energy.lagrangian",
+   "name": "lagrangian of cart with hanging rod"
+  },
+  {
+   "id": "mech.dynamics.energy.rubber",
+   "name": "energy stored in a stretched nonlinear band"
+  },
+  {
+   "id": "mech.dynamics.energy.spring-stick",
+   "name": "spring compression after blocks stick together"
+  },
+  {
+   "id": "mech.dynamics.energy.tube",
+   "name": "distance travelled by ball in frictionless tube"
+  },
+  {
+   "id": "mech.dynamics.impact.angular-rate",
+   "name": "rate of change of angular momentum about mass centre"
+  },
+  {
+   "id": "mech.dynamics.impact.bounces",
+   "name": "total time of repeated bounces"
+  },
+  {
+   "id": "mech.dynamics.impact.conserved",
+   "name": "quantity conserved in an inelastic collision"
+  },
+  {
+   "id": "mech.dynamics.impact.elastic-speed",
+   "name": "ball speeds after an elastic collision"
+  },
+  {
+   "id": "mech.dynamics.impact.plastic-e",
+   "name": "restitution coefficient when bodies move together after impact"
+  },
+  {
+   "id": "mech.dynamics.impact.rebound",
+   "name": "rebound height after loss of speed"
+  },
+  {
+   "id": "mech.dynamics.impact.rod-stick",
+   "name": "angular velocity after mass sticks to rod"
+  },
+  {
+   "id": "mech.dynamics.impact.topple",
+   "name": "minimum impulse to topple a pinned block"
+  },
+  {
+   "id": "mech.dynamics.impact.unknown-mass",
+   "name": "unknown mass from an elastic collision"
+  },
+  {
+   "id": "mech.dynamics.impact.wall",
+   "name": "momentum change in elastic wall collision"
+  },
+  {
+   "id": "mech.dynamics.particle.brake-torque",
+   "name": "braking torque to stop a vehicle"
+  },
+  {
+   "id": "mech.dynamics.particle.curve",
+   "name": "normal force at lowest point of curved path"
+  },
+  {
+   "id": "mech.dynamics.particle.drag",
+   "name": "velocity under speed dependent deceleration"
+  },
+  {
+   "id": "mech.dynamics.particle.growing-force",
+   "name": "block speed under time varying force"
+  },
+  {
+   "id": "mech.dynamics.particle.polar",
+   "name": "kinetic energy from trajectory in polar coordinates"
+  },
+  {
+   "id": "mech.dynamics.particle.pulley",
+   "name": "string tension with two weights on pulley"
+  },
+  {
+   "id": "mech.dynamics.particle.slide-time",
+   "name": "sliding time down a rough incline"
+  },
+  {
+   "id": "mech.dynamics.particle.swimmer",
+   "name": "still water speed from two river trip times"
+  },
+  {
+   "id": "mech.dynamics.particle.vt-plot",
+   "name": "distance from a velocity time plot"
+  },
+  {
+   "id": "mech.dynamics.rigid.bullet",
+   "name": "bullet spin rate from helix pitch and speed"
+  },
+  {
+   "id": "mech.dynamics.rigid.extending",
+   "name": "tip speed of an extending rotating rod"
+  },
+  {
+   "id": "mech.dynamics.rigid.link-acc",
+   "name": "resultant acceleration of end of rotating link"
+  },
+  {
+   "id": "mech.dynamics.rigid.midpoint",
+   "name": "midpoint velocity of rod between two sliders"
+  },
+  {
+   "id": "mech.dynamics.rigid.point-acc",
+   "name": "acceleration of a point on a rigid body"
+  },
+  {
+   "id": "mech.dynamics.rigid.relative-direction",
+   "name": "direction of relative velocity between points on rigid body"
+  },
+  {
+   "id": "mech.dynamics.rigid.rod-end",
+   "name": "end velocity of constrained rigid rod from other end"
+  },
+  {
+   "id": "mech.dynamics.rigid.triangle",
+   "name": "angular velocity of a moving triangular body"
+  },
+  {
+   "id": "mech.dynamics.rigid.wheel",
+   "name": "wheel diameter from speeds of two points"
+  },
+  {
+   "id": "mech.dynamics.rolling.acceleration",
+   "name": "centre acceleration of wheel or disc rolling under force"
+  },
+  {
+   "id": "mech.dynamics.rolling.contact-acc",
+   "name": "contact point acceleration of a rolling disc"
+  },
+  {
+   "id": "mech.dynamics.rolling.path-speed",
+   "name": "speed of disc rolling down a curved path"
+  },
+  {
+   "id": "mech.dynamics.rolling.plates",
+   "name": "angular velocity of disc between two moving plates"
+  },
+  {
+   "id": "mech.dynamics.rolling.point-velocity",
+   "name": "velocity of a point on rim of rolling wheel"
+  },
+  {
+   "id": "mech.dynamics.rolling.ring-disc",
+   "name": "speed ratio of ring and disc rolling downhill"
+  },
+  {
+   "id": "mech.dynamics.rolling.spinning",
+   "name": "final rolling speed of spinning disc after slipping"
+  },
+  {
+   "id": "mech.dynamics.torque.car",
+   "name": "wheel reactions of an accelerating car"
+  },
+  {
+   "id": "mech.dynamics.torque.phone",
+   "name": "motor speed that lifts phone by eccentric mass"
+  },
+  {
+   "id": "mech.dynamics.torque.pivoted",
+   "name": "angular acceleration of a pivoted slender rod"
+  },
+  {
+   "id": "mech.dynamics.torque.release",
+   "name": "hinge reaction when rod support is removed"
+  },
+  {
+   "id": "mech.dynamics.torque.struck",
+   "name": "hinge reaction of rod pushed by a force"
+  },
+  {
+   "id": "mech.dynamics.torque.walls",
+   "name": "angular acceleration of rod released against walls"
+  },
+  {
+   "id": "mech.friction.block.cable",
+   "name": "cable tension when block just slides"
+  },
+  {
+   "id": "mech.friction.block.incline-mass",
+   "name": "largest mass held on a rough incline"
+  },
+  {
+   "id": "mech.friction.block.incline-mu",
+   "name": "friction coefficient of a block on an incline"
+  },
+  {
+   "id": "mech.friction.block.rods",
+   "name": "friction coefficient ratio of two leaning rods"
+  },
+  {
+   "id": "mech.friction.block.stacked",
+   "name": "force to move block under a tied block"
+  },
+  {
+   "id": "mech.friction.block.static-force",
+   "name": "friction force on a block that stays at rest"
+  },
+  {
+   "id": "mech.friction.block.tipping",
+   "name": "force and friction coefficient to tip a wardrobe"
+  },
+  {
+   "id": "mech.friction.block.truck",
+   "name": "greatest truck acceleration before crate slides"
+  },
+  {
+   "id": "mech.friction.rope.pulley",
+   "name": "counterweight on rope over a fixed pulley"
+  },
+  {
+   "id": "mech.friction.rope.screw",
+   "name": "definition of screw lifting efficiency"
+  },
+  {
+   "id": "mech.statics.balance.ball",
+   "name": "horizontal force holding a suspended ball aside"
+  },
+  {
+   "id": "mech.statics.balance.bar-fbd",
+   "name": "correct free body diagram of clamped bar"
+  },
+  {
+   "id": "mech.statics.balance.bar-strings",
+   "name": "tensions in two strings holding a uniform bar"
+  },
+  {
+   "id": "mech.statics.balance.bent-beam",
+   "name": "roller reaction of an l shaped beam"
+  },
+  {
+   "id": "mech.statics.balance.couple",
+   "name": "supports that hold a plate under a couple"
+  },
+  {
+   "id": "mech.statics.balance.gate",
+   "name": "counterweight mass for hinged gate balance"
+  },
+  {
+   "id": "mech.statics.balance.ladder",
+   "name": "horizontal force holding a smooth ladder"
+  },
+  {
+   "id": "mech.statics.balance.roller-fbd",
+   "name": "free body diagram of roller at a step"
+  },
+  {
+   "id": "mech.statics.balance.ropes-weight",
+   "name": "tensions in two ropes holding a weight"
+  },
+  {
+   "id": "mech.statics.balance.spheres",
+   "name": "contact force between stacked spheres in channel"
+  },
+  {
+   "id": "mech.statics.truss.determinacy",
+   "name": "members and joints relation of a determinate truss"
+  },
+  {
+   "id": "mech.statics.truss.force-reaction",
+   "name": "truss member force and support reaction together"
+  },
+  {
+   "id": "mech.statics.truss.member",
+   "name": "force in member of a loaded plane truss"
+  },
+  {
+   "id": "mech.statics.truss.reaction",
+   "name": "vertical support reaction of two member truss"
+  },
+  {
+   "id": "mech.statics.truss.two-bar",
+   "name": "member forces in a two bar truss"
+  },
+  {
+   "id": "mech.statics.truss.zero",
+   "name": "identify zero force members of truss or frame"
+  },
+  {
+   "id": "met.limits.fit.allowance",
+   "name": "allowance defined from hole and shaft limits"
+  },
+  {
+   "id": "met.limits.fit.coated",
+   "name": "minimum hole size for clearance with coated shaft"
+  },
+  {
+   "id": "met.limits.fit.deviation",
+   "name": "fundamental deviation and tolerance of shaft"
+  },
+  {
+   "id": "met.limits.fit.interference",
+   "name": "maximum interference between shaft and hole"
+  },
+  {
+   "id": "met.limits.fit.matchvalues",
+   "name": "match allowance and clearance values"
+  },
+  {
+   "id": "met.limits.fit.maxclearance",
+   "name": "maximum clearance between hole and shaft"
+  },
+  {
+   "id": "met.limits.fit.maxhole",
+   "name": "maximum hole size in shaft basis"
+  },
+  {
+   "id": "met.limits.fit.minclearance",
+   "name": "minimum clearance between hole and pin"
+  },
+  {
+   "id": "met.limits.fit.shaftlimits",
+   "name": "shaft limits from designation and tolerance formulae"
+  },
+  {
+   "id": "met.limits.fit.stack",
+   "name": "resulting gap from statistical tolerance stack"
+  },
+  {
+   "id": "met.limits.fit.symbols",
+   "name": "meaning of symbols in a fit designation"
+  },
+  {
+   "id": "met.limits.fit.type",
+   "name": "fit type from hole and shaft limits"
+  },
+  {
+   "id": "met.limits.gauge.hole",
+   "name": "gauge type for checking hole diameter"
+  },
+  {
+   "id": "met.limits.gauge.plated",
+   "name": "go gauge size for plated pin"
+  },
+  {
+   "id": "met.limits.gauge.plug",
+   "name": "go plug gauge size with tolerance"
+  },
+  {
+   "id": "met.limits.gauge.roles",
+   "name": "which limit go and no go gauges control"
+  },
+  {
+   "id": "met.measure.geometry.ballheight",
+   "name": "height over two balls in a bore"
+  },
+  {
+   "id": "met.measure.geometry.cmm",
+   "name": "taper hole diameter from probe readings"
+  },
+  {
+   "id": "met.measure.geometry.groove",
+   "name": "groove angle from two rollers"
+  },
+  {
+   "id": "met.measure.geometry.recess",
+   "name": "recessed ring diameter using two balls"
+  },
+  {
+   "id": "met.measure.geometry.sinebar",
+   "name": "gauge block height for sine bar angle"
+  },
+  {
+   "id": "met.measure.geometry.wire",
+   "name": "best wire size for screw thread"
+  },
+  {
+   "id": "met.measure.instrument.calibration",
+   "name": "instrument for machine tool calibration"
+  },
+  {
+   "id": "met.measure.instrument.flatness",
+   "name": "instrument for machine bed flatness"
+  },
+  {
+   "id": "met.measure.instrument.match",
+   "name": "match gauges with uses"
+  },
+  {
+   "id": "met.measure.instrument.spindle",
+   "name": "spindle alignment from dial indicator readings"
+  },
+  {
+   "id": "met.measure.instrument.wavelength",
+   "name": "light wavelength from fringe spacing"
+  },
+  {
+   "id": "met.measure.roughness.average",
+   "name": "average roughness of a simple geometric profile"
+  },
+  {
+   "id": "met.measure.roughness.symbol",
+   "name": "match surface texture symbol positions"
+  },
+  {
+   "id": "mfg.casting.defects.coldshut",
+   "name": "name defect from unfused metal streams"
+  },
+  {
+   "id": "mfg.casting.defects.elements",
+   "name": "match casting accessories with purposes"
+  },
+  {
+   "id": "mfg.casting.defects.fluidity",
+   "name": "factor increasing molten metal fluidity"
+  },
+  {
+   "id": "mfg.casting.defects.fullmould",
+   "name": "pattern material for full mould casting"
+  },
+  {
+   "id": "mfg.casting.defects.greensand",
+   "name": "meaning of green sand mould"
+  },
+  {
+   "id": "mfg.casting.defects.hotchamber",
+   "name": "material suited to hot chamber die casting"
+  },
+  {
+   "id": "mfg.casting.defects.hottear",
+   "name": "cause of hot tearing in castings"
+  },
+  {
+   "id": "mfg.casting.defects.match",
+   "name": "match casting defects with causes"
+  },
+  {
+   "id": "mfg.casting.gating.aspiration",
+   "name": "sprue exit area avoiding aspiration"
+  },
+  {
+   "id": "mfg.casting.gating.filling",
+   "name": "mould filling time from sprue velocity"
+  },
+  {
+   "id": "mfg.casting.gating.ratio",
+   "name": "meaning of gating ratio"
+  },
+  {
+   "id": "mfg.casting.gating.regulate",
+   "name": "gating part controlling pouring rate"
+  },
+  {
+   "id": "mfg.casting.gating.sprue",
+   "name": "name vertical channel in gating system"
+  },
+  {
+   "id": "mfg.casting.gating.velocity",
+   "name": "metal velocity at sprue bottom"
+  },
+  {
+   "id": "mfg.casting.riser.bestratio",
+   "name": "optimum height to diameter ratio of top riser"
+  },
+  {
+   "id": "mfg.casting.riser.chvorinov",
+   "name": "cylindrical riser diameter from solidification time"
+  },
+  {
+   "id": "mfg.casting.riser.cube",
+   "name": "cube side after shrinkage and contraction"
+  },
+  {
+   "id": "mfg.casting.riser.insulated",
+   "name": "acceptable radius of insulated top riser"
+  },
+  {
+   "id": "mfg.casting.riser.modulus",
+   "name": "riser height by modulus method"
+  },
+  {
+   "id": "mfg.casting.riser.pattern",
+   "name": "pattern to casting volume ratio from shrinkage allowance"
+  },
+  {
+   "id": "mfg.casting.riser.shapefactor",
+   "name": "riser diameter from shape factor table"
+  },
+  {
+   "id": "mfg.casting.riser.shrinkagevolume",
+   "name": "shrinkage volume supplied by riser"
+  },
+  {
+   "id": "mfg.casting.solidification.insulated",
+   "name": "solidification time ratio with one cube face insulated"
+  },
+  {
+   "id": "mfg.casting.solidification.largercube",
+   "name": "solidification time of larger cube"
+  },
+  {
+   "id": "mfg.casting.solidification.moulds",
+   "name": "order of solidification in different mould materials"
+  },
+  {
+   "id": "mfg.casting.solidification.riser",
+   "name": "riser solidification time from modulus"
+  },
+  {
+   "id": "mfg.casting.solidification.shapes",
+   "name": "solidification time of one shape versus another by chvorinov"
+  },
+  {
+   "id": "mfg.forming.draft.arc",
+   "name": "rolling friction coefficient and contact arc length"
+  },
+  {
+   "id": "mfg.forming.draft.bite",
+   "name": "bite angle in rolling from thickness reduction"
+  },
+  {
+   "id": "mfg.forming.draft.bitefriction",
+   "name": "maximum bite angle in rolling from friction"
+  },
+  {
+   "id": "mfg.forming.draft.factors",
+   "name": "factors governing maximum rolling draft"
+  },
+  {
+   "id": "mfg.forming.draft.friction",
+   "name": "friction coefficient from maximum rolling draft"
+  },
+  {
+   "id": "mfg.forming.draft.maximum",
+   "name": "maximum possible reduction in rolling"
+  },
+  {
+   "id": "mfg.forming.draft.minthickness",
+   "name": "minimum thickness in one unaided rolling pass"
+  },
+  {
+   "id": "mfg.forming.drawing.extrusion",
+   "name": "maximum extrusion force for shaped section"
+  },
+  {
+   "id": "mfg.forming.drawing.maximum",
+   "name": "maximum wire drawing reduction for perfectly plastic material"
+  },
+  {
+   "id": "mfg.forming.drawing.stages",
+   "name": "overall reduction in two stage drawing"
+  },
+  {
+   "id": "mfg.forming.drawing.stress",
+   "name": "wire drawing stress from given formula"
+  },
+  {
+   "id": "mfg.forming.drawing.upset",
+   "name": "maximum die diameter in upset forging"
+  },
+  {
+   "id": "mfg.forming.drawing.upsetdiameter",
+   "name": "diameter change in frictionless upsetting"
+  },
+  {
+   "id": "mfg.forming.match.defects",
+   "name": "match forming defects and products"
+  },
+  {
+   "id": "mfg.forming.match.oil",
+   "name": "name of oil filling operation in sintered part"
+  },
+  {
+   "id": "mfg.forming.match.products",
+   "name": "match products with manufacturing processes"
+  },
+  {
+   "id": "mfg.forming.match.rollingstress",
+   "name": "state of stress in rolling"
+  },
+  {
+   "id": "mfg.forming.match.strength",
+   "name": "process giving strongest shaped section"
+  },
+  {
+   "id": "mfg.forming.match.stress",
+   "name": "match forming processes with stress types"
+  },
+  {
+   "id": "mfg.forming.rolling.exitspeed",
+   "name": "rolling exit speed with width spread"
+  },
+  {
+   "id": "mfg.forming.rolling.force",
+   "name": "rolling force with strain hardening"
+  },
+  {
+   "id": "mfg.forming.rolling.length",
+   "name": "rolled slab length by volume constancy"
+  },
+  {
+   "id": "mfg.forming.rolling.maxdraftforce",
+   "name": "roll separation force at maximum draft"
+  },
+  {
+   "id": "mfg.forming.rolling.power",
+   "name": "rolling power for flat strip reduction"
+  },
+  {
+   "id": "mfg.joining.arc.characteristic",
+   "name": "open circuit voltage and short circuit current of source"
+  },
+  {
+   "id": "mfg.joining.arc.current",
+   "name": "current for maximum arc power"
+  },
+  {
+   "id": "mfg.joining.arc.length",
+   "name": "arc voltage and arc length relation"
+  },
+  {
+   "id": "mfg.joining.arc.power",
+   "name": "maximum arc power from linear source characteristic"
+  },
+  {
+   "id": "mfg.joining.arc.shortcircuit",
+   "name": "short circuit current of linear power source"
+  },
+  {
+   "id": "mfg.joining.heat.bead",
+   "name": "weld bead area when welding speed doubles"
+  },
+  {
+   "id": "mfg.joining.heat.current",
+   "name": "welding current for equal heat input per length"
+  },
+  {
+   "id": "mfg.joining.heat.filler",
+   "name": "filler wire feed rate in gas tungsten arc welding"
+  },
+  {
+   "id": "mfg.joining.heat.input",
+   "name": "net arc heat input per unit length"
+  },
+  {
+   "id": "mfg.joining.heat.inverse",
+   "name": "what heat input per length varies inversely with"
+  },
+  {
+   "id": "mfg.joining.heat.speed",
+   "name": "welding speed from power and melting energy"
+  },
+  {
+   "id": "mfg.joining.process.aluminium",
+   "name": "main difficulty in welding aluminium"
+  },
+  {
+   "id": "mfg.joining.process.autogenous",
+   "name": "identify autogenous joining processes"
+  },
+  {
+   "id": "mfg.joining.process.contamination",
+   "name": "contaminant removal in solid state welding"
+  },
+  {
+   "id": "mfg.joining.process.flux",
+   "name": "welding process using granular flux blanket"
+  },
+  {
+   "id": "mfg.joining.process.haz",
+   "name": "changes in weld heat affected zone"
+  },
+  {
+   "id": "mfg.joining.process.hazrank",
+   "name": "rank welding processes by heat affected zone"
+  },
+  {
+   "id": "mfg.joining.process.heatflux",
+   "name": "welding process with highest heat flux"
+  },
+  {
+   "id": "mfg.joining.process.match",
+   "name": "match welding processes with features"
+  },
+  {
+   "id": "mfg.joining.process.nonconsumable",
+   "name": "welding process with non consumable electrode"
+  },
+  {
+   "id": "mfg.joining.process.solidstate",
+   "name": "identify the solid state joining process"
+  },
+  {
+   "id": "mfg.joining.process.temperature",
+   "name": "rank temperatures of three joining processes"
+  },
+  {
+   "id": "mfg.joining.process.weldtype",
+   "name": "identify weld type from sketch"
+  },
+  {
+   "id": "mfg.joining.spot.efficiency",
+   "name": "thermal or melting efficiency of spot weld"
+  },
+  {
+   "id": "mfg.joining.spot.flash",
+   "name": "flash butt welding time from melt energy"
+  },
+  {
+   "id": "mfg.joining.spot.power",
+   "name": "power needed for spot weld nugget"
+  },
+  {
+   "id": "mfg.joining.spot.thickness",
+   "name": "spot weld nugget thickness from heat supplied"
+  },
+  {
+   "id": "mfg.joining.spot.volume",
+   "name": "spot weld nugget volume from heat"
+  },
+  {
+   "id": "mfg.sheet.defects.stress",
+   "name": "match sheet working processes with stress states"
+  },
+  {
+   "id": "mfg.sheet.defects.wrinkling",
+   "name": "cause and remedy of flange wrinkling"
+  },
+  {
+   "id": "mfg.sheet.force.changed",
+   "name": "blanking force after changing size and thickness"
+  },
+  {
+   "id": "mfg.sheet.force.inclined",
+   "name": "maximum shearing force with inclined blade"
+  },
+  {
+   "id": "mfg.sheet.force.punch",
+   "name": "blanking or punching force from perimeter thickness and strength"
+  },
+  {
+   "id": "mfg.sheet.force.work",
+   "name": "work done in shearing a sheet"
+  },
+  {
+   "id": "mfg.sheet.size.cup",
+   "name": "blank diameter for drawn cup"
+  },
+  {
+   "id": "mfg.sheet.size.harder",
+   "name": "punch die clearance for harder stock"
+  },
+  {
+   "id": "mfg.sheet.size.punch",
+   "name": "punch size for blanking from clearance and allowance"
+  },
+  {
+   "id": "mfg.sheet.size.scrap",
+   "name": "percentage scrap in strip blanking"
+  },
+  {
+   "id": "som.bending.moment.bracket",
+   "name": "maximum bending moment with offset bracket load"
+  },
+  {
+   "id": "som.bending.moment.couple",
+   "name": "support reactions under midspan couple"
+  },
+  {
+   "id": "som.bending.moment.hinge-moment",
+   "name": "fixed end moment of beam with internal hinge"
+  },
+  {
+   "id": "som.bending.moment.hinge-reaction",
+   "name": "support reaction of beam with hinge"
+  },
+  {
+   "id": "som.bending.moment.location",
+   "name": "location of maximum bending moment in beam"
+  },
+  {
+   "id": "som.bending.moment.overhang",
+   "name": "largest moment in an overhanging beam"
+  },
+  {
+   "id": "som.bending.moment.shear-from-moment",
+   "name": "shear force from bending moment expression"
+  },
+  {
+   "id": "som.bending.moment.sinusoidal",
+   "name": "support reaction under sinusoidal load"
+  },
+  {
+   "id": "som.bending.moment.water",
+   "name": "maximum moment in water barrier"
+  },
+  {
+   "id": "som.bending.section.cutout",
+   "name": "second moment of area of section with material removed"
+  },
+  {
+   "id": "som.bending.section.modulus-ratio",
+   "name": "ratio of second moment to section modulus"
+  },
+  {
+   "id": "som.bending.section.rigidity-ratio",
+   "name": "flexural rigidity ratio of square and circle"
+  },
+  {
+   "id": "som.bending.section.tapered",
+   "name": "second moment of area of tapered beam section"
+  },
+  {
+   "id": "som.bending.stress.axial-bending",
+   "name": "combined axial and bending stress at corner"
+  },
+  {
+   "id": "som.bending.stress.critical",
+   "name": "most critical point of cantilever under combined loads"
+  },
+  {
+   "id": "som.bending.stress.curvature",
+   "name": "bending stress in wire or beam bent to arc"
+  },
+  {
+   "id": "som.bending.stress.frame",
+   "name": "normal and shear stress in bent frame"
+  },
+  {
+   "id": "som.bending.stress.max",
+   "name": "bending stress in transversely loaded beam"
+  },
+  {
+   "id": "som.bending.stress.shear-distribution",
+   "name": "transverse shear stress distribution in rectangular beam"
+  },
+  {
+   "id": "som.bending.stress.shear-ratio",
+   "name": "ratio of shear to bending stress in beam"
+  },
+  {
+   "id": "som.columns.euler.diameter",
+   "name": "minimum bar diameter to avoid buckling"
+  },
+  {
+   "id": "som.columns.euler.end-ratio",
+   "name": "buckling load change between two end conditions"
+  },
+  {
+   "id": "som.columns.euler.hung",
+   "name": "largest hung weight before strut buckles"
+  },
+  {
+   "id": "som.columns.euler.inclined",
+   "name": "horizontal force that buckles an inclined rod"
+  },
+  {
+   "id": "som.columns.euler.pinned",
+   "name": "euler buckling load of a pinned column"
+  },
+  {
+   "id": "som.columns.euler.piston",
+   "name": "buckling safety factor of piston rod"
+  },
+  {
+   "id": "som.columns.euler.slenderness",
+   "name": "slenderness ratio of a rectangular column"
+  },
+  {
+   "id": "som.columns.euler.truss",
+   "name": "least load buckling a truss member"
+  },
+  {
+   "id": "som.columns.thermal.rise",
+   "name": "temperature rise that buckles restrained beam"
+  },
+  {
+   "id": "som.deflection.cantilever.end-moment",
+   "name": "cantilever deflection under end moment"
+  },
+  {
+   "id": "som.deflection.cantilever.midload",
+   "name": "tip deflection with load at midspan"
+  },
+  {
+   "id": "som.deflection.cantilever.moment-area",
+   "name": "cantilever end slope from bending moment area"
+  },
+  {
+   "id": "som.deflection.cantilever.scaling",
+   "name": "tip deflection change with section size"
+  },
+  {
+   "id": "som.deflection.cantilever.slope-point",
+   "name": "slope at interior point of cantilever"
+  },
+  {
+   "id": "som.deflection.cantilever.slope-two",
+   "name": "end slope under load and moment"
+  },
+  {
+   "id": "som.deflection.cantilever.spring",
+   "name": "tip deflection of spring supported cantilever"
+  },
+  {
+   "id": "som.deflection.cantilever.triangular-load",
+   "name": "maximum cantilever deflection under triangular load"
+  },
+  {
+   "id": "som.deflection.cantilever.triangular-plan",
+   "name": "maximum deflection of triangular shaped cantilever"
+  },
+  {
+   "id": "som.deflection.cantilever.uniform",
+   "name": "maximum cantilever deflection under uniform load"
+  },
+  {
+   "id": "som.deflection.frame.centre-slope",
+   "name": "slope of simply supported beam under central moment"
+  },
+  {
+   "id": "som.deflection.frame.energy",
+   "name": "bending strain energy of a point loaded beam"
+  },
+  {
+   "id": "som.deflection.frame.l-frame",
+   "name": "deflection of a loaded l shaped frame"
+  },
+  {
+   "id": "som.deflection.frame.load-position",
+   "name": "load position for zero frame displacement"
+  },
+  {
+   "id": "som.deflection.indeterminate.propped",
+   "name": "reactions of propped cantilever under uniform load"
+  },
+  {
+   "id": "som.deflection.indeterminate.slot",
+   "name": "slot reaction on an l shaped member"
+  },
+  {
+   "id": "som.mohr.principal.back-normal",
+   "name": "normal stress from given minimum principal stress"
+  },
+  {
+   "id": "som.mohr.principal.equal-biaxial",
+   "name": "mohr circle for equal biaxial tension"
+  },
+  {
+   "id": "som.mohr.principal.from-principals",
+   "name": "maximum shear stress from principal stresses"
+  },
+  {
+   "id": "som.mohr.principal.max-principal",
+   "name": "maximum principal stress from plane stress components"
+  },
+  {
+   "id": "som.mohr.principal.max-shear",
+   "name": "maximum shear or mohr radius from plane stress components"
+  },
+  {
+   "id": "som.mohr.principal.principal-plane",
+   "name": "maximum principal stress and its plane angle"
+  },
+  {
+   "id": "som.mohr.principal.pure-shear",
+   "name": "principal stress relative to shear stress in pure shear"
+  },
+  {
+   "id": "som.mohr.principal.rotating-fluid",
+   "name": "mohr circle radius for rotating fluid element"
+  },
+  {
+   "id": "som.mohr.principal.shaft",
+   "name": "principal stress in shaft under tension plus torque"
+  },
+  {
+   "id": "som.mohr.rotate.axes",
+   "name": "stress components in rotated axes"
+  },
+  {
+   "id": "som.mohr.rotate.diagonal",
+   "name": "deformed diagonal length under plane strain"
+  },
+  {
+   "id": "som.mohr.rotate.glued",
+   "name": "normal and shear stress on inclined glued interface"
+  },
+  {
+   "id": "som.mohr.rotate.mohr-shear",
+   "name": "shear stress on plane from mohr circle"
+  },
+  {
+   "id": "som.mohr.rotate.superpose",
+   "name": "superpose plane stress states from two orientations"
+  },
+  {
+   "id": "som.stress.axial.bimetal",
+   "name": "axial force on clamped bimetallic bar"
+  },
+  {
+   "id": "som.stress.axial.bolt-energy",
+   "name": "bolt diameter from strain energy ratio"
+  },
+  {
+   "id": "som.stress.axial.cone",
+   "name": "self weight deflection of a cone"
+  },
+  {
+   "id": "som.stress.axial.extremes",
+   "name": "segments with extreme axial stresses in loaded bar"
+  },
+  {
+   "id": "som.stress.axial.impact",
+   "name": "maximum compression of bar under falling mass"
+  },
+  {
+   "id": "som.stress.axial.link",
+   "name": "axial stress in one of two pinned links"
+  },
+  {
+   "id": "som.stress.axial.max-load",
+   "name": "largest load for allowable axial member stress"
+  },
+  {
+   "id": "som.stress.axial.rigid-beam",
+   "name": "string tension supporting a rigid beam"
+  },
+  {
+   "id": "som.stress.axial.varying-elongation",
+   "name": "end displacement of bar with varying modulus"
+  },
+  {
+   "id": "som.stress.axial.varying-stress",
+   "name": "axial stress in rod with varying modulus"
+  },
+  {
+   "id": "som.stress.axial.zero-end",
+   "name": "load ratio for zero end displacement of bar"
+  },
+  {
+   "id": "som.stress.constants.count",
+   "name": "number of independent isotropic elastic constants"
+  },
+  {
+   "id": "som.stress.constants.g-e",
+   "name": "shear modulus relative to young modulus from poisson ratio"
+  },
+  {
+   "id": "som.stress.constants.hydrostatic",
+   "name": "size or volume change under hydrostatic pressure"
+  },
+  {
+   "id": "som.stress.constants.incompressible",
+   "name": "poisson ratio of an incompressible material"
+  },
+  {
+   "id": "som.stress.constants.lateral",
+   "name": "elastic constants needed for lateral contraction"
+  },
+  {
+   "id": "som.stress.constants.poisson-plate",
+   "name": "poisson ratio from biaxially compressed plate size"
+  },
+  {
+   "id": "som.stress.constants.poisson-tension",
+   "name": "poisson ratio from tension test dimension changes"
+  },
+  {
+   "id": "som.stress.constants.strains",
+   "name": "in plane strains from uniaxial stress and poisson ratio"
+  },
+  {
+   "id": "som.stress.thermal.fixed-cube",
+   "name": "thermal stress in fully constrained heated cube"
+  },
+  {
+   "id": "som.stress.thermal.fixed-rod",
+   "name": "thermal stress in heated rod between fixed ends"
+  },
+  {
+   "id": "som.stress.thermal.free",
+   "name": "stress or strain in freely expanding heated body"
+  },
+  {
+   "id": "som.stress.thermal.gap",
+   "name": "thermal stress in heated rod with end gap"
+  },
+  {
+   "id": "som.torsion.shaft.compare",
+   "name": "compare twist and stress of solid and hollow shafts"
+  },
+  {
+   "id": "som.torsion.shaft.composite",
+   "name": "shear stress ratio in composite shaft"
+  },
+  {
+   "id": "som.torsion.shaft.diameter",
+   "name": "shaft diameter from torque and allowable shear stress"
+  },
+  {
+   "id": "som.torsion.shaft.fixed-both",
+   "name": "maximum shear stress in shaft fixed both ends"
+  },
+  {
+   "id": "som.torsion.shaft.power",
+   "name": "maximum shear stress from power and speed"
+  },
+  {
+   "id": "som.torsion.shaft.ratio",
+   "name": "shear stress ratio of two shafts"
+  },
+  {
+   "id": "som.torsion.twist.arm",
+   "name": "end deflection of rod attached to twisted cylinder"
+  },
+  {
+   "id": "som.torsion.twist.energy",
+   "name": "torsional strain energy of stepped shaft"
+  },
+  {
+   "id": "som.torsion.twist.hollow-diameter",
+   "name": "hollow shaft diameter from twist limit"
+  },
+  {
+   "id": "som.torsion.twist.reactions",
+   "name": "torque reactions of shaft clamped at both ends"
+  },
+  {
+   "id": "som.torsion.twist.rigidity-ratio",
+   "name": "torsional rigidity ratio of two hollow bars"
+  },
+  {
+   "id": "som.torsion.twist.stepped",
+   "name": "end twist of a stepped shaft"
+  },
+  {
+   "id": "som.torsion.twist.stepped-diameter",
+   "name": "diameter of stepped rod for given twist"
+  },
+  {
+   "id": "som.torsion.twist.stiffness",
+   "name": "torsional stiffness of a hollow shaft"
+  },
+  {
+   "id": "som.torsion.twist.strain",
+   "name": "maximum shear strain from angle of twist"
+  },
+  {
+   "id": "som.vessel.thin.axial-strain",
+   "name": "axial strain in water container wall"
+  },
+  {
+   "id": "som.vessel.thin.equal",
+   "name": "pressure making axial and hoop stress equal"
+  },
+  {
+   "id": "som.vessel.thin.heating",
+   "name": "temperature rise to keep pressurised cylinder sealed"
+  },
+  {
+   "id": "som.vessel.thin.hoop",
+   "name": "hoop stress in a thin cylinder"
+  },
+  {
+   "id": "som.vessel.thin.ratio",
+   "name": "ratio of hoop to longitudinal stress"
+  },
+  {
+   "id": "som.vessel.thin.shear",
+   "name": "maximum shear stress in closed cylindrical tank"
+  },
+  {
+   "id": "som.vessel.thin.sphere-change",
+   "name": "hoop stress change in thin spherical shell"
+  },
+  {
+   "id": "som.vessel.thin.thickness",
+   "name": "minimum wall thickness of gas cylinder"
+  },
+  {
+   "id": "som.vessel.thin.thickness-change",
+   "name": "wall thickness change of pressurised thin cylinder"
+  },
+  {
+   "id": "som.vessel.thin.water",
+   "name": "axial and hoop stress in suspended water cylinder"
+  },
+  {
+   "id": "th.first.boundary.adiabatic",
+   "name": "adiabatic compression work of ideal gas"
+  },
+  {
+   "id": "th.first.boundary.isobaric",
+   "name": "constant pressure expansion work of air"
+  },
+  {
+   "id": "th.first.boundary.isothermal",
+   "name": "isothermal work of an ideal gas"
+  },
+  {
+   "id": "th.first.boundary.linear",
+   "name": "work with pressure linear in volume"
+  },
+  {
+   "id": "th.first.boundary.polytropic",
+   "name": "work in a polytropic process"
+  },
+  {
+   "id": "th.first.boundary.spring",
+   "name": "piston work against atmosphere and spring"
+  },
+  {
+   "id": "th.first.boundary.stops",
+   "name": "boundary work after piston lifts off stops"
+  },
+  {
+   "id": "th.first.boundary.triangle",
+   "name": "cycle work from triangle on pressure volume diagram"
+  },
+  {
+   "id": "th.first.closed.adiabatic",
+   "name": "total work on adiabatic system from energy changes"
+  },
+  {
+   "id": "th.first.closed.filling",
+   "name": "final temperature on filling evacuated tank from line"
+  },
+  {
+   "id": "th.first.closed.freeexpansion",
+   "name": "energy and enthalpy change in free expansion"
+  },
+  {
+   "id": "th.first.closed.isobaric",
+   "name": "heat added to water at constant pressure"
+  },
+  {
+   "id": "th.first.closed.resistor",
+   "name": "heat work and energy signs for resistor heated tank"
+  },
+  {
+   "id": "th.first.closed.stirpressure",
+   "name": "final pressure after stirring gas in rigid tank"
+  },
+  {
+   "id": "th.first.closed.stirtemperature",
+   "name": "final temperature after stirring gas in rigid tank"
+  },
+  {
+   "id": "th.first.concept.compressor",
+   "name": "work expression for reversible steady flow compression"
+  },
+  {
+   "id": "th.first.concept.equal",
+   "name": "process where heat equals work"
+  },
+  {
+   "id": "th.first.concept.pathfunction",
+   "name": "statements on nature of heat and work"
+  },
+  {
+   "id": "th.first.concept.reversible",
+   "name": "energy relation valid only for reversible processes"
+  },
+  {
+   "id": "th.first.concept.validity",
+   "name": "validity of steady flow work integral"
+  },
+  {
+   "id": "th.first.flow.duct",
+   "name": "exit temperature of gas in heated duct"
+  },
+  {
+   "id": "th.first.flow.extraction",
+   "name": "turbine power with steam extraction"
+  },
+  {
+   "id": "th.first.flow.mixing",
+   "name": "room heat gain from mixed air streams"
+  },
+  {
+   "id": "th.first.flow.nozzlearea",
+   "name": "nozzle exit area from mass and energy balance"
+  },
+  {
+   "id": "th.first.flow.nozzleenthalpy",
+   "name": "nozzle exit enthalpy from velocities"
+  },
+  {
+   "id": "th.first.flow.nozzletemperature",
+   "name": "exit temperature of adiabatic nozzle"
+  },
+  {
+   "id": "th.first.flow.nozzlevelocity",
+   "name": "nozzle exit velocity with heat loss"
+  },
+  {
+   "id": "th.first.flow.reversibleloss",
+   "name": "turbine work with reversible heat loss"
+  },
+  {
+   "id": "th.first.flow.turbinemass",
+   "name": "turbine mass flow rate from steady flow energy"
+  },
+  {
+   "id": "th.first.flow.turbinepower",
+   "name": "turbine power or work from steady flow energy"
+  },
+  {
+   "id": "th.properties.ideal.depends",
+   "name": "what ideal gas internal energy or enthalpy depends on"
+  },
+  {
+   "id": "th.properties.ideal.enthalpy",
+   "name": "molar enthalpy change of ideal gas"
+  },
+  {
+   "id": "th.properties.ideal.mass",
+   "name": "gas mass in vessel from measured pressure"
+  },
+  {
+   "id": "th.properties.ideal.mixture",
+   "name": "gas constant of ideal gas mixture"
+  },
+  {
+   "id": "th.properties.ideal.piston",
+   "name": "gas temperature when piston starts moving"
+  },
+  {
+   "id": "th.properties.ideal.rigid",
+   "name": "ideal gas pressure change in rigid container"
+  },
+  {
+   "id": "th.properties.ideal.volumeratio",
+   "name": "ideal gas volume ratio after two processes"
+  },
+  {
+   "id": "th.properties.relations.compressibility",
+   "name": "steam temperature from compressibility factor"
+  },
+  {
+   "id": "th.properties.relations.convert",
+   "name": "convert pressure volume cycle to temperature entropy diagram"
+  },
+  {
+   "id": "th.properties.relations.enthalpy",
+   "name": "enthalpy from internal energy pressure and volume"
+  },
+  {
+   "id": "th.properties.relations.joulethomson",
+   "name": "joule thomson coefficient of ideal gas"
+  },
+  {
+   "id": "th.properties.relations.maxwell",
+   "name": "identify a maxwell relation"
+  },
+  {
+   "id": "th.properties.relations.mixed",
+   "name": "statements on joule thomson and fusion curve slope"
+  },
+  {
+   "id": "th.properties.relations.rubber",
+   "name": "maxwell type relation for rubber band"
+  },
+  {
+   "id": "th.properties.relations.slope",
+   "name": "slope ratio of lines on temperature entropy diagram"
+  },
+  {
+   "id": "th.properties.relations.vanderwaals",
+   "name": "units of van der waals constant"
+  },
+  {
+   "id": "th.properties.steam.clapeyron",
+   "name": "enthalpy of evaporation from clapeyron equation"
+  },
+  {
+   "id": "th.properties.steam.critical",
+   "name": "incorrect statement about critical point"
+  },
+  {
+   "id": "th.properties.steam.entropy",
+   "name": "entropy of wet steam from dryness"
+  },
+  {
+   "id": "th.properties.steam.finalphase",
+   "name": "final phase of heated two phase mixture"
+  },
+  {
+   "id": "th.properties.steam.level",
+   "name": "liquid level change on heating rigid two phase tank"
+  },
+  {
+   "id": "th.properties.steam.mass",
+   "name": "mass of saturated mixture in tank"
+  },
+  {
+   "id": "th.properties.steam.state",
+   "name": "state of water from specific volume"
+  },
+  {
+   "id": "th.properties.steam.superheated",
+   "name": "true statement on superheated vapour"
+  },
+  {
+   "id": "th.properties.steam.triple",
+   "name": "triple point temperature from two phase boundary equations"
+  },
+  {
+   "id": "th.properties.steam.valve",
+   "name": "saturation pressure and valve opening on heated water vessel"
+  },
+  {
+   "id": "th.second.carnot.blocks",
+   "name": "final block temperature with reversible refrigerator between blocks"
+  },
+  {
+   "id": "th.second.carnot.classify",
+   "name": "classify cyclic device between three reservoirs"
+  },
+  {
+   "id": "th.second.carnot.clausius",
+   "name": "where clausius inequality applies"
+  },
+  {
+   "id": "th.second.carnot.cyclicintegral",
+   "name": "cyclic integrals for irreversible engine"
+  },
+  {
+   "id": "th.second.carnot.enginepump",
+   "name": "heat delivered by heat pump driven by engine"
+  },
+  {
+   "id": "th.second.carnot.pumpcop",
+   "name": "heat pump cop when driven by heat engine"
+  },
+  {
+   "id": "th.second.carnot.series",
+   "name": "heat rejected by two carnot engines in series"
+  },
+  {
+   "id": "th.second.carnot.threework",
+   "name": "reversible engine work with three reservoirs"
+  },
+  {
+   "id": "th.second.carnot.transformer",
+   "name": "maximum heat delivered by reversible heat transformer"
+  },
+  {
+   "id": "th.second.carnot.twosources",
+   "name": "heat rejected by reversible cycle with two sources"
+  },
+  {
+   "id": "th.second.entropy.expression",
+   "name": "expression for ideal gas entropy change"
+  },
+  {
+   "id": "th.second.entropy.isothermal",
+   "name": "entropy change of gas in isothermal process"
+  },
+  {
+   "id": "th.second.entropy.mixing",
+   "name": "entropy change on mixing the same gas"
+  },
+  {
+   "id": "th.second.entropy.pressurelimit",
+   "name": "limiting downstream pressure for adiabatic flow from entropy"
+  },
+  {
+   "id": "th.second.entropy.sign",
+   "name": "sign of entropy change in irreversible closed process"
+  },
+  {
+   "id": "th.second.entropy.states",
+   "name": "entropy change of ideal gas between two states"
+  },
+  {
+   "id": "th.second.entropy.stirring",
+   "name": "entropy rise of gas from adiabatic stirring"
+  },
+  {
+   "id": "th.second.entropy.vapour",
+   "name": "entropy of saturated vapour from heat added"
+  },
+  {
+   "id": "th.second.generation.airstream",
+   "name": "available energy of flowing air"
+  },
+  {
+   "id": "th.second.generation.compare",
+   "name": "compare irreversibility of two heat transfers"
+  },
+  {
+   "id": "th.second.generation.electricheating",
+   "name": "irreversibility rate of electrically heated water"
+  },
+  {
+   "id": "th.second.generation.heatingwater",
+   "name": "entropy change of universe on heating water"
+  },
+  {
+   "id": "th.second.generation.heatsource",
+   "name": "maximum useful work from heat source"
+  },
+  {
+   "id": "th.second.generation.name",
+   "name": "name of maximum obtainable work"
+  },
+  {
+   "id": "th.second.generation.reservoir",
+   "name": "total entropy generation of system with thermal reservoir"
+  },
+  {
+   "id": "th.second.generation.usefulwork",
+   "name": "maximum useful work of expansion against ambient"
+  },
+  {
+   "id": "th.second.generation.vortex",
+   "name": "entropy generation rate in vortex tube"
+  },
+  {
+   "id": "th.second.generation.wall",
+   "name": "entropy generation of heat conduction through wall"
+  },
+  {
+   "id": "th.second.generation.wallirreversibility",
+   "name": "irreversibility of heat flow through wall"
+  },
+  {
+   "id": "tom.balancing.reciprocating.partial",
+   "name": "unbalanced force after partial balancing"
+  },
+  {
+   "id": "tom.balancing.reciprocating.virtual",
+   "name": "virtual crank for secondary unbalanced force"
+  },
+  {
+   "id": "tom.balancing.rotating.balance",
+   "name": "mass or radius balancing two coplanar rotating masses"
+  },
+  {
+   "id": "tom.balancing.rotating.bearing",
+   "name": "bearing reaction from three rotating masses"
+  },
+  {
+   "id": "tom.balancing.rotating.dynamic",
+   "name": "mass needed for dynamic balance of shaft"
+  },
+  {
+   "id": "tom.balancing.rotating.lost",
+   "name": "unbalance force after losing one mass"
+  },
+  {
+   "id": "tom.dynamics.crank.history",
+   "name": "crank angle history under constant torque"
+  },
+  {
+   "id": "tom.dynamics.crank.torque",
+   "name": "crank torque from slider force"
+  },
+  {
+   "id": "tom.dynamics.flywheel.diagram",
+   "name": "flywheel inertia from turning moment diagram"
+  },
+  {
+   "id": "tom.dynamics.flywheel.disc-energy",
+   "name": "kinetic energy of a disc flywheel"
+  },
+  {
+   "id": "tom.dynamics.flywheel.fluctuation",
+   "name": "flywheel inertia from energy and speed fluctuation"
+  },
+  {
+   "id": "tom.dynamics.flywheel.power",
+   "name": "engine power from turning moment expression"
+  },
+  {
+   "id": "tom.dynamics.flywheel.punching",
+   "name": "flywheel inertia for a punching machine"
+  },
+  {
+   "id": "tom.dynamics.flywheel.rim-disc",
+   "name": "inertia coefficient of flywheel rim and disc"
+  },
+  {
+   "id": "tom.dynamics.flywheel.shape",
+   "name": "flywheel shape with the greatest inertia"
+  },
+  {
+   "id": "tom.dynamics.flywheel.torque-function",
+   "name": "flywheel inertia from engine torque function"
+  },
+  {
+   "id": "tom.dynamics.governor.stability",
+   "name": "governor stability from controlling force curves"
+  },
+  {
+   "id": "tom.dynamics.governor.watt",
+   "name": "watt governor height after speed change"
+  },
+  {
+   "id": "tom.dynamics.gyro.aircraft",
+   "name": "gyroscopic moment and nose direction of turning aircraft"
+  },
+  {
+   "id": "tom.dynamics.gyro.bearing",
+   "name": "bearing reaction ratio of a precessing disc"
+  },
+  {
+   "id": "tom.dynamics.gyro.moment",
+   "name": "gyroscopic moment of rotor in turning vehicle or ship"
+  },
+  {
+   "id": "tom.dynamics.gyro.precession",
+   "name": "precession direction of suspended spinning disc"
+  },
+  {
+   "id": "tom.gears.epicyclic.arm",
+   "name": "arm speed of epicyclic train from gear speeds"
+  },
+  {
+   "id": "tom.gears.epicyclic.output",
+   "name": "output gear speed of epicyclic train with rotating arm"
+  },
+  {
+   "id": "tom.gears.epicyclic.planet",
+   "name": "planet to carrier speed ratio"
+  },
+  {
+   "id": "tom.gears.geometry.contact-ratio",
+   "name": "contact ratio of gear pair"
+  },
+  {
+   "id": "tom.gears.geometry.interference",
+   "name": "ways to reduce gear tooth interference"
+  },
+  {
+   "id": "tom.gears.geometry.match",
+   "name": "match gear types with descriptions"
+  },
+  {
+   "id": "tom.gears.geometry.min-teeth",
+   "name": "minimum pinion teeth versus speed ratio"
+  },
+  {
+   "id": "tom.gears.geometry.pitch",
+   "name": "circular pitch formula of a gear"
+  },
+  {
+   "id": "tom.gears.geometry.rack",
+   "name": "gear type converting rotation to translation"
+  },
+  {
+   "id": "tom.gears.geometry.thickness",
+   "name": "tooth thickness and height at pitch circle"
+  },
+  {
+   "id": "tom.gears.train.arm-fixed",
+   "name": "gear speed with the carrier arm fixed"
+  },
+  {
+   "id": "tom.gears.train.belt",
+   "name": "output speed through belt and gears"
+  },
+  {
+   "id": "tom.gears.train.centre",
+   "name": "centre distance of a gear pair"
+  },
+  {
+   "id": "tom.gears.train.compound",
+   "name": "output speed of compound gear train"
+  },
+  {
+   "id": "tom.gears.train.compound-centre",
+   "name": "centre distance in compound gear train"
+  },
+  {
+   "id": "tom.gears.train.contact",
+   "name": "torque and contact force relations in gear pair"
+  },
+  {
+   "id": "tom.gears.train.helical",
+   "name": "output speed of crossed helical gears"
+  },
+  {
+   "id": "tom.gears.train.idler",
+   "name": "identify idler gears in a train"
+  },
+  {
+   "id": "tom.gears.train.teeth",
+   "name": "pinion teeth from centre distance and ratio"
+  },
+  {
+   "id": "tom.gears.train.torque",
+   "name": "output torque of compound gear train"
+  },
+  {
+   "id": "tom.mechanisms.acceleration.coriolis",
+   "name": "coriolis component magnitude and direction"
+  },
+  {
+   "id": "tom.mechanisms.acceleration.equal-links",
+   "name": "maximum slider acceleration with equal crank and rod"
+  },
+  {
+   "id": "tom.mechanisms.acceleration.offset",
+   "name": "slider acceleration in offset slider crank"
+  },
+  {
+   "id": "tom.mechanisms.acceleration.sliding-block",
+   "name": "total acceleration of block sliding on rotating link"
+  },
+  {
+   "id": "tom.mechanisms.cam.angular",
+   "name": "follower angular velocity driven by eccentric disc"
+  },
+  {
+   "id": "tom.mechanisms.cam.base-circle",
+   "name": "minimum base circle radius for flat follower"
+  },
+  {
+   "id": "tom.mechanisms.cam.jerk",
+   "name": "jerk of simple harmonic cam rise"
+  },
+  {
+   "id": "tom.mechanisms.cam.max-velocity",
+   "name": "maximum follower velocity with uniform acceleration motion"
+  },
+  {
+   "id": "tom.mechanisms.cam.pitch-curve",
+   "name": "pitch curve giving greatest follower travel"
+  },
+  {
+   "id": "tom.mechanisms.cam.position",
+   "name": "follower displacement on circular eccentric cam"
+  },
+  {
+   "id": "tom.mechanisms.mobility.centres",
+   "name": "identify instantaneous centres of a mechanism"
+  },
+  {
+   "id": "tom.mechanisms.mobility.crank-length",
+   "name": "crank length for a crank rocker four bar"
+  },
+  {
+   "id": "tom.mechanisms.mobility.double-rocker",
+   "name": "link to fix for a double rocker"
+  },
+  {
+   "id": "tom.mechanisms.mobility.formula",
+   "name": "degrees of freedom formula for hinged links"
+  },
+  {
+   "id": "tom.mechanisms.mobility.gruebler",
+   "name": "degrees of freedom of a planar linkage"
+  },
+  {
+   "id": "tom.mechanisms.mobility.indeterminate",
+   "name": "mobility of a statically indeterminate structure"
+  },
+  {
+   "id": "tom.mechanisms.mobility.inversions",
+   "name": "number of distinct inversions of grashof chain"
+  },
+  {
+   "id": "tom.mechanisms.mobility.match",
+   "name": "match machine analyses with their principles"
+  },
+  {
+   "id": "tom.mechanisms.mobility.oldham",
+   "name": "true statements about an oldham coupling"
+  },
+  {
+   "id": "tom.mechanisms.mobility.pairs",
+   "name": "classify higher and lower kinematic pairs"
+  },
+  {
+   "id": "tom.mechanisms.mobility.parallelogram",
+   "name": "mobility of double parallelogram mechanism"
+  },
+  {
+   "id": "tom.mechanisms.mobility.planetary",
+   "name": "degrees of freedom of planetary gear train"
+  },
+  {
+   "id": "tom.mechanisms.mobility.rotating",
+   "name": "which four bar links rotate fully by grashof"
+  },
+  {
+   "id": "tom.mechanisms.mobility.sliding",
+   "name": "grashof classification of linkage with sliding pair"
+  },
+  {
+   "id": "tom.mechanisms.mobility.wrong",
+   "name": "incorrect statement on mechanisms and grashof rule"
+  },
+  {
+   "id": "tom.mechanisms.return.length",
+   "name": "crank length or centre distance from quick return ratio"
+  },
+  {
+   "id": "tom.mechanisms.return.offset",
+   "name": "quick return ratio of offset slider crank"
+  },
+  {
+   "id": "tom.mechanisms.return.whitworth",
+   "name": "quick return ratio of whitworth mechanism"
+  },
+  {
+   "id": "tom.mechanisms.velocity.coupler",
+   "name": "coupler angular velocity in four bar linkage"
+  },
+  {
+   "id": "tom.mechanisms.velocity.crank",
+   "name": "crank angular velocity from slider speed"
+  },
+  {
+   "id": "tom.mechanisms.velocity.four-bar",
+   "name": "output link angular speed of four bar linkage"
+  },
+  {
+   "id": "tom.mechanisms.velocity.lever",
+   "name": "slotted lever speed at maximum ram speed"
+  },
+  {
+   "id": "tom.mechanisms.velocity.slider",
+   "name": "slider speed in slider crank from crank speed"
+  },
+  {
+   "id": "tom.mechanisms.velocity.sliding",
+   "name": "sliding velocity of slider on rotating link"
+  },
+  {
+   "id": "vib.damped.damping.added",
+   "name": "effect of adding a parallel damper"
+  },
+  {
+   "id": "vib.damped.damping.decay",
+   "name": "later peak amplitude from damping ratio or decrement"
+  },
+  {
+   "id": "vib.damped.damping.equation",
+   "name": "damping factor from equation of motion"
+  },
+  {
+   "id": "vib.damped.damping.forced",
+   "name": "damping coefficient from steady forced amplitude"
+  },
+  {
+   "id": "vib.damped.damping.hinged",
+   "name": "critical damping of a hinged bar system"
+  },
+  {
+   "id": "vib.damped.damping.meaning",
+   "name": "meaning of critical damping"
+  },
+  {
+   "id": "vib.damped.damping.ratio",
+   "name": "damping ratio from mass stiffness and damping coefficient"
+  },
+  {
+   "id": "vib.damped.damping.ratio-decay",
+   "name": "damping ratio from amplitude decay"
+  },
+  {
+   "id": "vib.damped.damping.ratio-frequency",
+   "name": "damping factor and damped frequency of a system"
+  },
+  {
+   "id": "vib.damped.damping.relation",
+   "name": "relation for critical damping coefficient"
+  },
+  {
+   "id": "vib.damped.damping.scaled",
+   "name": "critical damping after mass and stiffness change"
+  },
+  {
+   "id": "vib.damped.damping.statements",
+   "name": "true statements on damped vibration"
+  },
+  {
+   "id": "vib.damped.forced.amplitude",
+   "name": "steady amplitude under harmonic force"
+  },
+  {
+   "id": "vib.damped.forced.excitation",
+   "name": "excitation frequency for resonance of spring mass"
+  },
+  {
+   "id": "vib.damped.forced.magnification",
+   "name": "amplitude magnification factor under harmonic force"
+  },
+  {
+   "id": "vib.damped.forced.mass",
+   "name": "mass from undamped forced vibration amplitude"
+  },
+  {
+   "id": "vib.damped.forced.match",
+   "name": "match forced responses with damping conditions"
+  },
+  {
+   "id": "vib.damped.forced.peak",
+   "name": "peak response frequency against damped natural frequency"
+  },
+  {
+   "id": "vib.damped.forced.phase",
+   "name": "phase angle at resonance"
+  },
+  {
+   "id": "vib.damped.forced.resonant-amplitude",
+   "name": "steady amplitude at resonance with viscous damping"
+  },
+  {
+   "id": "vib.damped.forced.underdamped",
+   "name": "frequency at which underdamped oscillator resonates"
+  },
+  {
+   "id": "vib.damped.isolation.force",
+   "name": "dynamic force transmitted by each mount"
+  },
+  {
+   "id": "vib.damped.isolation.rank",
+   "name": "rank isolators by transmitted force"
+  },
+  {
+   "id": "vib.damped.isolation.statements",
+   "name": "false statement about transmissibility"
+  },
+  {
+   "id": "vib.damped.isolation.stiffness",
+   "name": "mount stiffness for given transmissibility"
+  },
+  {
+   "id": "vib.damped.isolation.unity",
+   "name": "frequency giving unit transmissibility"
+  },
+  {
+   "id": "vib.damped.whirling.deflection",
+   "name": "shaft critical speed from static deflection"
+  },
+  {
+   "id": "vib.damped.whirling.nodes",
+   "name": "first critical speed from observed nodes"
+  },
+  {
+   "id": "vib.free.rod.massless",
+   "name": "natural frequency of hinged massless rod with mass and spring"
+  },
+  {
+   "id": "vib.free.rod.pendulum",
+   "name": "frequency or period of a compound pendulum"
+  },
+  {
+   "id": "vib.free.rod.pulley",
+   "name": "natural frequency of mass and spring over heavy pulley"
+  },
+  {
+   "id": "vib.free.rod.rocker",
+   "name": "resonance speed of a rocker arm"
+  },
+  {
+   "id": "vib.free.rod.rod-pulley",
+   "name": "natural frequency of rod and pulley with springs"
+  },
+  {
+   "id": "vib.free.rod.rod-springs",
+   "name": "natural frequency of hinged heavy rod with springs"
+  },
+  {
+   "id": "vib.free.rod.rolling",
+   "name": "natural frequency of rolling disc with attached springs"
+  },
+  {
+   "id": "vib.free.spring.combined",
+   "name": "natural frequency with series and parallel springs"
+  },
+  {
+   "id": "vib.free.spring.deflection",
+   "name": "natural frequency from static deflection"
+  },
+  {
+   "id": "vib.free.spring.engine",
+   "name": "resonance speed of engine on four springs"
+  },
+  {
+   "id": "vib.free.spring.floating",
+   "name": "natural frequency of a floating sphere"
+  },
+  {
+   "id": "vib.free.spring.impulse",
+   "name": "free vibration amplitude after an impulse"
+  },
+  {
+   "id": "vib.free.spring.moon",
+   "name": "spring mass natural frequency on the moon"
+  },
+  {
+   "id": "vib.free.spring.parallel",
+   "name": "natural frequency of mass with two parallel acting springs"
+  },
+  {
+   "id": "vib.free.spring.ratio",
+   "name": "frequency ratio of series and parallel springs"
+  },
+  {
+   "id": "vib.free.spring.rigidity",
+   "name": "flexural rigidity from cantilever tip mass frequency"
+  }
+ ]
+}

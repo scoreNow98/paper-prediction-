@@ -1,9 +1,15 @@
+import json
+import tempfile
 import unittest
 from collections import Counter
+from pathlib import Path
 
 import numpy as np
 
 from gate import questions as q
+from gate.data import read_rows
+from tests.fixtures import write
+from tests.test_types import make_types
 
 IDS = ["a.one.x", "a.one.y", "a.two.x", "a.two.y", "a.two.z", "b.one.x", "b.one.y"]
 
@@ -61,8 +67,30 @@ class Patterns(unittest.TestCase):
         past = {2007: [(Counter({"p": 3}), 5)], 2008: [(Counter({"p": 1, "q": 1}), 5), (Counter({"q": 1}), 5)]}
         self.assertEqual(q.count(past), {"p": 2, "q": 2})
 
+    PAST = {2007: [(Counter({"a.one.x.p": 1, "b.one.x.r": 1}), 9), (Counter({"a.one.x.p": 1, "b.one.x.s": 1}), 9)],
+            2008: [(Counter({"a.one.x.p": 1, "b.one.x.t": 1, "a.one.x.new": 1}), 9), (Counter({"b.one.x.r": 1, "none": 1}), 9)]}
+
+    def test_every_idea_scores_only_patterns_seen_before(self):
+        for name, method in q.QUESTION_IDEAS.items():
+            scores = method(self.PAST)
+            self.assertEqual(set(scores), {"a.one.x.p", "b.one.x.r", "b.one.x.s", "b.one.x.t"}, name)
+            self.assertGreater(scores["a.one.x.p"], scores["b.one.x.s"], name)
+
+    def test_repeaters_prefers_subjects_that_repeat(self):
+        past = {y: [(Counter({"a.one.x.p": 1, f"b.one.x.n{y}": 1}), 9)] for y in range(2007, 2013)}
+        past[2013] = [(Counter({"a.one.x.z": 1, "b.one.x.z": 1}), 9)]
+        scores = q.repeaters(past)
+        self.assertGreater(scores["a.one.x.z"], scores["b.one.x.z"])
+
+    def test_chance_says_how_often_equal_records_came_back(self):
+        # ten patterns come back every year, thirty others appear once each
+        past = {y: [(Counter({f"a.one.x.p{n}": 1 for n in range(10)} | {f"b.one.x.n{y}-{n}": 1 for n in range(30)}), 40)] for y in range(2007, 2015)}
+        chance = q.chances(q.count, past)
+        self.assertGreater(chance["a.one.x.p3"], 0.8)
+        self.assertLess(chance["b.one.x.n2007-3"], 0.05)
+
     def test_new_patterns_cannot_be_predicted(self):
-        self.assertNotIn("new", q.count({2007: [(Counter({"new": 4, "none": 1, "p": 1}), 6)]}))
+        self.assertNotIn("p.new", q.count({2007: [(Counter({"p.new": 4, "none": 1, "p": 1}), 6)]}))
 
     def test_contest_needs_a_better_mean_and_six_of_nine_years(self):
         old = [10.0] * 9
@@ -70,6 +98,30 @@ class Patterns(unittest.TestCase):
         self.assertFalse(q.better([20.0] * 5 + [9.0] * 4, old))
         self.assertTrue(q.better([12.0] * 5 + [10.0] * 2 + [9.0] * 2, old))
         self.assertFalse(q.better(old, old))
+
+
+class OnDisk(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        make_types(self.root)
+        for pid in json.loads((self.root / "data/FIXTURE/papers.json").read_text()):
+            folder = self.root / "data/FIXTURE/types" / pid
+            rows = [(r["q"], "none" if r["type"] == "none" else r["type"] + ".p") for r in read_rows(folder / "final.csv")]
+            write(folder / "patterns.csv", ("q", "pattern"), rows)
+
+    def test_locked_years_are_not_opened_by_default(self):
+        asked = q.load_asked("FIXTURE", root=self.root / "data")
+        self.assertEqual((min(asked), max(asked)), (2007, 2022))
+        self.assertEqual(asked[2008][0][1], 6)
+        self.assertEqual(asked[2008][0][0]["none"], 1)
+
+    def test_a_pattern_outside_the_questions_type_is_refused(self):
+        path = self.root / "data/FIXTURE/types/2010-1/patterns.csv"
+        path.write_text(path.read_text().replace("a.one.x.p", "b.one.x.p").replace("a.one.y.p", "b.one.x.p"))
+        with self.assertRaisesRegex(ValueError, "2010-1"):
+            q.load_asked("FIXTURE", root=self.root / "data")
 
 
 if __name__ == "__main__":

@@ -1,9 +1,12 @@
 """Stage 3: strong bets and predicted questions. Rules: docs/superpowers/specs/2026-12-26-stage-3-predicted-questions-design.md"""
 from collections import Counter, defaultdict
 from math import comb
+from pathlib import Path
 
 import numpy as np
 
+from gate.data import DATA, LAST_PRACTICE_YEAR, read_rows
+from gate.types import _papers as _papers_of
 from gate.types import how_often, learned
 
 BETS, NAMED, SHOWN, FIRST_JUDGED = 15, 4, 50, 2014
@@ -123,15 +126,90 @@ def random_bets(ids: list[str], papers: np.ndarray) -> float:
     return total / len(ids) / len(papers)
 
 
-UNKNOWN = {"none", "new"}
+def load_asked(exam: str, last: int = LAST_PRACTICE_YEAR, root: Path = DATA, first: int = 0, column: str = "pattern") -> dict:
+    """For each year, one (questions per pattern, core questions) pair per paper."""
+    out = defaultdict(list)
+    for pid in _papers_of(exam, root):
+        if first <= int(pid[:4]) <= last:
+            folder = root / exam / "types" / pid
+            kinds = {r["q"]: r["type"] for r in read_rows(folder / "final.csv")}
+            rows = {r["q"]: r[column] for r in read_rows(folder / "patterns.csv")}
+            if rows.keys() != kinds.keys() or any((p != "none" or kinds[q] != "none") and _type(p) != kinds[q] for q, p in rows.items()):
+                raise ValueError(f"{pid}: the patterns don't fit the settled question types")
+            out[int(pid[:4])].append((Counter(rows.values()), len(rows)))
+    return {y: out[y] for y in sorted(out)}
+
+
+def _known(pattern: str) -> bool:
+    return pattern != "none" and not pattern.endswith(".new")
 
 
 def count(past: dict) -> dict[str, float]:
     """How many earlier papers had each pattern."""
-    return dict(Counter(p for papers in past.values() for asked, _ in papers for p in asked if p not in UNKNOWN))
+    return dict(Counter(p for papers in past.values() for asked, _ in papers for p in asked if _known(p)))
 
 
-QUESTION_IDEAS = {"count": count}
+def _type(pattern: str) -> str:
+    return pattern.rsplit(".", 1)[0]
+
+
+def _subject(pattern: str) -> str:
+    return pattern.split(".")[0]
+
+
+def type_share(past: dict) -> dict[str, float]:
+    """Questions per paper on the type, times the pattern's share of them; patterns seen once are marked down."""
+    seen, papers = count(past), sum(len(v) for v in past.values())
+    per_type = Counter()
+    for sets in past.values():
+        for asked, _ in sets:
+            for p, n in asked.items():
+                per_type[_type(p)] += n
+    once, twice = (sum(n == k for n in seen.values()) for k in (1, 2))
+    discount = once / (once + 2 * twice + 1)
+    return {p: per_type[_type(p)] / papers * (n - discount) / (per_type[_type(p)] + 1) for p, n in seen.items()}
+
+
+def repeaters(past: dict) -> dict[str, float]:
+    """Count, less the once-seen discount, times how often the subject's questions repeated an earlier pattern."""
+    seen, old, asked_n, again = count(past), set(), Counter(), Counter()
+    for papers in past.values():
+        for asked, _ in papers:
+            for p, n in asked.items():
+                if p != "none" and old:
+                    asked_n[_subject(p)] += n
+                    again[_subject(p)] += n * (p in old)
+        old |= {p for asked, _ in papers for p in asked if _known(p)}
+    overall = sum(again.values()) / max(sum(asked_n.values()), 1)
+    once, twice = (sum(n == k for n in seen.values()) for k in (1, 2))
+    discount = once / (once + 2 * twice + 1)
+    rate = {s: (again[s] + 20 * overall) / (asked_n[s] + 20) for s in {_subject(p) for p in seen}}
+    return {p: (n - discount) * rate[_subject(p)] for p, n in seen.items()}
+
+
+def both(past: dict) -> dict[str, float]:
+    """The geometric mean of the two."""
+    a, b = type_share(past), repeaters(past)
+    return {p: float(np.sqrt(max(a[p], 0) * max(b[p], 0))) for p in a}
+
+
+QUESTION_IDEAS = {"count": count, "type_share": type_share, "repeaters": repeaters, "both": both}
+STEPS = (10, 25, 50, 100, 200)
+
+
+def chances(method, past: dict) -> dict[str, float]:
+    """Each pattern's chance of being in a paper: how often patterns ranked about as high came back in earlier years."""
+    def bands(scores):
+        order = sorted(scores, key=lambda p: (-scores[p], p))
+        return {p: sum(i >= s for s in STEPS) for i, p in enumerate(order)}
+    years, back, asked = list(past), Counter(), Counter()
+    for i in range(1, len(years)):
+        band = bands(method({y: past[y] for y in years[:i]}))
+        for paper, _ in past[years[i]]:
+            for p, b in band.items():
+                asked[b] += 1
+                back[b] += p in paper
+    return {p: (back[b] + 0.1) / (asked[b] + 1) for p, b in bands(method(past)).items()}
 
 
 def hits(scores: dict[str, float], papers: list, shown: int = SHOWN) -> tuple[float, float]:
