@@ -1,0 +1,612 @@
+{
+ "exam": "ME",
+ "year": 2027,
+ "status": "passed",
+ "method": "average",
+ "years_used": [
+  2007,
+  2026
+ ],
+ "subjects": [
+  {
+   "id": "em",
+   "name": "Engineering Mathematics",
+   "marks": 12.79,
+   "low": 9.15,
+   "high": 16.44,
+   "past_error": 0.71
+  },
+  {
+   "id": "mech",
+   "name": "Engineering Mechanics",
+   "marks": 3.93,
+   "low": 1.78,
+   "high": 6.08,
+   "past_error": 1.51
+  },
+  {
+   "id": "som",
+   "name": "Mechanics of Materials",
+   "marks": 7.14,
+   "low": 4.36,
+   "high": 9.93,
+   "past_error": 2.37
+  },
+  {
+   "id": "tom",
+   "name": "Theory of Machines",
+   "marks": 4.64,
+   "low": 2.34,
+   "high": 6.95,
+   "past_error": 1.33
+  },
+  {
+   "id": "vib",
+   "name": "Vibrations and Control",
+   "marks": 3.67,
+   "low": 1.79,
+   "high": 5.56,
+   "past_error": 0.57
+  },
+  {
+   "id": "md",
+   "name": "Machine Design",
+   "marks": 4.89,
+   "low": 2.53,
+   "high": 7.24,
+   "past_error": 1.61
+  },
+  {
+   "id": "fm",
+   "name": "Fluid Mechanics",
+   "marks": 6.5,
+   "low": 3.83,
+   "high": 9.17,
+   "past_error": 1.8
+  },
+  {
+   "id": "ht",
+   "name": "Heat Transfer",
+   "marks": 6.08,
+   "low": 3.48,
+   "high": 8.67,
+   "past_error": 1.65
+  },
+  {
+   "id": "th",
+   "name": "Thermodynamics",
+   "marks": 5.22,
+   "low": 2.79,
+   "high": 7.64,
+   "past_error": 1.4
+  },
+  {
+   "id": "app",
+   "name": "Power, Refrigeration and Turbomachinery",
+   "marks": 6.4,
+   "low": 3.89,
+   "high": 8.9,
+   "past_error": 2.12
+  },
+  {
+   "id": "mat",
+   "name": "Engineering Materials",
+   "marks": 1.89,
+   "low": 0.27,
+   "high": 3.52,
+   "past_error": 1.02
+  },
+  {
+   "id": "mfg",
+   "name": "Casting, Forming and Joining",
+   "marks": 5.59,
+   "low": 3.09,
+   "high": 8.09,
+   "past_error": 2.39
+  },
+  {
+   "id": "mach",
+   "name": "Machining",
+   "marks": 5.28,
+   "low": 2.84,
+   "high": 7.71,
+   "past_error": 1.51
+  },
+  {
+   "id": "met",
+   "name": "Metrology and Inspection",
+   "marks": 1.61,
+   "low": 0.07,
+   "high": 3.15,
+   "past_error": 0.94
+  },
+  {
+   "id": "cam",
+   "name": "Computer Aided Manufacturing and Automation",
+   "marks": 2.38,
+   "low": 0.87,
+   "high": 3.89,
+   "past_error": 1.17
+  },
+  {
+   "id": "ie",
+   "name": "Industrial Engineering and Operations Research",
+   "marks": 6.99,
+   "low": 4.36,
+   "high": 9.61,
+   "past_error": 2.23
+  },
+  {
+   "id": "other",
+   "name": "Outside the topic list",
+   "marks": 0.0,
+   "low": 0.0,
+   "high": 0.89,
+   "past_error": 0.0
+  }
+ ],
+ "topics": [
+  {
+   "id": "em.linear",
+   "name": "Linear algebra",
+   "marks": 1.86,
+   "status": "kept"
+  },
+  {
+   "id": "em.calculus",
+   "name": "Calculus",
+   "marks": 2.4,
+   "status": "kept"
+  },
+  {
+   "id": "em.vector",
+   "name": "Vector calculus",
+   "marks": 1.46,
+   "status": "kept"
+  },
+  {
+   "id": "em.ode",
+   "name": "Differential equations",
+   "marks": 2.58,
+   "status": "kept"
+  },
+  {
+   "id": "em.complex",
+   "name": "Complex variables",
+   "marks": 1.23,
+   "status": "kept"
+  },
+  {
+   "id": "em.probability",
+   "name": "Probability and statistics",
+   "marks": 1.98,
+   "status": "kept"
+  },
+  {
+   "id": "em.numerical",
+   "name": "Numerical methods",
+   "marks": 1.29,
+   "status": "kept"
+  },
+  {
+   "id": "mech.statics",
+   "name": "Statics",
+   "marks": 1.06,
+   "status": "kept"
+  },
+  {
+   "id": "mech.friction",
+   "name": "Friction",
+   "marks": 0.51,
+   "status": "kept"
+  },
+  {
+   "id": "mech.dynamics",
+   "name": "Dynamics",
+   "marks": 2.37,
+   "status": "kept"
+  },
+  {
+   "id": "som.stress",
+   "name": "Axial stress, strain and elastic constants",
+   "marks": 1.2,
+   "status": "kept"
+  },
+  {
+   "id": "som.mohr",
+   "name": "Stress and strain transformation",
+   "marks": 1.15,
+   "status": "kept"
+  },
+  {
+   "id": "som.vessel",
+   "name": "Thin pressure vessels",
+   "marks": 0.71,
+   "status": "kept"
+  },
+  {
+   "id": "som.bending",
+   "name": "Beams: forces and stresses",
+   "marks": 1.75,
+   "status": "kept"
+  },
+  {
+   "id": "som.deflection",
+   "name": "Beam deflection",
+   "marks": 1.06,
+   "status": "kept"
+  },
+  {
+   "id": "som.torsion",
+   "name": "Torsion",
+   "marks": 0.77,
+   "status": "kept"
+  },
+  {
+   "id": "som.columns",
+   "name": "Columns",
+   "marks": 0.51,
+   "status": "kept"
+  },
+  {
+   "id": "tom.mechanisms",
+   "name": "Mechanisms",
+   "marks": 2.09,
+   "status": "kept"
+  },
+  {
+   "id": "tom.gears",
+   "name": "Gears and gear trains",
+   "marks": 1.41,
+   "status": "kept"
+  },
+  {
+   "id": "tom.dynamics",
+   "name": "Flywheels, governors, gyroscopes and linkage forces",
+   "marks": 0.84,
+   "status": "kept"
+  },
+  {
+   "id": "tom.balancing",
+   "name": "Balancing",
+   "marks": 0.3,
+   "status": "kept"
+  },
+  {
+   "id": "vib.free",
+   "name": "Free vibration",
+   "marks": 1.56,
+   "status": "kept"
+  },
+  {
+   "id": "vib.damped",
+   "name": "Damped and forced vibration",
+   "marks": 1.27,
+   "status": "kept"
+  },
+  {
+   "id": "vib.control",
+   "name": "Control systems",
+   "marks": 0.85,
+   "status": "new"
+  },
+  {
+   "id": "md.failure",
+   "name": "Static failure theories",
+   "marks": 0.79,
+   "status": "kept"
+  },
+  {
+   "id": "md.fatigue",
+   "name": "Fatigue",
+   "marks": 0.88,
+   "status": "kept"
+  },
+  {
+   "id": "md.joints",
+   "name": "Bolted, riveted and welded joints",
+   "marks": 1.1,
+   "status": "kept"
+  },
+  {
+   "id": "md.bearings",
+   "name": "Bearings",
+   "marks": 0.56,
+   "status": "kept"
+  },
+  {
+   "id": "md.clutch",
+   "name": "Brakes and clutches",
+   "marks": 0.81,
+   "status": "kept"
+  },
+  {
+   "id": "md.elements",
+   "name": "Shafts, gears, belts and springs",
+   "marks": 0.74,
+   "status": "kept"
+  },
+  {
+   "id": "fm.statics",
+   "name": "Fluid properties and statics",
+   "marks": 0.71,
+   "status": "kept"
+  },
+  {
+   "id": "fm.kinematics",
+   "name": "Flow kinematics",
+   "marks": 1.23,
+   "status": "kept"
+  },
+  {
+   "id": "fm.control",
+   "name": "Bernoulli and control volumes",
+   "marks": 1.76,
+   "status": "kept"
+  },
+  {
+   "id": "fm.viscous",
+   "name": "Viscous flow in pipes and channels",
+   "marks": 1.35,
+   "status": "kept"
+  },
+  {
+   "id": "fm.boundary",
+   "name": "Boundary layer and drag",
+   "marks": 0.49,
+   "status": "kept"
+  },
+  {
+   "id": "fm.dimensional",
+   "name": "Dimensional analysis",
+   "marks": 0.49,
+   "status": "kept"
+  },
+  {
+   "id": "fm.compressible",
+   "name": "Compressible flow",
+   "marks": 0.48,
+   "status": "kept"
+  },
+  {
+   "id": "ht.conduction",
+   "name": "Steady conduction and fins",
+   "marks": 1.67,
+   "status": "kept"
+  },
+  {
+   "id": "ht.transient",
+   "name": "Unsteady conduction",
+   "marks": 0.62,
+   "status": "kept"
+  },
+  {
+   "id": "ht.convection",
+   "name": "Convection",
+   "marks": 1.3,
+   "status": "kept"
+  },
+  {
+   "id": "ht.exchangers",
+   "name": "Heat exchangers",
+   "marks": 1.07,
+   "status": "kept"
+  },
+  {
+   "id": "ht.radiation",
+   "name": "Radiation",
+   "marks": 1.42,
+   "status": "kept"
+  },
+  {
+   "id": "th.first",
+   "name": "First law and processes",
+   "marks": 2.06,
+   "status": "kept"
+  },
+  {
+   "id": "th.second",
+   "name": "Second law and entropy",
+   "marks": 1.91,
+   "status": "kept"
+  },
+  {
+   "id": "th.properties",
+   "name": "Properties and relations",
+   "marks": 1.25,
+   "status": "kept"
+  },
+  {
+   "id": "app.power",
+   "name": "Vapour and gas power cycles",
+   "marks": 1.78,
+   "status": "kept"
+  },
+  {
+   "id": "app.ic",
+   "name": "Internal combustion engines",
+   "marks": 0.82,
+   "status": "kept"
+  },
+  {
+   "id": "app.combustion",
+   "name": "Combustion basics",
+   "marks": 0.85,
+   "status": "new"
+  },
+  {
+   "id": "app.ref",
+   "name": "Refrigeration and heat pumps",
+   "marks": 0.71,
+   "status": "kept"
+  },
+  {
+   "id": "app.psych",
+   "name": "Psychrometry",
+   "marks": 0.88,
+   "status": "kept"
+  },
+  {
+   "id": "app.turbo",
+   "name": "Turbines, pumps and compressors",
+   "marks": 1.35,
+   "status": "kept"
+  },
+  {
+   "id": "mat.structure",
+   "name": "Structure, phase diagrams and heat treatment",
+   "marks": 1.06,
+   "status": "kept"
+  },
+  {
+   "id": "mat.properties",
+   "name": "Material properties and testing",
+   "marks": 0.83,
+   "status": "kept"
+  },
+  {
+   "id": "mfg.casting",
+   "name": "Casting",
+   "marks": 1.81,
+   "status": "kept"
+  },
+  {
+   "id": "mfg.forming",
+   "name": "Bulk forming and powder metallurgy",
+   "marks": 1.41,
+   "status": "kept"
+  },
+  {
+   "id": "mfg.sheet",
+   "name": "Sheet metal",
+   "marks": 0.97,
+   "status": "kept"
+  },
+  {
+   "id": "mfg.joining",
+   "name": "Welding and joining",
+   "marks": 1.41,
+   "status": "kept"
+  },
+  {
+   "id": "mach.cutting",
+   "name": "Metal cutting",
+   "marks": 3.01,
+   "status": "kept"
+  },
+  {
+   "id": "mach.tools",
+   "name": "Machine tools and work holding",
+   "marks": 1.03,
+   "status": "kept"
+  },
+  {
+   "id": "mach.advanced",
+   "name": "Abrasive and non-traditional machining",
+   "marks": 1.23,
+   "status": "kept"
+  },
+  {
+   "id": "met.limits",
+   "name": "Limits, fits and tolerances",
+   "marks": 0.78,
+   "status": "kept"
+  },
+  {
+   "id": "met.measure",
+   "name": "Measurement",
+   "marks": 0.83,
+   "status": "kept"
+  },
+  {
+   "id": "cam.cnc",
+   "name": "CAD/CAM and CNC",
+   "marks": 1.24,
+   "status": "kept"
+  },
+  {
+   "id": "cam.additive",
+   "name": "Additive manufacturing",
+   "marks": 0.29,
+   "status": "kept"
+  },
+  {
+   "id": "cam.automation",
+   "name": "Automation",
+   "marks": 0.85,
+   "status": "new"
+  },
+  {
+   "id": "ie.lp",
+   "name": "Linear programming",
+   "marks": 1.52,
+   "status": "kept"
+  },
+  {
+   "id": "ie.network",
+   "name": "Project and flow networks",
+   "marks": 1.35,
+   "status": "kept"
+  },
+  {
+   "id": "ie.queue",
+   "name": "Queuing",
+   "marks": 0.43,
+   "status": "kept"
+  },
+  {
+   "id": "ie.inventory",
+   "name": "Inventory",
+   "marks": 1.07,
+   "status": "kept"
+  },
+  {
+   "id": "ie.planning",
+   "name": "Planning and scheduling",
+   "marks": 1.77,
+   "status": "kept"
+  },
+  {
+   "id": "ie.quality",
+   "name": "Work study, quality and reliability",
+   "marks": 0.85,
+   "status": "new"
+  },
+  {
+   "id": "other",
+   "name": "Outside the topic list",
+   "marks": 0.0,
+   "status": "removed"
+  }
+ ],
+ "record": {
+  "years": 19,
+  "misplaced": 14.331080757303893,
+  "copy_last_year": 16.5015479876161,
+  "equal_marks": 23.89918730650155,
+  "best_realistic": 10.429439888089162,
+  "topics_misplaced": 38.01716417285966,
+  "topics_copy": 43.22428620571036,
+  "topics_equal": 43.50726027994594,
+  "locked": {
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "blend_loss": 37.014741936926306,
+   "simple": "average",
+   "simple_loss": 36.52469012845937,
+   "last_year_loss": 45.44117647058823
+  }
+ },
+ "notes": [
+  "The contest blend passed stage 1 but did not beat a simpler method on 2023-2026, so this forecast is a plain average of past years.",
+  "On 2023-2026, years never used for tuning, the better of two plain averages put 36.5 of 100 marks on the wrong topic (slightly flattering, because it was picked on those years); the blend 37.0; copying last year 45.4; equal marks for all 40.9.",
+  "The 80% ranges were right 71% of the time on 2023-2026.",
+  "By topic, its past forecasts were better than giving every topic equal marks."
+ ],
+ "sealed": "2026-12-25",
+ "commit": "a347b6f7a59dfa0f43e5fa2dedd0c7956237e768"
+}
