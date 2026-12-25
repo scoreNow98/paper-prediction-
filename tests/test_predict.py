@@ -9,8 +9,9 @@ import numpy as np
 
 import predict
 from evaluate import score_forecast
+from gate.data import load_years
 from gate.rules import run_final_check
-from predict import apply_syllabus, build_forecast, render, seal, split_topics, verify_seal
+from predict import apply_syllabus, build_forecast, equal_marks, render, seal, split_topics, verify_seal
 from tests.fixtures import make_exam
 
 REPO = Path(predict.__file__).parent
@@ -24,6 +25,10 @@ class Shares(unittest.TestCase):
     def test_topics_add_up_to_their_subject(self):
         out = split_topics(np.array([30., 70.]), np.array([10., 10., 0.]), [0, 0, 1])
         np.testing.assert_allclose(out, [15, 15, 70])
+
+
+    def test_equal_marks_skips_other(self):
+        np.testing.assert_allclose(equal_marks(["os", "db", "other"]), [50, 50, 0])
 
 
 class Sealing(unittest.TestCase):
@@ -81,6 +86,28 @@ class Forecast(unittest.TestCase):
         self.assertEqual((f["status"], f["method"]), ("did not pass", saved["simple"]))
         self.assertIn("did not pass", render(f))
 
+    def test_forecast_says_when_the_simple_average_made_it(self):
+        run_final_check("FIXTURE", self.root)
+        path = self.root / "log/final_check.json"
+        saved = json.loads(path.read_text())
+        for method, said in (("simple", True), ("blend", False)):
+            path.write_text(json.dumps({**saved, "method": method}))
+            self.assertEqual("did not beat it on 2023-2026" in render(build_forecast("FIXTURE", 2027, self.root)), said)
+
+    def test_track_record_shows_the_equal_marks_baseline(self):
+        f = build_forecast("FIXTURE", 2027, self.root)
+        self.assertGreater(f["record"]["equal_marks"], 0)
+        self.assertGreater(f["record"]["topics_equal"], 0)
+        self.assertIn(f"equal marks for every subject: {f['record']['equal_marks']:.1f}", render(f))
+        self.assertIn(f"equal marks for every topic: {f['record']['topics_equal']:.1f}", render(f))
+
+    def test_a_perfect_topic_forecast_scores_zero(self):
+        names, papers = load_years("FIXTURE", "topic", 2022, 2022, self.root / "data")
+        real = {"topics": [{"id": n, "marks": m} for n, m in zip(names, papers[2022][0])]}
+        self.assertAlmostEqual(score_forecast(real, "FIXTURE", 2022, self.root, "topic"), 0)
+        real["topics"].reverse()
+        self.assertAlmostEqual(score_forecast(real, "FIXTURE", 2022, self.root, "topic"), 0)
+
     def test_score_compares_a_forecast_with_the_real_paper(self):
         run_final_check("FIXTURE", self.root)
         f = build_forecast("FIXTURE", 2027, self.root)
@@ -99,6 +126,12 @@ class CommandLine(unittest.TestCase):
             self.assertNotEqual(run.returncode, 0)
             self.assertIn("I can't forecast this yet", run.stdout)
             self.assertEqual(run.stderr, "")
+
+    def test_scoring_before_the_papers_are_out_says_so(self):
+        run = subprocess.run([sys.executable, REPO / "evaluate.py", "score", "CS", "2031"], capture_output=True, text=True)
+        self.assertNotEqual(run.returncode, 0)
+        self.assertIn("no labelled 2031 papers yet", run.stderr)
+        self.assertNotIn("Traceback", run.stderr)
 
     def test_no_arguments_shows_usage(self):
         self.assertIn("predict.py CS 2027", self.cli().stdout)

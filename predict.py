@@ -28,6 +28,12 @@ def apply_syllabus(topic_forecast: np.ndarray, topics: list[dict]) -> np.ndarray
     return out
 
 
+def equal_marks(names: list[str]) -> np.ndarray:
+    """The forecast anyone could make without past papers: the same marks for everything in the syllabus."""
+    core = np.array([n != "other" for n in names])
+    return 100 * core / core.sum()
+
+
 def split_topics(subject_forecast: np.ndarray, topic_forecast: np.ndarray, subject_of: list[int]) -> np.ndarray:
     """Keep each subject's marks and share them out as the topic forecast suggests."""
     owner, out = np.array(subject_of), np.zeros(len(topic_forecast))
@@ -63,9 +69,13 @@ def build_forecast(exam: str, year: int, root: Path = ROOT) -> dict:
     misses = np.mean([np.mean([np.abs(r.forecast - p) for p in papers[r.year]], axis=0) for r in results], axis=0)
     topic_miss = np.mean([misplaced(split_topics(r.forecast, t.forecast, subject_of), p)
                           for r, t in zip(results, topic_results, strict=True) for p in topic_papers[r.year]])
+    equal, topics_equal = equal_marks(subjects), equal_marks(topic_ids)
     scale = CORE_MARKS / 100
     maths = scale * sum(m for s, m in zip(subjects, marks) if s in ("dm", "em"))
     notes = [] if final else ["Draft: the locked years 2023-2026 have not been used or scored yet."]
+    if final and final["method"] == "simple":
+        kind = {"average": "a plain average of past years", "recent": "an average of past years where recent ones count more"}[method]
+        notes.append(f"Made by {kind}; the contest blend did not beat it on {final['years'][0]}-{final['years'][-1]}.")
     if maths and abs(maths - OFFICIAL_MATHS) >= 1:
         notes.append(f"Mathematics comes to {maths:.1f} marks here; the official pattern says {OFFICIAL_MATHS}.")
     return {
@@ -77,7 +87,9 @@ def build_forecast(exam: str, year: int, root: Path = ROOT) -> dict:
                    for i, t in enumerate(listing["topics"])],
         "record": {"years": len(results), "misplaced": float(np.mean([r.loss for r in results])),
                    "copy_last_year": float(np.mean([r.losses["last_year"] for r in walk_forward(papers, BASE)])),
+                   "equal_marks": float(np.mean([np.mean([misplaced(equal, p) for p in papers[r.year]]) for r in results])),
                    "best_realistic": best_realistic(papers), "topics_misplaced": float(topic_miss),
+                   "topics_equal": float(np.mean([misplaced(topics_equal, p) for r in results for p in topic_papers[r.year]])),
                    "locked": {k: final[k] for k in ("years", "blend_loss", "simple", "simple_loss", "last_year_loss")} if final else None},
         "notes": notes,
     }
@@ -94,8 +106,8 @@ def render(f: dict) -> str:
     lines += [f"  {t['name']:<44}{t['marks']:>5.1f}" for t in sorted(f["topics"], key=lambda t: -t["marks"])[:15]]
     best = f"{r['best_realistic']:.1f}" if r["best_realistic"] is not None else "unknown"
     lines += ["", f"Track record: {r['years']} years, {r['misplaced']:.1f} of 100 marks on the wrong subject on average",
-              f"  copying last year: {r['copy_last_year']:.1f}    best realistic: {best}",
-              f"  by topic instead of subject: {r['topics_misplaced']:.1f}"]
+              f"  copying last year: {r['copy_last_year']:.1f}    equal marks for every subject: {r['equal_marks']:.1f}    best realistic: {best}",
+              f"  by topic: {r['topics_misplaced']:.1f}    equal marks for every topic: {r['topics_equal']:.1f}"]
     if new := [t["name"] for t in f["topics"] if t["status"] == "new"]:
         lines.append(f"Topics with no history: {', '.join(new)}")
     return "\n".join(lines + [f"Note: {n}" for n in f["notes"]])
