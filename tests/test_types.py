@@ -225,6 +225,17 @@ class OnDisk(unittest.TestCase):
             self.assertIn("625", notes)
             self.assertIn("did not pass", notes)
 
+    def test_plain_counts_say_how_their_high_chances_held_up(self):
+        run_type_check("FIXTURE", self.root)
+        path = self.root / "log/FIXTURE/type_final_check.json"
+        final = json.loads(path.read_text())
+        final["locked_record"]["how_often"] = {"shown": 30, "appeared": 11.75, "expected": 13.3, "by_chance": 7.0, "stated": [
+            {"said": 0.3, "happened": 0.3, "cases": 50}, {"said": 0.45, "happened": 0.4, "cases": 30}, {"said": 0.7, "happened": 0.2, "cases": 10}]}
+        path.write_text(json.dumps(final))
+        notes = " ".join(likely.build("FIXTURE", 2027, self.root)["notes"])
+        self.assertIn("chances of 40% or more came true 35% of the time", notes)
+        self.assertIn("11.8 of the plain count's 30 likeliest types appeared per paper; 30 picked at random would give 7.0", notes)
+
     def test_passing_does_not_hide_a_simple_guess_that_did_as_well(self):
         self.finished(mine=188)
         notes = " ".join(likely.build("FIXTURE", 2027, self.root)["notes"])

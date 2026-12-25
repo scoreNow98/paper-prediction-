@@ -48,7 +48,7 @@ def build(exam: str, year: int, root: Path = ROOT) -> dict:
     papers = np.vstack(list(past.values()))
     kinds = types.load_types(exam, data)
     notes = ["Each chance is for one paper containing at least one such question. It does not predict wording or numbers.",
-             "Most types have similar chances, so use this to decide what to revise first, not to skip a topic."]
+             "Use this to decide what to revise first, not to skip a topic."]
     if name != "how_often":
         notes.append("A type seen often before still gets a modest chance: in past years, much of a high count turned out to be luck.")
     if replay:
@@ -58,6 +58,8 @@ def build(exam: str, year: int, root: Path = ROOT) -> dict:
         notes.append("These chances are simply how often each type appeared before.")
     if not replay or year > LAST_PRACTICE_YEAR:
         notes.append(fair_test(final))
+    if final and not replay and name == "how_often" and (record := final.get("locked_record")):
+        notes.append(plain_record(record["how_often"]))
     if not replay and new:
         notes.append(f"New topics have no past questions, so they are missing here: {', '.join(new)}.")
     return {"exam": exam, "year": year, "status": "replay" if replay else "not tested yet" if not final else "passed" if passed else "did not pass", "method": name,
@@ -77,6 +79,16 @@ def fair_test(final: dict | None) -> str:
     return (f"Fair test on 2023-2026: the method {'passed' if final['passed'] else 'did not pass'}. Its error was {mine:.1f} (lower is better), against " +
             ", ".join(f"{locked[name]:.1f} for {words}" for name, words in simple.items()) +
             (f". It did not beat {' or '.join(lost)}." if lost else ". It beat all three."))
+
+
+def plain_record(record: dict) -> str:
+    """How the plain counts did in the fair test, so their high chances aren't taken at face value."""
+    high = [s for s in record["stated"] if s["said"] >= 0.4]
+    text = (f"In that test, {record['appeared']:.1f} of the plain count's {record['shown']} likeliest types appeared per paper; "
+            f"{record['shown']} picked at random would give {record['by_chance']:.1f}.")
+    if cases := sum(s["cases"] for s in high):
+        text += f" Its chances of 40% or more came true {sum(s['happened'] * s['cases'] for s in high) / cases:.0%} of the time, so read high numbers with care."
+    return text
 
 
 def score(f: dict, root: Path = ROOT) -> dict:
