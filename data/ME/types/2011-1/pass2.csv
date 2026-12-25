@@ -1,0 +1,56 @@
+q,type,note
+1,fm.kinematics.lines,streamline and equipotential intersection angle
+2,app.psych.process,humidity change on heating sealed air
+3,ht.exchangers.lmtd,LMTD of condenser
+4,som.bending.moment,reactions of beam under applied couple
+5,tom.mechanisms.mobility,mobility of double parallelogram
+6,mfg.forming.draft,factor raising maximum rolling draft
+7,mfg.forming.match,name of oil filling operation
+8,met.limits.fit,identify type of fit
+9,th.first.concept,heat and work are path functions
+10,som.columns.euler,slenderness ratio of rectangular column
+11,em.calculus.series,series expansion of sine
+12,mfg.casting.defects,meaning of green sand mould
+13,em.calculus.limit,limit of sine over angle
+14,em.linear.eigen,eigenvalues of real symmetric matrix
+15,ht.conduction.radius,insulation effect versus critical radius
+16,th.first.closed,heat work energy for resistor heated tank
+17,md.failure.concept,match failure criteria with loci
+18,em.complex.number,product of two complex numbers
+19,ie.queue.single,waiting time in single server queue
+20,ie.planning.mrp,association of kanban
+21,em.calculus.integral,integral of even function
+22,mech.dynamics.impact,restitution of perfectly plastic impact
+23,som.vessel.thin,hoop stress in thin cylinder
+24,mfg.joining.process,process with non consumable electrode
+25,mat.structure.crystal,crystal structure of austenite
+26,som.torsion.twist,diameter for given twist of stepped rod
+27,fm.control.meter,air velocity from pitot tube
+28,app.power.rankine,specific steam consumption
+29,em.numerical.integration,Simpson rule value of reciprocal integral
+30,md.bearings.rolling,life ratio of two ball bearings
+31,tom.mechanisms.velocity,follower angular velocity in four bar
+32,mech.dynamics.energy,energy stored in catapult band
+33,em.ode.first,general solution of separable equation
+34,em.probability.binomial,at least one head in five
+35,vib.free.spring,natural frequency with parallel springs
+36,mfg.sheet.force,blanking force for circular blank
+37,ht.convection.plate,Prandtl and Nusselt from thickness ratios
+38,app.ic.engine,swept volume of engine cylinder
+39,app.turbo.efficiency,isentropic pump work
+40,ht.transient.numbers,internal gradient judged by resistance ratio
+41,app.power.brayton,end temperatures of Brayton compression and expansion
+42,vib.free.rod,natural frequency of rolling disc with spring
+43,mech.friction.block,friction force on resting block
+44,em.linear.system,number of solutions of homogeneous system
+45,mach.cutting.shear,shear angle from chip thickness
+46,mach.advanced.match,match processes with removal mechanisms
+47,mfg.casting.riser,cube side after shrinkage
+48,th.second.entropy,limiting pressure for possible adiabatic flow
+49,th.second.entropy,entropy change between two stations
+50,ie.lp.dual,dual price of a resource
+51,ie.lp.solve,maximum profit of product mix
+52,som.bending.section,area moment of tapered cantilever section
+53,som.deflection.cantilever,tip deflection of triangular cantilever
+54,fm.compressible.nozzle,exit density of nozzle
+55,fm.compressible.nozzle,mass flow through nozzle

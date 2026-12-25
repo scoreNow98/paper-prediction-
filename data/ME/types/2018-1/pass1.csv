@@ -1,0 +1,56 @@
+q,type,note
+1,em.probability.draws,three red balls drawn without replacement
+2,em.linear.system,rank of a 3x3 matrix
+3,em.calculus.continuity,integral form of the mean value theorem
+4,em.complex.analytic,constant satisfying the Cauchy-Riemann equations
+5,mech.statics.balance,tensions in two strings holding a bar
+6,som.mohr.principal,maximum shear stress from principal stresses
+7,vib.damped.forced,excitation frequency for resonance
+8,tom.mechanisms.mobility,statements about an Oldham coupling
+9,fm.kinematics.continuity,false statement about a plane velocity field
+10,th.properties.steam,true statement on superheated vapour
+11,mat.properties.strain,true stress behaviour under linear hardening
+12,mfg.joining.process,name the weld shown
+13,mach.cutting.life,tool life ratio when speed is halved
+14,mach.advanced.grinding,meaning of a grinding ratio
+15,cam.cnc.drive,role of the CNC interpolator
+16,ie.planning.forecast,forecasting method with equal weights
+17,mat.structure.crystal,atoms per cell and slip systems FCC
+18,em.probability.binomial,at least four ones in five rolls
+19,som.columns.euler,critical load of pinned rectangular column
+20,tom.mechanisms.mobility,number of fully rotating four-bar links
+21,md.elements.spring,stiffness change with wire diameter
+22,fm.control.mass,fluid velocity squeezed out by moving plate
+23,th.second.entropy,specific entropy change of ideal gas
+24,app.turbo.pelton,best bucket to jet speed ratio
+25,met.measure.geometry,sine bar height for given angle
+26,em.probability.normal,distribution of difference of normal variables
+27,em.vector.flux,closed surface integral of position vector
+28,mech.dynamics.impact,total time of repeated bounces
+29,som.mohr.principal,normal stress from given minimum principal stress
+30,tom.gears.train,gear speed with the carrier arm fixed
+31,som.mohr.rotate,normal and shear stress on inclined interface
+32,md.bearings.rolling,bearing life from load rating
+33,fm.control.bernoulli,range of jet from tank hole
+34,fm.kinematics.lines,classify flow from particle positions
+35,mfg.forming.drawing,maximum wire reduction for perfectly plastic material
+36,mfg.sheet.size,percentage scrap in strip blanking
+37,em.numerical.step,forward Euler value after ten steps
+38,em.ode.laplace,Laplace transform evaluated at a point
+39,som.bending.stress,maximum bending stress under uniform load
+40,vib.damped.isolation,dynamic force transmitted by each mount
+41,tom.dynamics.crank,crank torque balancing a slider force
+42,fm.control.jet,steady rotation speed of a sprinkler
+43,none,terminal speed of block on oil film
+44,th.properties.steam,entropy of wet steam in a tank
+45,th.first.flow,nozzle exit velocity with heat loss
+46,app.ic.otto,maximum temperature of Otto cycle
+47,ht.conduction.wall,surface temperature of slab with convection
+48,mat.properties.unload,strain after partial unloading
+49,mach.cutting.energy,ratio of friction energy to total energy
+50,mat.properties.strain,true strain on compression to half length
+51,ie.lp.solve,minimum of a linear objective
+52,ie.planning.sequence,average tardiness by shortest processing time
+53,md.clutch.shoe,braking torque of short shoe drum brake
+54,mech.dynamics.particle,normal force at lowest point of curve
+55,mach.advanced.ecm,current needed for electrochemical hole

@@ -1,0 +1,56 @@
+q,type,note
+1,em.linear.eigen,eigenvalue of squared matrix
+2,em.ode.laplace,initial value from transform
+3,em.probability.binomial,mean and variance of binomial
+4,mat.structure.phase,cast iron with combined carbon
+5,none,sizing of metal powder particles
+6,cam.cnc.drive,function of CNC interpolator
+7,mach.advanced.match,process involving ablation
+8,ie.network.pert,critical path standard deviation
+9,met.limits.fit,limits defining allowance
+10,ht.convection.numbers,Stanton number relation
+11,fm.kinematics.continuity,simplify momentum terms using continuity
+12,none,source of turbulent eddy viscosity
+13,fm.kinematics.lines,streamline through a point
+14,mech.statics.truss,forces in two truss members
+15,tom.mechanisms.velocity,identify instantaneous centres
+16,tom.dynamics.governor,stability from controlling force curves
+17,md.failure.concept,energy basis of von Mises stress
+18,em.numerical.integration,Simpson rule for log integral
+19,em.complex.number,power of complex number
+20,fm.compressible.stagnation,stagnation temperature in duct
+21,app.ref.vapour,condenser heat from COP
+22,th.properties.steam,mixture mass in rigid tank
+23,fm.compressible.stagnation,object speed from Mach number
+24,som.columns.euler,buckling load after end change
+25,som.stress.constants,cube shrinkage under hydrostatic pressure
+26,em.calculus.integral,double integral in polar form
+27,em.calculus.extremum,stationary point of quadratic form
+28,em.ode.first,separable equation with condition
+29,ie.planning.aggregate,capacity and inventory balance constraints
+30,app.psych.humidity,specific humidity of ambient air
+31,som.deflection.frame,horizontal deflection of L frame
+32,tom.gears.train,speed after belt and gears
+33,vib.damped.isolation,rank isolators by transmitted force
+34,vib.free.rod,frequency with pulley inertia and spring
+35,em.numerical.root,two Newton Raphson iterations
+36,ie.inventory.variant,economic batch with finite production
+37,mfg.casting.solidification,solidification time for new shape
+38,mfg.joining.spot,spot welding power
+39,mach.advanced.grinding,specific grinding energy
+40,mach.cutting.force,shear strength in orthogonal turning
+41,mfg.forming.rolling,rolled slab length
+42,met.measure.geometry,gauge height for sine bar
+43,ie.planning.forecast,mean absolute percentage error
+44,ht.exchangers.ntu,condenser coolant outlet temperature
+45,ht.convection.plate,wall temperature gradient in slab
+46,fm.control.bernoulli,tank draining time
+47,app.power.regeneration,bleed flow to open heater
+48,fm.control.mass,entrained flow from continuity
+49,app.turbo.velocity,Francis turbine hydraulic efficiency
+50,th.second.generation,entropy generation in vortex tube
+51,mech.friction.block,friction coefficient on incline
+52,mech.dynamics.rolling,acceleration of rolling wheel axle set
+53,som.deflection.cantilever,end slope from moment area
+54,tom.dynamics.flywheel,flywheel inertia from torque function
+55,md.fatigue.sn,life from S-N line

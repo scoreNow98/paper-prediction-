@@ -1,0 +1,56 @@
+q,type,note
+1,em.linear.eigen,number of distinct eigenvalues of triangular matrix
+2,em.calculus.geometry,volume of revolution of a parabola
+3,em.ode.first,value from linear first order equation
+4,em.probability.normal,percentage of rods within length limits
+5,tom.mechanisms.cam,follower position on circular eccentric cam
+6,vib.free.spring,frequency ratio of series and parallel springs
+7,md.elements.gear,radial force on a spur gear
+8,th.first.concept,process where heat equals work
+9,ht.convection.tube,compare Nusselt numbers in developed pipe flow
+10,app.turbo.classify,order hydraulic turbines by flow rate
+11,ht.conduction.wall,effective conductivity of two rods in series
+12,app.ref.vapour,effect of replacing throttling by isentropic expansion
+13,mfg.casting.gating,name the vertical channel in mould
+14,mfg.joining.process,welding method with highest heat flux
+15,mach.tools.time,approach distance and time in slab milling
+16,cam.cnc.transform,coordinates of point after rotation
+17,ie.planning.forecast,three month moving average forecast
+18,em.numerical.integration,two segment trapezoidal rule value
+19,mech.friction.block,friction force on a stationary block
+20,som.torsion.twist,maximum shear strain from angle of twist
+21,som.stress.thermal,mean stress in heated constrained cube
+22,md.fatigue.concept,stress ratio from mean and minimum stress
+23,fm.kinematics.acceleration,total acceleration in unsteady velocity field
+24,th.second.entropy,entropy change in isothermal expansion
+25,mat.properties.unload,yield stress on reloading after hardening
+26,em.linear.system,constant giving infinitely many solutions
+27,em.complex.analytic,harmonic conjugate of a given function
+28,none,chance that sum of uniform variables exceeds value
+29,mech.dynamics.torque,wheel reactions of an accelerating car
+30,tom.mechanisms.velocity,link angular velocity in four-bar mechanism
+31,tom.dynamics.gyro,gyroscopic moment and nose direction in turn
+32,ht.convection.tube,locations where pipe flow is thermally developed
+33,th.first.flow,exit temperature of gas in heated duct
+34,md.failure.safety,stress at yielding by Tresca plane strain
+35,mach.cutting.force,shear strength from measured cutting forces
+36,met.limits.fit,minimum hole for clearance with coated shaft
+37,mfg.casting.defects,match casting defects with causes
+38,mech.statics.truss,force in a truss member
+39,som.bending.stress,bending stress in beam bent to circle
+40,som.columns.thermal,temperature rise to buckle pinned beam
+41,mat.properties.curve,failure strain corrected for machine compliance
+42,md.failure.safety,safety factor by maximum shear stress theory
+43,vib.free.rod,natural frequency of rolling disc with springs
+44,md.clutch.shoe,dimension of block brake for given torque
+45,fm.viscous.couette,interface velocity of two fluids between plates
+46,fm.statics.buoyancy,liquid height to lift a cube
+47,ht.conduction.generation,face temperature of slabs with heat generation
+48,th.properties.ideal,pressure change of gas in rigid container
+49,app.power.regeneration,bled steam percentage for open feedwater heater
+50,app.turbo.efficiency,turbine isentropic efficiency at new pressure ratio
+51,em.calculus.integral,definite integral of x times log
+52,mach.cutting.finish,surface roughness from feed and edge angles
+53,mach.cutting.economy,cutting speed giving equal life of tools
+54,ie.lp.transport,minimum total time of job assignment
+55,ie.network.float,longest activity duration without project delay

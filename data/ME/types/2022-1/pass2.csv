@@ -1,0 +1,56 @@
+q,type,note
+11,em.calculus.limit,constant making limit finite
+12,em.ode.pde,Laplace equation on square domain
+13,em.vector.flux,gradient flux through unit sphere
+14,em.calculus.series,Fourier terms of odd cubic
+15,em.linear.matrix,constant making matrix symmetric
+16,som.columns.euler,buckling load of cable supported beam
+17,tom.dynamics.governor,Watt governor height after speed change
+18,mech.friction.rope,square screw efficiency expression
+19,cam.cnc.drive,stepper motor pulse rate
+20,met.limits.fit,identify fit type
+21,ie.lp.dual,shadow price of unused resource
+22,none,which item is not inventory
+23,th.second.carnot,scope of Clausius inequality
+24,fm.kinematics.acceleration,material derivative of temperature
+25,none,meaning of buoyancy term in momentum
+26,none,mixed statements on elastic solid mechanics
+27,mat.structure.treatment,surface hardening processes
+28,cam.additive.match,processes using wire feedstock
+29,md.fatigue.concept,ways to improve fatigue strength
+30,fm.compressible.nozzle,choked nozzle with raised inlet pressure
+31,mech.dynamics.impact,angular speed after mass sticks to rod
+32,vib.free.rod,pivoted annular disc oscillation period
+33,mach.advanced.ecm,removal rate ratio for two metals
+34,th.first.boundary,polytropic compression work
+35,ht.radiation.laws,equilibrium temperature under solar flux
+36,em.complex.contour,residue integral around one pole
+37,som.deflection.indeterminate,slot reaction on L shaped member
+38,tom.mechanisms.mobility,Grashof classification with sliding pair
+39,vib.damped.forced,peak frequency of forced response
+40,md.joints.eccentric,rivet area under eccentric load
+41,mat.structure.phase,proeutectoid ferrite fraction
+42,ie.network.float,latest finish time of activity
+43,fm.boundary.drag,terminal velocity of sinking sphere
+44,fm.control.jet,force on pipe from momentum balance
+45,ht.conduction.generation,midpoint temperature with varying heat generation
+46,em.linear.system,nontrivial solutions for parameter
+47,em.probability.poisson,Poisson probability of three events
+48,em.vector.algebra,orthogonal component of a vector
+49,mech.statics.truss,force in one truss member
+50,mech.friction.block,friction coefficient ratio for two rods
+51,mech.dynamics.rolling,speed when spinning disc starts rolling
+52,som.vessel.thin,wall thickness change under pressure
+53,tom.gears.epicyclic,arm speed of planetary train
+54,mach.cutting.force,cutting force from shear strength
+55,mach.cutting.energy,power for turning thin tube
+56,mfg.forming.rolling,roll force at maximum draft
+57,mfg.joining.heat,filler wire feed rate
+58,ie.lp.transport,assignment total after cost increase
+59,ie.planning.mrp,net requirement of one component
+60,th.second.generation,entropy generation in conducting slab
+61,app.power.rankine,condenser heat rejection with reheat
+62,app.ic.otto,maximum pressure in Otto cycle
+63,fm.kinematics.acceleration,acceleration from stream function
+64,ht.conduction.wall,slab surface temperature with convection radiation
+65,ht.exchangers.ntu,counter flow exchanger effectiveness

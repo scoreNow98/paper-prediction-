@@ -1,0 +1,56 @@
+q,type,note
+1,em.linear.eigen,condition for positive eigenvalues
+2,em.calculus.continuity,points where a rational function is discontinuous
+3,em.ode.laplace,transform of a cosine
+4,em.complex.analytic,constant that makes a function analytic
+5,em.numerical.integration,function best integrated by trapezoidal rule
+6,mech.dynamics.impact,momentum change in elastic wall collision
+7,som.mohr.principal,shear to principal stress ratio in torsion
+8,som.vessel.thin,hoop to longitudinal stress ratio
+9,md.clutch.band,torque on a band brake drum
+10,vib.damped.damping,relation for critical damping
+11,som.bending.stress,most critical point under combined loads
+12,md.clutch.shoe,rotation direction for self energizing
+13,fm.kinematics.lines,flow rate between two streamlines
+14,fm.statics.pressure,pressure variation with height in isothermal air
+15,ht.conduction.radius,radial resistance of a hollow cylinder
+16,ht.radiation.view,outer cylinder view factor to itself
+17,th.properties.ideal,what ideal gas internal energy depends on
+18,app.ref.cop,refrigerator COP from heat and power
+19,app.power.brayton,efficiency ratio of simple and regenerative cycles
+20,ie.queue.single,waiting time in a single channel queue
+21,mat.structure.phase,fastest solutionizing temperature on phase diagram
+22,mfg.joining.process,process using granular flux blanket
+23,mat.properties.strain,true strain on halving length
+24,mach.tools.time,turning time from feed and speed
+25,mach.advanced.usm,removal rate against feed force
+26,em.vector.line,line integral of a gradient field
+27,em.complex.contour,closed path giving a stated integral value
+28,em.probability.binomial,chance of at least one defective in pack
+29,em.numerical.integration,trapezoidal rule error with three intervals
+30,mech.dynamics.energy,energy absorbed in stopping a lowered mass
+31,mech.dynamics.impact,rate of change of angular momentum
+32,som.torsion.twist,end deflection of a rod on cylinder
+33,som.deflection.frame,centre slope of simply supported beam
+34,som.stress.axial,stress in one of two pinned links
+35,som.stress.thermal,stress in heated rod with end gap
+36,mech.dynamics.rigid,midpoint velocity of rod between two sliders
+37,vib.free.rod,mass and spring over a heavy pulley
+38,md.fatigue.criterion,safety factor by modified Goodman
+39,fm.statics.buoyancy,density of body floating between two liquids
+40,fm.viscous.couette,shear force on a stationary plate
+41,fm.statics.gate,force to hold a curved plug
+42,ht.exchangers.lmtd,area ratio of counter and parallel flow
+43,ht.transient.numbers,heating time ratio of two shafts
+44,th.first.boundary,work of isothermal compression
+45,th.second.carnot,heat rejected with two heat sources
+46,app.ref.vapour,heat rejection rate of the cycle
+47,app.psych.humidity,dry bulb temperature from vapour pressure
+48,mat.structure.phase,solid fraction by lever rule
+49,mfg.casting.riser,pattern to casting volume from shrinkage allowance
+50,mfg.joining.arc,short circuit current of linear source
+51,mach.cutting.economy,cutting speed for minimum total cost
+52,mach.advanced.ecm,largest feed rate with rough electrodes
+53,met.measure.geometry,height over two balls in a bore
+54,ie.inventory.variant,order quantity with quantity discounts
+55,ie.network.float,latest finish time of a node

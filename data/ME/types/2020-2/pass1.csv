@@ -1,0 +1,56 @@
+q,type,note
+1,em.probability.normal,sum of two normal variables
+2,em.linear.matrix,matrix from symmetric and skew parts
+3,em.calculus.integral,change order of double integral
+4,em.ode.laplace,s-domain solution of second order equation
+5,mech.statics.balance,free body diagram of roller at step
+6,mech.dynamics.rolling,disc rolling between two moving plates
+7,vib.damped.damping,damping factor from equation of motion
+8,tom.mechanisms.mobility,number of inversions of Grashof chain
+9,mach.advanced.match,process using a tapered horn
+10,mfg.joining.process,rank welding processes by heat affected zone
+11,mat.structure.phase,incorrect statement on phase diagrams
+12,met.measure.roughness,surface texture symbol matching
+13,ie.planning.mrp,lot sizing rule for zero setup cost
+14,fm.statics.buoyancy,stability condition of floating bodies
+15,fm.statics.pressure,gauge pressure above barometer column
+16,th.properties.steam,saturation pressure and valve opening
+17,app.ic.diesel,heat addition and rejection in Diesel cycle
+18,app.turbo.velocity,degree of reaction from enthalpies
+19,em.linear.eigen,distinct eigenvalues of identity matrix
+20,mech.statics.balance,support reaction of bent beam
+21,md.fatigue.criterion,allowable reversed stress with safety factor
+22,mfg.forming.drawing,upset forging maximum die diameter
+23,ie.network.float,slack of an activity
+24,ht.conduction.wall,insulation conductivity from heat flux
+25,app.ref.cop,refrigerator to heat pump COP ratio
+26,em.vector.gradient,directional derivative at a point
+27,em.complex.analytic,harmonic conjugate of given real part
+28,som.deflection.cantilever,tip deflection of spring supported cantilever
+29,tom.gears.epicyclic,arm speed with sun and ring turning
+30,som.vessel.thin,temperature rise to seal pressurised cylinder
+31,md.elements.spring,stiffness after doubling dimensions
+32,met.measure.geometry,groove angle from two rollers
+33,ie.planning.forecast,smoothing coefficient from forecast data
+34,th.second.entropy,entropy change of air between states
+35,em.numerical.integration,trapezoidal rule percentage error
+36,em.probability.binomial,exact heads and tails in tosses
+37,vib.free.spring,heave frequency of floating ball
+38,som.columns.euler,minimum diameter to avoid buckling
+39,tom.dynamics.flywheel,flywheel inertia from turning moment diagram
+40,mech.dynamics.energy,spring compression after blocks stick together
+41,md.elements.gear,power from Lewis bending stress
+42,mfg.casting.gating,mould filling time
+43,mach.cutting.force,cutting force change with edge angle
+44,mach.tools.time,shaping time ratio
+45,mach.cutting.economy,tool cost at maximum production rate
+46,cam.cnc.drive,positioning time with stepper motors
+47,ie.inventory.variant,maximum inventory with backorders
+48,fm.control.bernoulli,pressure difference across nozzle
+49,fm.viscous.loss,friction head loss between pipe sections
+50,ht.radiation.laws,temperature by Wien law
+51,ht.convection.tube,wall temperature at tube exit
+52,th.first.boundary,piston work against spring to stops
+53,app.psych.process,water condensed over cooling coil
+54,app.power.rankine,turbine work with reheat
+55,app.ic.diesel,efficiency change with compression ratio

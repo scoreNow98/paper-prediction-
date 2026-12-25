@@ -1,0 +1,86 @@
+q,type,note
+1,em.calculus.series,Taylor coefficient of exponential
+2,em.ode.second,undamped oscillator initial value problem
+3,em.calculus.limit,limit of cube root quotient
+4,em.probability.binomial,three heads in four tosses
+5,em.linear.eigen,sum of remaining eigenvalues from trace
+6,em.vector.divcurl,divergence of linear vector field
+7,som.bending.stress,shear stress distribution in rectangular beam
+8,som.stress.constants,constants needed for diameter change
+9,mech.dynamics.rigid,end velocity of extending rotating rod
+10,mech.statics.balance,counterweight mass for gate balance
+11,tom.mechanisms.mobility,degrees of freedom by Gruebler criterion
+12,md.fatigue.concept,effect of residual compression on fatigue life
+13,th.second.entropy,entropy change on mixing same gas
+14,ht.convection.plate,thermal boundary layer thickness from Prandtl number
+15,fm.kinematics.continuity,condition for divergence free velocity
+16,app.ic.otto,assumption not needed for Otto cycle
+17,ie.queue.concept,inter-arrival time density for Poisson arrivals
+18,ie.planning.sequence,single machine schedule for least holding cost
+19,cam.cnc.model,curves needed for a Coons surface
+20,mach.tools.select,operation for cutting internal gears
+21,em.calculus.integral,double integral over triangular region
+22,em.vector.gradient,directional derivative at a point
+23,em.linear.system,parameter for which linear system is solvable
+24,em.calculus.integral,which improper integral is unbounded
+25,em.complex.contour,contour integral around unit circle
+26,em.calculus.geometry,arc length of power curve
+27,em.linear.eigen,components of eigenvectors of triangular matrix
+28,none,mixed partial derivative at a point
+29,em.ode.second,boundary value problem with repeated root
+30,som.deflection.frame,bending strain energy of simply supported beam
+31,som.bending.stress,combined axial and bending stress at corner
+32,som.mohr.principal,principal stress of shaft with axial stress
+33,mech.dynamics.rolling,velocity of rim point on rolling disc
+34,mech.statics.truss,tension in bottom member of truss
+35,vib.free.spring,mass between two springs
+36,som.columns.euler,horizontal force that buckles inclined rod
+37,tom.mechanisms.cam,jerk of harmonic cam rise
+38,vib.free.rod,centrally hinged rod with end spring
+39,md.elements.spring,stiffness change with coil diameter
+40,md.bearings.journal,viscous torque loss in journal bearing
+41,md.clutch.clutch,clutch torque with uniform pressure
+42,md.elements.gear,gear tooth stress with form factor
+43,tom.gears.geometry,match gear types with descriptions
+44,th.second.generation,useful work of expansion against ambient
+45,ht.exchangers.lmtd,exit temperature from given log mean difference
+46,som.mohr.principal,Mohr circle radius in rotating fluid element
+47,th.second.carnot,cyclic device between three reservoirs
+48,th.first.closed,free expansion of gas in evacuated room
+49,th.first.closed,final temperature of tank filled from line
+50,ht.conduction.generation,surface temperature with uniform heat generation
+51,app.turbo.pelton,torque on Pelton wheel from jet
+52,app.power.regeneration,enthalpy leaving open feedwater heater
+53,app.psych.humidity,vapour pressure before compression and cooling
+54,ht.radiation.view,self view factor of outer cylinder
+55,app.psych.process,exit temperature of air washer
+56,none,surface temperature gradients in two-dimensional conduction
+57,th.first.concept,validity of steady flow work expression
+58,ie.lp.transport,number of nonzero transportation allocations
+59,ie.planning.forecast,moving averages after a demand step
+60,ie.network.graph,recursive equation for shortest path
+61,ie.planning.mrp,component capacity from product structure
+62,tom.gears.geometry,tooth thickness and height at pitch circle
+63,mfg.casting.riser,shrinkage volume supplied by riser
+64,mach.cutting.finish,cutting edge angle from equal rakes
+65,mach.advanced.ecm,alloy composition from electrochemical removal rate
+66,mfg.forming.rolling,power in single pass rolling
+67,mfg.joining.heat,welding speed from power and efficiencies
+68,mfg.sheet.defects,cause and remedy of flange wrinkling
+69,mach.tools.select,lathe gear box placement for thread cutting
+70,met.measure.instrument,spindle alignment from dial indicator readings
+71,th.properties.steam,final phase of heated two phase mixture
+72,th.first.boundary,work of piston lifted off stops
+73,th.second.generation,net entropy generation with reservoir
+74,ie.lp.nature,optimum uniqueness from final simplex tableau
+75,ie.lp.dual,write dual of linear programme
+76,som.vessel.thin,axial and hoop stress in suspended container
+77,som.vessel.thin,axial strain in container wall
+78,md.joints.eccentric,primary and secondary loads on bolt
+79,md.joints.eccentric,resultant shear stress on bolt
+80,fm.control.mass,radial outflow velocity between closing plates
+81,fm.kinematics.acceleration,radial acceleration of fluid between closing plates
+82,mach.cutting.force,shear plane angle and shear force
+83,mach.cutting.force,cutting and friction forces by Merchant theory
+84,cam.cnc.drive,table movement per pulse
+85,cam.cnc.drive,change drive resolution at same speed

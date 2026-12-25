@@ -1,0 +1,56 @@
+q,type,note
+1,em.calculus.geometry,volume of solid of revolution
+2,em.ode.classify,classify the Blasius equation
+3,em.calculus.integral,improper integral over real line
+4,em.complex.number,modulus of complex quotient
+5,em.calculus.continuity,continuity of absolute value function
+6,tom.mechanisms.mobility,mobility of indeterminate structure
+7,mech.dynamics.rigid,relative velocity direction on rigid body
+8,som.mohr.principal,maximum shear stress from plane stress
+9,tom.mechanisms.mobility,incorrect statement about mechanisms
+10,vib.free.spring,spring mass frequency on the moon
+11,tom.gears.geometry,reducing tooth interference
+12,fm.statics.buoyancy,metacentre condition for floating stability
+13,fm.viscous.laminar,mean velocity between fixed plates
+14,fm.dimensional.groups,count of dimensionless variables
+15,app.ic.engine,mean effective pressure of real engine
+16,th.second.generation,universe entropy change on heating water
+17,app.turbo.specific,turbine power at reduced head
+18,mat.structure.crystal,property set by crystal structure
+19,mfg.casting.gating,meaning of gating ratio
+20,met.limits.fit,fundamental deviation and tolerance of shaft
+21,cam.cnc.codes,meaning of G02 and G91
+22,ie.planning.forecast,exponential smoothing forecast
+23,ie.queue.concept,quantities related by Little law
+24,ie.planning.aggregate,layout type of vehicle assembly line
+25,ie.lp.solve,points examined by simplex method
+26,em.numerical.integration,flywheel energy by Simpson rule
+27,em.linear.eigen,pick an eigenvector
+28,fm.kinematics.continuity,vorticity vector at a point
+29,em.ode.laplace,inverse Laplace transform
+30,em.probability.draws,ordered draws without replacement
+31,md.clutch.band,maximum tension in band brake
+32,md.joints.direct,direct shear stress in bracket rivet
+33,vib.damped.forced,mass from forced vibration amplitude
+34,tom.gears.epicyclic,epicyclic train output speed
+35,md.bearings.journal,journal bearing power loss
+36,tom.mechanisms.velocity,sliding velocity of slider on link
+37,fm.viscous.loss,flow direction and head loss
+38,fm.dimensional.groups,match flows with dimensionless numbers
+39,th.first.boundary,adiabatic compression work of ideal gas
+40,th.second.generation,compare irreversibility of two heat transfers
+41,ht.conduction.fin,heat loss from pin fin
+42,app.psych.humidity,relative humidity from specific humidity
+43,mfg.joining.spot,flash butt welding time
+44,mach.cutting.economy,crossover cutting speed of two tools
+45,met.measure.geometry,taper hole diameter from probe readings
+46,ie.inventory.variant,order quantity with price discounts
+47,ie.network.path,critical path of project
+48,app.power.rankine,net work of Rankine cycle
+49,app.power.rankine,heat supplied in Rankine cycle
+50,ie.planning.sequence,late jobs under due date rule
+51,ie.planning.sequence,total tardiness under shortest time rule
+52,som.bending.moment,location of maximum bending moment
+53,som.bending.stress,maximum bending stress in beam
+54,mfg.sheet.force,shearing work with straight blade
+55,mfg.sheet.force,maximum force with sheared blade

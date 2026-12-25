@@ -1,0 +1,56 @@
+q,type,note
+11,em.linear.matrix,column swap effect on determinant
+12,em.probability.normal,lowest variance among density curves
+13,em.numerical.integration,Simpson rule integral of quadratic
+14,em.calculus.limit,limit of trigonometric expression
+15,em.complex.number,argument of complex quotient
+16,fm.viscous.loss,head loss change with length and diameter
+17,fm.boundary.layer,nature of Blasius equation
+18,ht.convection.plate,thermal boundary layer on isothermal plate
+19,th.properties.ideal,what fixes ideal gas enthalpy
+20,th.second.carnot,heat rejected by two series Carnot engines
+21,app.ic.diesel,mean effective pressure of diesel engine
+22,app.psych.process,humidity ratio after adding vapour stream
+23,mech.dynamics.rolling,top point speed of rolling wheel
+24,tom.dynamics.crank,crank angle history under constant torque
+25,som.torsion.twist,end twist of stepped shaft
+26,mech.statics.truss,force in two member frame
+27,som.columns.euler,buckling load of hinged column
+28,mech.dynamics.particle,swimmer speed from river travel times
+29,md.fatigue.criterion,most conservative fatigue criterion
+30,mat.properties.curve,stress strain curve of brittle material
+31,mfg.forming.match,match products with forming processes
+32,met.limits.fit,minimum clearance of hole and pin
+33,mach.cutting.life,Taylor exponent from speed doubling
+34,mfg.joining.heat,heat input inverse to welding speed
+35,cam.cnc.drive,function of CNC interpolator
+36,em.calculus.geometry,length of helical curve
+37,em.calculus.geometry,travel time from circular arc length
+38,em.ode.second,second order boundary value solution
+39,em.probability.binomial,at least two sixes in four throws
+40,met.limits.fit,gap tolerance from statistical stack
+41,mfg.joining.arc,current for maximum arc power
+42,em.vector.algebra,triangle area from vertices
+43,ie.network.path,identify critical path
+44,ie.planning.forecast,exponential smoothing forecast
+45,mach.cutting.shear,shear angle from chip thickness
+46,mfg.casting.solidification,solidification time ratio with insulated face
+47,mfg.forming.draft,bite angle from maximum draft
+48,vib.free.rod,pivoted massless rod with spring and mass
+49,mech.statics.truss,member force and reaction in truss
+50,mech.dynamics.impact,rebound height after velocity loss
+51,tom.gears.train,torque relations of geared inertias
+52,mech.dynamics.torque,speed to lift phone by eccentric mass
+53,md.failure.safety,Tresca safety factor in plane stress
+54,som.deflection.cantilever,tip deflection with mid span load
+55,vib.damped.isolation,mount stiffness for given transmissibility
+56,md.joints.eccentric,worst loaded rivet in eccentric group
+57,ht.convection.tube,bulk mean temperature in pipe
+58,fm.kinematics.continuity,match velocity field equations with meanings
+59,fm.kinematics.continuity,coefficient from incompressibility condition
+60,ht.conduction.radius,effect of added wire insulation
+61,th.properties.ideal,gas mass from manometer pressure
+62,fm.boundary.layer,drag on flat plate
+63,fm.control.meter,inlet velocity in venturimeter
+64,th.first.closed,final temperature after stirring rigid tank
+65,app.power.rankine,turbine work with steam extraction

@@ -1,0 +1,56 @@
+q,type,note
+11,em.calculus.series,constant term of a square wave
+12,em.vector.flux,surface integral of a field over cube
+13,em.numerical.integration,percentage error of Simpson's rule
+14,em.calculus.integral,shifted and scaled Gaussian integral
+15,none,conditions for a triple root of polynomial
+16,mat.properties.curve,definition of ultimate tensile strength
+17,tom.dynamics.gyro,precession direction of a suspended spinning disc
+18,md.failure.safety,load at yield by distortion energy
+19,mat.structure.phase,solidification range from a phase diagram
+20,met.limits.fit,allowance and clearance of shaft and hole
+21,cam.additive.match,match processes with input material
+22,cam.cnc.drive,element that cannot give linear motion
+23,none,identify an intensive property
+24,fm.compressible.stagnation,cause of pressure rise in supersonic divergence
+25,ht.convection.numbers,meaning of Nusselt number
+26,mech.statics.balance,supports that hold plate under a couple
+27,mfg.casting.riser,acceptable radius of an insulated-top riser
+28,mach.advanced.match,processes that involve melting
+29,fm.kinematics.continuity,statements on a two-dimensional velocity field
+30,mech.friction.rope,counterweight on rope over fixed pulley
+31,vib.damped.damping,next peak from damping ratio
+32,ie.planning.forecast,exponential smoothing forecast
+33,ie.inventory.reorder,inventory level for placing orders
+34,th.first.closed,final pressure after stirring in rigid tank
+35,ht.radiation.laws,temperature for highest total emissivity
+36,em.ode.first,solve an exact equation
+37,mech.dynamics.impact,impulse needed to topple pinned block
+38,som.mohr.rotate,superposed stresses from two orientations
+39,tom.balancing.rotating,radius of a balancing mass
+40,vib.damped.forced,match responses with damping and forcing
+41,ie.planning.sequence,two machine makespan for seven parts
+42,ie.lp.solve,maximum profit from two products
+43,fm.control.bernoulli,flow through bent tube in stream
+44,fm.kinematics.acceleration,pressure gradient from velocity field
+45,app.ref.vapour,dryness at evaporator entry from COP
+46,em.linear.system,solutions of homogeneous underdetermined equations
+47,mech.statics.truss,members carrying no load in a frame
+48,em.linear.eigen,matrix entry from eigenvalue sum and product
+49,em.complex.contour,integral around circle with one pole inside
+50,som.torsion.shaft,shear stress ratio in composite shaft
+51,som.stress.axial,string tension supporting a rigid beam
+52,tom.mechanisms.velocity,output link speed of four-bar linkage
+53,md.elements.shaft,shaft diameter by maximum shear stress
+54,mach.cutting.force,maximum force on slab milling cutter
+55,mach.cutting.force,cutting force from shear strength and angle
+56,met.measure.geometry,best wire size for screw thread
+57,mfg.joining.arc,maximum arc power from linear source
+58,mfg.forming.drawing,extrusion force for L section
+59,ie.network.pert,expected project time from three estimates
+60,th.first.closed,final temperature on filling evacuated tank
+61,th.first.flow,turbine work with reversible heat loss
+62,fm.statics.buoyancy,ball radius holding submerged hinged rod
+63,ht.conduction.generation,centre temperature with variable conductivity
+64,ht.exchangers.ntu,tube side flow rate from effectiveness
+65,ht.convection.tube,exit wall temperature with constant flux

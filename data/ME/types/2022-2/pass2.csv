@@ -1,0 +1,56 @@
+q,type,note
+11,em.calculus.series,constant term of square wave series
+12,em.vector.flux,surface integral over a cube
+13,em.numerical.integration,Simpson rule percentage error
+14,em.calculus.integral,shifted Gaussian integral
+15,none,conditions for a repeated polynomial root
+16,mat.properties.curve,definition of ultimate tensile strength
+17,tom.dynamics.gyro,precession direction after cutting a string
+18,md.failure.safety,yield load by distortion energy theory
+19,mat.structure.phase,solidification range from phase diagram
+20,met.limits.fit,match allowance and clearance values
+21,cam.additive.match,match process to input material
+22,cam.cnc.drive,element unable to give linear motion
+23,none,identify an intensive property
+24,fm.compressible.stagnation,pressure rise in supersonic diverging flow
+25,ht.convection.numbers,meaning of Nusselt number
+26,mech.statics.balance,which supports hold a couple
+27,mfg.casting.riser,acceptable riser radius for cube
+28,mach.advanced.match,processes that melt the workpiece
+29,fm.kinematics.continuity,statements about a velocity field
+30,mech.friction.rope,discs to hold rope over pulley
+31,vib.damped.damping,next peak from damping ratio
+32,ie.planning.forecast,exponential smoothing forecast
+33,ie.inventory.reorder,reorder level from lead time
+34,th.first.closed,stirred rigid tank final pressure
+35,ht.radiation.laws,temperature of peak emissivity by Wien
+36,em.ode.first,solve exact first order equation
+37,mech.dynamics.impact,minimum impulse to topple block
+38,som.mohr.rotate,superpose stresses from rotated loading
+39,tom.balancing.rotating,rod length for balance mass
+40,vib.damped.forced,match forced responses to conditions
+41,ie.planning.sequence,two machine minimum makespan
+42,ie.lp.solve,maximum profit product mix
+43,fm.control.bernoulli,flow from submerged bent tube
+44,fm.kinematics.acceleration,pressure gradient from velocity field
+45,app.ref.vapour,evaporator inlet dryness fraction
+46,em.linear.system,solutions of homogeneous system
+47,mech.statics.balance,unloaded members of a linked frame
+48,em.linear.eigen,entry from eigenvalue sum and product
+49,em.complex.contour,contour integral around one pole
+50,som.torsion.shaft,stress ratio in composite shaft
+51,som.stress.axial,string tension under rigid beam
+52,tom.mechanisms.velocity,output angular speed of four bar
+53,md.elements.shaft,shaft diameter under bending and torsion
+54,mach.cutting.force,maximum force in slab milling
+55,mach.cutting.force,cutting force from shear strength
+56,met.measure.geometry,best wire diameter for thread
+57,mfg.joining.arc,maximum arc power
+58,mfg.forming.drawing,maximum extrusion force
+59,ie.network.pert,expected project completion time
+60,th.first.closed,final temperature of filled tank
+61,th.first.flow,turbine work with heat loss
+62,fm.statics.buoyancy,ball radius to balance submerged rod
+63,ht.conduction.generation,midplane temperature with variable conductivity
+64,ht.exchangers.ntu,flow rate from exchanger effectiveness
+65,ht.convection.tube,exit wall temperature of heated pipe

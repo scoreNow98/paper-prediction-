@@ -1,0 +1,56 @@
+q,type,note
+1,em.ode.classify,order and linearity of a PDE
+2,em.linear.eigen,nature of symmetric matrix eigenvalues
+3,em.numerical.integration,match integration rules to polynomial order
+4,som.stress.axial,stress in bar with varying modulus
+5,som.stress.axial,bolt diameter from strain energy ratio
+6,tom.mechanisms.acceleration,sliding block on rotating link acceleration
+7,fm.viscous.loss,wall shear and pipe pressure drop
+8,app.psych.humidity,specific humidity from relative humidity
+9,ht.conduction.wall,temperature gradient with variable conductivity
+10,mfg.forming.match,stress state in rolling
+11,mfg.joining.process,match welding processes to features
+12,met.measure.geometry,best wire size for thread
+13,ie.queue.single,average waiting time in queue
+14,ie.planning.forecast,smoothing constant for recent demand
+15,mach.tools.removal,material removal rate in turning
+16,mfg.casting.solidification,solidification time of larger cube
+17,mat.properties.curve,meaning of toughness
+18,app.turbo.pelton,best bucket speed
+19,ht.conduction.generation,wall with heat generation statements
+20,th.first.boundary,isothermal compression work
+21,som.vessel.thin,hoop to longitudinal stress ratio
+22,vib.damped.whirling,first critical speed from nodes
+23,tom.mechanisms.mobility,link to fix for double rocker
+24,em.probability.normal,probability below zero for normal variable
+25,em.linear.system,linearly dependent set of functions
+26,em.vector.flux,surface integral over sphere
+27,em.ode.laplace,Laplace transform of ODE solution
+28,th.first.flow,turbine power from energy balance
+29,fm.control.bernoulli,falling water jet diameter
+30,ht.transient.lumped,cooling time of steel ball
+31,tom.dynamics.flywheel,flywheel inertia for punching
+32,tom.gears.train,centre distance of compound train
+33,mech.dynamics.torque,pivot reaction when support removed
+34,mach.cutting.economy,break-even speed between two tools
+35,cam.cnc.transform,mirror point about inclined line
+36,ie.lp.nature,number of optimal solutions
+37,met.limits.gauge,GO gauge size after plating
+38,mach.advanced.ecm,ECM removal rate for titanium
+39,vib.free.spring,amplitude after impulse on spring mass
+40,md.fatigue.criterion,Soderberg area of bar
+41,som.bending.moment,beam reaction under sinusoidal load
+42,ht.radiation.exchange,net exchange between parallel plates
+43,fm.statics.gate,gate mass to stay closed
+44,th.second.generation,available energy of air stream
+45,em.probability.draws,conditional probability of knowing answer
+46,em.ode.second,boundary value problem solution
+47,em.calculus.integral,definite integral with logarithm
+48,md.joints.direct,rivet crushing load
+49,md.joints.direct,plate tearing load
+50,ht.convection.tube,outlet bulk temperature with varying flux
+51,ht.convection.tube,wall temperature at pipe outlet
+52,mach.cutting.force,rake angle from force directions
+53,mach.cutting.force,normal force on rake face
+54,app.power.brayton,compressor work
+55,app.power.brayton,cycle thermal efficiency

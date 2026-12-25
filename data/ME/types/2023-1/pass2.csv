@@ -1,0 +1,56 @@
+q,type,note
+11,em.probability.poisson,mean and variance of defect count
+12,none,identify function from its plot
+13,ie.inventory.eoq,identify cost curves
+14,ie.lp.solve,identify feasible region
+15,mach.tools.select,locating pin arrangement in fixture
+16,som.deflection.cantilever,tip stiffness of cantilever
+17,tom.mechanisms.mobility,which pin jointed frame moves
+18,md.fatigue.concept,read endurance limit from curve
+19,fm.boundary.layer,wall shear at another position
+20,fm.compressible.nozzle,velocity and pressure in diverging duct
+21,ht.convection.tube,parameters affecting developed flow Nusselt number
+22,th.second.carnot,allowed heat engine combination
+23,mfg.joining.process,joining without melting parent surfaces
+24,som.bending.stress,stress distribution after yielding
+25,mfg.casting.defects,roles of mould and pattern
+26,md.failure.safety,check failure by two theories
+27,som.mohr.principal,valid Mohr circle plots
+28,ht.conduction.wall,possible profiles without generation
+29,tom.gears.train,teeth from ratio and centre distance
+30,vib.free.spring,oscillation time with two springs
+31,em.vector.flux,flux through curved cone surface
+32,em.linear.matrix,area of linearly transformed disc
+33,em.complex.analytic,constant making function analytic
+34,md.clutch.band,band brake tension ratio
+35,ht.exchangers.ntu,heat rate from effectiveness
+36,em.ode.laplace,inverse Laplace transform
+37,mech.dynamics.impact,momentum after elastic bounce
+38,tom.mechanisms.velocity,angular velocity of bar on wheel
+39,som.bending.moment,moment diagrams about two axes
+40,som.vessel.thin,wall stresses in liquid filled vessel
+41,th.properties.ideal,false statement about gases
+42,th.first.boundary,work done on atmosphere by piston
+43,ht.radiation.view,self view factor of enclosure
+44,mach.cutting.shear,shear strain rate in cutting
+45,cam.cnc.drive,number of controllable table positions
+46,som.stress.thermal,heated bars between rigid walls
+47,ht.transient.numbers,cases allowing lumped analysis
+48,em.calculus.extremum,least perimeter of rectangle
+49,em.ode.second,Euler type initial value problem
+50,em.numerical.step,stable step size for Euler method
+51,mat.structure.crystal,density of FCC metal
+52,mat.structure.phase,cementite ratio by lever rule
+53,none,six sigma limit of derived dimension
+54,met.measure.geometry,distance between fitted planes from points
+55,none,build time of stepped part
+56,met.measure.instrument,height difference by optical flat
+57,mat.properties.curve,tensile strength from true stress law
+58,none,second moment of tapered area
+59,som.stress.axial,strain energy under self weight
+60,som.torsion.twist,power from measured twist angle
+61,th.properties.ideal,mass of gas in mixture
+62,fm.control.bernoulli,pressure at point in velocity field
+63,fm.kinematics.continuity,velocity with time varying density
+64,fm.statics.gate,moment on gate with two liquids
+65,fm.dimensional.groups,exponent by dimensional analysis

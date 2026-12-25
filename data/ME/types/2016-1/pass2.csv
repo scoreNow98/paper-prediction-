@@ -1,0 +1,56 @@
+q,type,note
+1,em.linear.system,solve two linear equations
+2,em.ode.laplace,definition of Laplace transform
+3,em.complex.analytic,conjugate of given real part
+4,em.probability.poisson,standard deviation of Poisson distribution
+5,em.numerical.root,one Newton Raphson iteration
+6,mech.statics.balance,horizontal force on suspended ball
+7,mech.dynamics.energy,speed at bottom of smooth bowl
+8,som.torsion.twist,compare torsional rigidity of hollow sections
+9,som.deflection.cantilever,deflection change with section size
+10,tom.dynamics.gyro,gyroscopic moment of car engine
+11,vib.damped.forced,steady amplitude at resonance
+12,md.elements.spring,factors affecting spring stiffness
+13,fm.viscous.turbulence,time average of velocity fluctuation
+14,fm.statics.buoyancy,point of action of buoyant force
+15,ht.conduction.radius,effect of sleeve on wire heat loss
+16,th.first.concept,statements about heat and work
+17,none,carbon monoxide fraction in combustion products
+18,app.turbo.specific,power ratio at equal specific speed
+19,app.power.concept,incorrect statement about regeneration
+20,mat.structure.treatment,purpose of Jominy test
+21,mfg.joining.process,rank temperatures of joining processes
+22,mfg.casting.gating,gating element controlling pour rate
+23,mach.advanced.match,process requiring vacuum
+24,mach.cutting.force,friction coefficient from cutting forces
+25,met.measure.instrument,match gauges with uses
+26,em.calculus.extremum,global minimum of cubic on interval
+27,em.ode.second,second order boundary value problem
+28,em.complex.contour,real integral by residue theorem
+29,em.numerical.step,one Gauss Seidel iteration
+30,mech.friction.block,largest mass of tethered block on incline
+31,mech.statics.truss,forces in two member truss
+32,som.stress.axial,load ratio for zero end deflection
+33,som.bending.section,area moment of notched section
+34,som.bending.stress,bending stress in simply supported beam
+35,tom.dynamics.crank,crank turning moment from slider force
+36,tom.gears.epicyclic,arm speed in epicyclic train
+37,vib.free.rod,natural frequency of rolling disc with spring
+38,md.failure.safety,relation of Tresca and Mises factors
+39,fm.statics.pressure,pressure difference by inverted manometer
+40,fm.dimensional.model,model velocity for pipe similarity
+41,fm.boundary.layer,mass leaving boundary layer control volume
+42,ht.transient.lumped,cooling time of steel ball
+43,ht.radiation.exchange,net heat on furnace wall
+44,ht.convection.plate,thermal boundary layer thickness on plate
+45,th.properties.steam,evaporation enthalpy by Clapeyron equation
+46,th.first.boundary,work in linear pressure volume process
+47,app.power.rankine,ideal Rankine cycle efficiency
+48,mat.properties.curve,toughness from stress strain curve
+49,none,latent heat from cooling curve
+50,mach.cutting.life,tool life with extended Taylor equation
+51,mfg.casting.riser,riser height by modulus method
+52,mfg.forming.draft,maximum reduction in cold rolling
+53,cam.cnc.transform,rotate triangle vertex about point
+54,ie.inventory.eoq,time between orders
+55,ie.lp.nature,nature of linear programme solution

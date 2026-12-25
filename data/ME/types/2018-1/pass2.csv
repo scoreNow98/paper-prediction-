@@ -1,0 +1,56 @@
+q,type,note
+1,em.probability.draws,three red balls without replacement
+2,em.linear.system,rank of matrix
+3,em.calculus.continuity,mean value theorem for integrals
+4,em.complex.analytic,constant satisfying Cauchy Riemann
+5,mech.statics.balance,string tensions holding bar
+6,som.mohr.principal,maximum shear stress expression
+7,vib.damped.forced,resonance frequency
+8,tom.mechanisms.mobility,statements on Oldham coupling
+9,fm.kinematics.lines,false statement about flow field
+10,th.properties.steam,property of superheated vapour
+11,mat.properties.strain,linear hardening behaviour
+12,mfg.joining.process,identify weld type
+13,mach.cutting.life,tool life ratio
+14,mach.advanced.grinding,meaning of grinding ratio
+15,cam.cnc.drive,role of interpolator
+16,ie.planning.forecast,equal weight forecasting method
+17,mat.structure.crystal,FCC atoms and slip systems
+18,em.probability.binomial,at least four ones
+19,som.columns.euler,critical load of column
+20,tom.mechanisms.mobility,links that rotate fully
+21,md.elements.spring,stiffness change with wire diameter
+22,fm.control.mass,squeeze film outflow velocity
+23,th.second.entropy,ideal gas entropy change
+24,app.turbo.pelton,best bucket speed ratio
+25,met.measure.geometry,sine bar height
+26,em.probability.normal,difference of normal variables
+27,em.vector.flux,flux of position vector
+28,mech.dynamics.impact,total time of repeated bouncing
+29,som.mohr.principal,normal stress from minimum principal
+30,tom.gears.train,gear speed with arm fixed
+31,som.mohr.rotate,stresses on glued inclined interface
+32,md.bearings.rolling,bearing life from load rating
+33,fm.control.bernoulli,tank jet striking distance
+34,fm.kinematics.lines,classify flow from particle path
+35,mfg.forming.drawing,maximum reduction in wire drawing
+36,mfg.sheet.size,percentage scrap in blanking
+37,em.numerical.step,forward Euler value
+38,em.ode.laplace,Laplace transform value
+39,som.bending.stress,maximum bending stress in beam
+40,vib.damped.isolation,force transmitted through mounts
+41,tom.dynamics.crank,equilibrium torque on slider crank
+42,fm.control.jet,sprinkler rotation speed
+43,none,terminal velocity on oil film
+44,th.properties.steam,entropy of saturated mixture
+45,th.first.flow,nozzle exit velocity
+46,app.ic.otto,Otto cycle maximum temperature
+47,ht.conduction.wall,slab surface temperature with convection
+48,mat.properties.unload,strain after unloading
+49,mach.cutting.energy,friction energy fraction
+50,mat.properties.strain,true strain in compression
+51,ie.lp.solve,minimum of linear objective
+52,ie.planning.sequence,average tardiness under SPT
+53,md.clutch.shoe,short shoe braking torque
+54,mech.dynamics.particle,normal force at curved bottom
+55,mach.advanced.ecm,current required for hole

@@ -1,0 +1,56 @@
+q,type,note
+11,md.fatigue.concept,stress amplitude and ratio from a graph
+12,tom.dynamics.flywheel,shape with the greatest inertia
+13,tom.gears.train,identify idler gears in a train
+14,tom.mechanisms.acceleration,Coriolis component magnitude and direction
+15,mat.properties.strain,range of the strain hardening exponent
+16,mach.tools.select,surface from straight generatrix and directrix
+17,mfg.casting.defects,pattern material for full mould casting
+18,ie.queue.concept,meaning of letters in queue notation
+19,fm.viscous.couette,description of Couette flow
+20,none,name a cycle from its T-s diagram
+21,ht.convection.numbers,name of a diffusivity ratio
+22,ht.exchangers.ntu,effectiveness expression for a condenser
+23,em.numerical.integration,trapezoidal rule with one step
+24,em.probability.draws,conditional probability from given probabilities
+25,em.linear.eigen,lowest eigenvalue of a small matrix
+26,em.calculus.limit,limit of a trigonometric quotient
+27,som.vessel.thin,maximum in-plane shear in cylindrical tank
+28,mech.statics.balance,tensions in two ropes holding a weight
+29,vib.damped.damping,true statements on damped vibration
+30,cam.cnc.codes,incremental coordinates of a drill target
+31,mfg.joining.process,which welding processes are autogenous
+32,fm.viscous.loss,flow and head loss in parallel pipes
+33,th.properties.steam,state of water from specific volume
+34,em.vector.divcurl,identity involving divergence and curl
+35,app.ic.diesel,cycle efficiency in terms of temperatures
+36,som.bending.section,second moment of a hollow section
+37,mech.dynamics.rigid,wheel diameter from speeds of two points
+38,vib.free.rod,mass on hinged massless bar with spring
+39,tom.mechanisms.mobility,degrees of freedom of a linkage
+40,md.bearings.rolling,load for a new bearing life
+41,mfg.forming.draft,friction coefficient from greatest reduction
+42,mfg.casting.solidification,time ratio of cylinder and cube
+43,ie.inventory.eoq,order cycle length
+44,mach.cutting.shear,shear angle and shear strain
+45,cam.cnc.codes,program block for a circular arc
+46,fm.control.meter,water speed from Pitot-static reading
+47,app.ref.vapour,cycle COP from enthalpies
+48,th.first.flow,turbine work with heat loss
+49,app.psych.humidity,humidity ratio from relative humidity
+50,ht.radiation.view,shape factor of sphere inside a hemisphere
+51,em.vector.line,line integral around a triangle
+52,em.linear.matrix,inverse of a complex matrix
+53,em.numerical.root,second Newton-Raphson iterate
+54,em.ode.laplace,transform of a rectangular pulse
+55,mech.dynamics.rigid,spin speed from helix pitch and speed
+56,som.bending.moment,largest moment in an overhanging beam
+57,tom.dynamics.flywheel,power from crank torque expression
+58,md.joints.eccentric,shear stress in a bracket bolt
+59,none,taper angle and tailstock set over
+60,mfg.casting.riser,riser diameter from shape factor table
+61,ie.lp.nature,nature of the solution
+62,app.turbo.classify,statements for zero cavitation parameter
+63,th.second.generation,irreversibility of heat flow through a wall
+64,ht.conduction.wall,heat loss through a brick wall
+65,th.properties.ideal,gas constant of a mixture

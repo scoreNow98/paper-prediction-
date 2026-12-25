@@ -1,0 +1,56 @@
+q,type,note
+1,em.linear.matrix,identity for arbitrary matrices
+2,em.calculus.integral,odd function integral about midpoint
+3,em.ode.first,separable initial value problem
+4,em.probability.normal,share above the mean balance
+5,em.ode.laplace,transform of damped cosine
+6,mech.statics.truss,members and joints of determinate truss
+7,som.stress.constants,ratio of rigidity to Young's modulus
+8,tom.gears.geometry,gear type for translational motion
+9,som.stress.constants,number of independent elastic constants
+10,none,maximum acceleration in harmonic motion
+11,md.bearings.rolling,ball bearing life under load
+12,none,gas conductivity change with temperature
+13,app.ref.cop,power of reversed Carnot refrigerator
+14,fm.kinematics.acceleration,flow with only convective acceleration
+15,ht.convection.numbers,match dimensionless numbers with meanings
+16,app.turbo.classify,flow and head for Kaplan turbine
+17,app.psych.process,name device from moist air states
+18,ie.lp.transport,decision variables in assignment problem
+19,em.probability.moments,expected demand in lead time
+20,mfg.joining.process,changes in heat affected zone
+21,none,uncut chip thickness ratio in milling
+22,mach.advanced.match,principle of electrochemical machining
+23,mach.cutting.finish,rake angle and surface finish
+24,mat.structure.treatment,match heat treatments with effects
+25,mfg.forming.draft,parameters governing maximum draft
+26,em.complex.contour,complex integral between two points
+27,em.calculus.integral,double integral of exponential
+28,em.probability.poisson,fewer than two accidents
+29,em.numerical.step,Runge-Kutta increment for one step
+30,md.failure.safety,von Mises safety factor in torsion
+31,som.vessel.thin,wall thickness of gas cylinder
+32,mech.statics.truss,member force in loaded truss
+33,tom.gears.geometry,minimum pinion teeth and speed ratio
+34,mech.dynamics.torque,angular acceleration of pivoted rod
+35,md.joints.direct,effective stiffness of a bolt
+36,som.deflection.frame,deflection of an L-shaped frame
+37,mech.friction.block,tipping force and friction coefficient
+38,tom.dynamics.flywheel,flywheel inertia from torque diagram
+39,vib.damped.forced,dynamic magnification factor
+40,mech.statics.balance,force holding a smooth ladder
+41,th.second.entropy,entropy of saturated vapour from heat
+42,ht.conduction.wall,wall thickness for given flux
+43,fm.kinematics.lines,statements on streamlines
+44,fm.kinematics.continuity,vorticity of a velocity field
+45,ht.convection.tube,coefficient from a tube flow correlation
+46,th.second.carnot,reversible refrigerator between two blocks
+47,th.first.flow,turbine power with steam extraction
+48,ht.radiation.exchange,effect of a radiation shield
+49,app.ic.diesel,efficiency of compression ignition cycle
+50,ie.network.float,total float of two activities
+51,ie.queue.single,mean number of jobs in system
+52,met.limits.gauge,GO plug gauge size
+53,mfg.casting.solidification,solidification time of a riser
+54,mach.tools.removal,shaping power from specific energy
+55,md.joints.weld,butt weld load with undercut

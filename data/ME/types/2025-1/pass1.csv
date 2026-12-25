@@ -1,0 +1,56 @@
+q,type,note
+11,em.linear.matrix,true statement on two symmetric matrices
+12,em.ode.pde,which function satisfies Laplace equation
+13,em.vector.divcurl,divergence of a curl
+14,em.probability.binomial,at least one head in two tosses
+15,none,air flow direction around cold sphere
+16,fm.control.bernoulli,exit speeds of two draining tanks
+17,fm.dimensional.model,prototype speed by Froude scaling
+18,th.second.entropy,enthalpy and entropy change on stirring air
+19,app.psych.humidity,quantity on the second chart axis
+20,mat.structure.treatment,surface hardening at the lowest temperature
+21,mfg.joining.process,welding process for tailored blanks
+22,md.failure.safety,shear yield stress by von Mises
+23,cam.cnc.model,how solid models are constructed
+24,mach.advanced.match,process for machining ceramics and glass
+25,met.limits.fit,type of fit from given tolerances
+26,mech.dynamics.rolling,centre and contact velocities of rolling disc
+27,mech.statics.truss,identify a zero-force member
+28,som.mohr.principal,circle for equal pressure on a plate
+29,tom.balancing.rotating,statements on balancing rotors and engines
+30,md.bearings.rolling,bearing unsuitable for a helical gear shaft
+31,em.numerical.integration,Simpson's rule on tabulated values
+32,app.ic.otto,compression ratio from efficiency
+33,mfg.joining.heat,power density in ring of heated spot
+34,mfg.casting.riser,cube edge after shrinkage
+35,vib.damped.damping,damping ratio equal to frequency ratio
+36,em.calculus.extremum,minimum of cubic on closed interval
+37,ie.planning.forecast,mean error and mean absolute deviation
+38,mfg.casting.defects,match mould elements with their function
+39,mfg.forming.drawing,maximum reduction in one ideal drawing pass
+40,cam.additive.match,match processes with layer method and material
+41,mfg.forming.draft,feasibility and maximum draft in rolling
+42,vib.free.spring,frequency of mass on cantilever and spring
+43,md.fatigue.criterion,maximum stress under repeated load by Soderberg
+44,fm.viscous.laminar,statements on fully developed pipe flow
+45,em.complex.contour,integral around unit circle
+46,em.vector.gradient,directional derivative at a point
+47,em.ode.second,Euler type equation with initial conditions
+48,ht.radiation.exchange,net exchange between black furnace surfaces
+49,fm.control.meter,air speed from pitot tube reading
+50,fm.kinematics.continuity,constant that makes flow irrotational
+51,ht.convection.tube,tube length for given temperature rise
+52,app.power.rankine,turbine power with isentropic efficiency
+53,app.turbo.pelton,wheel speed for maximum power
+54,th.first.closed,heat transfer in a polytropic process
+55,app.ref.cop,power for heat pump on reversed Carnot
+56,none,thickness strain under plane stress
+57,som.bending.moment,midpoint moment under distributed couple
+58,mat.properties.curve,strain energy density from bilinear curve
+59,tom.gears.geometry,minimum pinion teeth without interference
+60,none,stroke of an offset slider-crank
+61,md.joints.weld,length of a transverse fillet weld
+62,mfg.casting.solidification,time ratio of cube and cylinder
+63,mach.cutting.economy,tool changing cost per piece
+64,ie.inventory.variant,least annual cost with price breaks
+65,ie.network.float,slack of one activity

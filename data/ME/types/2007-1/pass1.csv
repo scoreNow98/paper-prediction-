@@ -1,0 +1,86 @@
+q,type,note
+1,em.calculus.extremum,minimum of square function on closed interval
+2,em.linear.eigen,eigenvalues of real symmetric matrix
+3,em.complex.analytic,condition for analytic function
+4,em.ode.classify,order and degree of partial differential equation
+5,th.first.concept,relation valid only for reversible processes
+6,th.properties.steam,liquid level in heated rigid tank
+7,fm.boundary.layer,drag ratio of front and rear plate
+8,none,particle travel time through nozzle
+9,fm.viscous.laminar,inertia to viscous ratio in developed flow
+10,som.bending.moment,maximum bending moment with bracket load
+11,md.bearings.rolling,ball bearing life at doubled load
+12,mech.dynamics.impact,quantity conserved in inelastic collision
+13,som.stress.thermal,thermal stress in rod with fixed ends
+14,vib.damped.forced,resonance frequency of underdamped oscillator
+15,mat.structure.phase,name of steel below eutectoid carbon
+16,mfg.casting.defects,material suited to hot chamber die casting
+17,mfg.joining.process,identify solid state joining process
+18,mach.cutting.shear,shear angle from chip thickness
+19,cam.cnc.drive,motor not used in CNC drives
+20,mfg.casting.solidification,solidification time ratio of cube and sphere
+21,none,value of infinite nested radical
+22,em.vector.algebra,triangle area from vectors to its corners
+23,em.ode.first,separable equation and interval of bounded solution
+24,em.ode.laplace,transform of an integral
+25,em.numerical.integration,trapezoidal rule on sine over full period
+26,em.probability.moments,false relation of expectation and variance
+27,em.calculus.limit,limit of exponential remainder over cube
+28,em.linear.eigen,number of independent eigenvectors
+29,app.turbo.velocity,blade efficiency of Francis runner
+30,ht.convection.plate,local Nusselt number from temperature profile
+31,ht.exchangers.lmtd,log mean difference in counterflow exchanger
+32,ht.transient.lumped,coefficient from plate cooling rate
+33,app.turbo.specific,model turbine speed at reduced head
+34,app.ic.otto,air standard efficiency from bore and stroke
+35,ht.conduction.wall,wall thickness to prevent condensation
+36,app.psych.process,cooling capacity of dehumidifying coil
+37,th.second.carnot,maximum heat delivered by heat transformer
+38,app.power.concept,statements on effect of reheat
+39,th.properties.relations,statements on Joule Thomson and fusion slope
+40,fm.kinematics.continuity,statements on forced vortex flow
+41,app.turbo.classify,match hydraulic machines with features
+42,som.deflection.indeterminate,reactions of uniformly loaded propped cantilever
+43,mech.dynamics.particle,sliding time down rough incline
+44,som.stress.constants,volume change of block under hydrostatic pressure
+45,som.torsion.twist,torsional strain energy of stepped shaft
+46,md.fatigue.criterion,Goodman safety factor of spherical vessel
+47,md.bearings.journal,Sommerfeld number of journal bearing
+48,md.joints.eccentric,bolt shear stresses under eccentric load
+49,md.clutch.shoe,braking torque of block brake
+50,tom.mechanisms.velocity,coupler angular velocity in four bar linkage
+51,tom.dynamics.flywheel,flywheel inertia from speed variation
+52,vib.free.spring,natural frequency with series and parallel springs
+53,vib.damped.damping,amplitude decay after n cycles
+54,som.columns.euler,buckling safety factor of piston rod
+55,mach.advanced.edm,tool wear and removal against thermal properties
+56,mach.cutting.force,main cutting force from specific energy
+57,mfg.joining.arc,arc voltage and length characteristic
+58,met.limits.fit,maximum clearance between hole and shaft
+59,mach.cutting.force,friction to normal force ratio on tool
+60,mfg.joining.spot,melting efficiency of spot weld
+61,ie.planning.aggregate,overtime production in minimum cost plan
+62,mat.properties.strain,true strain of compressed disc
+63,mfg.forming.draft,bite angle in single pass rolling
+64,mfg.sheet.defects,match metal working processes with stress states
+65,mfg.casting.gating,sprue bottom area avoiding aspiration
+66,mfg.sheet.force,blanking force for changed size and thickness
+67,mach.advanced.match,match parts with non-traditional processes
+68,ie.inventory.eoq,annual cost with instant replenishment
+69,ie.inventory.variant,maximum inventory with finite production rate
+70,ie.planning.mrp,plan cost by least unit cost
+71,tom.gears.train,centre distance of gear pair
+72,tom.gears.geometry,contact ratio of gear pair
+73,md.elements.gear,resultant force on gear tooth
+74,th.properties.relations,cycle redrawn on temperature entropy plane
+75,none,efficiency of three process gas cycle
+76,fm.viscous.loss,core velocity ratio in developing channel flow
+77,fm.viscous.loss,pressure drop ratio in developing channel flow
+78,ht.conduction.generation,location of peak temperature in plate
+79,ht.conduction.generation,peak temperature in plate
+80,som.bending.stress,normal and shear stress in bent frame
+81,som.mohr.principal,maximum principal stress and its plane
+82,tom.mechanisms.return,crank length from quick return ratio
+83,tom.mechanisms.velocity,link angular speed at maximum slider speed
+84,mach.cutting.life,cutting speed for given tool life
+85,mach.tools.time,single pass turning time

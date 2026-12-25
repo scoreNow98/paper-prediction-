@@ -1,0 +1,56 @@
+q,type,note
+1,em.ode.first,linear first order with condition
+2,em.calculus.limit,limit of cosine ratio
+3,em.ode.laplace,transform of delta function
+4,em.numerical.step,stability limit of explicit Euler
+5,em.probability.normal,limit distribution of summed binomials
+6,mat.properties.unload,elastic and plastic strain on unloading
+7,mach.tools.select,surface from generatrix and directrix
+8,mach.tools.select,sequence of hole finishing operations
+9,cam.cnc.drive,device removing backlash
+10,met.measure.roughness,centre line average of square profile
+11,app.power.concept,cycle pair with isothermal processes
+12,th.properties.relations,steam temperature from compressibility factor
+13,ht.transient.numbers,parameters needed for Heisler chart
+14,ht.conduction.fin,long fin with doubled conductivity
+15,app.psych.humidity,vapour pressure at half saturation
+16,tom.balancing.reciprocating,virtual crank for secondary force
+17,som.deflection.cantilever,midspan deflection under end moment
+18,som.stress.axial,extreme stress segments in loaded bar
+19,md.elements.spring,identify spring wire stress distribution
+20,ie.inventory.reorder,safety stock for service level
+21,fm.statics.pressure,depth from absolute pressure
+22,fm.viscous.couette,shear stress between moving plates
+23,th.first.closed,final temperature filling evacuated tank
+24,tom.dynamics.gyro,gyroscopic moment on ship propeller shaft
+25,vib.damped.damping,damping ratio from amplitude decay
+26,em.linear.eigen,action of matrix on eigenvector
+27,em.complex.contour,contour integral around simple pole
+28,ie.planning.sequence,two machine makespan sequence
+29,th.properties.relations,Maxwell relation for rubber band
+30,mech.dynamics.energy,Lagrangian of cart and pendulum
+31,som.stress.axial,cone deflection under self weight
+32,vib.free.rod,rocker arm resonance speed
+33,em.probability.poisson,arrival within next three minutes
+34,em.calculus.continuity,mean value theorem point
+35,ie.network.pert,probability of completion within deadline
+36,none,centrifugal casting rotational speed
+37,mfg.joining.spot,spot welding thermal efficiency
+38,mach.cutting.force,shear force in orthogonal cutting
+39,mach.advanced.grinding,tangential grinding wheel force
+40,mfg.forming.rolling,roll force with strain hardening
+41,cam.cnc.drive,table backlash from leadscrew
+42,ie.queue.single,expected jobs at single machine
+43,ht.conduction.radius,insulation conductivity on heated wire
+44,ht.radiation.view,cube self view factor
+45,app.power.rankine,exit quality from reheat efficiency
+46,th.properties.steam,triple point temperature
+47,fm.control.jet,jet speed from spring deflection
+48,app.turbo.pelton,Pelton wheel power
+49,th.first.flow,room heat gain after air mixing
+50,mech.statics.balance,contact force between stacked spheres
+51,som.bending.stress,maximum stress in overhanging beam
+52,tom.mechanisms.return,Whitworth quick return ratio
+53,md.clutch.shoe,short shoe brake torque
+54,md.fatigue.criterion,Goodman safety factor of cantilever
+55,md.joints.weld,fillet weld size under bending

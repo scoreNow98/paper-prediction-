@@ -1,0 +1,56 @@
+q,type,note
+1,em.linear.matrix,definition of skew symmetric matrix
+2,em.calculus.limit,limit of log over exponential
+3,em.ode.pde,name of Laplace equation solutions
+4,em.probability.normal,area within three standard deviations
+5,em.numerical.root,one Newton Raphson iteration
+6,mech.statics.balance,free body diagram of clamped bar
+7,som.bending.section,rigidity ratio square and circle
+8,som.mohr.rotate,stress components after axis rotation
+9,mech.dynamics.rigid,relative velocity direction on rigid link
+10,tom.mechanisms.mobility,degrees of freedom formula
+11,vib.free.spring,natural frequency from static deflection
+12,md.bearings.rolling,bearing unsuitable for thrust load
+13,fm.control.mass,velocity in branching channel
+14,fm.kinematics.lines,streamline family of velocity field
+15,ht.conduction.wall,interface temperature of composite slab
+16,ht.convection.numbers,meaning of Grashof number
+17,th.properties.steam,incorrect statement about critical point
+18,ht.exchangers.ntu,maximum possible heat transfer expression
+19,app.turbo.velocity,specific work of axial turbine
+20,mat.properties.strain,true strain from engineering strain
+21,mfg.casting.solidification,rank solidification speed in different moulds
+22,mach.advanced.edm,conductivity needed for wire EDM
+23,mach.tools.select,process for internal gears
+24,cam.cnc.codes,match G and M codes
+25,ie.network.pert,PERT activity time distribution
+26,em.linear.eigen,count independent eigenvectors
+27,em.vector.line,line integral around circle
+28,em.calculus.limit,limit at infinity of root difference
+29,em.probability.draws,chance of king queen jack
+30,mech.dynamics.particle,string tension with two weights
+31,mech.dynamics.rolling,speed of disc rolling down
+32,mech.dynamics.rigid,end velocity of constrained rod
+33,som.stress.constants,Poisson ratio of biaxially loaded plate
+34,som.torsion.shaft,compare twist and stress solid versus hollow
+35,som.deflection.indeterminate,reaction of propped cantilever
+36,tom.balancing.rotating,balancing mass for rotating couple
+37,vib.damped.forced,amplitude ratio of undamped forced system
+38,md.joints.direct,bolt shear stress from applied torque
+39,fm.viscous.laminar,wall shear coefficient in pipe flow
+40,fm.control.jet,force of tank jet on wall
+41,fm.kinematics.acceleration,statements on velocity field and acceleration
+42,ht.radiation.exchange,radiation between parallel grey plates
+43,ht.transient.lumped,cooling time of steel rod
+44,th.first.flow,nozzle exit enthalpy
+45,app.psych.humidity,humidity ratio from vapour pressure
+46,none,intermediate pressure in three stage compressor
+47,app.ref.vapour,enthalpy difference in vapour compression cycle
+48,mfg.joining.spot,nugget thickness in spot welding
+49,mach.cutting.shear,shear plane angle
+50,mfg.sheet.force,punching force for hole
+51,mach.cutting.life,tool life change with speed
+52,met.measure.instrument,wavelength from fringe spacing
+53,cam.cnc.transform,translate then rotate a point
+54,ie.planning.forecast,exponential smoothing forecast
+55,ie.lp.solve,maximum profit product mix

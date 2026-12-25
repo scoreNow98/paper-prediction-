@@ -1,0 +1,56 @@
+q,type,note
+11,em.calculus.integral,double integral over region under parabola
+12,em.vector.gradient,direction of gradient of a scalar
+13,em.ode.classify,order minus degree of an equation
+14,em.numerical.root,series behind Newton-Raphson method
+15,em.numerical.integration,trapezoidal value minus exact integral
+16,tom.mechanisms.acceleration,Coriolis acceleration of block in rotating slot
+17,tom.gears.train,identify the idler gear
+18,vib.damped.damping,logarithmic decrement from damping coefficients
+19,md.elements.spring,maximum shear stress in spring wire
+20,tom.dynamics.gyro,gyroscopic moment of turning aeroplane
+21,md.joints.weld,critical load of parallel fillet welds
+22,tom.gears.geometry,shaft arrangement for worm gears
+23,th.properties.ideal,enthalpy of states on one isotherm
+24,fm.control.bernoulli,inner and outer wall pressure at bend
+25,none,velocity change in isothermal gas pipe flow
+26,fm.control.bernoulli,where Bernoulli equation cannot be applied
+27,none,plate temperatures from buoyant velocity profile
+28,none,is isothermal expansion with full work possible
+29,fm.statics.pressure,gauge pressure under loaded inclined piston
+30,mfg.casting.defects,match defects with descriptions
+31,none,which is not an STL file error
+32,mach.tools.select,suitable fixture height for slab milling
+33,met.measure.roughness,ten-point height average of a profile
+34,md.failure.safety,permissible stress by distortion energy
+35,ht.transient.lumped,cooling time of a small sphere
+36,em.complex.analytic,statement on the complex logarithm
+37,em.ode.pde,solve first order partial differential equation
+38,em.ode.laplace,transform of product of sines
+39,em.probability.draws,chance two of three share a school
+40,som.bending.moment,shear and moment diagrams of a cantilever
+41,som.bending.moment,support reaction with an internal hinge
+42,vib.free.spring,frequency of mass on overhanging beam
+43,ht.conduction.fin,heat ratio of square and circular fins
+44,app.power.regeneration,temperature-entropy diagram of ideal regenerative cycle
+45,cam.cnc.model,validity of solids by Euler's law
+46,ie.lp.dual,write the dual of a minimisation
+47,ie.planning.sequence,jobs with critical ratio below one
+48,mech.friction.block,hanging mass to start block moving up
+49,som.bending.stress,load from shear stress at neutral axis
+50,mech.dynamics.rigid,midpoint speed of bar sliding on walls
+51,som.vessel.thin,pressure from allowable strain in cylinder
+52,som.mohr.rotate,normal to shear stress ratio on weld
+53,fm.control.jet,force of diffuser on its flange
+54,ht.radiation.exchange,overall radiation resistance with insulated surface
+55,ht.exchangers.lmtd,heat rate of counterflow tube exchanger
+56,th.second.generation,exergy rate of hot liquid stream
+57,th.properties.steam,liquid level change on heating wet mixture
+58,app.turbo.velocity,inlet vane angle of inward flow turbine
+59,none,normal anisotropy from sheet strains
+60,ie.planning.forecast,exponential smoothing over two months
+61,ie.inventory.eoq,optimal lot size
+62,mat.structure.crystal,atomic radius of FCC metal from density
+63,mach.cutting.force,shear force from measured force components
+64,mach.cutting.life,Taylor exponent from holes drilled
+65,ie.network.pert,expected project length from three estimates

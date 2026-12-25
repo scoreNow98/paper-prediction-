@@ -1,0 +1,56 @@
+q,type,note
+1,mach.advanced.usm,removal rate against nozzle distance
+2,mfg.forming.match,match forming processes with stress types
+3,met.limits.fit,maximum interference between shaft and hole
+4,mat.structure.treatment,heating and cooling in normalizing
+5,fm.viscous.loss,pipe head loss with given friction factor
+6,ht.radiation.laws,relation of surface properties for opaque surface
+7,th.first.flow,power of adiabatic steam turbine
+8,tom.gears.train,output speed of crossed helical gears
+9,mech.dynamics.rolling,acceleration of contact point of rolling disc
+10,som.vessel.thin,hoop stress change in spherical shell
+11,em.calculus.geometry,area between line and parabola
+12,em.calculus.continuity,continuity and differentiability of modulus function
+13,ie.planning.aggregate,decision not in aggregate planning
+14,em.calculus.limit,limit of cosine expression
+15,mach.tools.time,slot milling time
+16,mfg.forming.drawing,diameter change in frictionless upsetting
+17,app.turbo.velocity,degree of reaction from symmetric triangles
+18,ht.conduction.fin,configuration with highest fin effectiveness
+19,th.second.entropy,entropy change in isothermal gas process
+20,tom.mechanisms.velocity,follower angular velocity driven by eccentric disc
+21,tom.dynamics.flywheel,kinetic energy of disc flywheel
+22,som.deflection.cantilever,cantilever deflection under end moment
+23,som.columns.euler,buckling load ratio for two end conditions
+24,em.calculus.extremum,nature of stationary point of cubic
+25,em.vector.gradient,unit normal to spherical surface
+26,md.failure.safety,shear yield stress by von Mises
+27,mach.cutting.shear,shear strain rate in orthogonal cutting
+28,mach.tools.time,drilling time with approach and clearance
+29,ht.radiation.view,self view factor of outer tube
+30,fm.boundary.layer,boundary layer thickness at higher speed
+31,app.psych.humidity,relative humidity from masses in room
+32,md.joints.weld,allowable load on transverse fillet weld
+33,vib.free.rod,hinged massless rod with mass and spring
+34,som.mohr.principal,radius of Mohr circle
+35,em.ode.laplace,inverse transform by partial fractions
+36,em.linear.eigen,normalized eigenvector of two by two matrix
+37,mfg.sheet.size,punch size from clearance and allowance
+38,mfg.forming.draft,bite angle in strip rolling
+39,mfg.joining.arc,open circuit voltage and short circuit current
+40,fm.control.bernoulli,discharge velocity from tank with layered fluids
+41,ht.exchangers.lmtd,log mean difference from given effectiveness
+42,som.stress.thermal,thermal stress in fully constrained cube
+43,som.torsion.shaft,shaft diameter for allowable shear stress
+44,md.clutch.band,braking torque of band brake
+45,em.probability.draws,coloured balls drawn without replacement
+46,em.ode.second,Euler type boundary value problem
+47,em.linear.system,number of solutions of three equations
+48,mech.statics.truss,support reaction of two member truss
+49,som.stress.axial,maximum force for allowable member stress
+50,app.ref.vapour,refrigeration capacity of vapour compression cycle
+51,app.ref.vapour,compressor power of vapour compression cycle
+52,th.first.flow,exit temperature of adiabatic nozzle
+53,th.first.flow,exit area of adiabatic nozzle
+54,ie.network.path,critical path from precedence table
+55,ie.network.path,effect of longer activity on project duration

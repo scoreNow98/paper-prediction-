@@ -1,0 +1,56 @@
+q,type,note
+1,em.linear.eigen,product of eigenvalues of 3x3 matrix
+2,em.calculus.limit,limit of a quotient at zero
+3,em.ode.pde,general solution of first order PDE
+4,em.ode.second,number of solutions of boundary value problem
+5,em.probability.moments,mean outcome of a fair die
+6,fm.viscous.loss,average velocity in developing pipe flow
+7,fm.kinematics.continuity,condition for incompressible velocity field
+8,fm.viscous.loss,pumping power from pressure drop
+9,app.turbo.classify,identify the non-rotating pump
+10,ht.exchangers.lmtd,LMTD for condensing steam on tube
+11,th.properties.ideal,molar enthalpy change of ideal gas
+12,app.ref.cop,heat pump COP from heat and work
+13,som.stress.constants,Poisson ratio of incompressible material
+14,mech.dynamics.particle,kinetic energy from polar trajectory
+15,som.torsion.shaft,maximum shear stress from power and speed
+16,som.bending.section,ratio of second moment to section modulus
+17,mech.dynamics.particle,distance from velocity-time plot
+18,vib.damped.damping,expression for damping ratio
+19,md.joints.direct,plate thickness against tearing in riveted joint
+20,none,process capability index
+21,md.failure.safety,yield stress by von Mises criterion
+22,mach.advanced.match,match processes with characteristics
+23,mfg.joining.heat,bead area when welding speed doubles
+24,mach.tools.select,lead screw speed for thread cutting
+25,mat.properties.curve,meaning of ultimate tensile strength
+26,em.linear.matrix,incorrect statement about an orthogonal matrix
+27,em.vector.divcurl,divergence of curl of a vector
+28,em.calculus.geometry,surface area of revolution of parametric curve
+29,em.numerical.integration,difference between trapezoidal and Simpson results
+30,fm.boundary.layer,displacement thickness ratio from sine profile
+31,fm.viscous.loss,turbulent pressure drop ratio of series pipes
+32,fm.kinematics.acceleration,particle acceleration at a point
+33,th.second.entropy,entropy increase from adiabatic stirring
+34,app.turbo.efficiency,turbine exit temperature with isentropic efficiency
+35,app.psych.humidity,specific humidity from relative humidity
+36,none,nitrogen percentage in methane combustion products
+37,ht.radiation.exchange,net radiation from black surface to surroundings
+38,ht.conduction.generation,centre to surface difference in heated rod
+39,som.columns.thermal,temperature rise to buckle fixed beam
+40,som.stress.axial,maximum compression of bar under falling mass
+41,mech.dynamics.rolling,speed ratio of ring and disc rolling
+42,som.mohr.rotate,deformed diagonal length under plane strain
+43,md.fatigue.sn,stress amplitude for finite life
+44,som.stress.axial,end displacement with varying elastic modulus
+45,tom.gears.epicyclic,planet to carrier speed ratio
+46,vib.free.rod,natural frequency of hinged bar with springs
+47,tom.mechanisms.velocity,crank angular velocity from slider speed
+48,mfg.sheet.size,blank diameter for a drawn cup
+49,cam.cnc.codes,arc centre from a part program
+50,met.measure.roughness,average roughness of triangular profile
+51,ie.lp.solve,product mix for maximum profit
+52,ie.planning.sequence,shortest average flow time of jobs
+53,mach.tools.time,slab milling time per pass
+54,mfg.casting.gating,metal velocity at sprue bottom
+55,mach.cutting.economy,breakeven cutting speed of two tools

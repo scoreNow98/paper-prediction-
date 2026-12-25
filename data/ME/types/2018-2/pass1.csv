@@ -1,0 +1,56 @@
+q,type,note
+1,em.calculus.series,Fourier cosine coefficient of cosine squared
+2,em.vector.divcurl,divergence of a plane vector field
+3,em.ode.classify,name a given partial differential equation
+4,em.ode.first,value from separable first order equation
+5,som.columns.euler,buckling load of pinned-pinned column
+6,tom.gears.train,output torque of compound gear train
+7,vib.damped.damping,effect of an added parallel damper
+8,md.joints.direct,purpose of pre-tensioning a bolted joint
+9,ht.radiation.laws,temperature from shift of peak wavelength
+10,th.second.entropy,expression for ideal gas entropy change
+11,app.turbo.velocity,statement on a fifty percent reaction stage
+12,mat.structure.phase,identify the eutectoid reaction
+13,none,grain structure near the mould wall
+14,mfg.forming.match,match products with manufacturing processes
+15,mach.tools.time,expression for feed rate in slab milling
+16,mach.advanced.match,metal removal mechanism in electric discharge machining
+17,mach.tools.select,holding an odd-shaped workpiece on lathe
+18,ie.inventory.eoq,economic order quantity of tyres
+19,em.linear.matrix,determinant of an inverse matrix
+20,som.torsion.twist,torsional stiffness of a hollow shaft
+21,md.fatigue.sn,stress amplitude from given life equation
+22,fm.boundary.layer,laminar layer thickness change with plate length
+23,th.first.boundary,cycle work from pressure-volume triangle
+24,em.probability.poisson,chance of gap between customer arrivals
+25,mech.dynamics.energy,distance travelled by ball in frictionless tube
+26,em.complex.contour,contour integral around the unit circle
+27,em.probability.poisson,distribution of minimum of two exponential variables
+28,em.vector.gradient,gradient of log of position norm
+29,mech.dynamics.rigid,acceleration of a point on rigid body
+30,mech.dynamics.rigid,end velocity of rod sliding on wall
+31,som.torsion.twist,torque reactions of shaft clamped at ends
+32,tom.mechanisms.cam,maximum follower velocity with uniform acceleration
+33,som.stress.axial,force on interface of clamped bimetallic bar
+34,fm.control.bernoulli,pressure change in a reducing pipe
+35,ie.lp.nature,number of solutions of linear programme
+36,em.ode.second,initial value problem with constant coefficients
+37,som.vessel.thin,pressure making axial and hoop stress equal
+38,md.fatigue.criterion,square bar size by modified Goodman
+39,mech.dynamics.rolling,centre acceleration of disc rolling under force
+40,fm.control.bernoulli,piston velocity as water drains through hole
+41,ht.radiation.exchange,heat flux through plate between black surfaces
+42,th.properties.ideal,gas temperature when piston starts to move
+43,app.ref.vapour,compressor power with isentropic efficiency
+44,app.psych.humidity,specific humidity from relative humidity
+45,app.turbo.specific,prototype turbine power from model test
+46,mat.properties.strain,cross-sectional area at onset of necking
+47,mfg.forming.drawing,wire drawing stress from given equation
+48,mach.cutting.shear,shear angle from chip thickness
+49,mach.cutting.life,holes per drill at another speed
+50,mfg.casting.riser,cylindrical riser diameter from solidification time
+51,ie.network.graph,shortest path length in directed graph
+52,mach.advanced.edm,time to machine a hole by EDM
+53,mfg.joining.heat,welding speed from melting energy
+54,ht.exchangers.lmtd,heat transfer in a steam condenser
+55,app.ic.otto,compression ratio from power and fuel use

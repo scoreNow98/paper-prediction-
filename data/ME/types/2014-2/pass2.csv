@@ -1,0 +1,56 @@
+q,type,note
+1,em.linear.eigen,find an eigenvector
+2,em.calculus.limit,limit at zero
+3,em.vector.divcurl,curl of a vector
+4,em.probability.draws,drawing two good parts
+5,em.calculus.extremum,minimum of damped sine
+6,som.stress.thermal,stress in free heated cube
+7,mech.statics.truss,member force in two bar truss
+8,tom.mechanisms.mobility,which links rotate fully
+9,vib.damped.isolation,transmissibility statements
+10,md.fatigue.concept,stress amplitude
+11,none,out of plane stress in plane stress
+12,ht.convection.plate,coefficient change with velocity
+13,app.power.brayton,efficiency expression
+14,fm.kinematics.continuity,incompressibility condition
+15,th.properties.relations,enthalpy from internal energy and volume
+16,ht.exchangers.lmtd,exchanger with equal end differences
+17,fm.statics.pressure,bubble pressure difference
+18,ie.lp.transport,number of basic variables
+19,ie.planning.aggregate,most economical process for batch
+20,met.measure.instrument,instrument for flatness
+21,cam.cnc.transform,rotate a point
+22,mach.tools.select,match machine tools to operations
+23,mach.advanced.match,process for square hole
+24,mat.properties.strain,true and engineering strain relation
+25,mfg.forming.match,match forming defects and products
+26,em.complex.analytic,harmonic conjugate
+27,em.ode.first,solve by substitution
+28,em.probability.binomial,at least two reds in three throws
+29,em.numerical.integration,trapezoidal rule on logarithm
+30,som.deflection.cantilever,tip slope under load and moment
+31,som.deflection.cantilever,maximum deflection under uniform load
+32,md.joints.direct,bolt size in shear
+33,tom.dynamics.flywheel,flywheel moment of inertia factor
+34,vib.free.spring,block between two springs
+35,md.clutch.clutch,clutch torque with uniform wear
+36,mech.friction.block,maximum acceleration before crate slides
+37,tom.dynamics.flywheel,inertia from energy fluctuation
+38,md.failure.concept,compare yielding of two stress states
+39,mech.dynamics.rigid,end acceleration of rotating link
+40,md.elements.gear,total tooth force
+41,fm.statics.buoyancy,allowable balloon weight
+42,ht.radiation.exchange,roof to floor radiation
+43,fm.viscous.laminar,pressure drop in pipe
+44,ht.conduction.wall,conductivity of middle layer
+45,fm.boundary.layer,laminar boundary layer thickness
+46,app.power.brayton,air mass flow rate
+47,app.turbo.velocity,maximum blade efficiency
+48,ht.exchangers.ntu,exchanger effectiveness
+49,app.ref.vapour,compressor discharge enthalpy
+50,ie.network.crash,total cost after crashing
+51,ie.inventory.eoq,orders per year
+52,cam.cnc.codes,match G codes
+53,mfg.forming.rolling,exit velocity with widening
+54,mach.tools.time,drilling time
+55,mfg.sheet.force,punching force

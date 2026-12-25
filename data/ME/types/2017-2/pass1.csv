@@ -1,0 +1,56 @@
+q,type,note
+1,em.probability.binomial,at least one head in two tosses
+2,em.vector.divcurl,divergence of a plane vector
+3,em.linear.eigen,other eigenvalue from the determinant
+4,em.probability.moments,mode of sample data
+5,em.ode.laplace,Laplace transform of t times exponential
+6,vib.free.spring,natural frequency with two parallel springs
+7,som.mohr.principal,maximum normal stress in pure shear
+8,som.bending.moment,shear force from bending moment expression
+9,som.deflection.frame,bending strain energy of end loaded cantilever
+10,som.stress.thermal,thermal stress in bar between fixed supports
+11,md.fatigue.criterion,safety factor under fully reversed stress
+12,tom.mechanisms.velocity,piston velocity in slider-crank
+13,app.turbo.classify,true statement on hydraulic turbine types
+14,th.first.boundary,isothermal work of a perfect gas
+15,app.psych.humidity,humidity change on heating closed moist air
+16,fm.statics.buoyancy,stability condition of a floating body
+17,fm.boundary.layer,wall shear variation along flat plate
+18,ht.conduction.fin,ideal fin heat loss from efficiency
+19,ht.radiation.laws,emissive power when temperature doubles
+20,mach.advanced.usm,true statement on ultrasonic machining
+21,mat.structure.crystal,crystal structure of aluminium
+22,mat.structure.phase,carbon weight percentage in cementite
+23,ie.queue.single,service rate for finite queue
+24,em.probability.moments,standard deviation of sum of dimensions
+25,mfg.forming.match,process giving highest strength for T section
+26,em.vector.flux,surface integral over a sphere
+27,em.ode.second,initial value problem with constant coefficients
+28,em.linear.eigen,inner product of eigenvectors of symmetric matrix
+29,em.complex.analytic,constants for an analytic function
+30,tom.mechanisms.acceleration,total acceleration of block on rotating link
+31,vib.free.rod,natural frequency of compound pendulum
+32,tom.gears.train,output speed of compound gear train
+33,md.elements.spring,shear stress when spring diameters double
+34,tom.balancing.rotating,bearing reaction from rotating masses
+35,md.joints.eccentric,resultant shear on bolt in eccentric joint
+36,md.clutch.clutch,clutch pressure with radially varying friction
+37,md.failure.safety,safety factor by maximum shear stress theory
+38,mech.dynamics.torque,angular acceleration of rod released on walls
+39,fm.control.meter,manometer head of a Pitot arrangement
+40,fm.control.jet,force holding plate with hole in jet
+41,fm.dimensional.model,drag on similar sphere under dynamic similarity
+42,app.power.rankine,specific steam consumption of Rankine cycle
+43,th.first.flow,gas mass flow through turbine with heat loss
+44,th.second.entropy,specific entropy change of ideal gas
+45,th.properties.ideal,mass of air in a vessel
+46,ht.exchangers.lmtd,area of counter-flow heat exchanger
+47,ht.transient.lumped,ball temperature after given cooling time
+48,ie.lp.transport,north-west corner cost minus optimum cost
+49,ie.network.path,minimum project completion time
+50,mat.properties.strain,total true strain after stretching and compressing
+51,ie.lp.solve,objective value in next simplex tableau
+52,mfg.forming.rolling,power to drive two rolls
+53,met.limits.gauge,GO ring gauge size for plated pin
+54,mach.cutting.life,tool life at intermediate speed
+55,mach.cutting.shear,ratio of largest to smallest shear angle

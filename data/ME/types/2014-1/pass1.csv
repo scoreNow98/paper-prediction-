@@ -1,0 +1,56 @@
+q,type,note
+1,em.linear.matrix,determinant of a scaled matrix
+2,em.calculus.limit,limit of trigonometric quotient
+3,em.complex.number,argument of a complex quotient
+4,em.linear.matrix,matrix form of two linear equations
+5,em.linear.system,linear dependence of three vectors
+6,som.stress.thermal,free thermal expansion of a rod
+7,som.stress.constants,Poisson ratio from tension test
+8,vib.damped.damping,meaning of critical damping
+9,mech.dynamics.rolling,contact point velocity in rolling
+10,tom.mechanisms.mobility,higher and lower kinematic pairs
+11,mech.dynamics.rigid,end velocity of a rigid link
+12,ht.transient.numbers,meaning of Biot number
+13,th.second.generation,name of maximum obtainable work
+14,ht.convection.plate,minimum local coefficient on a cylinder
+15,fm.statics.buoyancy,stability of a submerged body
+16,app.turbo.efficiency,pump work with isentropic efficiency
+17,none,identify a CFC refrigerant
+18,ie.queue.concept,distribution of number of arrivals
+19,ie.planning.forecast,statements on smoothing constant
+20,cam.cnc.codes,cutter centre path around an island
+21,met.measure.instrument,instrument for machine tool calibration
+22,mfg.joining.process,difficulty in welding aluminium
+23,mach.cutting.energy,specific cutting pressure in turning
+24,mat.structure.treatment,treatment to reduce martensite brittleness
+25,mfg.joining.process,contamination removal in solid-state welding
+26,em.vector.line,line integral around a circle
+27,em.ode.second,second order equation with boundary conditions
+28,em.probability.moments,standard deviation of a discrete variable
+29,em.numerical.integration,trapezoidal rule with three subintervals
+30,som.mohr.principal,maximum tensile stress at a point
+31,mech.friction.block,force to move block under another
+32,tom.gears.train,pinion teeth from centre distance
+33,vib.free.spring,flexural rigidity from tip mass frequency
+34,fm.control.jet,jet diameter from force on plate
+35,mech.dynamics.particle,block speed under growing force
+36,tom.balancing.reciprocating,unbalanced force after partial balancing
+37,tom.mechanisms.return,ratio for offset slider-crank
+38,vib.free.rod,hinged rod on two springs
+39,md.bearings.journal,Sommerfeld number of journal bearing
+40,som.stress.thermal,thermal stress in a restrained rod
+41,th.first.closed,heat added to water at constant pressure
+42,ht.conduction.wall,surface temperature with convection
+43,fm.viscous.turbulence,Reynolds number of pipe flow
+44,fm.viscous.laminar,friction factor of laminar pipe flow
+45,fm.viscous.couette,friction force in bearing gap
+46,ht.convection.plate,Nusselt number from temperature profile
+47,app.ic.otto,heat supplied in Otto cycle
+48,th.second.carnot,reversible engine with three reservoirs
+49,app.power.rankine,reheat cycle efficiency
+50,ie.queue.single,idle time per shift
+51,mat.properties.strain,true strain rate during drawing
+52,mach.cutting.shear,shear strain from chip thickness
+53,met.limits.fit,meaning of symbols in a fit
+54,mach.cutting.economy,tool life for maximum production
+55,none,buoyancy force on a sand core

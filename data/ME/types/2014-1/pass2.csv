@@ -1,0 +1,56 @@
+q,type,note
+1,em.linear.matrix,determinant of scaled matrix
+2,em.calculus.limit,limit at zero
+3,em.complex.number,argument of a complex quotient
+4,em.linear.matrix,matrix form of linear equations
+5,em.linear.system,linear dependence of three vectors
+6,som.stress.thermal,free rod heated stress and strain
+7,som.stress.constants,Poisson ratio from measured changes
+8,vib.damped.damping,definition of critical damping
+9,mech.dynamics.rolling,contact point velocity in rolling
+10,tom.mechanisms.mobility,higher and lower pair statements
+11,mech.dynamics.rigid,end velocity of rigid link
+12,ht.transient.numbers,meaning of Biot number
+13,th.second.generation,name of maximum obtainable work
+14,ht.convection.plate,minimum coefficient point on cylinder
+15,fm.statics.buoyancy,stability of submerged body
+16,app.turbo.efficiency,pump work with isentropic efficiency
+17,none,identify a CFC refrigerant
+18,ie.queue.concept,distribution of random arrivals
+19,ie.planning.forecast,smoothing constant range and use
+20,cam.cnc.codes,cutter centre path coordinates
+21,met.measure.instrument,instrument for machine tool calibration
+22,none,difficulty in welding aluminium
+23,mach.cutting.energy,specific cutting pressure
+24,mat.structure.treatment,reheating martensite
+25,mfg.joining.process,contaminant removal in solid state welding
+26,em.vector.line,line integral around circle
+27,em.ode.second,boundary value problem evaluation
+28,em.probability.moments,standard deviation of discrete variable
+29,em.numerical.integration,trapezoidal rule on absolute value
+30,som.mohr.principal,maximum principal stress
+31,mech.friction.block,force to move stacked block
+32,tom.gears.train,pinion teeth from centre distance
+33,vib.free.spring,flexural rigidity from tip mass frequency
+34,fm.control.jet,jet diameter from plate force
+35,mech.dynamics.particle,block speed under time varying force
+36,tom.balancing.reciprocating,unbalanced force with partial balance
+37,tom.mechanisms.return,quick return ratio of offset slider
+38,vib.free.rod,hinged rod with springs frequency
+39,md.bearings.journal,Sommerfeld number
+40,som.stress.thermal,stress in restrained heated rod
+41,th.first.closed,heat added at constant pressure
+42,ht.conduction.wall,hot face temperature with convection
+43,fm.viscous.turbulence,Reynolds number of pipe flow
+44,fm.viscous.laminar,Darcy friction factor
+45,fm.viscous.couette,viscous friction force in bearing gap
+46,ht.convection.plate,Nusselt number from temperature profile slope
+47,app.ic.otto,heat supplied in Otto cycle
+48,th.second.carnot,reversible engine with three reservoirs
+49,app.power.rankine,reheat cycle efficiency
+50,ie.queue.single,idle time per shift
+51,mat.properties.strain,true strain rate
+52,mach.cutting.shear,shear strain from chip thickness
+53,met.limits.fit,match fit designation symbols
+54,mach.cutting.economy,tool life for maximum production
+55,mfg.casting.defects,buoyancy force on sand core

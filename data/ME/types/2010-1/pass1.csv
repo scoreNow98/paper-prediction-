@@ -1,0 +1,56 @@
+q,type,note
+1,em.calculus.geometry,volume of revolution of parabolic arc
+2,em.ode.classify,order and linearity of Blasius equation
+3,em.calculus.integral,improper integral of rational function
+4,em.complex.number,modulus of complex quotient
+5,em.calculus.continuity,continuity and differentiability of modulus function
+6,tom.mechanisms.mobility,mobility of statically indeterminate structure
+7,mech.dynamics.rigid,relative velocity of two rigid body points
+8,som.mohr.principal,maximum shear stress in plane stress
+9,tom.mechanisms.mobility,incorrect statement on mechanisms and Grashof rule
+10,vib.free.spring,spring mass frequency on the moon
+11,tom.gears.geometry,ways to reduce tooth interference
+12,fm.statics.buoyancy,metacentre condition for floating stability
+13,fm.viscous.laminar,mean velocity between fixed parallel plates
+14,fm.dimensional.groups,number of dimensionless variables
+15,app.ic.engine,mean effective pressure from engine power
+16,th.second.generation,entropy change of universe on heating water
+17,app.turbo.specific,turbine power at reduced head
+18,mat.structure.crystal,property depending only on crystal structure
+19,mfg.casting.gating,meaning of gating ratio
+20,met.limits.fit,fundamental deviation and tolerance of shaft
+21,cam.cnc.codes,meaning of G02 and G91
+22,ie.planning.forecast,exponential smoothing forecast
+23,ie.queue.concept,what Little's law relates
+24,ie.planning.aggregate,layout type of assembly line
+25,ie.lp.solve,points used by simplex method
+26,em.numerical.integration,flywheel energy by Simpson rule
+27,em.linear.eigen,eigenvector of two by two matrix
+28,fm.kinematics.continuity,vorticity vector at a point
+29,em.ode.laplace,inverse transform by partial fractions
+30,em.probability.draws,ordered draws without replacement
+31,md.clutch.band,maximum tension in band brake
+32,md.joints.direct,direct shear stress in bracket rivets
+33,vib.damped.forced,mass from forced vibration amplitude
+34,tom.gears.epicyclic,output gear speed with rotating arm
+35,md.bearings.journal,power loss in lightly loaded journal bearing
+36,tom.mechanisms.velocity,sliding velocity on rotating link
+37,fm.viscous.loss,flow direction and head loss in pipe
+38,fm.dimensional.groups,match flows with dimensionless numbers
+39,th.first.boundary,adiabatic compression work of ideal gas
+40,th.second.generation,compare irreversibility of two heat transfers
+41,ht.conduction.fin,heat loss from cylindrical fin
+42,app.psych.humidity,relative humidity from specific humidity
+43,mfg.joining.spot,flash butt welding time of pipes
+44,mach.cutting.economy,break-even cutting speed of two tools
+45,met.measure.geometry,taper hole diameter from CMM readings
+46,ie.inventory.variant,choose order quantity with price discounts
+47,ie.network.path,critical path from precedence table
+48,app.power.rankine,net work with turbine efficiency
+49,app.power.rankine,heat supplied in steam cycle
+50,ie.planning.sequence,jobs delayed under earliest due date
+51,ie.planning.sequence,total tardiness under shortest processing time
+52,som.bending.moment,location of maximum bending moment
+53,som.bending.stress,maximum bending stress in rectangular beam
+54,mfg.sheet.force,work done in shearing a sheet
+55,mfg.sheet.force,maximum force with inclined blade

@@ -1,0 +1,56 @@
+q,type,note
+1,em.linear.eigen,count distinct eigenvalues
+2,em.calculus.geometry,volume of revolution
+3,em.ode.first,separable equation value
+4,em.probability.normal,percentage of rods within limits
+5,tom.mechanisms.cam,eccentric cam follower position
+6,vib.free.spring,series versus parallel frequency ratio
+7,md.elements.gear,radial force on spur gear
+8,th.first.concept,process where heat equals work
+9,ht.convection.tube,developed laminar Nusselt comparison
+10,app.turbo.classify,turbines ordered by flow rate
+11,ht.conduction.wall,effective conductivity of series rods
+12,app.ref.vapour,isentropic expansion replacing throttle
+13,mfg.casting.gating,name of vertical channel
+14,mfg.joining.process,welding method with highest heat flux
+15,mach.tools.time,slab milling approach and time
+16,cam.cnc.transform,rotate point by angle
+17,ie.planning.forecast,three month moving average
+18,em.numerical.integration,two segment trapezoidal value
+19,mech.friction.block,friction force on resting block
+20,som.torsion.shaft,maximum shear strain from twist
+21,som.stress.thermal,mean stress in constrained cube
+22,md.fatigue.concept,stress ratio of cyclic loading
+23,fm.kinematics.acceleration,total acceleration magnitude
+24,th.second.entropy,isothermal expansion entropy change
+25,mat.properties.unload,yield stress on reloading
+26,em.linear.system,constant for infinite solutions
+27,em.complex.analytic,harmonic conjugate
+28,none,probability for sum of uniform variables
+29,mech.dynamics.torque,wheel reactions of accelerating car
+30,tom.mechanisms.velocity,four bar output angular velocity
+31,tom.dynamics.gyro,gyroscopic moment and nose direction
+32,ht.convection.tube,locations where flow thermally developed
+33,th.first.flow,exit temperature of heated duct
+34,md.failure.safety,Tresca stress in plane strain forging
+35,mach.cutting.force,shear strength from measured forces
+36,met.limits.fit,minimum hole for clearance fit
+37,mfg.casting.defects,match defects with causes
+38,mech.statics.truss,force in truss member
+39,som.bending.stress,stress in beam bent to circle
+40,som.columns.thermal,temperature rise to buckle
+41,mat.properties.curve,failure strain with machine compliance
+42,md.failure.safety,maximum shear theory safety factor
+43,vib.free.rod,rolling disk with springs frequency
+44,md.clutch.shoe,brake dimension for torque capacity
+45,fm.viscous.couette,interface velocity between two fluids
+46,fm.statics.buoyancy,liquid height to lift cube
+47,ht.conduction.generation,outer face temperature with generation
+48,th.properties.ideal,pressure change in rigid container
+49,app.power.regeneration,bleed fraction for open heater
+50,app.turbo.efficiency,efficiency at higher pressure ratio
+51,em.calculus.integral,definite integral of x ln x
+52,mach.cutting.finish,roughness from edge angles and feed
+53,mach.cutting.economy,speed giving equal tool life
+54,ie.lp.transport,minimum time job machine assignment
+55,ie.network.float,maximum duration without delaying project

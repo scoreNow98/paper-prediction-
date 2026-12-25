@@ -1,0 +1,56 @@
+q,type,note
+1,em.linear.eigen,condition for positive eigenvalues
+2,em.calculus.continuity,points of discontinuity of rational function
+3,em.ode.laplace,Laplace transform of cosine
+4,em.complex.analytic,constant making function analytic
+5,em.numerical.integration,function type best for trapezoidal rule
+6,mech.dynamics.impact,momentum change in elastic wall collision
+7,som.mohr.principal,shear to principal ratio in torsion
+8,som.vessel.thin,hoop to longitudinal stress ratio
+9,md.clutch.band,band brake torque
+10,vib.damped.damping,critical damping coefficient relation
+11,som.bending.stress,critical point under combined loads
+12,md.clutch.shoe,self energizing direction of shoe brake
+13,fm.kinematics.lines,flow rate between streamlines
+14,fm.statics.pressure,pressure variation with height in atmosphere
+15,ht.conduction.radius,thermal resistance of hollow cylinder
+16,ht.radiation.view,self view factor of outer cylinder
+17,th.properties.ideal,variables fixing ideal gas internal energy
+18,app.ref.cop,refrigerator COP from heat and power
+19,app.power.brayton,efficiency ratio simple to regenerative cycle
+20,ie.queue.single,expected waiting time in queue
+21,mat.structure.treatment,fastest solutionizing temperature from phase diagram
+22,mfg.joining.process,welding with granular flux blanket
+23,mat.properties.strain,true strain in compression
+24,mach.tools.time,turning time
+25,mach.advanced.usm,removal rate against feed force
+26,em.vector.line,line integral of gradient field
+27,em.complex.contour,path giving stated contour integral
+28,em.probability.binomial,chance of packet with defective screw
+29,em.numerical.integration,trapezoidal rule error
+30,mech.dynamics.energy,brake energy stopping lowered mass
+31,mech.dynamics.impact,angular momentum rate of particle system
+32,som.torsion.twist,rod end deflection from shaft twist
+33,som.deflection.frame,central slope of simply supported beam
+34,som.stress.axial,stress in pin jointed link
+35,som.stress.thermal,thermal stress with end gap
+36,mech.dynamics.rigid,midpoint velocity of sliding rod
+37,vib.free.rod,natural frequency of pulley spring mass
+38,md.fatigue.criterion,Goodman safety factor
+39,fm.statics.buoyancy,density of body at liquid interface
+40,fm.viscous.couette,shear stress on stationary plate
+41,fm.statics.gate,force holding semicylindrical plug
+42,ht.exchangers.lmtd,area ratio counter to parallel flow
+43,ht.transient.numbers,heating time by equal Fourier number
+44,th.first.boundary,isothermal compression work
+45,th.second.carnot,heat rejected with two sources
+46,app.ref.vapour,condenser heat rejection rate
+47,app.psych.humidity,dry bulb temperature from relative humidity
+48,mat.structure.phase,solid fraction by lever rule
+49,mfg.casting.riser,pattern to casting volume ratio
+50,mfg.joining.arc,short circuit current of power source
+51,mach.cutting.economy,minimum cost cutting speed
+52,mach.advanced.ecm,largest ECM feed rate
+53,met.measure.geometry,height of two balls in cylinder
+54,ie.inventory.variant,order quantity with price breaks
+55,ie.network.float,latest finish time of node

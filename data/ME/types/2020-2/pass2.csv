@@ -1,0 +1,56 @@
+q,type,note
+1,em.probability.normal,sum of two normal variables
+2,em.linear.matrix,matrix from symmetric and skew parts
+3,em.calculus.integral,change order of double integral
+4,em.ode.laplace,Laplace domain solution of equation
+5,mech.statics.balance,free body diagram of roller
+6,mech.dynamics.rolling,disc rolling between two moving plates
+7,vib.damped.damping,damping factor from motion equation
+8,tom.mechanisms.mobility,distinct inversions of Grashof chain
+9,mach.advanced.match,identify process using tapered horn
+10,mfg.joining.process,rank processes by heat affected zone
+11,mat.structure.phase,incorrect statement about phase diagrams
+12,met.measure.roughness,surface texture symbol positions
+13,ie.planning.mrp,lot sizing rule choice
+14,fm.statics.buoyancy,stability condition of floating body
+15,fm.statics.pressure,gauge pressure above barometer column
+16,th.properties.steam,valve opened on saturated water vessel
+17,app.ic.diesel,processes of Diesel cycle
+18,app.turbo.velocity,degree of reaction from enthalpies
+19,em.linear.eigen,distinct eigenvalues of identity matrix
+20,mech.statics.balance,roller reaction on bent beam
+21,md.fatigue.criterion,allowable reversed stress with safety factor
+22,mfg.forming.drawing,upsetting die diameter without buckling
+23,ie.network.float,slack of one activity
+24,ht.conduction.wall,insulation conductivity in composite wall
+25,app.ref.cop,refrigerator to heat pump COP ratio
+26,em.vector.gradient,directional derivative at a point
+27,em.complex.analytic,imaginary part of analytic function
+28,som.deflection.cantilever,deflection of spring supported cantilever
+29,tom.gears.epicyclic,arm speed of planetary train
+30,som.vessel.thin,heating needed to keep cylinder sealed
+31,md.elements.spring,stiffness after doubling spring dimensions
+32,met.measure.geometry,groove angle using two rollers
+33,ie.planning.forecast,exponential smoothing coefficient
+34,th.second.entropy,entropy change of air
+35,em.numerical.integration,trapezoidal rule percentage error
+36,em.probability.binomial,exact head and tail counts
+37,vib.free.spring,floating sphere oscillation frequency
+38,som.columns.euler,minimum diameter against buckling
+39,tom.dynamics.flywheel,flywheel inertia from moment diagram
+40,mech.dynamics.energy,spring deflection after sticking collision
+41,md.elements.gear,power from Lewis bending stress
+42,mfg.casting.gating,mould filling time through sprue
+43,mach.cutting.force,cutting force change with tool angle
+44,mach.tools.time,shaping time ratio
+45,mach.cutting.economy,tool cost at maximum production rate
+46,cam.cnc.drive,positioning time with stepper motors
+47,ie.inventory.variant,maximum inventory with backorders
+48,fm.control.bernoulli,nozzle pressure difference
+49,fm.viscous.loss,friction head loss in inclined pipe
+50,ht.radiation.laws,temperature from Wien displacement
+51,ht.convection.tube,exit wall temperature under uniform flux
+52,th.first.boundary,piston work against gas spring
+53,app.psych.process,water condensed over cooling coil
+54,app.power.rankine,turbine work with reheat
+55,app.ic.diesel,efficiency change with compression ratio

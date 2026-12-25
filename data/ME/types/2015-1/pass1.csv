@@ -1,0 +1,56 @@
+q,type,note
+11,em.linear.matrix,effect of swapping two determinant columns
+12,em.probability.normal,lowest variance among four density curves
+13,em.numerical.integration,Simpson rule value of a quadratic
+14,em.calculus.limit,limit of a cosine quotient at zero
+15,em.complex.number,argument of a quotient of complex numbers
+16,fm.viscous.loss,head loss ratio after changing pipe dimensions
+17,fm.boundary.layer,order and kind of the Blasius equation
+18,ht.convection.plate,thermal layer when plate and fluid equal
+19,th.properties.ideal,what fixes ideal gas specific enthalpy
+20,th.second.carnot,heat rejected by two engines in series
+21,app.ic.engine,mean effective pressure from intake and power
+22,app.psych.process,humidity ratio after adding steam to air
+23,mech.dynamics.rolling,top point speed of a rolling wheel
+24,tom.dynamics.crank,crank angle history under constant torque
+25,som.torsion.twist,twist of a stepped shaft
+26,mech.statics.truss,force in a two bar frame
+27,som.columns.euler,buckling load of a hinged column
+28,mech.dynamics.particle,still water speed from two trip times
+29,md.fatigue.concept,most conservative fatigue criterion
+30,mat.properties.curve,stress strain curve of brittle materials
+31,mfg.forming.match,match products with forming processes
+32,met.limits.fit,minimum clearance of hole and pin
+33,mach.cutting.life,tool life exponent from speed doubling
+34,mfg.joining.heat,what heat per length varies inversely with
+35,cam.cnc.drive,function of the interpolator
+36,em.calculus.geometry,length of a space curve
+37,em.calculus.geometry,time to travel along a circular arc
+38,em.ode.second,solution through two given points
+39,em.probability.binomial,at least two sixes in four throws
+40,met.limits.fit,resulting gap dimension in an assembly
+41,mfg.joining.arc,current for maximum arc power
+42,em.vector.algebra,area of a triangle from vertices
+43,ie.network.path,critical path from activity durations
+44,ie.planning.forecast,exponential smoothing forecast
+45,mach.cutting.shear,shear angle from feed and chip thickness
+46,mfg.casting.solidification,time ratio with one cube face insulated
+47,mfg.forming.draft,maximum bite angle from friction
+48,vib.free.rod,mass on pivoted massless rod with spring
+49,mech.statics.truss,member force and support reaction
+50,mech.dynamics.impact,rebound height after speed loss
+51,tom.gears.train,pinion and gear torque and contact force
+52,mech.dynamics.torque,motor speed that tips a resting body
+53,md.failure.safety,Tresca safety factor from plane stress
+54,som.deflection.cantilever,tip deflection with load at midspan
+55,vib.damped.isolation,mount stiffness for given transmitted amplitude
+56,md.joints.eccentric,load on the worst loaded rivet
+57,ht.convection.tube,bulk mean temperature from given profiles
+58,fm.kinematics.continuity,match velocity field equations with meanings
+59,fm.kinematics.continuity,missing coefficient from incompressibility
+60,ht.conduction.radius,effect of adding insulation to a conductor
+61,th.properties.ideal,gas mass from manometer reading
+62,fm.boundary.layer,drag on a flat plate
+63,fm.control.meter,inlet velocity from venturimeter pressures
+64,th.first.closed,temperature after stirring an insulated tank
+65,app.power.rankine,turbine work with partial steam extraction

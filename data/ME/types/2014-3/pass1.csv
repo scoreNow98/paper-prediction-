@@ -1,0 +1,56 @@
+q,type,note
+1,em.linear.eigen,product of eigenvectors of symmetric matrix
+2,em.calculus.continuity,meaning of continuity at a point
+3,em.vector.divcurl,divergence at a point
+4,em.probability.draws,chance that selected person is employed
+5,em.numerical.integration,trapezoidal rule with unit step
+6,md.fatigue.criterion,safety factor of rotating shaft
+7,som.torsion.shaft,shear stress ratio of two shafts
+8,vib.damped.forced,phase angle at resonance
+9,mech.dynamics.impact,restitution when masses move together
+10,md.failure.concept,incorrect statement on failure theories
+11,tom.gears.train,speed of last gear in train
+12,ht.conduction.radius,thermal resistance of tube wall
+13,th.second.carnot,Clausius inequality for irreversible engine
+14,fm.viscous.turbulence,statements on turbulent pipe flow
+15,app.power.concept,statements on gas turbine plant
+16,th.second.generation,maximum useful work from heat source
+17,app.psych.humidity,absolute humidity from relative humidity
+18,mach.advanced.match,process using thermal energy
+19,ie.planning.forecast,four month moving average
+20,mach.cutting.shear,uncut chip thickness from edge angle
+21,ie.network.graph,property of a minimal spanning tree
+22,mfg.casting.defects,match casting defects with causes
+23,mach.cutting.finish,reason for tool wear
+24,mat.properties.curve,points on stress-strain curve
+25,mfg.casting.defects,cause of hot tearing
+26,em.complex.analytic,harmonic conjugate with a constant
+27,em.ode.second,Wronskian of two solutions
+28,em.probability.moments,mean and variance of defectives
+29,em.numerical.root,real root of transcendental equation
+30,md.clutch.shoe,braking torque of shoe brake
+31,mech.dynamics.energy,distance slid down a rough incline
+32,som.bending.stress,ratio of shear to bending stress
+33,vib.damped.damping,damping ratio from system constants
+34,mech.dynamics.energy,kinetic energy of rolling annular disc
+35,som.deflection.frame,load position for zero displacement
+36,tom.mechanisms.cam,pitch curve with greatest follower travel
+37,mech.dynamics.torque,braking torque to stop a vehicle
+38,tom.mechanisms.velocity,slider speed in slider-crank
+39,ie.lp.solve,maximum of a linear objective
+40,vib.damped.damping,damping coefficient from steady amplitude
+41,th.properties.ideal,volume ratio after two processes
+42,th.second.generation,entropy generated in wall heat transfer
+43,fm.control.bernoulli,exit speed of a siphon
+44,ht.conduction.wall,interface temperature of composite wall
+45,fm.viscous.laminar,pressure drop in rectangular duct
+46,app.turbo.velocity,specific work from velocity triangles
+47,ht.radiation.view,view factor between concentric spheres
+48,ht.exchangers.lmtd,log mean temperature difference
+49,app.ic.diesel,air-standard diesel efficiency
+50,ie.network.float,free float and project duration
+51,ie.inventory.variant,production run interval with finite rate
+52,mfg.casting.riser,best height ratio of top riser
+53,met.measure.geometry,recess diameter using two balls
+54,mach.cutting.force,friction angle effect on cutting force
+55,mfg.joining.spot,weld nugget volume in spot welding

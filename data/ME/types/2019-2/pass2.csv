@@ -1,0 +1,56 @@
+q,type,note
+1,em.linear.eigen,eigenvalue of 3x3 matrix
+2,em.vector.gradient,directional derivative at a point
+3,em.ode.first,linear first order initial value problem
+4,em.complex.analytic,conditions for analytic function
+5,mech.dynamics.rigid,angular velocity of moving triangular body
+6,som.stress.constants,principal strains under uniaxial stress
+7,tom.gears.geometry,circular pitch expression
+8,md.fatigue.concept,factors reducing endurance limit
+9,fm.control.bernoulli,pressure gradient in frictionless flow
+10,ht.radiation.view,view factor between enclosed spheres
+11,ht.conduction.wall,temperature profile with varying area
+12,th.properties.relations,Maxwell relation identity
+13,app.power.concept,Rankine modification for efficiency and dryness
+14,mat.structure.treatment,meaning of hardenability
+15,mfg.casting.defects,factor raising molten metal fluidity
+16,mach.tools.select,name the surface roughening operation
+17,met.limits.gauge,gauge type for hole inspection
+18,cam.cnc.transform,mirror matrix about line
+19,em.probability.moments,mode from mean of data
+20,mech.statics.truss,force in truss member
+21,som.mohr.rotate,shear on plane from Mohr circle
+22,som.bending.stress,maximum stress in bent wire
+23,fm.viscous.turbulence,Reynolds number at pipe exit
+24,ht.convection.plate,coefficient ratio for taller plate
+25,mach.advanced.edm,spark energy from capacitor
+26,em.vector.flux,surface integral of curl on hemisphere
+27,em.ode.second,Euler type equation general solution
+28,em.numerical.step,central difference derivative error
+29,mech.dynamics.impact,unknown mass from elastic collision
+30,none,interface conditions of compound cylinders
+31,som.deflection.cantilever,tip deflection under triangular load
+32,vib.damped.damping,critical damping of hinged bar
+33,th.second.carnot,heat pump COP against engine efficiency
+34,mat.structure.phase,lever rule solid and liquid fractions
+35,ie.network.path,project duration along critical path
+36,tom.mechanisms.acceleration,slider acceleration in slider crank
+37,som.deflection.cantilever,tip deflection under end moment
+38,tom.balancing.rotating,balance mass for two masses
+39,tom.mechanisms.velocity,output speed of four bar
+40,em.probability.binomial,at least two defective parts
+41,tom.dynamics.gyro,bearing reactions of precessing disc
+42,md.clutch.shoe,short shoe brake torque
+43,fm.viscous.laminar,flow rate ratio in laminar pipes
+44,fm.boundary.drag,car speed at equal drag power
+45,ht.radiation.view,view factor between parallel plates
+46,ht.exchangers.lmtd,LMTD of parallel flow exchanger
+47,th.second.generation,irreversibility rate of electric heating
+48,app.turbo.velocity,pump flow from blade work
+49,app.ic.otto,Otto cycle net work
+50,mfg.casting.gating,mould filling time
+51,mfg.joining.heat,arc welding heat input per length
+52,mfg.forming.draft,least thickness in one rolling pass
+53,mach.tools.removal,drilling power from removal rate
+54,mach.cutting.force,friction coefficient by Merchant theory
+55,ie.inventory.eoq,cost saving using economic order quantity

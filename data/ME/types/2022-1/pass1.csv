@@ -1,0 +1,56 @@
+q,type,note
+11,em.calculus.limit,constant and value for finite limit
+12,em.ode.pde,Laplace equation in a square domain
+13,em.vector.flux,closed surface integral over unit sphere
+14,em.calculus.series,kind of Fourier terms of odd function
+15,em.linear.matrix,unknown making a matrix symmetric
+16,som.columns.euler,largest hung weight before strut buckles
+17,tom.dynamics.governor,Watt governor height at doubled speed
+18,mech.friction.rope,meaning of screw efficiency
+19,cam.cnc.drive,stepper motor pulse rate
+20,met.limits.fit,type of fit from tolerances
+21,ie.lp.dual,shadow price of unused resource
+22,none,what is not a form of inventory
+23,th.second.carnot,where Clausius inequality holds
+24,fm.kinematics.acceleration,material derivative of temperature
+25,none,meaning of buoyancy term in momentum equation
+26,none,mixed true statements on elastic bodies
+27,mat.structure.treatment,surface hardening processes
+28,cam.additive.match,additive processes using wire feedstock
+29,md.fatigue.concept,ways to improve fatigue strength
+30,fm.compressible.nozzle,choked nozzle with raised inlet pressure
+31,mech.dynamics.impact,angular velocity after mass sticks to rod
+32,vib.free.rod,period of annular disc on knife edge
+33,mach.advanced.ecm,removal rate of second metal
+34,th.first.boundary,work in a polytropic process
+35,ht.radiation.laws,equilibrium temperature under solar flux
+36,em.complex.contour,integral around a single pole
+37,som.deflection.indeterminate,slot reaction on L-shaped member
+38,tom.mechanisms.mobility,Grashof classification with one sliding pair
+39,vib.damped.forced,peak frequency against damped natural frequency
+40,md.joints.eccentric,rivet area for eccentric bracket load
+41,mat.structure.phase,proeutectoid ferrite fraction by lever rule
+42,ie.network.float,latest finish time of an activity
+43,fm.boundary.drag,settling velocity of small sphere
+44,fm.control.jet,force of gas on pipe by momentum
+45,ht.conduction.generation,mid-rod temperature with varying heat source
+46,em.linear.system,nontrivial solutions of homogeneous equations
+47,em.probability.poisson,probability from equal Poisson terms
+48,em.vector.algebra,vector component orthogonal to another
+49,mech.statics.truss,force in member of pinned structure
+50,mech.friction.block,friction coefficient ratio of two leaning rods
+51,mech.dynamics.rolling,final speed of spinning disc after slipping
+52,som.vessel.thin,wall thickness change from perimeter change
+53,tom.gears.epicyclic,arm speed with sun fixed
+54,mach.cutting.force,cutting force from shear strength and angles
+55,mach.cutting.energy,power to turn a tube end
+56,mfg.forming.rolling,roll separation force at maximum draft
+57,mfg.joining.heat,filler wire feed rate
+58,ie.lp.transport,changed assignment optimum after row increase
+59,ie.planning.mrp,component requirement from product structure
+60,th.second.generation,entropy generation of conduction through slab
+61,app.power.rankine,condenser heat rejection with reheat
+62,app.ic.otto,maximum cycle pressure
+63,fm.kinematics.acceleration,particle acceleration from stream function
+64,ht.conduction.wall,slab temperature with convection and radiation
+65,ht.exchangers.ntu,effectiveness of counterflow blood cooler

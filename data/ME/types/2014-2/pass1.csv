@@ -1,0 +1,56 @@
+q,type,note
+1,em.linear.eigen,eigenvector of a two by two matrix
+2,em.calculus.limit,limit of exponential over sine
+3,em.vector.divcurl,curl of a vector field
+4,em.probability.draws,two good parts drawn from box
+5,em.calculus.extremum,minimum of a decaying sine
+6,som.stress.thermal,thermal stress in a free cube
+7,mech.statics.truss,member force in two member truss
+8,tom.mechanisms.mobility,full rotation of four-bar links
+9,vib.damped.isolation,statements on transmissibility
+10,md.fatigue.concept,stress amplitude from extreme stresses
+11,none,out-of-plane stress in plane stress
+12,ht.convection.plate,coefficient change with free stream velocity
+13,app.power.brayton,efficiency formula with pressure ratio
+14,fm.kinematics.continuity,condition for incompressible flow
+15,th.properties.relations,enthalpy from internal energy and volume
+16,ht.exchangers.lmtd,exchanger type with equal temperature differences
+17,fm.statics.pressure,pressure difference across an air bubble
+18,ie.lp.transport,basic variables in transportation problem
+19,ie.planning.aggregate,most economical process for a batch
+20,met.measure.instrument,instrument for machine bed flatness
+21,cam.cnc.transform,rotate a robot arm end point
+22,mach.tools.select,match machine tools with operations
+23,mach.advanced.match,process for deep square hole
+24,mat.properties.strain,relation of true and engineering strain
+25,mfg.forming.match,match defects and products of forming
+26,em.complex.analytic,harmonic conjugate of a function
+27,em.ode.first,equation solved by substitution
+28,em.probability.binomial,colour at least twice in throws
+29,em.numerical.integration,trapezoidal rule with five subintervals
+30,som.deflection.cantilever,end slope under load and moment
+31,som.deflection.cantilever,maximum deflection under uniform load
+32,md.joints.direct,bolt size in direct shear
+33,tom.dynamics.flywheel,inertia coefficient of rim and disc
+34,vib.free.spring,block between two springs on incline
+35,md.clutch.clutch,clutch torque by uniform wear
+36,mech.friction.block,greatest acceleration before crate slides
+37,tom.dynamics.flywheel,flywheel inertia from energy fluctuation
+38,md.failure.concept,compare yielding of two stress states
+39,mech.dynamics.rigid,end acceleration of rotating link
+40,md.elements.gear,total tooth force on pinion
+41,fm.statics.buoyancy,allowable weight of helium balloon
+42,ht.radiation.exchange,heat transfer in hemispherical furnace
+43,fm.viscous.laminar,pressure drop in long smooth pipe
+44,ht.conduction.wall,conductivity of sandwiched layer
+45,fm.boundary.layer,boundary layer thickness further downstream
+46,app.power.brayton,air flow from heat supply rate
+47,app.turbo.velocity,maximum blade efficiency of impulse stage
+48,ht.exchangers.ntu,effectiveness of counter flow exchanger
+49,app.ref.vapour,enthalpy at compressor discharge
+50,ie.network.crash,total cost after crashing
+51,ie.inventory.eoq,number of economic orders per year
+52,cam.cnc.codes,match G codes with functions
+53,mfg.forming.rolling,exit speed with widening
+54,mach.tools.time,drilling time with approach
+55,mfg.sheet.force,punching force for rectangular hole

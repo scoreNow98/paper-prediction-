@@ -1,0 +1,56 @@
+q,type,note
+11,em.numerical.step,step limit for oscillation free scheme
+12,em.vector.flux,closed surface integral over sphere
+13,em.complex.analytic,analytic function from its real part
+14,em.linear.system,constants giving infinitely many solutions
+15,em.calculus.extremum,conditions at a strict local minimum
+16,fm.kinematics.continuity,missing velocity component from continuity
+17,ht.conduction.wall,temperature shape with varying conductivity
+18,ht.convection.plate,Nusselt change with doubled free stream
+19,ht.convection.tube,statements on developed pipe heat transfer
+20,th.second.carnot,maximum power from furnace heat
+21,app.power.concept,false statement on Rankine cycle
+22,md.bearings.rolling,life exponent and rotating race
+23,tom.dynamics.flywheel,flywheel inertia for speed fluctuation
+24,mech.dynamics.energy,release angle for swinging ram
+25,vib.damped.damping,damping coefficient from successive amplitudes
+26,md.fatigue.concept,most conservative fatigue line
+27,mech.statics.balance,direction of third equilibrium force
+28,mat.structure.phase,phases present in pearlite
+29,mfg.sheet.defects,process associated with earing
+30,mach.advanced.grinding,wheel giving finest surface
+31,mfg.casting.defects,pattern allowance for easy withdrawal
+32,mfg.joining.process,electrode material for gas metal arc
+33,cam.cnc.codes,letter for preparatory functions
+34,ie.planning.sequence,two station minimum makespan order
+35,ie.queue.single,probability server is idle
+36,em.linear.eigen,condition for a negative eigenvalue
+37,fm.viscous.loss,flow split in pipe network
+38,ie.inventory.eoq,cost change for oversized order
+39,ie.lp.solve,next simplex iteration objective
+40,fm.compressible.stagnation,property changes across normal shock
+41,som.deflection.indeterminate,identify statically indeterminate beams
+42,em.calculus.integral,evaluate a double integral
+43,em.ode.first,first order linear initial value
+44,em.probability.moments,expected value of transformed variable
+45,app.power.brayton,regenerative gas cycle efficiency
+46,th.first.boundary,work during cooling with piston stops
+47,th.second.carnot,heat from ideal engine and pump
+48,ht.conduction.generation,location of maximum slab temperature
+49,ht.exchangers.ntu,condenser effectiveness
+50,ht.radiation.exchange,dome to base radiation rate
+51,fm.dimensional.groups,exponent in capillary flow relation
+52,tom.gears.epicyclic,arm speed of planetary train
+53,som.bending.moment,maximum moment under triangular load
+54,tom.mechanisms.velocity,angular velocity of slotted link
+55,vib.damped.forced,resonant driving frequency with pulleys
+56,md.failure.safety,safety factor under axial load torque
+57,som.mohr.rotate,normal stress on inclined weld
+58,mech.statics.balance,horizontal reaction in three hinged arch
+59,md.clutch.band,maximum force on band brake
+60,mach.cutting.life,tool life at third speed
+61,mfg.casting.solidification,solidification time ratio of two shapes
+62,mfg.sheet.size,punch size for blanking
+63,mfg.joining.heat,percentage of weld heat lost
+64,mach.tools.time,slab milling machining time
+65,ie.lp.transport,minimum transportation cost

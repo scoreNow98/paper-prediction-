@@ -1,0 +1,56 @@
+q,type,note
+11,em.numerical.step,oscillation limit of averaged time stepping
+12,em.vector.flux,surface integral over a sphere
+13,em.complex.analytic,function from its real part
+14,em.linear.system,constants giving infinitely many solutions
+15,em.calculus.extremum,conditions at a strict local minimum
+16,fm.kinematics.continuity,second velocity component of incompressible flow
+17,ht.conduction.wall,temperature profile with position-dependent conductivity
+18,ht.convection.plate,Nusselt ratio when plate speed doubles
+19,ht.convection.tube,statements on developed pipe flow temperatures
+20,th.second.carnot,maximum power from furnace heat
+21,app.power.concept,false statement on Rankine cycle
+22,md.bearings.rolling,exponent in ball bearing life relation
+23,tom.dynamics.flywheel,inertia for given speed fluctuation
+24,mech.dynamics.energy,release angle for a striking speed
+25,vib.damped.damping,damping coefficient from successive amplitudes
+26,md.fatigue.criterion,most conservative fatigue design line
+27,mech.statics.balance,direction of third force for equilibrium
+28,mat.structure.phase,phases present in pearlite
+29,mfg.sheet.defects,process associated with earing
+30,mach.advanced.grinding,wheel giving the best finish
+31,mfg.casting.defects,pattern allowance for easy withdrawal
+32,mfg.joining.process,electrode material for welding low alloy steel
+33,cam.cnc.codes,letter for preparatory functions
+34,ie.planning.sequence,two station order for least makespan
+35,ie.queue.single,probability that single server is idle
+36,em.linear.eigen,condition for a negative eigenvalue
+37,fm.viscous.loss,flow split in branched pipe network
+38,ie.inventory.eoq,cost change from non-optimal order size
+39,ie.lp.solve,objective after one simplex step
+40,fm.compressible.stagnation,states across a normal shock
+41,som.deflection.indeterminate,identify statically indeterminate beams
+42,em.calculus.integral,constant from a double integral
+43,em.ode.first,linear equation with initial value
+44,em.probability.moments,expected value of function of uniform variable
+45,app.power.brayton,efficiency of cycle with regenerator
+46,th.first.boundary,work while cooling piston onto stops
+47,th.second.carnot,heat delivered by engine-driven heat pump
+48,ht.conduction.generation,location of maximum temperature in slab
+49,ht.exchangers.ntu,effectiveness of a condenser
+50,ht.radiation.exchange,dome to base heat transfer in furnace
+51,fm.dimensional.groups,exponent in capillary filling relation
+52,tom.gears.epicyclic,arm speed with one gear fixed
+53,som.bending.moment,maximum moment under triangular load
+54,tom.mechanisms.velocity,angular velocity of slotted link
+55,vib.damped.forced,resonant driving frequency with spring and pulleys
+56,md.failure.safety,safety factor under axial load and torque
+57,som.mohr.rotate,normal stress on inclined vessel weld
+58,mech.statics.balance,hinge reaction in three-hinged arch
+59,md.clutch.band,safe lever force for given band tension
+60,mach.cutting.life,life at a third cutting speed
+61,mfg.casting.solidification,time ratio of cube and sphere
+62,mfg.sheet.size,punch size for blanking a disc
+63,mfg.joining.heat,percentage of arc heat lost
+64,mach.tools.time,slab milling time
+65,ie.lp.transport,least cost of supplying retailers

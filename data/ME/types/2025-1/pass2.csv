@@ -1,0 +1,56 @@
+q,type,note
+11,em.linear.matrix,identity for symmetric matrices
+12,em.ode.pde,which function solves Laplace equation
+13,em.vector.divcurl,divergence of curl
+14,em.probability.binomial,at least one head
+15,none,natural convection flow direction
+16,fm.control.bernoulli,tank exit speed for two fluids
+17,fm.dimensional.model,prototype velocity by Froude similarity
+18,th.second.entropy,enthalpy and entropy under stirring
+19,none,second axis of psychrometric chart
+20,mat.structure.treatment,lowest temperature surface hardening
+21,mfg.joining.process,process for tailor welded blanks
+22,md.failure.safety,shear yield by von Mises
+23,cam.cnc.model,way to build solid models
+24,mach.advanced.match,process for ceramics and glass
+25,met.limits.fit,type of fit from limits
+26,mech.dynamics.rolling,centre and contact point velocities
+27,mech.statics.truss,find zero force member
+28,som.mohr.principal,Mohr circle for hydrostatic pressure
+29,tom.balancing.rotating,true statement on balancing masses
+30,md.bearings.rolling,bearing unsuitable for helical gear
+31,em.numerical.integration,Simpson rule from tabulated values
+32,app.ic.otto,compression ratio from efficiency
+33,mfg.joining.heat,power density in annular area
+34,mfg.casting.riser,final edge after shrinkage
+35,vib.damped.damping,damping ratio equal to frequency ratio
+36,em.calculus.extremum,minimum on closed interval
+37,ie.planning.forecast,forecast error and absolute deviation
+38,mfg.casting.gating,match mould elements to functions
+39,mfg.forming.drawing,maximum reduction per drawing pass
+40,cam.additive.match,match process technique and material
+41,mfg.forming.draft,rolling feasibility and maximum draft
+42,vib.free.spring,natural frequency of beam with spring
+43,md.fatigue.criterion,allowable stress by Soderberg
+44,fm.viscous.laminar,statements on developed pipe flow
+45,em.complex.contour,contour integral on unit circle
+46,em.vector.gradient,directional derivative at a point
+47,em.ode.second,Euler type initial value problem
+48,ht.radiation.exchange,black furnace surface exchange
+49,fm.control.meter,air speed by pitot tube
+50,fm.kinematics.continuity,constant for irrotational field
+51,ht.convection.tube,tube length for exit temperature
+52,app.power.rankine,turbine power in steam plant
+53,app.turbo.pelton,wheel speed for maximum power
+54,th.first.boundary,heat transfer in polytropic process
+55,app.ref.cop,heat pump power from temperatures
+56,none,thickness strain under plane stress
+57,som.bending.moment,midspan moment under distributed couples
+58,mat.properties.curve,strain energy density from bilinear curve
+59,tom.gears.geometry,minimum pinion teeth without interference
+60,none,stroke of offset slider crank
+61,md.joints.weld,minimum fillet weld length
+62,mfg.casting.solidification,solidification time ratio of two shapes
+63,mach.cutting.economy,tool changing cost per piece
+64,ie.inventory.variant,minimum cost with price breaks
+65,ie.network.float,slack of one activity

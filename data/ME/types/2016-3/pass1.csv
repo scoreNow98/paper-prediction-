@@ -1,0 +1,56 @@
+q,type,note
+1,em.linear.matrix,definition of a skew-symmetric matrix
+2,em.calculus.limit,limit of logarithm over exponential at zero
+3,em.ode.pde,name for solutions of Laplace's equation
+4,em.probability.normal,area within three standard deviations
+5,em.numerical.root,first Newton-Raphson iterate
+6,mech.statics.balance,correct free body diagram of clamped bar
+7,som.bending.section,flexural rigidity ratio of square and circle
+8,som.mohr.rotate,stress components in rotated axes
+9,mech.dynamics.rigid,direction of relative velocity on rigid link
+10,tom.mechanisms.mobility,degrees of freedom formula for hinged links
+11,vib.free.spring,natural frequency from static deflection
+12,md.bearings.rolling,bearing not suited to thrust load
+13,fm.control.mass,branch velocity from flow balance
+14,fm.kinematics.lines,streamline equation from velocity field
+15,ht.conduction.wall,interface temperature in a composite slab
+16,ht.convection.numbers,meaning of the Grashof number
+17,th.properties.steam,incorrect statement on the critical point
+18,ht.exchangers.ntu,expression for maximum possible heat transfer
+19,app.turbo.velocity,specific work from blade and flow velocities
+20,mat.properties.strain,true strain from engineering strain
+21,mfg.casting.solidification,order of solidification in three mould materials
+22,mach.advanced.edm,conductivity conditions for wire-cut process
+23,mach.tools.select,how internal gears are made
+24,cam.cnc.codes,match program codes with functions
+25,ie.network.pert,distribution assumed for activity time
+26,em.linear.eigen,number of independent eigenvectors
+27,em.vector.line,line integral around a circle
+28,em.calculus.limit,limit at infinity with a square root
+29,em.probability.draws,chance of three specified cards
+30,mech.dynamics.particle,string tension with two weights on pulley
+31,mech.dynamics.rolling,speed of disc rolling down curved path
+32,mech.dynamics.rigid,end velocity of a constrained rod
+33,som.stress.constants,Poisson ratio from deformed plate size
+34,som.torsion.shaft,compare twist and stress of two shafts
+35,som.deflection.indeterminate,prop reaction under uniform load
+36,tom.balancing.rotating,mass needed for dynamic balance
+37,vib.damped.forced,amplitude ratio above resonance
+38,md.joints.eccentric,bolt shear stress from applied torque
+39,fm.viscous.laminar,wall shear from velocity at half radius
+40,fm.control.jet,force of a tank jet on wall
+41,fm.kinematics.acceleration,true statements on a velocity field
+42,ht.radiation.exchange,net radiation between grey parallel plates
+43,ht.transient.lumped,cooling time of a rod
+44,th.first.flow,nozzle exit enthalpy from velocities
+45,app.psych.humidity,humidity ratio from partial pressure
+46,none,intermediate pressure in a three stage compressor
+47,app.ref.vapour,enthalpy difference between two cycle states
+48,mfg.joining.spot,nugget thickness from heat supplied
+49,mach.cutting.shear,shear angle from chip thickness and feed
+50,mfg.sheet.force,force to punch a hole
+51,mach.cutting.life,tool life change on halving speed
+52,met.measure.instrument,wavelength from fringe spacing
+53,cam.cnc.transform,translate then rotate a point
+54,ie.planning.forecast,exponential smoothing forecast
+55,ie.lp.solve,maximum weekly profit from two parts

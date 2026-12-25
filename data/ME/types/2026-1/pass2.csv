@@ -1,0 +1,56 @@
+q,type,note
+11,em.calculus.integral,double integral over bounded region
+12,em.vector.gradient,direction of a scalar gradient
+13,em.ode.classify,order and degree of equation
+14,em.numerical.root,series behind Newton Raphson method
+15,em.numerical.integration,trapezoidal rule error
+16,tom.mechanisms.acceleration,Coriolis acceleration in slotted disk
+17,tom.gears.train,identify the idler gear
+18,vib.damped.damping,logarithmic decrement from damping coefficients
+19,md.elements.spring,maximum shear stress in coil spring
+20,tom.dynamics.gyro,gyroscopic moment in turning aircraft
+21,md.joints.weld,critical load of parallel fillet welds
+22,tom.gears.geometry,shaft arrangement for worm gears
+23,th.properties.ideal,enthalpy at states on one isotherm
+24,fm.control.jet,wall pressures across a tube bend
+25,none,velocity trend in isothermal gas pipe
+26,fm.control.bernoulli,where Bernoulli equation is invalid
+27,none,plate temperatures from natural convection profile
+28,none,whether isothermal expansion is possible
+29,fm.statics.pressure,gauge pressure in crane actuator
+30,mfg.casting.defects,match casting defects with descriptions
+31,cam.additive.match,identify non STL file error
+32,mach.tools.select,suitable fixture height for milling
+33,met.measure.roughness,ten point height from profile
+34,md.failure.safety,permissible stress by distortion energy
+35,ht.transient.lumped,cooling time of quenched sphere
+36,em.complex.analytic,analyticity of complex logarithm
+37,em.ode.pde,solve first order partial equation
+38,em.ode.laplace,transform of product of sines
+39,em.probability.draws,selection with two from same group
+40,som.bending.moment,shear and moment diagrams of cantilever
+41,som.bending.moment,reaction in hinged beam
+42,vib.free.spring,natural frequency of overhanging beam mass
+43,ht.conduction.fin,heat rate ratio of two fins
+44,app.power.regeneration,temperature entropy diagram of regenerative cycle
+45,cam.cnc.model,check polyhedra by Euler law
+46,ie.lp.dual,write dual of minimisation
+47,ie.planning.sequence,jobs with critical ratio below one
+48,mech.friction.block,hanging mass to move inclined block
+49,som.bending.stress,load from neutral axis shear stress
+50,mech.dynamics.rigid,midpoint velocity of sliding bar
+51,som.vessel.thin,permissible pressure from strain limit
+52,som.mohr.rotate,stress ratio on diagonal weld
+53,fm.control.jet,force on diffuser flange
+54,ht.radiation.exchange,radiation resistance with insulated surface
+55,ht.exchangers.lmtd,heat rate of double pipe exchanger
+56,th.second.generation,exergy rate of hot liquid
+57,th.properties.steam,liquid level drop on heating vessel
+58,app.turbo.velocity,inlet vane angle of reaction turbine
+59,none,normal anisotropy of drawn sheet
+60,ie.planning.forecast,two period exponential smoothing forecast
+61,ie.inventory.eoq,economic lot size
+62,mat.structure.crystal,atomic radius from density
+63,mach.cutting.force,shear force in turning
+64,mach.cutting.life,Taylor exponent from holes drilled
+65,ie.network.pert,expected project length

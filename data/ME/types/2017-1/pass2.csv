@@ -1,0 +1,56 @@
+q,type,note
+1,em.linear.eigen,product of eigenvalues
+2,em.calculus.limit,limit at zero
+3,em.ode.pde,first order transport equation solution
+4,em.ode.second,boundary value problem solution count
+5,em.probability.moments,mean of dice outcomes
+6,fm.viscous.loss,average velocity in developing region
+7,fm.kinematics.continuity,incompressibility condition on constants
+8,fm.viscous.loss,pumping power from pressure drop
+9,app.turbo.classify,identify non rotating pump
+10,ht.exchangers.lmtd,log mean temperature difference
+11,th.properties.ideal,ideal gas enthalpy change
+12,app.ref.cop,heat pump COP
+13,som.stress.constants,Poisson ratio of incompressible solid
+14,mech.dynamics.particle,kinetic energy from polar trajectory
+15,som.torsion.shaft,shear stress from transmitted power
+16,som.bending.section,inertia to section modulus ratio
+17,mech.dynamics.particle,distance from velocity time plot
+18,vib.damped.damping,damping ratio expression
+19,md.joints.direct,plate thickness against tearing
+20,none,process capability index
+21,md.failure.safety,von Mises yield stress
+22,mach.advanced.match,match processes with characteristics
+23,mfg.joining.heat,bead area versus welding speed
+24,mach.tools.select,lead screw speed for threading
+25,mat.properties.curve,meaning of ultimate tensile strength
+26,em.linear.matrix,statements on orthogonal matrix
+27,em.vector.divcurl,divergence of curl
+28,em.calculus.geometry,surface area of revolution
+29,em.numerical.integration,trapezoidal versus Simpson difference
+30,fm.boundary.layer,displacement thickness ratio
+31,fm.viscous.loss,turbulent pressure drop ratio series pipes
+32,fm.kinematics.acceleration,particle acceleration magnitude
+33,th.second.entropy,entropy rise from stirring
+34,app.turbo.efficiency,gas turbine exit temperature
+35,app.psych.humidity,humidity ratio from relative humidity
+36,none,nitrogen fraction in combustion products
+37,ht.radiation.exchange,black surface heat to surroundings
+38,ht.conduction.generation,centre to surface temperature difference
+39,som.columns.thermal,buckling temperature rise dependence
+40,som.stress.axial,impact compression of bar
+41,mech.dynamics.rolling,rolling disks speed ratio
+42,som.mohr.rotate,deformed diagonal under plane strain
+43,md.fatigue.sn,amplitude for finite life
+44,som.stress.axial,bar with varying modulus elongation
+45,tom.gears.epicyclic,planet to carrier speed ratio
+46,vib.free.rod,hinged bar with springs frequency
+47,tom.mechanisms.velocity,slider crank angular velocity
+48,mfg.sheet.size,blank diameter for cup
+49,cam.cnc.codes,arc centre from program
+50,met.measure.roughness,Ra of triangular profile
+51,ie.lp.solve,best product mix
+52,ie.planning.sequence,minimum average flow time
+53,mach.tools.time,slab milling time with approach
+54,mfg.casting.gating,metal velocity at sprue bottom
+55,mach.cutting.economy,breakeven speed between two tools

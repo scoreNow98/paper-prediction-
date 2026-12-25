@@ -1,0 +1,56 @@
+q,type,note
+11,em.probability.poisson,mean and variance of defect count
+12,none,identify function from its plot
+13,ie.inventory.eoq,name the cost curves
+14,ie.lp.solve,feasible region of a two-variable model
+15,mach.tools.select,locating pins arresting six freedoms
+16,som.deflection.cantilever,tip stiffness of a cantilever
+17,tom.mechanisms.mobility,which pinned frame is non-rigid
+18,md.fatigue.sn,endurance limit read from curve
+19,fm.boundary.layer,wall shear at twice the distance
+20,fm.compressible.nozzle,velocity and pressure change in diverging duct
+21,ht.convection.numbers,what Nusselt number depends on
+22,th.second.carnot,allowed heat and work combination
+23,mfg.joining.process,joining without melting the surfaces
+24,som.bending.stress,stress distribution after plastic yielding
+25,mfg.casting.defects,statements on moulds and patterns
+26,md.failure.safety,failure prediction by two theories
+27,som.mohr.principal,valid circles for plane stress
+28,ht.conduction.wall,possible temperature profiles without generation
+29,tom.gears.train,driver teeth from ratio and centre distance
+30,vib.free.spring,time for ten oscillations on two springs
+31,em.vector.flux,integral over curved surface of cone
+32,em.linear.matrix,area of disc after linear map
+33,em.complex.analytic,constant that makes function analytic
+34,md.clutch.band,tension ratio in a belt brake
+35,ht.exchangers.ntu,heat transfer rate from effectiveness
+36,em.ode.laplace,inverse transform of rational function
+37,mech.dynamics.impact,momentum after elastic hit on incline
+38,tom.mechanisms.velocity,angular velocity of bar pinned to wheel
+39,som.bending.moment,moment variation under loads in two planes
+40,som.vessel.thin,wall stresses in open liquid-filled vessel
+41,th.properties.ideal,false statement on ideal and real gases
+42,th.first.boundary,work done on atmosphere by piston
+43,ht.radiation.view,self view factor of cubic enclosure
+44,mach.cutting.shear,shear strain rate at shear zone
+45,cam.cnc.drive,number of controllable table positions
+46,som.stress.thermal,heated two-material bar between rigid supports
+47,ht.transient.numbers,cases where lumped model is valid
+48,em.calculus.extremum,least perimeter for given rectangle area
+49,em.ode.second,Euler type equation with initial conditions
+50,em.numerical.step,step limit for forward Euler decay
+51,mat.structure.crystal,density of FCC metal from radius
+52,mat.structure.phase,cementite ratio in slowly cooled steel
+53,none,six-sigma upper limit of a dimension
+54,none,distance between planes fitted to CMM points
+55,none,build time of a stepped part
+56,met.measure.instrument,gauge height difference from optical fringes
+57,mat.properties.curve,engineering ultimate strength from hardening law
+58,none,second moment of tapered area
+59,som.stress.axial,strain energy of bar under own weight
+60,som.torsion.twist,power from measured angle of twist
+61,th.properties.ideal,mass of one gas in mixture
+62,fm.control.bernoulli,pressure at point in given velocity field
+63,fm.kinematics.continuity,velocity with time-varying density
+64,fm.statics.gate,moment on gate from two fluids
+65,fm.dimensional.groups,exponent in blast wave relation

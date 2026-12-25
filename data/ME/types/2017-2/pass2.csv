@@ -1,0 +1,56 @@
+q,type,note
+1,em.probability.binomial,at least one head
+2,em.vector.divcurl,divergence of vector field
+3,em.linear.eigen,other eigenvalue from determinant
+4,em.probability.moments,mode of sample
+5,em.ode.laplace,Laplace transform of function
+6,vib.free.spring,parallel springs natural frequency
+7,som.mohr.principal,maximum normal stress pure shear
+8,som.bending.moment,shear force from moment function
+9,som.deflection.frame,strain energy of loaded cantilever
+10,som.stress.thermal,thermal stress in fixed bar
+11,md.fatigue.criterion,safety factor under reversed stress
+12,tom.mechanisms.velocity,piston speed in slider crank
+13,app.turbo.classify,statements on turbine types
+14,th.first.boundary,isothermal work expression
+15,app.psych.process,heating moist air in closed vessel
+16,fm.statics.buoyancy,floating body stability condition
+17,fm.boundary.layer,wall shear along flat plate
+18,ht.conduction.fin,heat loss from effectiveness and efficiency
+19,ht.radiation.laws,blackbody emissive power scaling
+20,mach.advanced.usm,statements on ultrasonic machining
+21,mat.structure.crystal,crystal structure of aluminium
+22,mat.structure.phase,carbon weight percent in cementite
+23,ie.queue.single,service rate for finite queue
+24,em.probability.moments,standard deviation of summed dimensions
+25,mfg.forming.match,process giving highest strength
+26,em.vector.flux,surface integral over sphere
+27,em.ode.second,initial value problem value
+28,em.linear.eigen,inner product of eigenvectors
+29,em.complex.analytic,constants for analytic function
+30,tom.mechanisms.acceleration,sliding block total acceleration
+31,vib.free.rod,compound pendulum natural frequency
+32,tom.gears.train,compound gear train speed
+33,md.elements.spring,spring shear stress after scaling
+34,tom.balancing.rotating,bearing reaction from rotating masses
+35,md.joints.eccentric,resultant shear on bolt
+36,md.clutch.clutch,clutch pressure with varying friction
+37,md.failure.safety,maximum shear theory safety factor
+38,mech.dynamics.torque,angular acceleration of released rod
+39,fm.control.meter,pitot manometer head
+40,fm.control.jet,force on plate with hole
+41,fm.dimensional.model,drag on similar sphere
+42,app.power.rankine,specific steam consumption
+43,th.first.flow,gas turbine mass flow rate
+44,th.second.entropy,ideal gas entropy change
+45,th.properties.ideal,mass of air in vessel
+46,ht.exchangers.lmtd,counterflow exchanger area
+47,ht.transient.lumped,ball temperature after cooling
+48,ie.lp.transport,northwest corner versus optimal cost
+49,ie.network.path,minimum project duration
+50,mat.properties.strain,total true strain
+51,ie.lp.solve,next simplex tableau objective
+52,mfg.forming.rolling,rolling power
+53,met.limits.gauge,GO ring gauge size
+54,mach.cutting.life,tool life at another speed
+55,mach.cutting.shear,shear angle ratio

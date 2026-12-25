@@ -1,0 +1,56 @@
+q,type,note
+1,em.calculus.series,Fourier cosine coefficient
+2,em.vector.divcurl,divergence of vector field
+3,em.ode.classify,name the partial differential equation
+4,em.ode.first,separable equation value
+5,som.columns.euler,pinned column critical load
+6,tom.gears.train,output torque of gear train
+7,vib.damped.damping,effect of adding a damper
+8,md.joints.direct,purpose of bolt pretension
+9,ht.radiation.laws,temperature from peak wavelength
+10,th.second.entropy,ideal gas entropy change expression
+11,app.turbo.velocity,half reaction stage blade statement
+12,mat.structure.phase,identify eutectoid reaction
+13,none,grain structure near mould wall
+14,mfg.forming.match,match products with processes
+15,mach.tools.time,slab milling feed rate
+16,mach.advanced.match,removal mechanism in EDM
+17,mach.tools.select,holding odd shaped workpiece
+18,ie.inventory.eoq,economic order quantity
+19,em.linear.matrix,determinant of inverse
+20,som.torsion.twist,torsional stiffness of hollow shaft
+21,md.fatigue.sn,stress amplitude for given life
+22,fm.boundary.layer,thickness change with plate length
+23,th.first.boundary,cycle work from pV diagram
+24,em.probability.poisson,time between arrivals probability
+25,mech.dynamics.energy,ball travel in frictionless tube
+26,em.complex.contour,contour integral around unit circle
+27,em.probability.moments,minimum of exponential variables
+28,em.vector.gradient,gradient of log radius
+29,mech.dynamics.rigid,acceleration of point on rigid body
+30,mech.dynamics.rigid,velocity of rod end
+31,som.torsion.twist,reaction torques in clamped bar
+32,tom.mechanisms.cam,maximum follower velocity
+33,som.stress.axial,force on clamped bimetallic bar
+34,fm.control.bernoulli,pressure change in contracting pipe
+35,ie.lp.nature,number of optimal solutions
+36,em.ode.second,second order initial value problem
+37,som.vessel.thin,pressure for equal wall stresses
+38,md.fatigue.criterion,bar side by Goodman criterion
+39,mech.dynamics.rolling,rolling disc centre acceleration
+40,fm.control.bernoulli,sinking piston velocity
+41,ht.radiation.exchange,heat flux through radiating plate
+42,th.properties.ideal,temperature when piston starts moving
+43,app.ref.vapour,compressor power from ph diagram
+44,app.psych.humidity,specific humidity of ambient air
+45,app.turbo.specific,prototype turbine power from model
+46,mat.properties.strain,area at onset of necking
+47,mfg.forming.drawing,wire drawing stress
+48,mach.cutting.shear,shear angle
+49,mach.cutting.life,holes drilled at another speed
+50,mfg.casting.riser,cylindrical riser diameter
+51,ie.network.graph,shortest path in directed graph
+52,mach.advanced.edm,EDM hole machining time
+53,mfg.joining.heat,welding speed from heat input
+54,ht.exchangers.lmtd,condenser heat transfer rate
+55,app.ic.otto,compression ratio from fuel consumption
