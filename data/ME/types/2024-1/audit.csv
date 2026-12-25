@@ -1,0 +1,11 @@
+q,type,accepted,note
+11,em.numerical.step,,step limit for oscillation free time stepping
+15,em.calculus.extremum,,conditions at a strict local minimum
+22,md.bearings.rolling,,exponent and race in bearing life relation
+31,mfg.casting.defects,,pattern allowance for easy withdrawal
+41,som.deflection.indeterminate,,which beams are statically indeterminate
+43,em.ode.first,,solve a linear equation with initial condition
+49,ht.exchangers.ntu,,effectiveness of a steam condenser
+57,som.mohr.rotate,,normal stress on an inclined weld line
+59,md.clutch.band,,lever force on a band brake
+60,mach.cutting.life,,tool life at a third cutting speed

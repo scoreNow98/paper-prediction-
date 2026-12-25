@@ -1,0 +1,4 @@
+q,type,note
+50,ht.conduction.generation,surface temperature with uniform heat generation
+56,none,heat balance between surfaces of irregular 2D body
+70,met.measure.instrument,dial indicator runout and spindle axis alignment

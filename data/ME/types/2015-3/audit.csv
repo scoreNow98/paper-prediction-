@@ -1,0 +1,11 @@
+q,type,accepted,note
+36,som.bending.section,,moment of inertia of rectangle with two cutouts
+38,vib.free.rod,,hinged massless bar with spring and end mass
+44,mach.cutting.shear,,shear angle and shear strain from chip thickness
+45,cam.cnc.codes,,incremental circular arc command in part program
+46,fm.control.meter,,water velocity from Pitot static tube reading
+48,th.first.flow,,turbine work output with heat loss
+49,app.psych.humidity,,humidity ratio from relative humidity and saturation pressure
+56,som.bending.moment,,maximum bending moment of overhanging beam
+60,mfg.casting.riser,,side riser diameter from shape factor table
+61,ie.lp.nature,,solution nature of two variable programme

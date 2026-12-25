@@ -1,0 +1,11 @@
+q,type,accepted,note
+8,app.ref.vapour,,COP from enthalpies of vapour compression states
+12,tom.mechanisms.return,,pivot distance from forward to return ratio
+14,md.elements.shaft,,strength used for combined bending and torsion
+16,mach.cutting.force,,how to reduce tool chip friction
+21,em.complex.analytic,,imaginary part from given real part
+44,ie.lp.nature,,unique or multiple optimum
+55,ie.network.path,,critical path duration from three time estimates
+57,mach.cutting.life,,Taylor exponent and constant from two tests
+59,md.elements.gear,,tangential force on a spur pinion
+60,md.elements.gear,,allowable tooth stress with geometry factor

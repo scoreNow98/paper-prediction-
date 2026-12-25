@@ -1,0 +1,11 @@
+q,type,accepted,note
+2,em.vector.divcurl,,divergence of a plane vector field
+5,som.columns.euler,,buckling load of pinned pinned column
+7,vib.damped.damping,,effect of extra damper on free oscillation period
+10,th.second.entropy,,entropy change expression for an ideal gas
+18,ie.inventory.eoq,,economic order quantity from demand and costs
+20,som.torsion.twist,,torsional stiffness of a hollow shaft
+21,md.fatigue.sn,,stress amplitude for a given cycle life
+24,em.probability.poisson,,probability of gap between successive arrivals
+31,som.torsion.twist,,end torque reactions of shaft clamped both ends
+52,mach.advanced.edm,,time to machine hole from removal rate

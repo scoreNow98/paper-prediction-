@@ -1,0 +1,11 @@
+q,type,accepted,note
+20,met.limits.fit,,match allowance and clearance values for assembly
+22,cam.cnc.drive,,element that cannot give linear CNC motion
+30,mech.friction.rope,,discs needed to hold rope over pulley
+32,ie.planning.forecast,,next month forecast by exponential smoothing
+35,ht.radiation.laws,,temperature of highest emissivity by Wien's law
+36,em.ode.first,,solution of an exact equation
+38,som.mohr.rotate,,superposed normal stress from two orientations
+42,ie.lp.solve,,maximum profit from two products
+54,mach.cutting.force,,maximum milling force from uncut chip thickness
+59,ie.network.pert,,expected project time from three time estimates

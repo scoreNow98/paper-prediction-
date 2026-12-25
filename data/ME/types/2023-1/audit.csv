@@ -1,0 +1,11 @@
+q,type,accepted,note
+13,ie.inventory.eoq,,identify cost curves against order quantity
+17,tom.mechanisms.mobility,,which pin jointed frame is non-rigid
+21,ht.convection.tube,referee: only the settled type follows the rules,Nusselt number dependence in developed tube flow
+22,th.second.carnot,,allowed heat and work values for engine
+35,ht.exchangers.ntu,,heat transfer rate from given effectiveness
+37,mech.dynamics.impact,,momentum after elastic bounce on inclined block
+48,em.calculus.extremum,,least perimeter of rectangle with fixed area
+57,mat.properties.curve,,engineering tensile strength from power law
+62,fm.control.bernoulli,,pressure at a point from velocity field
+63,fm.kinematics.continuity,,velocity from time varying uniform density

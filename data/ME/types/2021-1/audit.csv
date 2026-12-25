@@ -1,0 +1,11 @@
+q,type,accepted,note
+13,ht.transient.numbers,,parameters needed for a Heisler chart
+15,app.psych.humidity,,vapour pressure from relative humidity
+17,som.deflection.cantilever,,midpoint deflection under an end moment
+20,ie.inventory.reorder,,safety stock for given service level
+24,tom.dynamics.gyro,,gyroscopic moment on rolling ship propeller shaft
+27,em.complex.contour,,contour integral round the unit circle
+41,cam.cnc.drive,,total backlash of a leadscrew drive
+42,ie.queue.single,,expected jobs in a single server system
+46,th.properties.steam,,triple point temperature from two boundary curves
+48,app.turbo.pelton,,power developed by a Pelton wheel

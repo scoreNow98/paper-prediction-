@@ -35,10 +35,10 @@ q,type
 44,som.mohr.principal
 45,tom.mechanisms.acceleration
 46,vib.damped.forced
-47,som.torsion.shaft
+47,som.torsion.twist
 48,som.torsion.shaft
 49,ht.radiation.laws
-50,fm.viscous.loss
+50,fm.viscous.laminar
 51,fm.viscous.laminar
 52,ht.exchangers.ntu
 53,ht.conduction.generation

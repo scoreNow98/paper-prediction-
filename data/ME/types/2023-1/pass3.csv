@@ -1,0 +1,4 @@
+q,type,note
+18,md.fatigue.sn,read endurance limit off stress-cycles curve
+21,ht.convection.numbers,Nusselt dependence on Reynolds and Prandtl in tube
+54,none,distance between planes fitted to CMM points

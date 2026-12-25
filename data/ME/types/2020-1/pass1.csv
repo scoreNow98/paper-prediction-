@@ -6,7 +6,7 @@ q,type,note
 5,mech.statics.truss,identify zero force members
 6,vib.damped.isolation,frequency where transmitted force equals applied
 7,som.mohr.principal,Mohr circle for equal biaxial tension
-8,tom.mechanisms.mobility,link length for crank rocker
+8,tom.mechanisms.mobility,Link length for a crank rocker four bar
 9,md.elements.shaft,stresses in shaft carrying helical gear
 10,mat.structure.crystal,crystal structure of austenite
 11,mat.structure.treatment,match heat treatments with effects
@@ -21,7 +21,7 @@ q,type,note
 20,tom.dynamics.flywheel,inertia from energy fluctuation
 21,tom.balancing.rotating,unbalance force after losing a mass
 22,mfg.sheet.size,punch clearance after hardness change
-23,em.probability.draws,at least one woman selected
+23,em.probability.draws,At least one woman among four selected
 24,app.power.brayton,best intercooling pressure
 25,ht.exchangers.lmtd,LMTD of counterflow exchanger
 26,em.numerical.integration,Simpson rule for given integral
@@ -29,28 +29,28 @@ q,type,note
 28,md.failure.safety,which loaded bars fail by Tresca
 29,mech.dynamics.energy,block speed when elastic cord stretches
 30,som.columns.euler,least load buckling a truss member
-31,vib.free.rod,frequency of hinged rod with pulley
+31,vib.free.rod,Natural frequency of rod and pulley with springs
 32,mfg.forming.draft,friction and arc length in rolling
 33,ie.queue.concept,work in process after shorter processing
 34,ht.transient.lumped,coefficient from cooling time of bead
-35,em.probability.moments,correlation from variance of a sum
+35,em.probability.moments,Correlation coefficient from zero variance of sum
 36,em.complex.analytic,imaginary part from given real part
 37,md.clutch.clutch,force ratio uniform pressure and wear
-38,tom.mechanisms.cam,base circle radius from curvature limit
+38,tom.mechanisms.cam,Minimum base circle radius for flat follower
 39,md.joints.eccentric,resultant shear on one bolt
 40,som.bending.moment,maximum moment in water barrier
 41,som.bending.moment,support reaction of beam with hinge
 42,mach.tools.time,milling time for slot in passes
 43,met.limits.fit,maximum hole size in shaft basis
 44,none,electroplating thickness under rising current
-45,mach.cutting.shear,shear angle from chip lengths
+45,mach.cutting.shear,Shear plane angle from chip length ratio
 46,mfg.forming.rolling,rolling force with strain hardening
 47,ie.lp.solve,difference between two optimal revenues
-48,ie.inventory.eoq,annual cost comparison of two sourcings
+48,ie.inventory.eoq,Annual cost comparison of two vendor cases
 49,none,diameter exponent of kinetic energy flux
 50,fm.control.bernoulli,stagnation pressure of nozzle jet
 51,app.turbo.efficiency,enthalpy rise in non ideal compressor
-52,th.first.boundary,constant pressure expansion work
+52,th.first.boundary,Constant pressure expansion work with doubled volume
 53,app.power.rankine,specific steam consumption
 54,app.turbo.velocity,outlet blade angle of Kaplan turbine
-55,app.ic.engine,brake power through Otto efficiency
+55,app.ic.engine,Brake power from Otto efficiency and mechanical efficiency

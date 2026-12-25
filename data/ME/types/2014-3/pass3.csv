@@ -1,0 +1,5 @@
+q,type,note
+20,mach.cutting.shear,uncut chip thickness from feed and edge angle
+31,mech.dynamics.energy,sliding distance on rough incline to given speed
+34,mech.dynamics.energy,kinetic energy of rolling annular disc
+37,mech.dynamics.particle,braking torque per wheel from vehicle deceleration

@@ -1,0 +1,11 @@
+q,type,accepted,note
+12,em.vector.gradient,,direction of the gradient of a scalar
+21,md.joints.weld,,critical load on two parallel fillet welds
+23,th.properties.ideal,,enthalpies of two states on one isotherm
+30,mfg.casting.defects,,match casting defects with descriptions
+31,none,,which is not an STL file error
+33,met.measure.roughness,,ten point height from a profile
+36,em.complex.analytic,,where the complex logarithm is analytic
+47,ie.planning.sequence,,jobs with critical ratio below one
+54,ht.radiation.exchange,,overall radiation resistance with an insulated surface
+59,none,,normal anisotropy from length and thickness strain

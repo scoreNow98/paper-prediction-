@@ -11,7 +11,7 @@ For any year, list the likeliest question types ("tool life from Taylor's equati
 - Topics keep their settled stage 1 labels, so a labeller only chooses among that topic's types.
 
 ## Labels
-- Two independent labellers per paper, a third for splits, majority wins. They must agree on at least 85% of a paper's questions.
+- Two independent labellers per paper, a third for splits, majority wins. A referee, who isn't told who chose what, settles three-way ties and audit differences. They must agree on at least 85% of a paper's questions.
 - An audit of 10 random questions per paper. The auditor chooses a type before seeing the label. A wrong label is fixed at its cause. Where the auditor's type differs but the settled one also follows the rules, the audit row is marked accepted with the reason; the share of first-time matches is reported.
 
 ## Forecast

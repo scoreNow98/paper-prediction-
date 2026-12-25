@@ -29,12 +29,13 @@ def _labels(path: Path) -> dict[str, str]:
 def majority(folder: Path) -> tuple[dict[str, str], list[str]]:
     """Settled type per question, and the questions still split."""
     first, second, third = (_labels(folder / f"pass{n}.csv") for n in (1, 2, 3))
+    referee = _labels(folder / "referee.csv")  # decides three-way ties and audit corrections
     settled, split = {}, []
     for q, kind in first.items():
         votes = [v for v in (kind, second.get(q), third.get(q)) if v]
         best = max(votes, key=votes.count)
-        if votes.count(best) >= 2:
-            settled[q] = best
+        if q in referee or votes.count(best) >= 2:
+            settled[q] = referee.get(q, best)
         else:
             split.append(q)
     return settled, split

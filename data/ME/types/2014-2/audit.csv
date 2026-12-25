@@ -1,0 +1,11 @@
+q,type,accepted,note
+2,em.calculus.limit,,limit of an exponential over sine
+10,md.fatigue.concept,,stress amplitude from extreme stresses
+15,th.properties.relations,,enthalpy from internal energy and specific volume
+18,ie.lp.transport,,basic variable count in transportation matrix
+24,mat.properties.strain,,true strain in terms of engineering strain
+25,mfg.forming.match,,match forming defects and products
+29,em.numerical.integration,,trapezoidal rule with five subintervals
+45,fm.boundary.layer,,laminar layer thickness at another distance
+51,ie.inventory.eoq,,number of economic orders per year
+55,mfg.sheet.force,,punching force for a rectangular hole

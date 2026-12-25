@@ -1,0 +1,11 @@
+q,type,accepted,note
+20,th.second.carnot,,heat rejected by two Carnot engines in series
+22,app.psych.humidity,referee: both types follow the rules,humidity ratio after mixing vapour into moist air
+24,tom.dynamics.crank,,slider crank angle against time under constant torque
+29,md.fatigue.criterion,,most conservative fatigue failure criterion
+35,cam.cnc.drive,,function of interpolator in CNC controller
+43,ie.network.path,,critical path from activity durations
+46,mfg.casting.solidification,,solidification time ratio of cubes one face insulated
+47,mfg.forming.draft,,bite angle from friction coefficient
+48,vib.free.rod,,pivoted rod with end mass and spring
+55,vib.damped.isolation,,mounting pad stiffness for given transmissibility

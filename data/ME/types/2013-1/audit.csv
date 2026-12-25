@@ -1,0 +1,11 @@
+q,type,accepted,note
+6,tom.mechanisms.acceleration,,absolute acceleration of block sliding on link
+7,fm.viscous.laminar,referee: only the settled type follows the rules,wall shear and pressure drop in pipe
+15,mach.tools.removal,,removal rate in turning
+30,ht.transient.lumped,,cooling time of a steel ball
+33,mech.dynamics.torque,,pin reaction when rod support is removed
+34,mach.cutting.economy,,break even speed of two tools
+36,ie.lp.nature,,number of optimal solutions
+37,met.limits.gauge,,GO gauge size for plated pins
+46,em.ode.second,,boundary value problem with constant coefficients
+53,mach.cutting.force,,normal force at chip tool interface

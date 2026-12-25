@@ -1,0 +1,11 @@
+q,type,accepted,note
+9,som.deflection.frame,,bending strain energy of end loaded cantilever
+14,th.first.boundary,,isothermal work of perfect gas with sign convention
+15,app.psych.humidity,,humidity change on heating air in closed vessel
+16,fm.statics.buoyancy,,stability condition of a floating body
+22,none,,weight percentage of carbon in cementite
+27,em.ode.second,,second order initial value problem at a point
+29,em.complex.analytic,,constants making a complex function analytic
+43,th.first.flow,,gas turbine mass flow with heat loss
+44,th.second.entropy,,entropy change of ideal gas between two states
+53,met.limits.gauge,,GO ring gauge diameter for plated pin

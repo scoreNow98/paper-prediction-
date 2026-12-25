@@ -1,0 +1,11 @@
+q,type,accepted,note
+15,ht.conduction.radius,,effect of insulation on a steam pipe
+24,mfg.joining.process,,process with non consumable electrode
+26,som.torsion.twist,,diameter of stepped rod for given twist
+30,md.bearings.rolling,,life ratio of ball bearings under loads
+33,em.ode.first,,general solution of a separable equation
+37,ht.convection.numbers,,Prandtl and Nusselt from layer thickness ratios
+39,app.turbo.efficiency,,isentropic specific work of a pump
+43,mech.friction.block,,friction force on a block at rest
+48,th.second.entropy,,limiting pressure for adiabatic flow direction
+49,th.second.entropy,,entropy change of air between two states

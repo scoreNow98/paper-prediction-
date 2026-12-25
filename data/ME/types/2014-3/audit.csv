@@ -1,0 +1,11 @@
+q,type,accepted,note
+6,md.fatigue.criterion,,safety factor of rotating shaft in bending
+12,ht.conduction.radius,,thermal resistance of a tube wall
+17,app.psych.humidity,,absolute humidity from relative humidity
+22,mfg.casting.defects,,match casting defects with causes
+27,em.ode.second,,Wronskian of two solutions
+30,md.clutch.shoe,,braking torque of a drum brake shoe
+31,mech.dynamics.energy,,distance slid down a rough incline
+32,som.bending.stress,,ratio of maximum shear to bending stress
+47,ht.radiation.view,,view factor between concentric spheres
+48,ht.exchangers.lmtd,,log mean temperature difference in counter flow

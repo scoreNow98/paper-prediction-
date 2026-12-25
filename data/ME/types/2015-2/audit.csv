@@ -1,0 +1,11 @@
+q,type,accepted,note
+12,em.calculus.extremum,,nature of modulus function at the origin
+13,em.vector.divcurl,,curl of vector field at a point
+17,som.stress.constants,,modulus of rigidity from E and Poisson ratio
+18,som.vessel.thin,,maximum shear stress in cylindrical gas tank wall
+24,fm.control.bernoulli,,validity of Bernoulli equation inside boundary layer
+26,ht.convection.plate,,compare hydrodynamic and thermal boundary layer thickness
+41,som.bending.moment,,fixed end moment of cantilever with pinned beam
+47,som.torsion.twist,,hollow shaft diameter from twist limit
+48,som.torsion.shaft,,hollow shaft diameter from shear stress limit
+61,mfg.joining.heat,,welding current for same heat input per length

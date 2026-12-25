@@ -1,0 +1,11 @@
+q,type,accepted,note
+10,tom.dynamics.gyro,,gyroscopic moment of car engine on curve
+11,vib.damped.forced,,steady state amplitude at resonance
+21,mfg.joining.process,,rank temperatures of welding brazing and soldering
+26,em.calculus.extremum,,global minimum of cubic on closed interval
+27,em.ode.second,,boundary value problem evaluated at a point
+28,em.complex.contour,,real improper integral by residue theorem
+34,som.bending.stress,,signed bending stress at beam top surface
+39,fm.statics.pressure,,pressure difference from inverted U tube manometer
+49,none,,latent heat of fusion from cooling curve
+51,mfg.casting.riser,,cylindrical riser height by modulus method

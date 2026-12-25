@@ -1,0 +1,11 @@
+q,type,accepted,note
+5,mech.statics.balance,,string tensions holding a horizontal bar
+13,mach.cutting.life,,tool life ratio when speed is halved
+23,th.second.entropy,,entropy change of ideal gas between two states
+30,tom.gears.train,,output gear speed with carrier arm fixed
+42,fm.control.jet,,steady angular speed of unequal arm sprinkler
+45,th.first.flow,,steam nozzle exit velocity with heat loss
+48,mat.properties.unload,,true strain after partial elastic unloading
+51,ie.lp.solve,,minimum objective value of two variable programme
+54,mech.dynamics.particle,,normal force on block at curved track bottom
+55,mach.advanced.ecm,,current for electrochemical machining of a hole

@@ -1,0 +1,11 @@
+q,type,accepted,note
+6,vib.damped.isolation,,frequency where transmitted force equals applied
+10,mat.structure.crystal,,crystal structure of gamma iron
+11,mat.structure.treatment,,match heat treatments with effects
+13,ie.network.crash,,formula for cost-time slope
+17,th.properties.relations,,Joule-Thomson coefficient of ideal gas
+34,ht.transient.lumped,,coefficient from cooling time of bead
+36,em.complex.analytic,,imaginary part of an analytic function
+45,mach.cutting.shear,,shear angle from chip length ratio
+52,th.first.boundary,,constant pressure expansion work
+55,app.ic.engine,,brake power from efficiency and heat rate

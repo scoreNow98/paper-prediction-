@@ -1,0 +1,11 @@
+q,type,accepted,note
+14,vib.damped.forced,,when resonance occurs in underdamped oscillator
+22,em.vector.algebra,,triangle area from vectors to its corners
+26,em.probability.moments,,false relation of expectation and variance
+50,tom.mechanisms.velocity,,coupler angular velocity in four bar linkage
+59,mach.cutting.force,,friction to normal force ratio on tool
+63,mfg.forming.draft,,bite angle in single pass rolling
+65,mfg.casting.gating,,sprue exit area avoiding aspiration
+70,ie.planning.mrp,,lot sizing cost by least unit cost
+72,tom.gears.geometry,,contact ratio of a gear pair
+85,mach.tools.time,,turning time for a single pass

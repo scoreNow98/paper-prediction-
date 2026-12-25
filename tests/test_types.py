@@ -89,6 +89,14 @@ class OnDisk(unittest.TestCase):
         self.assertEqual(merge_types(self.folder), [])
         self.assertIn("1,none", (self.folder / "final.csv").read_text())
 
+    def test_a_referee_settles_what_three_readers_cannot(self):
+        self.rewrite("pass2", "1", "none")
+        write(self.folder / "pass3.csv", ("q", "type"), [("1", "a.one.x")])
+        self.assertEqual(merge_types(self.folder), ["1"])
+        write(self.folder / "referee.csv", ("q", "type"), [("1", "none")])
+        self.assertEqual(merge_types(self.folder), [])
+        self.assertIn("1,none", (self.folder / "final.csv").read_text())
+
     def test_locked_years_are_not_opened_by_default(self):
         ids, seen = load_seen("FIXTURE", root=self.root / "data")
         self.assertEqual((ids, max(seen)), (TYPES, 2022))

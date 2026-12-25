@@ -1,0 +1,11 @@
+q,type,accepted,note
+4,em.probability.normal,,share of balances above the mean
+5,em.ode.laplace,,transform of a damped cosine
+11,md.bearings.rolling,,ball bearing life from catalogue rating
+23,mach.cutting.finish,,why large rake angle improves finish
+34,mech.dynamics.torque,,angular acceleration of a pivoted rod
+48,ht.radiation.exchange,,heat exchange ratio with a radiation shield
+49,app.ic.diesel,,efficiency from compression pressure and expansion ratio
+53,mfg.casting.solidification,,riser solidification time from casting time
+54,mach.tools.removal,,average power in shaping from specific energy
+55,md.joints.weld,,tensile capacity of an undercut butt weld

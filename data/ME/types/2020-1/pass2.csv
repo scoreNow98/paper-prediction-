@@ -6,7 +6,7 @@ q,type,note
 5,mech.statics.truss,zero force members
 6,vib.damped.isolation,frequency giving unit transmissibility
 7,som.mohr.principal,Mohr circle of equal biaxial tension
-8,tom.mechanisms.mobility,crank length for crank rocker
+8,tom.mechanisms.mobility,crank length for crank rocker linkage
 9,md.elements.shaft,stresses in shaft with helical gear
 10,mat.structure.crystal,structure of austenite
 11,mat.structure.treatment,match treatments with effects
@@ -21,7 +21,7 @@ q,type,note
 20,tom.dynamics.flywheel,flywheel inertia from energy fluctuation
 21,tom.balancing.rotating,unbalance force after mass detaches
 22,mfg.sheet.size,clearance for harder stock
-23,em.probability.draws,at least one woman selected
+23,em.probability.draws,chance at least one woman selected
 24,app.power.brayton,optimum intercooling pressure
 25,ht.exchangers.lmtd,counterflow log mean difference
 26,em.numerical.integration,Simpson rule value
@@ -29,28 +29,28 @@ q,type,note
 28,md.failure.safety,which specimens fail by Tresca
 29,mech.dynamics.energy,block speed on stretched cord
 30,som.columns.euler,buckling load of framed members
-31,vib.free.rod,frequency of rod pulley spring system
+31,vib.free.rod,natural frequency of rod disc spring system
 32,mfg.forming.draft,friction coefficient and arc length
 33,ie.queue.concept,WIP change by Little's law
 34,ht.transient.lumped,coefficient from bead cooling time
-35,em.probability.moments,correlation giving zero variance of sum
+35,em.probability.moments,correlation making sum variance zero
 36,em.complex.analytic,imaginary part of analytic function
 37,md.clutch.clutch,force ratio new and worn clutch
-38,tom.mechanisms.cam,base circle from curvature limit
+38,tom.mechanisms.cam,minimum base circle from curvature limit
 39,md.joints.eccentric,bolt shear under eccentric load
 40,som.bending.moment,bending moment of water barrier
 41,som.bending.moment,support reaction of hinged beam
 42,mach.tools.time,slot milling time
 43,met.limits.fit,maximum hole size
 44,none,electroplated coating thickness from current
-45,mach.cutting.shear,shear angle from chip length
+45,mach.cutting.shear,shear plane angle from chip lengths
 46,mfg.forming.rolling,rolling force
 47,ie.lp.solve,difference of two optimal revenues
-48,ie.inventory.eoq,annual cost of two vendors
+48,ie.inventory.eoq,annual cost comparison of two vendors
 49,none,kinetic energy flux exponent in pipe
 50,fm.control.bernoulli,stagnation pressure on plate
 51,app.turbo.efficiency,compressor enthalpy rise
-52,th.first.boundary,constant pressure expansion work
+52,th.first.boundary,constant pressure expansion work of air
 53,app.power.rankine,specific steam consumption
 54,app.turbo.velocity,Kaplan outlet blade angle
-55,app.ic.engine,brake power from Otto efficiency
+55,app.ic.engine,brake power of Otto cycle engine

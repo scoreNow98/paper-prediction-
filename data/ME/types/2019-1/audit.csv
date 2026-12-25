@@ -1,0 +1,11 @@
+q,type,accepted,note
+4,em.probability.normal,,percentage of rods within two length limits
+11,ht.conduction.wall,,effective conductivity of two rods in series
+17,ie.planning.forecast,,three month moving average forecast
+30,tom.mechanisms.velocity,,output link angular velocity in four bar mechanism
+32,ht.convection.tube,,locations of thermally developed flow in heated pipe
+35,mach.cutting.force,,shear strength from forces and chip thickness
+45,fm.viscous.couette,,interface velocity of two fluids between plates
+51,em.calculus.integral,,definite integral by parts
+53,mach.cutting.economy,,speed giving two tools equal life
+54,ie.lp.transport,,minimum total time of five job assignment

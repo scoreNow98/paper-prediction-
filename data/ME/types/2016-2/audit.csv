@@ -1,0 +1,11 @@
+q,type,accepted,note
+2,em.calculus.continuity,,points where rational function is discontinuous
+7,som.mohr.principal,,shear to principal stress ratio in pure torsion
+11,som.bending.stress,,critical point of cantilever under combined loads
+20,ie.queue.single,,expected waiting time in single channel queue
+21,mat.structure.phase,,fastest solutionizing temperature on phase diagram
+36,mech.dynamics.rigid,,midpoint velocity of rod between two sliders
+37,vib.free.rod,,block and spring over pulley with inertia
+47,app.psych.humidity,,dry bulb temperature from relative humidity
+51,mach.cutting.economy,,cutting speed for minimum total cost
+55,ie.network.float,,latest finish time of a network node

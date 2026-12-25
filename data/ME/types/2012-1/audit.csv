@@ -1,0 +1,11 @@
+q,type,accepted,note
+1,mach.advanced.usm,,abrasive jet removal against nozzle distance
+3,met.limits.fit,,maximum interference between shafts and holes
+11,em.calculus.geometry,,area between a line and a parabola
+13,ie.planning.aggregate,,decision not made in aggregate planning
+14,em.calculus.limit,,limit of a trigonometric quotient at zero
+23,som.columns.euler,,critical load ratio for two end conditions
+29,ht.radiation.view,,self view factor of outer concentric tube
+50,app.ref.vapour,,heat extraction rate in ideal vapour compression
+52,th.first.flow,,exit temperature of an adiabatic nozzle
+55,ie.network.path,,effect of longer activity on critical path

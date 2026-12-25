@@ -1,0 +1,11 @@
+q,type,accepted,note
+3,em.ode.pde,,name for solutions of Laplace equation
+13,fm.control.mass,,branch channel velocity from flow continuity
+15,ht.conduction.wall,,interface temperature in composite slab
+18,ht.exchangers.ntu,,expression for maximum possible heat transfer
+23,mach.tools.select,,process for manufacturing internal gears
+26,em.linear.eigen,,number of independent eigenvectors of 3x3 matrix
+33,som.stress.constants,,Poisson ratio of plate under equal edge pressure
+38,md.joints.eccentric,,bolt shear stress under torque on bolt circle
+40,fm.control.jet,,force of tank jet on rigid wall
+49,mach.cutting.shear,,shear plane angle from chip thickness

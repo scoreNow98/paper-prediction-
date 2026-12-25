@@ -1,0 +1,11 @@
+q,type,accepted,note
+11,ht.conduction.wall,,temperature profile with linearly varying area
+12,th.properties.relations,,Maxwell relation for dv/ds at constant p
+14,mat.structure.treatment,,meaning of hardenability of steel
+24,ht.convection.plate,,natural convection coefficient ratio with plate height
+25,mach.advanced.edm,,energy per spark from capacitor
+28,em.numerical.step,,central difference derivative percentage error
+29,mech.dynamics.impact,,elastic collision of two balls unknown mass
+31,som.deflection.cantilever,,maximum deflection under triangular load
+48,app.turbo.velocity,,pump mass flow from power and speed
+50,mfg.casting.gating,,mould filling time through sprue
