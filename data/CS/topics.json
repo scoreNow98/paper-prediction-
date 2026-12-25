@@ -1,0 +1,366 @@
+{
+ "subjects": {
+  "dm": "Discrete Mathematics",
+  "em": "Other Engineering Mathematics",
+  "dl": "Digital Logic",
+  "coa": "Computer Organization & Architecture",
+  "pds": "Programming & Data Structures",
+  "algo": "Algorithms",
+  "toc": "Theory of Computation",
+  "cd": "Compiler Design",
+  "os": "Operating Systems",
+  "db": "Databases",
+  "cn": "Computer Networks",
+  "other": "Outside the topic list"
+ },
+ "topics": [
+  {
+   "id": "dm.logic",
+   "name": "Logic",
+   "definition": "Propositional and first-order logic: validity, equivalence, translating sentences. Not Boolean circuits or K-maps (dl).",
+   "status": "kept"
+  },
+  {
+   "id": "dm.sets",
+   "name": "Sets, relations, functions",
+   "definition": "Sets, relations, functions, partial orders, lattices, including counting them.",
+   "status": "kept"
+  },
+  {
+   "id": "dm.algebra",
+   "name": "Groups and monoids",
+   "definition": "Monoids, groups, subgroups, and other algebraic structures.",
+   "status": "kept"
+  },
+  {
+   "id": "dm.graphs",
+   "name": "Graph theory",
+   "definition": "Graph properties: degree, connectivity, matching, colouring, planarity, counting graphs. Not running or analysing an algorithm on a graph (algo.graph).",
+   "status": "kept"
+  },
+  {
+   "id": "dm.counting",
+   "name": "Combinatorics",
+   "definition": "Counting, pigeonhole, generating functions, recurrences that count objects. Running-time recurrences go to algo.complexity.",
+   "status": "kept"
+  },
+  {
+   "id": "em.linear",
+   "name": "Linear algebra",
+   "definition": "Matrices, determinants, linear systems, eigenvalues, LU decomposition, vector spaces.",
+   "status": "kept"
+  },
+  {
+   "id": "em.calculus",
+   "name": "Calculus",
+   "definition": "Limits, continuity, differentiability, maxima and minima, mean value theorem, integration.",
+   "status": "kept"
+  },
+  {
+   "id": "em.probability",
+   "name": "Probability and statistics",
+   "definition": "Random variables, distributions, expectation, conditional probability, Bayes, mean and deviation.",
+   "status": "kept"
+  },
+  {
+   "id": "dl.boolean",
+   "name": "Boolean algebra and minimization",
+   "definition": "Boolean expressions, identities, functional completeness, K-maps, prime implicants, gate counts for an expression.",
+   "status": "kept"
+  },
+  {
+   "id": "dl.combinational",
+   "name": "Combinational circuits",
+   "definition": "Multiplexers, decoders, adders, their delay and design.",
+   "status": "kept"
+  },
+  {
+   "id": "dl.sequential",
+   "name": "Sequential circuits",
+   "definition": "Flip-flops, counters, registers, state machines in hardware.",
+   "status": "kept"
+  },
+  {
+   "id": "dl.numbers",
+   "name": "Number representation",
+   "definition": "Bases, two's complement, floating point, overflow, computer arithmetic algorithms such as Booth's.",
+   "status": "kept"
+  },
+  {
+   "id": "coa.instructions",
+   "name": "Instructions and addressing",
+   "definition": "Instruction formats, encoding, addressing modes, machine or assembly programs, register use, byte order.",
+   "status": "kept"
+  },
+  {
+   "id": "coa.control",
+   "name": "ALU, datapath and control",
+   "definition": "ALU, datapath, hardwired and microprogrammed control, buses inside the processor.",
+   "status": "kept"
+  },
+  {
+   "id": "coa.pipeline",
+   "name": "Pipelining",
+   "definition": "Pipeline stages, speedup, hazards, forwarding, branch penalties, CPI caused by a pipeline.",
+   "status": "kept"
+  },
+  {
+   "id": "coa.memory",
+   "name": "Cache and main memory",
+   "definition": "Cache mapping, hit rate, write policy, access time, memory chips, interleaving, refresh. Address translation goes to os.memory.",
+   "status": "kept"
+  },
+  {
+   "id": "coa.io",
+   "name": "I/O and secondary storage",
+   "definition": "Interrupts, DMA, programmed I/O, disk capacity, disk access and transfer time. Disk head scheduling goes to os.files.",
+   "status": "kept"
+  },
+  {
+   "id": "pds.c",
+   "name": "Programming in C",
+   "definition": "Output, meaning or correctness of a program or pseudocode, recursion, pointers, scope and parameter passing in C, loop invariants.",
+   "status": "kept"
+  },
+  {
+   "id": "pds.linear",
+   "name": "Arrays, stacks, queues, lists",
+   "definition": "Arrays and array addressing, stacks, queues, linked lists, expression evaluation with a stack.",
+   "status": "kept"
+  },
+  {
+   "id": "pds.trees",
+   "name": "Trees",
+   "definition": "Binary trees, traversals, binary search trees, AVL trees, counting trees.",
+   "status": "kept"
+  },
+  {
+   "id": "pds.heaps",
+   "name": "Heaps",
+   "definition": "Binary heaps and priority queues as a data structure. Heapsort as a sorting method goes to algo.sorting.",
+   "status": "kept"
+  },
+  {
+   "id": "algo.sorting",
+   "name": "Searching and sorting",
+   "definition": "Sorting and searching algorithms, their comparisons, passes, stability and behaviour; selection of the k-th element.",
+   "status": "kept"
+  },
+  {
+   "id": "algo.hashing",
+   "name": "Hashing",
+   "definition": "Hash tables, collisions, probing, hash functions.",
+   "status": "kept"
+  },
+  {
+   "id": "algo.complexity",
+   "name": "Asymptotic analysis",
+   "definition": "Asymptotic notation, comparing growth, running-time recurrences, time or space of a given code fragment, NP-completeness.",
+   "status": "kept"
+  },
+  {
+   "id": "algo.design",
+   "name": "Design techniques",
+   "definition": "Greedy, dynamic programming, divide and conquer, Huffman coding, matrix chain, knapsack, subsequences.",
+   "status": "kept"
+  },
+  {
+   "id": "algo.graph",
+   "name": "Graph algorithms",
+   "definition": "BFS, DFS, topological order, minimum spanning trees, shortest paths, strongly connected components.",
+   "status": "kept"
+  },
+  {
+   "id": "toc.regular",
+   "name": "Regular languages and automata",
+   "definition": "Regular expressions, DFA, NFA, state minimization, languages of a given automaton.",
+   "status": "kept"
+  },
+  {
+   "id": "toc.contextfree",
+   "name": "Context-free languages",
+   "definition": "Context-free grammars, pushdown automata, ambiguity, the language of a grammar. Parsing methods go to cd.parsing.",
+   "status": "kept"
+  },
+  {
+   "id": "toc.classes",
+   "name": "Language classes and closure",
+   "definition": "Deciding which class a language belongs to, closure properties, pumping lemma, relations between classes.",
+   "status": "kept"
+  },
+  {
+   "id": "toc.decidability",
+   "name": "Turing machines and decidability",
+   "definition": "Turing machines, recursive and recursively enumerable languages, undecidability, reductions about computability.",
+   "status": "kept"
+  },
+  {
+   "id": "cd.lexical",
+   "name": "Lexical analysis and phases",
+   "definition": "Tokens, lexical analyser, matching compiler phases to tasks, symbol table.",
+   "status": "kept"
+  },
+  {
+   "id": "cd.parsing",
+   "name": "Parsing",
+   "definition": "FIRST and FOLLOW, LL, LR, operator precedence, parser conflicts, handles.",
+   "status": "kept"
+  },
+  {
+   "id": "cd.translation",
+   "name": "Syntax-directed translation",
+   "definition": "Attributes, translation schemes, type checking, evaluating a grammar with semantic rules.",
+   "status": "kept"
+  },
+  {
+   "id": "cd.runtime",
+   "name": "Runtime environments",
+   "definition": "Activation records, static and dynamic scoping, heap and stack allocation, linking, run-time parameter passing implementation.",
+   "status": "kept"
+  },
+  {
+   "id": "cd.intermediate",
+   "name": "Intermediate code",
+   "definition": "Three-address code, static single assignment, DAGs, syntax trees as intermediate form.",
+   "status": "kept"
+  },
+  {
+   "id": "cd.optimization",
+   "name": "Optimization and code generation",
+   "definition": "Local optimization, data-flow analysis, liveness, common subexpressions, register allocation and spilling.",
+   "status": "kept"
+  },
+  {
+   "id": "os.processes",
+   "name": "Processes and threads",
+   "definition": "System calls, fork, process states, threads, context switches, inter-process communication.",
+   "status": "kept"
+  },
+  {
+   "id": "os.sync",
+   "name": "Synchronization",
+   "definition": "Critical sections, semaphores, monitors, locks, test-and-set, race conditions.",
+   "status": "kept"
+  },
+  {
+   "id": "os.deadlock",
+   "name": "Deadlock",
+   "definition": "Deadlock conditions, prevention, avoidance, detection, Banker's algorithm, minimum resources.",
+   "status": "kept"
+  },
+  {
+   "id": "os.scheduling",
+   "name": "CPU scheduling",
+   "definition": "CPU scheduling policies, turnaround and waiting time.",
+   "status": "kept"
+  },
+  {
+   "id": "os.memory",
+   "name": "Memory management and virtual memory",
+   "definition": "Paging, segmentation, page tables, TLB, page replacement, allocation, demand paging, thrashing.",
+   "status": "kept"
+  },
+  {
+   "id": "os.files",
+   "name": "File systems and disk scheduling",
+   "definition": "File systems, inodes, directories, file allocation, disk head and I/O scheduling.",
+   "status": "kept"
+  },
+  {
+   "id": "db.er",
+   "name": "ER model",
+   "definition": "Entity-relationship diagrams and converting them to tables.",
+   "status": "kept"
+  },
+  {
+   "id": "db.queries",
+   "name": "Query languages",
+   "definition": "Relational algebra, tuple calculus, SQL.",
+   "status": "kept"
+  },
+  {
+   "id": "db.normalization",
+   "name": "Keys, constraints and normal forms",
+   "definition": "Functional dependencies, keys, integrity and foreign-key constraints, normal forms, decomposition.",
+   "status": "kept"
+  },
+  {
+   "id": "db.indexing",
+   "name": "File organization and indexing",
+   "definition": "Files, records and blocks, dense and sparse indexes, B and B+ trees.",
+   "status": "kept"
+  },
+  {
+   "id": "db.transactions",
+   "name": "Transactions and concurrency",
+   "definition": "Schedules, serializability, recoverability, locking, timestamps, recovery logs.",
+   "status": "kept"
+  },
+  {
+   "id": "cn.layers",
+   "name": "Layering, switching and delay",
+   "definition": "OSI and TCP/IP layers, circuit, packet and virtual-circuit switching, transmission and propagation delay without a named protocol.",
+   "status": "kept"
+  },
+  {
+   "id": "cn.datalink",
+   "name": "Framing, error detection, link flow control",
+   "definition": "Framing, bit stuffing, CRC, checksum, Hamming code, stop-and-wait, sliding window and ARQ when TCP is not named.",
+   "status": "kept"
+  },
+  {
+   "id": "cn.mac",
+   "name": "Medium access and Ethernet",
+   "definition": "ALOHA, CSMA, token ring, Ethernet, bridges, switches, spanning tree of bridges, Wi-Fi.",
+   "status": "kept"
+  },
+  {
+   "id": "cn.routing",
+   "name": "Routing",
+   "definition": "Distance vector, link state, shortest path, flooding, RIP, OSPF, BGP.",
+   "status": "kept"
+  },
+  {
+   "id": "cn.ip",
+   "name": "IPv4 addressing and fragmentation",
+   "definition": "IPv4 header, subnetting, CIDR, forwarding by longest prefix, fragmentation, NAT.",
+   "status": "kept"
+  },
+  {
+   "id": "cn.support",
+   "name": "IP support protocols",
+   "definition": "ARP, DHCP, ICMP.",
+   "status": "removed"
+  },
+  {
+   "id": "cn.transport",
+   "name": "Transport layer",
+   "definition": "TCP and UDP: flow and congestion control, connection set-up, sequence numbers, sockets. Also token or leaky bucket.",
+   "status": "kept"
+  },
+  {
+   "id": "cn.web",
+   "name": "DNS and HTTP",
+   "definition": "DNS, HTTP, and questions mixing several application protocols that include them.",
+   "status": "kept"
+  },
+  {
+   "id": "cn.mail",
+   "name": "Email and file transfer",
+   "definition": "SMTP, POP, IMAP, FTP and email only.",
+   "status": "removed"
+  },
+  {
+   "id": "cn.security",
+   "name": "Network security",
+   "definition": "Cryptography, RSA, digital signatures, firewalls.",
+   "status": "removed"
+  },
+  {
+   "id": "other",
+   "name": "Outside the topic list",
+   "definition": "Core questions that fit no topic above. Never use it for a hard choice between two topics.",
+   "status": "kept"
+  }
+ ]
+}
