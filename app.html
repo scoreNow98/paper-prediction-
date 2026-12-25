@@ -20,6 +20,7 @@ main { max-width: 920px; margin: 0 auto; padding: 32px 20px 64px; }
 h1 { font-size: 1.1rem; margin: 0 0 16px; }
 h2 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 4px; text-wrap: balance; }
 h3 { font-size: 1.05rem; margin: 0 0 12px; }
+h4 { font-size: .9375rem; margin: 20px 0 8px; }
 p { margin: 0 0 8px; max-width: 68ch; }
 .muted { color: var(--muted); }
 form { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin-bottom: 32px; }
@@ -61,7 +62,7 @@ li { margin-bottom: 6px; max-width: 68ch; }
   .legend { display: none; }
   main { padding: 20px 12px 48px; }
   section { padding: 14px 8px; }
-  section > p, section > ul, section > h3 { margin-left: 8px; }
+  section > p, section > ul, section > h3, section > h4 { margin-left: 8px; }
 }
 </style>
 </head>
@@ -99,6 +100,15 @@ li { margin-bottom: 6px; max-width: 68ch; }
       <div class="actions"><button id="more" type="button">Show all topics</button></div>
     </section>
 
+    <section id="likely" hidden>
+      <h3 id="kindsTitle">Likeliest question types</h3>
+      <p id="kindsSummary"></p>
+      <table id="kindsTable"><thead><tr><th scope="col">Question type</th><th scope="col">Chance</th><th scope="col">Seen before</th><th scope="col" class="realOnly">In the real paper</th></tr></thead><tbody id="kinds"></tbody></table>
+      <div class="actions"><button id="moreKinds" type="button">Show all question types</button></div>
+      <h4>About these chances</h4>
+      <ul id="kindsNotes"></ul>
+    </section>
+
     <section>
       <h3>How far to trust this</h3>
       <ul id="trust"></ul>
@@ -108,7 +118,7 @@ li { margin-bottom: 6px; max-width: 68ch; }
 <script>
 const $ = id => document.getElementById(id);
 const one = x => x == null ? "–" : x.toFixed(1);
-let exams = [], shown = null, real = null, all = false, latest = 0;
+let exams = [], shown = null, real = null, all = false, allKinds = false, latest = 0;
 
 const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
 const head = text => { const e = el("th", text); e.scope = "row"; return e; };
@@ -166,6 +176,8 @@ function draw() {
     return tr;
   }));
 
+  drawKinds(f.likely, real?.likely);
+
   const r = f.record, trust = [...f.notes];
   if (r) trust.unshift(`Over ${r.years} earlier year${r.years > 1 ? "s" : ""}, ${one(r.topics_misplaced)} of 100 marks landed on the wrong topic on average. Giving every topic equal marks would miss ${one(r.topics_equal)}.`);
   else trust.unshift("There is only one earlier paper to learn from, so there is no track record yet.");
@@ -186,6 +198,31 @@ function draw() {
   }
 }
 
+function drawKinds(k, seen) {
+  $("likely").hidden = !k;
+  if (!k) return;
+  const ready = !k.error;
+  $("kindsTable").hidden = $("moreKinds").hidden = !ready;
+  if (!ready) {
+    $("kindsSummary").textContent = `Not available for this year yet: ${k.error}.`;
+    $("kinds").replaceChildren(); $("kindsNotes").replaceChildren(); $("kindsNotes").previousElementSibling.hidden = true;
+    return;
+  }
+  $("kindsNotes").previousElementSibling.hidden = false;
+  const kinds = [...k.types].sort((a, b) => b.chance - a.chance);
+  $("kindsTitle").textContent = allKinds ? "All question types" : "Likeliest question types";
+  $("moreKinds").textContent = allKinds ? "Show only the likeliest" : `Show all ${kinds.length} question types`;
+  const per = seen?.sets > 1 ? " per paper, on average" : "";
+  $("kindsSummary").textContent = seen ? `${one(seen.hits)} of the ${seen.shown} likeliest types appeared${per}. The chances said to expect ${one(seen.expected)}, and ${seen.shown} types picked at random would give ${one(seen.by_chance)}.`
+    : "The chance that the paper has at least one question of each type.";
+  $("kinds").replaceChildren(...(allKinds ? kinds : kinds.slice(0, 30)).map(t => {
+    const tr = el("tr"); tr.append(head(t.name), strong(`${Math.round(100 * t.chance)}%`), el("td", `${t.seen} of ${k.papers_used}`));
+    if (seen) { const n = Math.round(seen.appeared[t.id] * seen.sets); tr.append(seen.sets > 1 ? strong(n ? `${n} of ${seen.sets} papers` : "No") : strong(n ? "Yes" : "No")); }
+    return tr;
+  }));
+  $("kindsNotes").replaceChildren(...k.notes.map(n => el("li", n)));
+}
+
 async function run(message, work) {
   const mine = ++latest;
   $("message").textContent = message;
@@ -197,6 +234,7 @@ async function run(message, work) {
 
 $("exam").onchange = years;
 $("more").onclick = () => { all = !all; draw(); };
+$("moreKinds").onclick = () => { allKinds = !allKinds; draw(); };
 $("pick").onsubmit = event => {
   event.preventDefault();
   const query = new URLSearchParams({ exam: $("exam").value, year: $("year").value });

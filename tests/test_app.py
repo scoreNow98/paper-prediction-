@@ -8,9 +8,11 @@ from urllib.request import Request, urlopen
 from unittest.mock import patch
 
 import app
+import likely
 from gate.rules import run_final_check
 from predict import build_forecast, seal
 from tests.fixtures import make_exam
+from tests.test_types import make_types
 
 
 class Page(unittest.TestCase):
@@ -67,6 +69,29 @@ class Page(unittest.TestCase):
         seal(sealed, self.root / "forecasts/TOP-2027.json")
         out = json.loads(self.get("/api/forecast?exam=TOP&year=2027")[1])
         self.assertEqual((out["notes"], out["can_compare"]), (["the sealed one"], False))
+
+    def test_exam_without_types_has_no_likely_questions(self):
+        self.assertIsNone(json.loads(self.get("/api/forecast?exam=TOP&year=2020")[1])["likely"])
+
+    def test_likely_questions_come_with_the_forecast_and_the_comparison(self):
+        make_types(self.root, exam="KINDS")
+        out = json.loads(self.get("/api/forecast?exam=KINDS&year=2020")[1])
+        self.assertEqual(out["likely"]["types"], likely.build("KINDS", 2020, self.root)["types"])
+        real = json.loads(self.get("/api/compare?exam=KINDS&year=2020")[1])
+        self.assertEqual(real["likely"]["appeared"]["a.one.x"], 0)
+
+    def test_locked_likely_questions_do_not_hide_the_marks(self):
+        make_types(self.root, exam="KINDS")
+        run_final_check("KINDS", self.root)
+        for call in ("forecast", "compare"):
+            status, body = self.get(f"/api/{call}?exam=KINDS&year=2024")
+            self.assertEqual(status, 200)
+            self.assertIn("locked", json.loads(body)["likely"]["error"])
+
+    def test_sealed_likely_questions_are_shown(self):
+        make_types(self.root, exam="KINDS")
+        seal({**likely.build("KINDS", 2027, self.root), "notes": ["sealed list"]}, self.root / "forecasts/KINDS-2027-likely.json")
+        self.assertEqual(json.loads(self.get("/api/forecast?exam=KINDS&year=2027")[1])["likely"]["notes"], ["sealed list"])
 
     def test_bad_requests_get_a_plain_reason(self):
         for path in ("/api/forecast?exam=TOP&year=2024", "/api/forecast?exam=TOP&year=soon", "/api/forecast?exam=../TOP&year=2020",
