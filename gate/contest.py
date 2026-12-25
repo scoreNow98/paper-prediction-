@@ -35,11 +35,11 @@ class YearResult:
     influence: dict[str, float]
 
 
-def _forecast(year: int, past: dict[int, list[np.ndarray]], predictors: dict, results: list[YearResult]) -> tuple[YearResult, dict]:
+def _forecast(year: int, past: dict[int, list[np.ndarray]], predictors: dict, results: list[YearResult], names: tuple[str, ...]) -> tuple[YearResult, dict]:
     """Blend for one year, built only from the years before it."""
     shares = np.array([np.mean(papers, axis=0) for papers in past.values()])
     shares.flags.writeable = False
-    h = History(tuple(past), shares)
+    h = History(tuple(past), shares, names)
     each = {name: predict(h) for name, predict in predictors.items()}
     for name, f in each.items():
         if not np.isclose(f.sum(), 100) or (f < 0).any():
@@ -53,15 +53,15 @@ def _forecast(year: int, past: dict[int, list[np.ndarray]], predictors: dict, re
     return YearResult(year, forecast, None, {}, low, high, influence), each
 
 
-def walk_forward(papers: dict[int, list[np.ndarray]], predictors: dict) -> list[YearResult]:
+def walk_forward(papers: dict[int, list[np.ndarray]], predictors: dict, names: tuple[str, ...] = ()) -> list[YearResult]:
     years, results = sorted(papers), []
     for i, year in enumerate(years[1:], 1):
-        result, each = _forecast(year, {y: papers[y] for y in years[:i]}, predictors, results)
+        result, each = _forecast(year, {y: papers[y] for y in years[:i]}, predictors, results, names)
         miss = lambda f: float(np.mean([misplaced(f, paper) for paper in papers[year]]))
         results.append(replace(result, loss=miss(result.forecast), losses={n: miss(f) for n, f in each.items()}))
     return results
 
 
-def next_forecast(papers: dict[int, list[np.ndarray]], predictors: dict) -> YearResult:
+def next_forecast(papers: dict[int, list[np.ndarray]], predictors: dict, names: tuple[str, ...] = ()) -> YearResult:
     past = {y: papers[y] for y in sorted(papers)}
-    return _forecast(max(past) + 1, past, predictors, walk_forward(papers, predictors))[0]
+    return _forecast(max(past) + 1, past, predictors, walk_forward(papers, predictors, names), names)[0]

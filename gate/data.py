@@ -113,6 +113,7 @@ class History:
     """All a predictor may see: one row per earlier year, the mean of that year's papers."""
     years: tuple[int, ...]
     shares: np.ndarray
+    names: tuple[str, ...] = ()  # what each column is
 
 
 def load_years(exam: str, level: str, first: int, last: int, root: Path = DATA) -> tuple[list[str], dict[int, list[np.ndarray]]]:
