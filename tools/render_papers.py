@@ -1,4 +1,5 @@
-"""Turn each paper in papers.json into page images and text for labelling. Usage: render_papers.py data/CS [paper ...]"""
+"""Turn each paper in papers.json into page images, text and a marks key. Usage: render_papers.py data/CS [paper ...]"""
+import csv
 import json
 import sys
 from pathlib import Path
@@ -19,4 +20,9 @@ for pid in sys.argv[2:] or papers:
             page.get_pixmap(matrix=pymupdf.Matrix(scale, scale)).save(out / f"p{n:02}.png")
             text.append(f"\n===== PDF page {n} =====\n{page.get_text()}")
     (out / "text.txt").write_text("".join(text))
+    labels = root / "labels" / pid
+    labels.mkdir(parents=True, exist_ok=True)
+    with (labels / "key.csv").open("w", newline="") as f:
+        csv.writer(f).writerows([("q", "marks")] + [
+            (f"{prefix}{q}", marks) for prefix, a, b, marks in meta["mark_ranges"] for q in range(a, b + 1)])
     print(pid, last - first + 1, "pages")
