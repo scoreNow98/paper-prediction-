@@ -1,0 +1,56 @@
+q,type,note
+11,em.linear.eigen,eigenvalue of a singular matrix
+12,em.calculus.extremum,nature of modulus function at origin
+13,em.vector.divcurl,curl at a point
+14,em.ode.laplace,transform of a complex exponential
+15,em.probability.draws,at least one success among unequal vendors
+16,mech.dynamics.impact,elastic collision of two balls
+17,som.stress.constants,modulus of rigidity from Poisson ratio
+18,som.vessel.thin,maximum shear stress in cylindrical tank
+19,tom.mechanisms.mobility,degrees of freedom of planetary train
+20,vib.damped.damping,critical damping after scaling
+21,md.failure.safety,shear yield stress by von Mises
+22,fm.kinematics.lines,slope of a potential line
+23,app.power.concept,statements on effects of reheating
+24,fm.control.bernoulli,validity of Bernoulli within boundary layer
+25,ht.conduction.radius,critical radius of pipe insulation
+26,ht.convection.plate,compare velocity and thermal layer thickness
+27,app.ref.cop,Carnot heat pump between two temperatures
+28,th.properties.relations,unit of van der Waals constant
+29,app.ic.engine,torque from brake power and speed
+30,mat.structure.crystal,packing factor of cubic cell
+31,mach.advanced.match,removal mechanism of electrochemical machining
+32,met.limits.gauge,which limit each gauge controls
+33,cam.cnc.model,name the process planning approach
+34,ie.inventory.eoq,annual holding cost at optimum quantity
+35,ie.planning.forecast,compare regression with moving average
+36,em.probability.draws,conditional probability of high marks
+37,em.vector.flux,surface integral over a sphere
+38,em.ode.first,value from exponential decay equation
+39,em.numerical.integration,trapezoidal rule on tabulated data
+40,mech.dynamics.particle,velocity under speed dependent acceleration
+41,som.bending.moment,fixed end moment with internal hinge
+42,mech.statics.truss,force in a truss member
+43,som.deflection.cantilever,slope at a point of cantilever
+44,som.mohr.principal,maximum shear from stress components
+45,tom.mechanisms.acceleration,maximum slider acceleration with equal links
+46,vib.damped.forced,steady amplitude under harmonic force
+47,som.torsion.shaft,hollow shaft diameter from twist limit
+48,som.torsion.shaft,hollow shaft diameter from shear limit
+49,ht.radiation.laws,temperature ratio from emissive powers
+50,fm.viscous.loss,head loss ratio after scaling pipe
+51,fm.viscous.laminar,velocity at a radius from gradient
+52,ht.exchangers.ntu,outlet temperature of balanced counterflow exchanger
+53,ht.conduction.generation,surface temperature of heat generating rod
+54,th.first.closed,adiabatic work with kinetic and potential
+55,th.second.entropy,entropy change of air between states
+56,app.ic.diesel,order efficiencies of three air cycles
+57,app.power.rankine,specific steam consumption
+58,mfg.casting.solidification,sphere time from cube time
+59,mfg.forming.drawing,overall reduction in two stages
+60,mat.properties.unload,final thickness after elastic recovery
+61,mfg.joining.heat,current for equal heat per length
+62,mach.cutting.energy,cutting power from thrust and friction
+63,mach.advanced.edm,capacitance from average spark power
+64,ie.network.path,minimum project duration from network
+65,ie.planning.aggregate,monthly profit at part capacity

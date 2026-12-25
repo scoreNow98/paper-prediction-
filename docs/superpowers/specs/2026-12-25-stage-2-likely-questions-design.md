@@ -23,6 +23,7 @@ For any year, list the likeliest question types ("tool life from Taylor's equati
 ## Rules, fixed now
 - **To pass** on 2008-2022: a lower mean score than the baseline and at least 11 of 15 years won. Types never seen in earlier papers count too.
 - **Also reported, not part of passing:** the same comparison with "topic only" (each type gets its topic's average frequency); whether a stated 50% happens about half the time; how many of the 30 likeliest types appear.
+- **Easy early years:** with one or two earlier papers the baseline is crude, so almost any smoothing beats it. The results therefore also show 2018-2022 alone, where 19 or more papers came before.
 - **Ideas:** at most 10, until 31 January 2027. Each is one replacement method, logged with the failure that prompted it, and kept only if it beats the method in use by the pass test. Settings are chosen before the idea is scored. The baseline is the first method in use.
 - **2023-2026** are scored once, after an independent review. Nothing is tuned afterwards. If the method in use fails to pass, or has a worse mean score than the baseline on 2023-2026, the baseline makes the 2027 list, marked "did not pass".
 - The 2027 list gives removed topics' types no chance. It also names the new 2027 topics, which have no history and so no types.

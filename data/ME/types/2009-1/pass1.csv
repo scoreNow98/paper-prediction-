@@ -1,0 +1,61 @@
+q,type,note
+1,em.linear.matrix,unknown entry of an orthogonal matrix
+2,em.vector.divcurl,divergence at a point
+3,em.ode.laplace,inverse transform of a rational function
+4,em.probability.binomial,at least one head in three coins
+5,th.second.entropy,sign of entropy change in irreversible process
+6,ht.convection.plate,coefficient from boundary layer temperature profile
+7,th.first.boundary,isothermal expansion work of a gas
+8,app.ref.vapour,COP from three enthalpies
+9,th.first.concept,work expression for reversible flow compression
+10,mech.friction.block,cable tension when block just slides
+11,som.mohr.principal,maximum shear from principal stresses
+12,tom.mechanisms.return,centre distance from time ratio
+13,vib.damped.whirling,critical speed from static deflection
+14,md.elements.shaft,property used with bending torsion formula
+15,mat.structure.crystal,lattice points per cubic cell
+16,mach.cutting.force,how to reduce tool chip friction
+17,mfg.casting.defects,name defect from unfused metal streams
+18,ie.network.pert,expected time formula
+19,cam.cnc.model,data structure of solid models
+20,ie.planning.forecast,method using fraction of forecast error
+21,em.complex.analytic,harmonic conjugate of given function
+22,em.ode.first,linear equation with a condition
+23,em.vector.line,integral along a quarter circle
+24,em.calculus.extremum,shortest distance from origin to surface
+25,em.calculus.geometry,area between two parabolas
+26,em.probability.moments,standard deviation of uniform variable
+27,fm.control.bernoulli,maximum discharge through reducer without cavitation
+28,ht.exchangers.ntu,cold outlet temperature from effectiveness relation
+29,app.ic.otto,mean effective pressure of cycle
+30,th.second.carnot,engine driving a reversible heat pump
+31,fm.kinematics.continuity,choose incompressible irrotational velocity fields
+32,fm.viscous.loss,pumping power from friction factor
+33,ht.conduction.wall,interface temperature of composite wall
+34,fm.viscous.laminar,average velocity from parabolic profile
+35,som.torsion.shaft,maximum shear in fixed ended shaft
+36,tom.gears.epicyclic,arm speed with fixed ring
+37,md.fatigue.criterion,Soderberg safety factor under axial load
+38,vib.free.spring,resonant speed of engine on springs
+39,vib.damped.damping,damping factor and damped frequency
+40,som.deflection.frame,deflection of an L shaped frame
+41,mech.dynamics.torque,hinge reaction of a pushed rod
+42,none,match analyses with principles across mechanisms
+43,ie.inventory.reorder,reorder point from lead time demand
+44,ie.lp.nature,decide unique or multiple optimum
+45,ie.planning.sequence,average flow time by shortest processing
+46,mach.cutting.shear,minimum shear strain at zero rake
+47,mach.advanced.ecm,removal rate from gap and voltage
+48,cam.cnc.codes,match NC codes with meanings
+49,met.limits.fit,limits of a shaft from designation
+50,mfg.casting.defects,match casting accessories with purposes
+51,th.first.flow,turbine power with velocity and height
+52,app.power.rankine,specific pump work
+53,ht.radiation.exchange,irradiation on one of two plates
+54,ht.radiation.exchange,net exchange between grey plates
+55,ie.network.path,critical path duration from three times
+56,ie.network.pert,standard deviation of critical path
+57,mach.cutting.life,exponent and constant from two tests
+58,mach.cutting.life,life increase when speed is halved
+59,md.elements.gear,tangential force from power
+60,md.elements.gear,tooth stress with geometry factor

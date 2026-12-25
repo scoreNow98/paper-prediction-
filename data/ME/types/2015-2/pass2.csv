@@ -1,0 +1,56 @@
+q,type,note
+11,em.linear.eigen,eigenvalue of singular matrix
+12,em.calculus.extremum,nature of point of modulus function
+13,em.vector.divcurl,curl of field at point
+14,em.ode.laplace,transform of complex exponential
+15,em.probability.draws,at least one vendor meets specification
+16,mech.dynamics.impact,speed after elastic collision
+17,som.stress.constants,shear modulus from strain and Poisson
+18,som.vessel.thin,maximum shear stress in cylinder
+19,tom.mechanisms.mobility,degrees of freedom of planetary train
+20,vib.damped.damping,critical damping of scaled system
+21,md.failure.safety,shear yield by von Mises
+22,fm.kinematics.lines,slope of potential line
+23,app.power.concept,effects of reheat in Rankine cycle
+24,fm.control.bernoulli,validity of Bernoulli in boundary layer
+25,ht.conduction.radius,critical radius of insulation
+26,ht.convection.plate,compare thermal and velocity layer thickness
+27,app.ref.cop,Carnot heat pump COP
+28,th.properties.relations,unit of van der Waals constant
+29,app.ic.engine,shaft torque from brake power
+30,mat.structure.crystal,BCC packing factor
+31,mach.advanced.match,removal mechanism of ECM
+32,met.limits.gauge,true statement on GO NO GO
+33,cam.cnc.model,type of process planning
+34,ie.inventory.eoq,holding cost at economic quantity
+35,ie.planning.forecast,compare forecasting methods on data
+36,em.probability.draws,conditional probability of high marks
+37,em.vector.flux,flux through sphere
+38,em.ode.first,exponential decay value
+39,em.numerical.integration,trapezoidal rule on tabulated data
+40,mech.dynamics.particle,velocity under velocity dependent deceleration
+41,som.bending.moment,fixed end moment of hinged beam
+42,mech.statics.truss,truss member force
+43,som.deflection.cantilever,cantilever slope at interior point
+44,som.mohr.principal,maximum shear from plane stress
+45,tom.mechanisms.acceleration,maximum slider acceleration
+46,vib.damped.forced,steady state forced amplitude
+47,som.torsion.shaft,hollow shaft diameter for twist limit
+48,som.torsion.shaft,hollow shaft diameter for power
+49,ht.radiation.laws,temperature ratio from emissive powers
+50,fm.viscous.loss,laminar head loss scaling
+51,fm.viscous.laminar,velocity at radius in pipe
+52,ht.exchangers.ntu,outlet temperature of balanced counterflow
+53,ht.conduction.generation,surface temperature of heated rod
+54,th.first.closed,work from energy changes of system
+55,th.second.entropy,entropy change of air
+56,app.ic.diesel,order efficiencies of three cycles
+57,app.power.rankine,specific steam consumption
+58,mfg.casting.solidification,sphere versus cube solidification time
+59,mfg.forming.drawing,overall reduction of two drawing stages
+60,mat.properties.unload,thickness after elastic recovery
+61,mfg.joining.heat,current for equal heat input
+62,mach.cutting.energy,cutting power from thrust and friction
+63,mach.advanced.edm,capacitance of relaxation circuit
+64,ie.network.path,project completion time
+65,ie.planning.aggregate,monthly profit from cost data

@@ -1,0 +1,143 @@
+import csv
+import json
+import tempfile
+import unittest
+from datetime import date
+from pathlib import Path
+from unittest.mock import patch
+
+import numpy as np
+
+import likely
+from gate import types
+from gate.rules import run_final_check
+from gate.types import brier, check_types, how_often, load_seen, merge_types, passes, run_type_check, topic_only, try_type_idea, walk
+from tests.fixtures import make_exam, write
+
+TYPES = ["a.one.x", "a.one.y", "a.two.x", "b.one.x"]
+BY_TOPIC = {"a.one": ("a.one.x", "a.one.y"), "a.two": ("a.two.x",) * 2, "b.one": ("b.one.x",) * 2}
+
+
+def make_types(root: Path, exam="FIXTURE") -> None:
+    """Odd years ask a.one.x, even years a.one.y; one b.one question a paper has no type."""
+    make_exam(root / "data", exam=exam)
+    base = root / "data" / exam
+    (base / "types.json").write_text(json.dumps({"types": [{"id": t, "name": f"Name {t}", "definition": ""} for t in TYPES]}))
+    for pid in json.loads((base / "papers.json").read_text()):
+        with (base / "labels" / pid / "final.csv").open() as f:
+            rows = [(r["q"], r["page"], r["topic"]) for r in csv.DictReader(f)]
+        folder = base / "types" / pid
+        write(folder / "sheet.csv", ("q", "page", "topic"), rows)
+        labels = [(q, "none" if q == "6" else BY_TOPIC[t][int(pid[:4]) % 2 == 0]) for q, _, t in rows]
+        for name in ("pass1", "pass2", "final"):
+            write(folder / f"{name}.csv", ("q", "type"), labels)
+        write(folder / "audit.csv", ("q", "type"), labels)
+
+
+class Scores(unittest.TestCase):
+    PAST = {2007: np.array([[1, 0, 0]]), 2008: np.array([[1, 1, 0], [0, 1, 0]])}
+
+    def test_how_often_counts_papers_not_years(self):
+        np.testing.assert_allclose(how_often(self.PAST, ["a.one.x", "a.one.y", "b.one.x"]), [2.5 / 4, 2.5 / 4, 0.5 / 4])
+
+    def test_topic_only_shares_a_topics_frequency(self):
+        np.testing.assert_allclose(topic_only({2007: np.array([[1, 0, 0]])}, ["a.one.x", "a.one.y", "b.one.x"]), [0.5, 0.5, 0.25])
+
+    def test_brier_averages_types_and_papers(self):
+        self.assertAlmostEqual(brier(np.array([0.5, 0.0]), np.array([[1, 0], [1, 1]])), 1000 * (0.25 + 0 + 0.25 + 1) / 4)
+
+    def test_walk_uses_only_earlier_years(self):
+        asked = []
+        method = lambda past, ids: asked.append(tuple(past)) or np.zeros(3)
+        years = [r[0] for r in walk(self.PAST | {2009: np.array([[0, 0, 0]])}, ["x"] * 3, method)]
+        self.assertEqual((asked, years), ([(2007,), (2007, 2008)], [2008, 2009]))
+
+    def test_impossible_chances_are_refused(self):
+        for bad in (1.2, -0.1, float("nan")):
+            with self.assertRaises(ValueError):
+                walk(self.PAST, ["x"] * 3, lambda past, ids: np.array([bad, 0, 0]))
+
+
+class OnDisk(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        make_types(self.root)
+        self.folder = self.root / "data/FIXTURE/types/2008-1"
+
+    def rewrite(self, name, q, kind):
+        with (self.folder / f"{name}.csv").open() as f:
+            rows = [(r["q"], kind if r["q"] == q else r["type"]) for r in csv.DictReader(f)]
+        write(self.folder / f"{name}.csv", ("q", "type"), rows)
+
+    def test_good_labels_have_no_problems(self):
+        self.assertEqual(check_types("FIXTURE", self.root / "data"), [])
+
+    def test_each_mistake_is_caught(self):
+        for name, q, kind, words in (("final", "1", "a.one.zzz", "unknown type"), ("final", "1", "b.one.x", "another topic"),
+                                     ("audit", "1", "none", "audit"), ("final", "1", "none", "differs from the passes")):
+            before = (self.folder / f"{name}.csv").read_text()
+            self.rewrite(name, q, kind)
+            self.assertIn(words, " ".join(check_types("FIXTURE", self.root / "data")))
+            (self.folder / f"{name}.csv").write_text(before)
+
+    def test_disagreement_waits_for_a_third_reader(self):
+        self.rewrite("pass2", "1", "none")
+        self.assertEqual(merge_types(self.folder), ["1"])
+        write(self.folder / "pass3.csv", ("q", "type"), [("1", "none")])
+        self.assertEqual(merge_types(self.folder), [])
+        self.assertIn("1,none", (self.folder / "final.csv").read_text())
+
+    def test_locked_years_are_not_opened_by_default(self):
+        ids, seen = load_seen("FIXTURE", root=self.root / "data")
+        self.assertEqual((ids, max(seen)), (TYPES, 2022))
+        np.testing.assert_array_equal(seen[2008], [[0, 1, 1, 1]])
+
+    def test_idea_must_win_to_be_used_and_is_logged(self):
+        clever = lambda past, ids: np.array([0, 1, 1, 1.]) if (max(past) + 1) % 2 == 0 else np.array([1, 0, 1, 1.])
+        with patch.dict(types.IDEAS, {"clever": clever, "bad": lambda past, ids: np.full(len(ids), 0.5)}):
+            self.assertFalse(try_type_idea("FIXTURE", "bad", 2009, "c", self.root, date(2027, 1, 1)))
+            self.assertTrue(try_type_idea("FIXTURE", "clever", 2009, "c", self.root, date(2027, 1, 1)))
+            self.assertEqual(types.current("FIXTURE", self.root), "clever")
+            self.assertTrue(run_type_check("FIXTURE", self.root)["passed"])
+            with self.assertRaises(SystemExit):
+                run_type_check("FIXTURE", self.root)
+            with self.assertRaises(SystemExit):
+                try_type_idea("FIXTURE", "bad", 2009, "c", self.root, date(2027, 1, 1))
+
+    def test_baseline_does_not_pass_against_itself(self):
+        self.assertFalse(passes([1.0] * 15, [1.0] * 15))
+        out = run_type_check("FIXTURE", self.root)
+        self.assertEqual((out["passed"], out["method"]), (False, "how_often"))
+
+    def test_past_year_uses_earlier_papers_and_2023_on_waits_for_the_check(self):
+        out = likely.build("FIXTURE", 2020, self.root)
+        self.assertEqual(out["years_used"], [2007, 2019])
+        with self.assertRaisesRegex(ValueError, "locked"):
+            likely.build("FIXTURE", 2024, self.root)
+        run_final_check("FIXTURE", self.root)
+        run_type_check("FIXTURE", self.root)
+        with patch("gate.types.read_rows", side_effect=types.read_rows) as reader:
+            likely.build("FIXTURE", 2024, self.root)
+        years = [int(c.args[0].parent.name[:4]) for c in reader.call_args_list if c.args[0].parent.name[:2] == "20"]
+        self.assertEqual(max(years), 2023)
+
+    def test_removed_topics_get_no_chance_in_2027(self):
+        run_type_check("FIXTURE", self.root)
+        out = {t["id"]: t["chance"] for t in likely.build("FIXTURE", 2027, self.root)["types"]}
+        self.assertEqual(out["a.two.x"], 0)
+        past = {t["id"]: t["chance"] for t in likely.build("FIXTURE", 2024, self.root)["types"]}
+        self.assertGreater(past["a.two.x"], 0)
+
+    def test_compare_counts_what_really_appeared(self):
+        out = likely.compare(likely.build("FIXTURE", 2020, self.root), self.root)
+        self.assertEqual(out["appeared"], {"a.one.x": 0, "a.one.y": 1, "a.two.x": 1, "b.one.x": 1})
+
+    def test_failed_method_is_said(self):
+        run_type_check("FIXTURE", self.root)
+        self.assertIn("did not pass", likely.render(likely.build("FIXTURE", 2027, self.root)))
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,61 @@
+q,type,note
+1,em.linear.matrix,unknown entry of orthogonal matrix
+2,em.vector.divcurl,divergence of field at point
+3,em.ode.laplace,inverse Laplace transform
+4,em.probability.binomial,at least one head in three coins
+5,th.second.entropy,entropy change in irreversible closed process
+6,ht.convection.plate,coefficient from boundary layer temperature profile
+7,th.first.boundary,isothermal expansion work
+8,app.ref.vapour,cycle COP from enthalpies
+9,th.first.concept,work expression for reversible flow compression
+10,mech.friction.block,cable tension for impending sliding
+11,som.mohr.principal,maximum shear from principal stresses
+12,tom.mechanisms.return,centre distance from time ratio
+13,vib.damped.whirling,critical speed from static deflection
+14,md.elements.shaft,strength property for combined loading formula
+15,mat.structure.crystal,lattice points per cubic cell
+16,mach.cutting.force,reducing friction at tool chip interface
+17,mfg.casting.defects,name casting defect from cause
+18,ie.network.pert,expected activity time formula
+19,cam.cnc.model,data structure of solid models
+20,ie.planning.forecast,method that uses forecast error
+21,em.complex.analytic,harmonic conjugate of given function
+22,em.ode.first,linear first order initial value
+23,em.vector.line,integral along quarter circle arc
+24,em.calculus.extremum,shortest distance from origin to surface
+25,em.calculus.geometry,area between two parabolas
+26,em.probability.moments,standard deviation of uniform variable
+27,fm.control.bernoulli,maximum discharge without cavitation in reducer
+28,ht.exchangers.ntu,outlet temperature from effectiveness relation
+29,app.ic.otto,mean effective pressure
+30,th.second.carnot,heat pump output driven by engine
+31,fm.kinematics.continuity,incompressible and irrotational velocity fields
+32,fm.viscous.loss,pumping power from Darcy friction
+33,ht.conduction.wall,interface temperature of composite wall
+34,fm.viscous.laminar,mean velocity of pipe profile
+35,som.torsion.shaft,maximum shear stress in fixed shaft
+36,tom.gears.epicyclic,arm speed with fixed ring
+37,md.fatigue.criterion,Soderberg safety factor
+38,vib.free.spring,resonance speed of sprung engine
+39,vib.damped.damping,damping ratio and damped frequency
+40,som.deflection.frame,deflection of L frame
+41,mech.dynamics.torque,hinge reaction of struck rod
+42,tom.mechanisms.mobility,match analysis tasks with methods
+43,ie.inventory.reorder,reorder point from lead time
+44,ie.lp.nature,nature of optimal solution
+45,ie.planning.sequence,average flow time by SPT
+46,mach.cutting.shear,minimum shear strain at zero rake
+47,mach.advanced.ecm,removal rate from voltage and gap
+48,cam.cnc.codes,match NC codes
+49,met.limits.fit,shaft limits from tolerance formulae
+50,mfg.casting.defects,match mould elements to functions
+51,th.first.flow,turbine power from energy balance
+52,app.power.rankine,pump specific work
+53,ht.radiation.exchange,irradiation on plate between surfaces
+54,ht.radiation.exchange,net exchange between grey plates
+55,ie.network.path,critical path duration
+56,ie.network.pert,standard deviation of critical path
+57,mach.cutting.life,Taylor exponent and constant
+58,mach.cutting.life,life increase at half speed
+59,md.elements.gear,tangential tooth force
+60,md.elements.gear,allowable tooth bending stress

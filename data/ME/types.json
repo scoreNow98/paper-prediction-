@@ -1,0 +1,1080 @@
+{
+ "written_from": "2007-2022",
+ "types": [
+  {
+   "id": "em.linear.eigen",
+   "name": "Eigenvalues or eigenvectors",
+   "definition": "find, count or use eigenvalues or eigenvectors, including through trace or determinant"
+  },
+  {
+   "id": "em.linear.system",
+   "name": "Solutions of a linear system",
+   "definition": "solve linear equations, decide how many solutions, consistency, or rank and linear dependence"
+  },
+  {
+   "id": "em.linear.matrix",
+   "name": "Matrix and determinant properties",
+   "definition": "symmetric, orthogonal or inverse matrices, determinant rules, matrix products; not eigenvalues or systems"
+  },
+  {
+   "id": "em.calculus.limit",
+   "name": "Limit of a function",
+   "definition": "evaluate a limit, or find a constant that makes a limit finite"
+  },
+  {
+   "id": "em.calculus.extremum",
+   "name": "Maximum, minimum or stationary point",
+   "definition": "find or classify extrema, or the shortest distance or least value of a function"
+  },
+  {
+   "id": "em.calculus.integral",
+   "name": "Definite, double or improper integral",
+   "definition": "evaluate an integral or change its order; not an area, length or volume"
+  },
+  {
+   "id": "em.calculus.geometry",
+   "name": "Area, arc length, surface or volume by integration",
+   "definition": "a geometric quantity found by integrating"
+  },
+  {
+   "id": "em.calculus.continuity",
+   "name": "Continuity, differentiability or mean value theorem",
+   "definition": "decide continuity or differentiability, or apply a mean value theorem"
+  },
+  {
+   "id": "em.calculus.series",
+   "name": "Taylor or Fourier series",
+   "definition": "a coefficient, term or form of a series"
+  },
+  {
+   "id": "em.vector.divcurl",
+   "name": "Divergence or curl of a field",
+   "definition": "compute divergence or curl, or use an identity of them"
+  },
+  {
+   "id": "em.vector.gradient",
+   "name": "Gradient, directional derivative or unit normal",
+   "definition": "quantities found from the gradient of a scalar"
+  },
+  {
+   "id": "em.vector.line",
+   "name": "Line integral around or along a curve",
+   "definition": "evaluate a line integral, directly or by Green or Stokes theorem"
+  },
+  {
+   "id": "em.vector.flux",
+   "name": "Flux or surface integral",
+   "definition": "evaluate a surface integral, usually by the divergence theorem"
+  },
+  {
+   "id": "em.vector.algebra",
+   "name": "Dot, cross or triple product of vectors",
+   "definition": "vector algebra, including triangle area and components"
+  },
+  {
+   "id": "em.ode.first",
+   "name": "Solve a first order differential equation",
+   "definition": "separable, linear, exact or substitution"
+  },
+  {
+   "id": "em.ode.second",
+   "name": "Solve a second order differential equation",
+   "definition": "initial or boundary value problem, constant coefficient or Euler type"
+  },
+  {
+   "id": "em.ode.laplace",
+   "name": "Laplace transform or its inverse",
+   "definition": "transform, inverse, or its use to solve an equation"
+  },
+  {
+   "id": "em.ode.classify",
+   "name": "Order, linearity or type of an equation",
+   "definition": "classify or name an ordinary or partial differential equation"
+  },
+  {
+   "id": "em.ode.pde",
+   "name": "Solve a partial differential equation",
+   "definition": "solution of the wave, heat or Laplace equation"
+  },
+  {
+   "id": "em.complex.analytic",
+   "name": "Analytic functions and harmonic conjugates",
+   "definition": "Cauchy-Riemann conditions, constants for analyticity, harmonic conjugate"
+  },
+  {
+   "id": "em.complex.contour",
+   "name": "Contour integral or residue",
+   "definition": "integrate in the complex plane"
+  },
+  {
+   "id": "em.complex.number",
+   "name": "Complex number arithmetic",
+   "definition": "modulus, argument, product or power"
+  },
+  {
+   "id": "em.probability.draws",
+   "name": "Chance by counting or conditional probability",
+   "definition": "draws, cards, people, conditional or independent events whose trials are not identical"
+  },
+  {
+   "id": "em.probability.binomial",
+   "name": "Repeated trials and the binomial distribution",
+   "definition": "coins, dice or defectives over identical independent trials, including at least one"
+  },
+  {
+   "id": "em.probability.normal",
+   "name": "Normal distribution",
+   "definition": "areas, parameters or sums of normal variables"
+  },
+  {
+   "id": "em.probability.poisson",
+   "name": "Poisson or exponential distribution",
+   "definition": "event counts or gaps between events"
+  },
+  {
+   "id": "em.probability.moments",
+   "name": "Mean, variance, mode or correlation",
+   "definition": "expected value, spread or sample statistics of other distributions or data"
+  },
+  {
+   "id": "em.numerical.integration",
+   "name": "Trapezoidal or Simpson rule",
+   "definition": "value, error or exactness of numerical integration"
+  },
+  {
+   "id": "em.numerical.root",
+   "name": "Newton-Raphson or other root finding",
+   "definition": "iterate towards a root of an equation"
+  },
+  {
+   "id": "em.numerical.step",
+   "name": "Numerical solution of differential or linear equations",
+   "definition": "Euler, Runge-Kutta, finite difference, Gauss-Seidel"
+  },
+  {
+   "id": "mech.statics.truss",
+   "name": "Member force in a truss or pin-jointed frame",
+   "definition": "force, zero-force members or determinacy"
+  },
+  {
+   "id": "mech.statics.balance",
+   "name": "Equilibrium of a body on supports, strings or contacts",
+   "definition": "reactions, tensions or free body diagram of a body that is not a truss"
+  },
+  {
+   "id": "mech.friction.block",
+   "name": "Friction on a block or body about to slip or tip",
+   "definition": "friction force, coefficient, limiting load"
+  },
+  {
+   "id": "mech.friction.rope",
+   "name": "Rope, belt or screw friction",
+   "definition": "belt friction over a pulley, screw efficiency, wedge"
+  },
+  {
+   "id": "mech.dynamics.rigid",
+   "name": "Velocity or acceleration of a rigid link or rod",
+   "definition": "end velocities, relative velocity, constrained rod"
+  },
+  {
+   "id": "mech.dynamics.rolling",
+   "name": "Rolling wheel, disc or ring",
+   "definition": "contact or top point motion, rolling downhill, pure rolling"
+  },
+  {
+   "id": "mech.dynamics.impact",
+   "name": "Impact and momentum",
+   "definition": "collisions, restitution, impulse, conservation of momentum or angular momentum"
+  },
+  {
+   "id": "mech.dynamics.energy",
+   "name": "Work and energy of a moving body",
+   "definition": "speed, distance or energy by the work-energy principle"
+  },
+  {
+   "id": "mech.dynamics.particle",
+   "name": "Motion of a particle",
+   "definition": "kinematics or Newton's second law for a particle or connected weights"
+  },
+  {
+   "id": "mech.dynamics.torque",
+   "name": "Rotation of a rigid body under forces",
+   "definition": "angular acceleration, reactions of an accelerating or pivoted body"
+  },
+  {
+   "id": "som.stress.thermal",
+   "name": "Thermal stress or expansion",
+   "definition": "stress or strain from temperature change"
+  },
+  {
+   "id": "som.stress.constants",
+   "name": "Relations between elastic constants",
+   "definition": "Poisson ratio, E, G, K, volume or lateral strain"
+  },
+  {
+   "id": "som.stress.axial",
+   "name": "Axial stress or extension of a bar",
+   "definition": "bars with loads, steps, varying modulus or own weight, statically indeterminate bars"
+  },
+  {
+   "id": "som.mohr.principal",
+   "name": "Principal or maximum shear stress",
+   "definition": "from plane stress components or Mohr circle"
+  },
+  {
+   "id": "som.mohr.rotate",
+   "name": "Stress or strain on a rotated plane",
+   "definition": "components on an inclined plane or after axis rotation"
+  },
+  {
+   "id": "som.vessel.thin",
+   "name": "Stress or strain in a thin pressure vessel",
+   "definition": "hoop, longitudinal or shear stress, thickness, volume or size change"
+  },
+  {
+   "id": "som.bending.stress",
+   "name": "Bending or shear stress in a beam",
+   "definition": "maximum stress, stress ratio, curvature, combined axial load"
+  },
+  {
+   "id": "som.bending.moment",
+   "name": "Reactions, shear force or bending moment",
+   "definition": "value or location in a beam or frame"
+  },
+  {
+   "id": "som.bending.section",
+   "name": "Second moment of area or section modulus",
+   "definition": "property of a cross section"
+  },
+  {
+   "id": "som.deflection.cantilever",
+   "name": "Deflection or slope of a cantilever",
+   "definition": "tip or other point under any load"
+  },
+  {
+   "id": "som.deflection.indeterminate",
+   "name": "Propped or statically indeterminate beam",
+   "definition": "redundant reaction found through deflection"
+  },
+  {
+   "id": "som.deflection.frame",
+   "name": "Deflection of other beams or frames, or strain energy",
+   "definition": "L-shaped frames, simply supported beams, bending strain energy"
+  },
+  {
+   "id": "som.torsion.shaft",
+   "name": "Shear stress or strength of a shaft",
+   "definition": "shear stress, or torque or diameter set by a stress limit, including clamped, stepped or composite shafts when a stress is asked"
+  },
+  {
+   "id": "som.torsion.twist",
+   "name": "Twist or torsional stiffness of a shaft",
+   "definition": "angle of twist, stiffness or strain energy, or a diameter set by a twist limit"
+  },
+  {
+   "id": "som.columns.euler",
+   "name": "Euler buckling load",
+   "definition": "critical load, end conditions, slenderness, safety factor or size"
+  },
+  {
+   "id": "som.columns.thermal",
+   "name": "Buckling caused by temperature rise",
+   "definition": "critical temperature change of a restrained column"
+  },
+  {
+   "id": "tom.mechanisms.mobility",
+   "name": "Degrees of freedom, inversions or Grashof condition",
+   "definition": "mobility count, kinematic pairs, inversions, which link rotates fully, statements about linkages"
+  },
+  {
+   "id": "tom.mechanisms.velocity",
+   "name": "Velocity in a linkage",
+   "definition": "angular or sliding speed in four-bar, slider-crank or similar"
+  },
+  {
+   "id": "tom.mechanisms.acceleration",
+   "name": "Acceleration in a linkage, including Coriolis",
+   "definition": "slider or link acceleration"
+  },
+  {
+   "id": "tom.mechanisms.return",
+   "name": "Quick return ratio",
+   "definition": "ratio, crank length or centre distance of a quick return mechanism"
+  },
+  {
+   "id": "tom.mechanisms.cam",
+   "name": "Cam and follower",
+   "definition": "motion, displacement, base or pitch circle"
+  },
+  {
+   "id": "tom.gears.epicyclic",
+   "name": "Epicyclic gear train",
+   "definition": "speed or torque with a moving arm or planets"
+  },
+  {
+   "id": "tom.gears.train",
+   "name": "Simple or compound gear train",
+   "definition": "speed, torque or centre distance with fixed axes"
+  },
+  {
+   "id": "tom.gears.geometry",
+   "name": "Gear tooth geometry, interference and gear types",
+   "definition": "contact ratio, pitch, minimum teeth, naming gears"
+  },
+  {
+   "id": "tom.dynamics.flywheel",
+   "name": "Flywheel inertia or energy fluctuation",
+   "definition": "from speed fluctuation or turning moment"
+  },
+  {
+   "id": "tom.dynamics.gyro",
+   "name": "Gyroscopic couple",
+   "definition": "magnitude, direction or bearing reaction"
+  },
+  {
+   "id": "tom.dynamics.crank",
+   "name": "Crank torque or slider force",
+   "definition": "dynamic or static force analysis of an engine mechanism"
+  },
+  {
+   "id": "tom.dynamics.governor",
+   "name": "Governor",
+   "definition": "height, speed or stability"
+  },
+  {
+   "id": "tom.balancing.rotating",
+   "name": "Balancing of rotating masses",
+   "definition": "balance mass, radius, angle or bearing reaction"
+  },
+  {
+   "id": "tom.balancing.reciprocating",
+   "name": "Balancing of reciprocating masses",
+   "definition": "primary, secondary or partial balance"
+  },
+  {
+   "id": "vib.free.spring",
+   "name": "Natural frequency of a mass on springs",
+   "definition": "the mass only translates: springs in series or parallel, static deflection, buoyancy"
+  },
+  {
+   "id": "vib.free.rod",
+   "name": "Natural frequency of a rotating or rolling body",
+   "definition": "a rod, pendulum, disc or pulley with inertia that turns or rolls"
+  },
+  {
+   "id": "vib.damped.damping",
+   "name": "Damping ratio, critical damping or decay",
+   "definition": "coefficient, damped frequency, logarithmic decrement"
+  },
+  {
+   "id": "vib.damped.forced",
+   "name": "Amplitude or phase in forced vibration",
+   "definition": "steady response, magnification, resonance"
+  },
+  {
+   "id": "vib.damped.isolation",
+   "name": "Transmissibility and isolation",
+   "definition": "force or motion transmitted to a base"
+  },
+  {
+   "id": "vib.damped.whirling",
+   "name": "Critical speed of a shaft",
+   "definition": "whirling"
+  },
+  {
+   "id": "md.failure.safety",
+   "name": "Safety factor or yield load by a failure theory",
+   "definition": "apply von Mises, Tresca or similar to numbers"
+  },
+  {
+   "id": "md.failure.concept",
+   "name": "Compare or identify failure theories",
+   "definition": "loci, statements or suitability"
+  },
+  {
+   "id": "md.fatigue.criterion",
+   "name": "Goodman or Soderberg design",
+   "definition": "size or safety factor under mean and alternating stress"
+  },
+  {
+   "id": "md.fatigue.sn",
+   "name": "S-N curve or cycles to failure",
+   "definition": "life or stress from the S-N line, Miner's rule"
+  },
+  {
+   "id": "md.fatigue.concept",
+   "name": "Stress amplitude, ratio or factors affecting fatigue",
+   "definition": "definitions, endurance limit factors, ways to raise strength"
+  },
+  {
+   "id": "md.joints.eccentric",
+   "name": "Eccentrically loaded bolts or rivets",
+   "definition": "resultant shear on a fastener group"
+  },
+  {
+   "id": "md.joints.direct",
+   "name": "Bolt or rivet joint in direct load",
+   "definition": "shear, crushing, tearing, preload or bolt stiffness"
+  },
+  {
+   "id": "md.joints.weld",
+   "name": "Strength or size of a weld",
+   "definition": "fillet or butt weld load"
+  },
+  {
+   "id": "md.bearings.rolling",
+   "name": "Life or load of a rolling bearing",
+   "definition": "load-life relation, bearing choice"
+  },
+  {
+   "id": "md.bearings.journal",
+   "name": "Journal bearing",
+   "definition": "Sommerfeld number, friction loss"
+  },
+  {
+   "id": "md.clutch.clutch",
+   "name": "Clutch torque",
+   "definition": "uniform pressure or wear"
+  },
+  {
+   "id": "md.clutch.shoe",
+   "name": "Shoe or block brake",
+   "definition": "torque, force or self energizing"
+  },
+  {
+   "id": "md.clutch.band",
+   "name": "Band brake",
+   "definition": "tension or torque"
+  },
+  {
+   "id": "md.elements.gear",
+   "name": "Tooth force or bending stress of a gear",
+   "definition": "tangential, radial or total force, Lewis equation"
+  },
+  {
+   "id": "md.elements.spring",
+   "name": "Helical spring",
+   "definition": "stiffness or shear stress"
+  },
+  {
+   "id": "md.elements.shaft",
+   "name": "Shaft size under bending and torsion",
+   "definition": "diameter or stresses of a shaft"
+  },
+  {
+   "id": "fm.statics.pressure",
+   "name": "Manometer or hydrostatic pressure",
+   "definition": "pressure at a depth, bubbles, atmosphere"
+  },
+  {
+   "id": "fm.statics.gate",
+   "name": "Hydrostatic force on a gate or surface",
+   "definition": "force, moment or balancing weight"
+  },
+  {
+   "id": "fm.statics.buoyancy",
+   "name": "Buoyancy and stability of floating bodies",
+   "definition": "depth of floating, lift, metacentre"
+  },
+  {
+   "id": "fm.kinematics.continuity",
+   "name": "Continuity or irrotationality of a velocity field",
+   "definition": "constants or components that satisfy a condition, vorticity"
+  },
+  {
+   "id": "fm.kinematics.acceleration",
+   "name": "Acceleration of a fluid particle",
+   "definition": "local, convective or material derivative"
+  },
+  {
+   "id": "fm.kinematics.lines",
+   "name": "Streamlines, stream function or potential",
+   "definition": "slope, equation, flow rate or classification of flow"
+  },
+  {
+   "id": "fm.control.bernoulli",
+   "name": "Bernoulli flow in pipes, nozzles or tanks",
+   "definition": "speed, pressure, siphon, tank discharge or draining"
+  },
+  {
+   "id": "fm.control.meter",
+   "name": "Pitot tube or venturimeter",
+   "definition": "velocity or head from a flow meter"
+  },
+  {
+   "id": "fm.control.jet",
+   "name": "Force of a jet or flow on a body",
+   "definition": "momentum or angular momentum balance"
+  },
+  {
+   "id": "fm.control.mass",
+   "name": "Mass balance on a control volume",
+   "definition": "velocity or flow from continuity alone"
+  },
+  {
+   "id": "fm.viscous.laminar",
+   "name": "Laminar flow in a pipe or duct",
+   "definition": "velocity profile, wall shear, pressure drop, friction factor or head loss when the flow is stated or found to be laminar"
+  },
+  {
+   "id": "fm.viscous.loss",
+   "name": "Friction head loss or pumping power",
+   "definition": "Darcy equation with a given or turbulent friction factor, pumping power, series or parallel pipes, developing flow"
+  },
+  {
+   "id": "fm.viscous.couette",
+   "name": "Couette flow between plates",
+   "definition": "shear stress, force or speed in a thin film"
+  },
+  {
+   "id": "fm.viscous.turbulence",
+   "name": "Reynolds number or features of turbulent flow",
+   "definition": "flow regime, turbulence statements"
+  },
+  {
+   "id": "fm.boundary.layer",
+   "name": "Boundary layer thickness or wall shear on a plate",
+   "definition": "growth, displacement thickness, plate drag"
+  },
+  {
+   "id": "fm.boundary.drag",
+   "name": "Drag or terminal velocity of a body",
+   "definition": "drag coefficient, power, falling sphere"
+  },
+  {
+   "id": "fm.dimensional.model",
+   "name": "Model testing by similarity",
+   "definition": "prototype value from a model"
+  },
+  {
+   "id": "fm.dimensional.groups",
+   "name": "Dimensionless groups",
+   "definition": "number, name or meaning of groups"
+  },
+  {
+   "id": "fm.compressible.nozzle",
+   "name": "Flow in a nozzle or diffuser",
+   "definition": "choking, exit state, mass flow, area change"
+  },
+  {
+   "id": "fm.compressible.stagnation",
+   "name": "Mach number or stagnation state",
+   "definition": "speed of sound, stagnation temperature or pressure, shocks"
+  },
+  {
+   "id": "ht.conduction.wall",
+   "name": "Heat flow or temperature in a plane or composite wall",
+   "definition": "series resistances, convection at the surface, conductivity from flux"
+  },
+  {
+   "id": "ht.conduction.generation",
+   "name": "Conduction with heat generation",
+   "definition": "peak or surface temperature"
+  },
+  {
+   "id": "ht.conduction.radius",
+   "name": "Critical radius of insulation or radial conduction",
+   "definition": "insulated wire or pipe, cylinder or sphere resistance"
+  },
+  {
+   "id": "ht.conduction.fin",
+   "name": "Fins",
+   "definition": "heat loss, efficiency, effectiveness"
+  },
+  {
+   "id": "ht.transient.lumped",
+   "name": "Lumped cooling or heating",
+   "definition": "time, temperature or coefficient"
+  },
+  {
+   "id": "ht.transient.numbers",
+   "name": "Biot or Fourier number",
+   "definition": "meaning, or time by equal Fourier number"
+  },
+  {
+   "id": "ht.convection.tube",
+   "name": "Heat transfer in tube flow",
+   "definition": "outlet, bulk or wall temperature, developed flow"
+  },
+  {
+   "id": "ht.convection.plate",
+   "name": "Thermal boundary layer or coefficient on a surface",
+   "definition": "thickness ratio, profile slope, coefficient against speed or length"
+  },
+  {
+   "id": "ht.convection.numbers",
+   "name": "Dimensionless numbers of convection",
+   "definition": "meaning or relation of Nusselt, Prandtl, Grashof, Stanton"
+  },
+  {
+   "id": "ht.exchangers.lmtd",
+   "name": "Exchanger by log mean temperature difference",
+   "definition": "LMTD, area or duty"
+  },
+  {
+   "id": "ht.exchangers.ntu",
+   "name": "Exchanger by effectiveness or NTU",
+   "definition": "effectiveness, outlet temperature or maximum heat transfer"
+  },
+  {
+   "id": "ht.radiation.view",
+   "name": "View factor",
+   "definition": "value by geometry, reciprocity or summation"
+  },
+  {
+   "id": "ht.radiation.exchange",
+   "name": "Net radiation exchange between surfaces",
+   "definition": "grey plates, shields, furnaces"
+  },
+  {
+   "id": "ht.radiation.laws",
+   "name": "Black body laws and surface properties",
+   "definition": "Stefan-Boltzmann, Wien, emissivity, absorbed solar flux"
+  },
+  {
+   "id": "th.first.flow",
+   "name": "Steady flow energy balance",
+   "definition": "turbine, nozzle, heater or mixing"
+  },
+  {
+   "id": "th.first.boundary",
+   "name": "Boundary work in a closed system",
+   "definition": "isothermal, polytropic, piston and spring, pV area"
+  },
+  {
+   "id": "th.first.closed",
+   "name": "First law for a closed system or tank",
+   "definition": "stirring, heating, free expansion, filling a tank"
+  },
+  {
+   "id": "th.first.concept",
+   "name": "Statements on heat, work and energy",
+   "definition": "path functions, sign conventions, or when a work or heat expression is valid; no numbers"
+  },
+  {
+   "id": "th.second.entropy",
+   "name": "Entropy change of a gas or substance",
+   "definition": "between two states or in a process"
+  },
+  {
+   "id": "th.second.generation",
+   "name": "Entropy generation, irreversibility or available energy",
+   "definition": "lost work, exergy, universe entropy"
+  },
+  {
+   "id": "th.second.carnot",
+   "name": "Reversible engines and heat pumps",
+   "definition": "Carnot limits, several reservoirs, Clausius inequality"
+  },
+  {
+   "id": "th.properties.ideal",
+   "name": "Ideal gas relations",
+   "definition": "mass, pressure, volume, internal energy or enthalpy"
+  },
+  {
+   "id": "th.properties.steam",
+   "name": "Wet steam and phase change",
+   "definition": "dryness, saturation, critical and triple points, Clapeyron"
+  },
+  {
+   "id": "th.properties.relations",
+   "name": "Property relations and real gases",
+   "definition": "Maxwell, Joule-Thomson, van der Waals, compressibility, slopes on charts"
+  },
+  {
+   "id": "app.power.rankine",
+   "name": "Rankine cycle work or efficiency",
+   "definition": "heat, work, steam consumption, including reheat"
+  },
+  {
+   "id": "app.power.regeneration",
+   "name": "Regeneration and feedwater heaters",
+   "definition": "bleed fraction, heater balance"
+  },
+  {
+   "id": "app.power.brayton",
+   "name": "Brayton cycle",
+   "definition": "work, efficiency, temperatures, intercooling"
+  },
+  {
+   "id": "app.power.concept",
+   "name": "Statements comparing power cycles",
+   "definition": "effects of reheat or regeneration, plant comparison"
+  },
+  {
+   "id": "app.ic.otto",
+   "name": "Otto cycle",
+   "definition": "efficiency, temperatures, pressure or work"
+  },
+  {
+   "id": "app.ic.diesel",
+   "name": "Diesel or dual cycle, or comparing cycles",
+   "definition": "efficiency, cut-off, mean effective pressure, or ranking Otto, Diesel and dual cycles"
+  },
+  {
+   "id": "app.ic.engine",
+   "name": "Engine size, torque or brake power",
+   "definition": "torque, brake power, swept volume or efficiency of a real engine, even if it runs on a named cycle"
+  },
+  {
+   "id": "app.ref.vapour",
+   "name": "Vapour compression cycle",
+   "definition": "COP, capacity, compressor power or states"
+  },
+  {
+   "id": "app.ref.cop",
+   "name": "COP of a refrigerator or heat pump",
+   "definition": "from heat, work or reservoir temperatures"
+  },
+  {
+   "id": "app.psych.humidity",
+   "name": "Relative or specific humidity",
+   "definition": "humidity from pressures or temperatures"
+  },
+  {
+   "id": "app.psych.process",
+   "name": "Air conditioning process",
+   "definition": "cooling coil, washer, heating moist air, condensate"
+  },
+  {
+   "id": "app.turbo.velocity",
+   "name": "Velocity triangles, degree of reaction or blade work",
+   "definition": "turbine or pump stage from blade angles or speeds"
+  },
+  {
+   "id": "app.turbo.pelton",
+   "name": "Pelton wheel",
+   "definition": "torque, power or best bucket speed"
+  },
+  {
+   "id": "app.turbo.specific",
+   "name": "Specific speed or model turbine",
+   "definition": "speed or power at another head or size"
+  },
+  {
+   "id": "app.turbo.classify",
+   "name": "Choosing or ordering hydraulic machines",
+   "definition": "types, features, cavitation"
+  },
+  {
+   "id": "app.turbo.efficiency",
+   "name": "Isentropic efficiency of a turbine, compressor or pump",
+   "definition": "work or exit temperature"
+  },
+  {
+   "id": "mat.structure.crystal",
+   "name": "Crystal structure",
+   "definition": "cell type, atoms per cell, packing factor, slip systems"
+  },
+  {
+   "id": "mat.structure.phase",
+   "name": "Phase diagram and lever rule",
+   "definition": "phase fractions, reactions, naming steels and irons"
+  },
+  {
+   "id": "mat.structure.treatment",
+   "name": "Heat treatment and hardenability",
+   "definition": "purpose, effect or matching of treatments"
+  },
+  {
+   "id": "mat.properties.strain",
+   "name": "True stress and strain",
+   "definition": "convert, add or hardening law"
+  },
+  {
+   "id": "mat.properties.curve",
+   "name": "Stress-strain curve and its properties",
+   "definition": "toughness, ultimate strength, brittle and ductile curves"
+  },
+  {
+   "id": "mat.properties.unload",
+   "name": "Elastic recovery and reloading",
+   "definition": "strain or yield stress after unloading"
+  },
+  {
+   "id": "mfg.casting.solidification",
+   "name": "Solidification time",
+   "definition": "Chvorinov's rule, comparing shapes"
+  },
+  {
+   "id": "mfg.casting.riser",
+   "name": "Riser design and shrinkage",
+   "definition": "size, modulus, allowance or volume supplied"
+  },
+  {
+   "id": "mfg.casting.gating",
+   "name": "Gating, sprue and filling time",
+   "definition": "sprue area, metal speed, ratio, element names"
+  },
+  {
+   "id": "mfg.casting.defects",
+   "name": "Casting defects and practice",
+   "definition": "defects, causes, moulds, patterns, process choice"
+  },
+  {
+   "id": "mfg.forming.draft",
+   "name": "Bite angle or maximum draft in rolling",
+   "definition": "friction, contact length, least thickness"
+  },
+  {
+   "id": "mfg.forming.rolling",
+   "name": "Rolling force, power or exit speed",
+   "definition": "loads and volume constancy in rolling"
+  },
+  {
+   "id": "mfg.forming.drawing",
+   "name": "Wire drawing, extrusion or forging",
+   "definition": "stress, force, reduction or diameter"
+  },
+  {
+   "id": "mfg.forming.match",
+   "name": "Match forming processes, products or defects",
+   "definition": "which process, stress state"
+  },
+  {
+   "id": "mfg.sheet.force",
+   "name": "Blanking or punching force",
+   "definition": "force, energy, inclined shear"
+  },
+  {
+   "id": "mfg.sheet.size",
+   "name": "Blank, punch or clearance size",
+   "definition": "cup blank, punch and die sizes, scrap, clearance"
+  },
+  {
+   "id": "mfg.sheet.defects",
+   "name": "Sheet working defects and stress states",
+   "definition": "wrinkling, matching operations"
+  },
+  {
+   "id": "mfg.joining.heat",
+   "name": "Heat input or welding speed in arc welding",
+   "definition": "heat per length, melting efficiency, wire feed, bead area"
+  },
+  {
+   "id": "mfg.joining.spot",
+   "name": "Resistance welding",
+   "definition": "nugget size, heat or efficiency"
+  },
+  {
+   "id": "mfg.joining.arc",
+   "name": "Arc power source characteristic",
+   "definition": "voltage, current, maximum power"
+  },
+  {
+   "id": "mfg.joining.process",
+   "name": "Identify or rank welding processes",
+   "definition": "features, temperatures, heat affected zone"
+  },
+  {
+   "id": "mach.cutting.shear",
+   "name": "Shear angle or shear strain from chip thickness",
+   "definition": "orthogonal cutting geometry"
+  },
+  {
+   "id": "mach.cutting.force",
+   "name": "Cutting force, friction or shear strength",
+   "definition": "Merchant circle and force relations"
+  },
+  {
+   "id": "mach.cutting.life",
+   "name": "Tool life by Taylor's equation",
+   "definition": "life, exponent, constant or speed"
+  },
+  {
+   "id": "mach.cutting.economy",
+   "name": "Best or break-even cutting speed",
+   "definition": "minimum cost, maximum production, comparing two tools"
+  },
+  {
+   "id": "mach.cutting.energy",
+   "name": "Cutting power or specific cutting energy",
+   "definition": "power, pressure or energy share"
+  },
+  {
+   "id": "mach.cutting.finish",
+   "name": "Tool geometry, wear or surface roughness",
+   "definition": "roughness from feed and angles, or statements on rake, edge angles and wear, with no force asked"
+  },
+  {
+   "id": "mach.tools.time",
+   "name": "Machining time",
+   "definition": "turning, drilling, milling or shaping time, approach and feed rate"
+  },
+  {
+   "id": "mach.tools.removal",
+   "name": "Material removal rate or power from it",
+   "definition": "conventional machining"
+  },
+  {
+   "id": "mach.tools.select",
+   "name": "Choice of machine tool or operation",
+   "definition": "gear cutting, thread cutting, surfaces, holding work, sequence"
+  },
+  {
+   "id": "mach.advanced.ecm",
+   "name": "Electrochemical machining rate",
+   "definition": "removal rate, current, feed, gap"
+  },
+  {
+   "id": "mach.advanced.edm",
+   "name": "Electro-discharge machining",
+   "definition": "spark energy, removal, wear, circuit"
+  },
+  {
+   "id": "mach.advanced.match",
+   "name": "Choose or match non-traditional processes",
+   "definition": "mechanism, features, suitability"
+  },
+  {
+   "id": "mach.advanced.usm",
+   "name": "Ultrasonic or abrasive jet machining",
+   "definition": "effect of parameters, statements"
+  },
+  {
+   "id": "mach.advanced.grinding",
+   "name": "Grinding",
+   "definition": "ratio, energy, force, wheel choice"
+  },
+  {
+   "id": "met.limits.fit",
+   "name": "Clearance, interference or allowance of a fit",
+   "definition": "sizes from tolerances, fit type, tolerance stack"
+  },
+  {
+   "id": "met.limits.gauge",
+   "name": "GO and NO GO gauge",
+   "definition": "size or purpose"
+  },
+  {
+   "id": "met.measure.geometry",
+   "name": "Angle, taper or diameter by balls, rollers or sine bar",
+   "definition": "indirect measurement, including thread wires"
+  },
+  {
+   "id": "met.measure.roughness",
+   "name": "Surface roughness",
+   "definition": "average value or symbol"
+  },
+  {
+   "id": "met.measure.instrument",
+   "name": "Choice of measuring instrument or optical method",
+   "definition": "flatness, alignment, interference fringes"
+  },
+  {
+   "id": "cam.cnc.codes",
+   "name": "G and M codes or part program",
+   "definition": "meaning, arcs, coordinates"
+  },
+  {
+   "id": "cam.cnc.drive",
+   "name": "CNC drives, stepper motors and interpolators",
+   "definition": "pulse rate, resolution, backlash, role of parts"
+  },
+  {
+   "id": "cam.cnc.transform",
+   "name": "Rotate, reflect or translate a point",
+   "definition": "geometric transformation"
+  },
+  {
+   "id": "cam.cnc.model",
+   "name": "Solid modelling, surfaces and process planning",
+   "definition": "CAD model types, CAPP"
+  },
+  {
+   "id": "cam.additive.match",
+   "name": "Additive processes and their feedstock",
+   "definition": "match or identify"
+  },
+  {
+   "id": "ie.lp.solve",
+   "name": "Optimum of a linear programme",
+   "definition": "best product mix or objective, graphical or simplex"
+  },
+  {
+   "id": "ie.lp.nature",
+   "name": "Nature of the solution of a linear programme",
+   "definition": "unique, infinite, unbounded or infeasible"
+  },
+  {
+   "id": "ie.lp.dual",
+   "name": "Dual or shadow price",
+   "definition": "write a dual, price of a resource"
+  },
+  {
+   "id": "ie.lp.transport",
+   "name": "Transportation or assignment problem",
+   "definition": "cost, allocations, variable count"
+  },
+  {
+   "id": "ie.network.path",
+   "name": "Critical path or project duration",
+   "definition": "from activities or precedence"
+  },
+  {
+   "id": "ie.network.float",
+   "name": "Float or slack of an activity",
+   "definition": "latest or earliest times"
+  },
+  {
+   "id": "ie.network.pert",
+   "name": "PERT time, variance or probability",
+   "definition": "expected time, deviation, chance of completion"
+  },
+  {
+   "id": "ie.network.crash",
+   "name": "Project crashing",
+   "definition": "cost slope or least cost"
+  },
+  {
+   "id": "ie.network.graph",
+   "name": "Shortest path or spanning tree",
+   "definition": "route or tree in a network"
+  },
+  {
+   "id": "ie.queue.single",
+   "name": "Waiting time or number in a single server queue",
+   "definition": "M/M/1 results, idle time, service rate"
+  },
+  {
+   "id": "ie.queue.concept",
+   "name": "Little's law, arrivals and notation",
+   "definition": "relations or distributions"
+  },
+  {
+   "id": "ie.inventory.eoq",
+   "name": "Economic order quantity",
+   "definition": "basic model with instant supply: quantity, cost, orders per year or cycle time, and comparing suppliers or policies by it"
+  },
+  {
+   "id": "ie.inventory.variant",
+   "name": "Production, discount or backorder models",
+   "definition": "finite rate, price breaks, planned shortage"
+  },
+  {
+   "id": "ie.inventory.reorder",
+   "name": "Reorder level or safety stock",
+   "definition": "lead time demand"
+  },
+  {
+   "id": "ie.planning.forecast",
+   "name": "Demand forecast",
+   "definition": "moving average, exponential smoothing, error measures"
+  },
+  {
+   "id": "ie.planning.sequence",
+   "name": "Job sequencing",
+   "definition": "shortest processing time, due dates, two machine makespan"
+  },
+  {
+   "id": "ie.planning.mrp",
+   "name": "Material requirements and lot sizing",
+   "definition": "product structure, lot rules, just in time"
+  },
+  {
+   "id": "ie.planning.aggregate",
+   "name": "Aggregate planning, break-even and layout",
+   "definition": "capacity plan, process cost, layout type"
+  }
+ ]
+}
