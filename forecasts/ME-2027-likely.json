@@ -1,0 +1,1313 @@
+{
+ "exam": "ME",
+ "year": 2027,
+ "status": "did not pass",
+ "method": "how_often",
+ "years_used": [
+  2007,
+  2026
+ ],
+ "papers_used": 33,
+ "types": [
+  {
+   "id": "em.linear.eigen",
+   "name": "Eigenvalues or eigenvectors",
+   "chance": 0.6324,
+   "seen": 21
+  },
+  {
+   "id": "em.linear.system",
+   "name": "Solutions of a linear system",
+   "chance": 0.3382,
+   "seen": 11
+  },
+  {
+   "id": "em.linear.matrix",
+   "name": "Matrix and determinant properties",
+   "chance": 0.3971,
+   "seen": 13
+  },
+  {
+   "id": "em.calculus.limit",
+   "name": "Limit of a function",
+   "chance": 0.3971,
+   "seen": 13
+  },
+  {
+   "id": "em.calculus.extremum",
+   "name": "Maximum, minimum or stationary point",
+   "chance": 0.3088,
+   "seen": 10
+  },
+  {
+   "id": "em.calculus.integral",
+   "name": "Definite, double or improper integral",
+   "chance": 0.3382,
+   "seen": 11
+  },
+  {
+   "id": "em.calculus.geometry",
+   "name": "Area, arc length, surface or volume by integration",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "em.calculus.continuity",
+   "name": "Continuity, differentiability or mean value theorem",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "em.calculus.series",
+   "name": "Taylor or Fourier series",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "em.vector.divcurl",
+   "name": "Divergence or curl of a field",
+   "chance": 0.3088,
+   "seen": 10
+  },
+  {
+   "id": "em.vector.gradient",
+   "name": "Gradient, directional derivative or unit normal",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "em.vector.line",
+   "name": "Line integral around or along a curve",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "em.vector.flux",
+   "name": "Flux or surface integral",
+   "chance": 0.3088,
+   "seen": 10
+  },
+  {
+   "id": "em.vector.algebra",
+   "name": "Dot, cross or triple product of vectors",
+   "chance": 0.1324,
+   "seen": 4
+  },
+  {
+   "id": "em.ode.first",
+   "name": "Solve a first order differential equation",
+   "chance": 0.3971,
+   "seen": 13
+  },
+  {
+   "id": "em.ode.second",
+   "name": "Solve a second order differential equation",
+   "chance": 0.3971,
+   "seen": 13
+  },
+  {
+   "id": "em.ode.laplace",
+   "name": "Laplace transform or its inverse",
+   "chance": 0.5441,
+   "seen": 18
+  },
+  {
+   "id": "em.ode.classify",
+   "name": "Order, linearity or type of an equation",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "em.ode.pde",
+   "name": "Solve a partial differential equation",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "em.complex.analytic",
+   "name": "Analytic functions and harmonic conjugates",
+   "chance": 0.4559,
+   "seen": 15
+  },
+  {
+   "id": "em.complex.contour",
+   "name": "Contour integral or residue",
+   "chance": 0.2794,
+   "seen": 9
+  },
+  {
+   "id": "em.complex.number",
+   "name": "Complex number arithmetic",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "em.probability.draws",
+   "name": "Chance by counting or conditional probability",
+   "chance": 0.3382,
+   "seen": 11
+  },
+  {
+   "id": "em.probability.binomial",
+   "name": "Repeated trials and the binomial distribution",
+   "chance": 0.3676,
+   "seen": 12
+  },
+  {
+   "id": "em.probability.normal",
+   "name": "Normal distribution",
+   "chance": 0.25,
+   "seen": 8
+  },
+  {
+   "id": "em.probability.poisson",
+   "name": "Poisson or exponential distribution",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "em.probability.moments",
+   "name": "Mean, variance, mode or correlation",
+   "chance": 0.3088,
+   "seen": 10
+  },
+  {
+   "id": "em.numerical.integration",
+   "name": "Trapezoidal or Simpson rule",
+   "chance": 0.5735,
+   "seen": 19
+  },
+  {
+   "id": "em.numerical.root",
+   "name": "Newton-Raphson or other root finding",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "em.numerical.step",
+   "name": "Numerical solution of differential or linear equations",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "mech.statics.truss",
+   "name": "Member force in a truss or pin-jointed frame",
+   "chance": 0.4265,
+   "seen": 14
+  },
+  {
+   "id": "mech.statics.balance",
+   "name": "Equilibrium of a body on supports, strings or contacts",
+   "chance": 0.3088,
+   "seen": 10
+  },
+  {
+   "id": "mech.friction.block",
+   "name": "Friction on a block or body about to slip or tip",
+   "chance": 0.3088,
+   "seen": 10
+  },
+  {
+   "id": "mech.friction.rope",
+   "name": "Rope, belt or screw friction",
+   "chance": 0.0735,
+   "seen": 2
+  },
+  {
+   "id": "mech.dynamics.rigid",
+   "name": "Velocity or acceleration of a rigid link or rod",
+   "chance": 0.3088,
+   "seen": 10
+  },
+  {
+   "id": "mech.dynamics.rolling",
+   "name": "Rolling wheel, disc or ring",
+   "chance": 0.3382,
+   "seen": 11
+  },
+  {
+   "id": "mech.dynamics.impact",
+   "name": "Impact and momentum",
+   "chance": 0.3382,
+   "seen": 11
+  },
+  {
+   "id": "mech.dynamics.energy",
+   "name": "Work and energy of a moving body",
+   "chance": 0.2794,
+   "seen": 9
+  },
+  {
+   "id": "mech.dynamics.particle",
+   "name": "Motion of a particle",
+   "chance": 0.25,
+   "seen": 8
+  },
+  {
+   "id": "mech.dynamics.torque",
+   "name": "Rotation of a rigid body under forces",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "som.stress.thermal",
+   "name": "Thermal stress or expansion",
+   "chance": 0.25,
+   "seen": 8
+  },
+  {
+   "id": "som.stress.constants",
+   "name": "Relations between elastic constants",
+   "chance": 0.2794,
+   "seen": 9
+  },
+  {
+   "id": "som.stress.axial",
+   "name": "Axial stress or extension of a bar",
+   "chance": 0.2794,
+   "seen": 9
+  },
+  {
+   "id": "som.mohr.principal",
+   "name": "Principal or maximum shear stress",
+   "chance": 0.3971,
+   "seen": 13
+  },
+  {
+   "id": "som.mohr.rotate",
+   "name": "Stress or strain on a rotated plane",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "som.vessel.thin",
+   "name": "Stress or strain in a thin pressure vessel",
+   "chance": 0.3971,
+   "seen": 13
+  },
+  {
+   "id": "som.bending.stress",
+   "name": "Bending or shear stress in a beam",
+   "chance": 0.3676,
+   "seen": 12
+  },
+  {
+   "id": "som.bending.moment",
+   "name": "Reactions, shear force or bending moment",
+   "chance": 0.3676,
+   "seen": 12
+  },
+  {
+   "id": "som.bending.section",
+   "name": "Second moment of area or section modulus",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "som.deflection.cantilever",
+   "name": "Deflection or slope of a cantilever",
+   "chance": 0.3382,
+   "seen": 11
+  },
+  {
+   "id": "som.deflection.indeterminate",
+   "name": "Propped or statically indeterminate beam",
+   "chance": 0.1324,
+   "seen": 4
+  },
+  {
+   "id": "som.deflection.frame",
+   "name": "Deflection of other beams or frames, or strain energy",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "som.torsion.shaft",
+   "name": "Shear stress or strength of a shaft",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "som.torsion.twist",
+   "name": "Twist or torsional stiffness of a shaft",
+   "chance": 0.2794,
+   "seen": 9
+  },
+  {
+   "id": "som.columns.euler",
+   "name": "Euler buckling load",
+   "chance": 0.3382,
+   "seen": 11
+  },
+  {
+   "id": "som.columns.thermal",
+   "name": "Buckling caused by temperature rise",
+   "chance": 0.0735,
+   "seen": 2
+  },
+  {
+   "id": "tom.mechanisms.mobility",
+   "name": "Degrees of freedom, inversions or Grashof condition",
+   "chance": 0.4853,
+   "seen": 16
+  },
+  {
+   "id": "tom.mechanisms.velocity",
+   "name": "Velocity in a linkage",
+   "chance": 0.3382,
+   "seen": 11
+  },
+  {
+   "id": "tom.mechanisms.acceleration",
+   "name": "Acceleration in a linkage, including Coriolis",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "tom.mechanisms.return",
+   "name": "Quick return ratio",
+   "chance": 0.1324,
+   "seen": 4
+  },
+  {
+   "id": "tom.mechanisms.cam",
+   "name": "Cam and follower",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "tom.gears.epicyclic",
+   "name": "Epicyclic gear train",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "tom.gears.train",
+   "name": "Simple or compound gear train",
+   "chance": 0.3971,
+   "seen": 13
+  },
+  {
+   "id": "tom.gears.geometry",
+   "name": "Gear tooth geometry, interference and gear types",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "tom.dynamics.flywheel",
+   "name": "Flywheel inertia or energy fluctuation",
+   "chance": 0.3088,
+   "seen": 10
+  },
+  {
+   "id": "tom.dynamics.gyro",
+   "name": "Gyroscopic couple",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "tom.dynamics.crank",
+   "name": "Crank torque or slider force",
+   "chance": 0.1029,
+   "seen": 3
+  },
+  {
+   "id": "tom.dynamics.governor",
+   "name": "Governor",
+   "chance": 0.0735,
+   "seen": 2
+  },
+  {
+   "id": "tom.balancing.rotating",
+   "name": "Balancing of rotating masses",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "tom.balancing.reciprocating",
+   "name": "Balancing of reciprocating masses",
+   "chance": 0.0735,
+   "seen": 2
+  },
+  {
+   "id": "vib.free.spring",
+   "name": "Natural frequency of a mass on springs",
+   "chance": 0.4559,
+   "seen": 15
+  },
+  {
+   "id": "vib.free.rod",
+   "name": "Natural frequency of a rotating or rolling body",
+   "chance": 0.4559,
+   "seen": 15
+  },
+  {
+   "id": "vib.damped.damping",
+   "name": "Damping ratio, critical damping or decay",
+   "chance": 0.4853,
+   "seen": 16
+  },
+  {
+   "id": "vib.damped.forced",
+   "name": "Amplitude or phase in forced vibration",
+   "chance": 0.3382,
+   "seen": 11
+  },
+  {
+   "id": "vib.damped.isolation",
+   "name": "Transmissibility and isolation",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "vib.damped.whirling",
+   "name": "Critical speed of a shaft",
+   "chance": 0.0735,
+   "seen": 2
+  },
+  {
+   "id": "md.failure.safety",
+   "name": "Safety factor or yield load by a failure theory",
+   "chance": 0.4265,
+   "seen": 14
+  },
+  {
+   "id": "md.failure.concept",
+   "name": "Compare or identify failure theories",
+   "chance": 0.1324,
+   "seen": 4
+  },
+  {
+   "id": "md.fatigue.criterion",
+   "name": "Goodman or Soderberg design",
+   "chance": 0.3676,
+   "seen": 12
+  },
+  {
+   "id": "md.fatigue.sn",
+   "name": "S-N curve or cycles to failure",
+   "chance": 0.1324,
+   "seen": 4
+  },
+  {
+   "id": "md.fatigue.concept",
+   "name": "Stress amplitude, ratio or factors affecting fatigue",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "md.joints.eccentric",
+   "name": "Eccentrically loaded bolts or rivets",
+   "chance": 0.25,
+   "seen": 8
+  },
+  {
+   "id": "md.joints.direct",
+   "name": "Bolt or rivet joint in direct load",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "md.joints.weld",
+   "name": "Strength or size of a weld",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "md.bearings.rolling",
+   "name": "Life or load of a rolling bearing",
+   "chance": 0.25,
+   "seen": 8
+  },
+  {
+   "id": "md.bearings.journal",
+   "name": "Journal bearing",
+   "chance": 0.1324,
+   "seen": 4
+  },
+  {
+   "id": "md.clutch.clutch",
+   "name": "Clutch torque",
+   "chance": 0.1324,
+   "seen": 4
+  },
+  {
+   "id": "md.clutch.shoe",
+   "name": "Shoe or block brake",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "md.clutch.band",
+   "name": "Band brake",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "md.elements.gear",
+   "name": "Tooth force or bending stress of a gear",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "md.elements.spring",
+   "name": "Helical spring",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "md.elements.shaft",
+   "name": "Shaft size under bending and torsion",
+   "chance": 0.1029,
+   "seen": 3
+  },
+  {
+   "id": "fm.statics.pressure",
+   "name": "Manometer or hydrostatic pressure",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "fm.statics.gate",
+   "name": "Hydrostatic force on a gate or surface",
+   "chance": 0.1029,
+   "seen": 3
+  },
+  {
+   "id": "fm.statics.buoyancy",
+   "name": "Buoyancy and stability of floating bodies",
+   "chance": 0.2794,
+   "seen": 9
+  },
+  {
+   "id": "fm.kinematics.continuity",
+   "name": "Continuity or irrotationality of a velocity field",
+   "chance": 0.4559,
+   "seen": 15
+  },
+  {
+   "id": "fm.kinematics.acceleration",
+   "name": "Acceleration of a fluid particle",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "fm.kinematics.lines",
+   "name": "Streamlines, stream function or potential",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "fm.control.bernoulli",
+   "name": "Bernoulli flow in pipes, nozzles or tanks",
+   "chance": 0.4559,
+   "seen": 15
+  },
+  {
+   "id": "fm.control.meter",
+   "name": "Pitot tube or venturimeter",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "fm.control.jet",
+   "name": "Force of a jet or flow on a body",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "fm.control.mass",
+   "name": "Mass balance on a control volume",
+   "chance": 0.1324,
+   "seen": 4
+  },
+  {
+   "id": "fm.viscous.laminar",
+   "name": "Laminar flow in a pipe or duct",
+   "chance": 0.3088,
+   "seen": 10
+  },
+  {
+   "id": "fm.viscous.loss",
+   "name": "Friction head loss or pumping power",
+   "chance": 0.2794,
+   "seen": 9
+  },
+  {
+   "id": "fm.viscous.couette",
+   "name": "Couette flow between plates",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "fm.viscous.turbulence",
+   "name": "Reynolds number or features of turbulent flow",
+   "chance": 0.1324,
+   "seen": 4
+  },
+  {
+   "id": "fm.boundary.layer",
+   "name": "Boundary layer thickness or wall shear on a plate",
+   "chance": 0.2794,
+   "seen": 9
+  },
+  {
+   "id": "fm.boundary.drag",
+   "name": "Drag or terminal velocity of a body",
+   "chance": 0.0735,
+   "seen": 2
+  },
+  {
+   "id": "fm.dimensional.model",
+   "name": "Model testing by similarity",
+   "chance": 0.1029,
+   "seen": 3
+  },
+  {
+   "id": "fm.dimensional.groups",
+   "name": "Dimensionless groups",
+   "chance": 0.1324,
+   "seen": 4
+  },
+  {
+   "id": "fm.compressible.nozzle",
+   "name": "Flow in a nozzle or diffuser",
+   "chance": 0.1029,
+   "seen": 3
+  },
+  {
+   "id": "fm.compressible.stagnation",
+   "name": "Mach number or stagnation state",
+   "chance": 0.1029,
+   "seen": 3
+  },
+  {
+   "id": "ht.conduction.wall",
+   "name": "Heat flow or temperature in a plane or composite wall",
+   "chance": 0.4853,
+   "seen": 16
+  },
+  {
+   "id": "ht.conduction.generation",
+   "name": "Conduction with heat generation",
+   "chance": 0.2794,
+   "seen": 9
+  },
+  {
+   "id": "ht.conduction.radius",
+   "name": "Critical radius of insulation or radial conduction",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "ht.conduction.fin",
+   "name": "Fins",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "ht.transient.lumped",
+   "name": "Lumped cooling or heating",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "ht.transient.numbers",
+   "name": "Biot or Fourier number",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "ht.convection.tube",
+   "name": "Heat transfer in tube flow",
+   "chance": 0.25,
+   "seen": 8
+  },
+  {
+   "id": "ht.convection.plate",
+   "name": "Thermal boundary layer or coefficient on a surface",
+   "chance": 0.3382,
+   "seen": 11
+  },
+  {
+   "id": "ht.convection.numbers",
+   "name": "Dimensionless numbers of convection",
+   "chance": 0.25,
+   "seen": 8
+  },
+  {
+   "id": "ht.exchangers.lmtd",
+   "name": "Exchanger by log mean temperature difference",
+   "chance": 0.3971,
+   "seen": 13
+  },
+  {
+   "id": "ht.exchangers.ntu",
+   "name": "Exchanger by effectiveness or NTU",
+   "chance": 0.3088,
+   "seen": 10
+  },
+  {
+   "id": "ht.radiation.view",
+   "name": "View factor",
+   "chance": 0.25,
+   "seen": 8
+  },
+  {
+   "id": "ht.radiation.exchange",
+   "name": "Net radiation exchange between surfaces",
+   "chance": 0.3382,
+   "seen": 11
+  },
+  {
+   "id": "ht.radiation.laws",
+   "name": "Black body laws and surface properties",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "th.first.flow",
+   "name": "Steady flow energy balance",
+   "chance": 0.3382,
+   "seen": 11
+  },
+  {
+   "id": "th.first.boundary",
+   "name": "Boundary work in a closed system",
+   "chance": 0.3971,
+   "seen": 13
+  },
+  {
+   "id": "th.first.closed",
+   "name": "First law for a closed system or tank",
+   "chance": 0.25,
+   "seen": 8
+  },
+  {
+   "id": "th.first.concept",
+   "name": "Statements on heat, work and energy",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "th.second.entropy",
+   "name": "Entropy change of a gas or substance",
+   "chance": 0.3971,
+   "seen": 13
+  },
+  {
+   "id": "th.second.generation",
+   "name": "Entropy generation, irreversibility or available energy",
+   "chance": 0.3088,
+   "seen": 10
+  },
+  {
+   "id": "th.second.carnot",
+   "name": "Reversible engines and heat pumps",
+   "chance": 0.3676,
+   "seen": 12
+  },
+  {
+   "id": "th.properties.ideal",
+   "name": "Ideal gas relations",
+   "chance": 0.3088,
+   "seen": 10
+  },
+  {
+   "id": "th.properties.steam",
+   "name": "Wet steam and phase change",
+   "chance": 0.3088,
+   "seen": 10
+  },
+  {
+   "id": "th.properties.relations",
+   "name": "Property relations and real gases",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "app.power.rankine",
+   "name": "Rankine cycle work or efficiency",
+   "chance": 0.3971,
+   "seen": 13
+  },
+  {
+   "id": "app.power.regeneration",
+   "name": "Regeneration and feedwater heaters",
+   "chance": 0.1324,
+   "seen": 4
+  },
+  {
+   "id": "app.power.brayton",
+   "name": "Brayton cycle",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "app.power.concept",
+   "name": "Statements comparing power cycles",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "app.ic.otto",
+   "name": "Otto cycle",
+   "chance": 0.2794,
+   "seen": 9
+  },
+  {
+   "id": "app.ic.diesel",
+   "name": "Diesel or dual cycle, or comparing cycles",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "app.ic.engine",
+   "name": "Engine size, torque or brake power",
+   "chance": 0.1324,
+   "seen": 4
+  },
+  {
+   "id": "app.ref.vapour",
+   "name": "Vapour compression cycle",
+   "chance": 0.3088,
+   "seen": 10
+  },
+  {
+   "id": "app.ref.cop",
+   "name": "COP of a refrigerator or heat pump",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "app.psych.humidity",
+   "name": "Relative or specific humidity",
+   "chance": 0.4559,
+   "seen": 15
+  },
+  {
+   "id": "app.psych.process",
+   "name": "Air conditioning process",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "app.turbo.velocity",
+   "name": "Velocity triangles, degree of reaction or blade work",
+   "chance": 0.3088,
+   "seen": 10
+  },
+  {
+   "id": "app.turbo.pelton",
+   "name": "Pelton wheel",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "app.turbo.specific",
+   "name": "Specific speed or model turbine",
+   "chance": 0.1324,
+   "seen": 4
+  },
+  {
+   "id": "app.turbo.classify",
+   "name": "Choosing or ordering hydraulic machines",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "app.turbo.efficiency",
+   "name": "Isentropic efficiency of a turbine, compressor or pump",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "mat.structure.crystal",
+   "name": "Crystal structure",
+   "chance": 0.2794,
+   "seen": 9
+  },
+  {
+   "id": "mat.structure.phase",
+   "name": "Phase diagram and lever rule",
+   "chance": 0.3088,
+   "seen": 10
+  },
+  {
+   "id": "mat.structure.treatment",
+   "name": "Heat treatment and hardenability",
+   "chance": 0.25,
+   "seen": 8
+  },
+  {
+   "id": "mat.properties.strain",
+   "name": "True stress and strain",
+   "chance": 0.2794,
+   "seen": 9
+  },
+  {
+   "id": "mat.properties.curve",
+   "name": "Stress-strain curve and its properties",
+   "chance": 0.2794,
+   "seen": 9
+  },
+  {
+   "id": "mat.properties.unload",
+   "name": "Elastic recovery and reloading",
+   "chance": 0.1324,
+   "seen": 4
+  },
+  {
+   "id": "mfg.casting.solidification",
+   "name": "Solidification time",
+   "chance": 0.3088,
+   "seen": 10
+  },
+  {
+   "id": "mfg.casting.riser",
+   "name": "Riser design and shrinkage",
+   "chance": 0.2794,
+   "seen": 9
+  },
+  {
+   "id": "mfg.casting.gating",
+   "name": "Gating, sprue and filling time",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "mfg.casting.defects",
+   "name": "Casting defects and practice",
+   "chance": 0.3382,
+   "seen": 11
+  },
+  {
+   "id": "mfg.forming.draft",
+   "name": "Bite angle or maximum draft in rolling",
+   "chance": 0.3088,
+   "seen": 10
+  },
+  {
+   "id": "mfg.forming.rolling",
+   "name": "Rolling force, power or exit speed",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "mfg.forming.drawing",
+   "name": "Wire drawing, extrusion or forging",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "mfg.forming.match",
+   "name": "Match forming processes, products or defects",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "mfg.sheet.force",
+   "name": "Blanking or punching force",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "mfg.sheet.size",
+   "name": "Blank, punch or clearance size",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "mfg.sheet.defects",
+   "name": "Sheet working defects and stress states",
+   "chance": 0.1029,
+   "seen": 3
+  },
+  {
+   "id": "mfg.joining.heat",
+   "name": "Heat input or welding speed in arc welding",
+   "chance": 0.2794,
+   "seen": 9
+  },
+  {
+   "id": "mfg.joining.spot",
+   "name": "Resistance welding",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "mfg.joining.arc",
+   "name": "Arc power source characteristic",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "mfg.joining.process",
+   "name": "Identify or rank welding processes",
+   "chance": 0.4265,
+   "seen": 14
+  },
+  {
+   "id": "mach.cutting.shear",
+   "name": "Shear angle or shear strain from chip thickness",
+   "chance": 0.3971,
+   "seen": 13
+  },
+  {
+   "id": "mach.cutting.force",
+   "name": "Cutting force, friction or shear strength",
+   "chance": 0.4265,
+   "seen": 14
+  },
+  {
+   "id": "mach.cutting.life",
+   "name": "Tool life by Taylor's equation",
+   "chance": 0.3088,
+   "seen": 10
+  },
+  {
+   "id": "mach.cutting.economy",
+   "name": "Best or break-even cutting speed",
+   "chance": 0.25,
+   "seen": 8
+  },
+  {
+   "id": "mach.cutting.energy",
+   "name": "Cutting power or specific cutting energy",
+   "chance": 0.1324,
+   "seen": 4
+  },
+  {
+   "id": "mach.cutting.finish",
+   "name": "Tool geometry, wear or surface roughness",
+   "chance": 0.1324,
+   "seen": 4
+  },
+  {
+   "id": "mach.tools.time",
+   "name": "Machining time",
+   "chance": 0.3088,
+   "seen": 10
+  },
+  {
+   "id": "mach.tools.removal",
+   "name": "Material removal rate or power from it",
+   "chance": 0.1029,
+   "seen": 3
+  },
+  {
+   "id": "mach.tools.select",
+   "name": "Choice of machine tool or operation",
+   "chance": 0.3088,
+   "seen": 10
+  },
+  {
+   "id": "mach.advanced.ecm",
+   "name": "Electrochemical machining rate",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "mach.advanced.edm",
+   "name": "Electro-discharge machining",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "mach.advanced.match",
+   "name": "Choose or match non-traditional processes",
+   "chance": 0.3676,
+   "seen": 12
+  },
+  {
+   "id": "mach.advanced.usm",
+   "name": "Ultrasonic or abrasive jet machining",
+   "chance": 0.1029,
+   "seen": 3
+  },
+  {
+   "id": "mach.advanced.grinding",
+   "name": "Grinding",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "met.limits.fit",
+   "name": "Clearance, interference or allowance of a fit",
+   "chance": 0.3971,
+   "seen": 13
+  },
+  {
+   "id": "met.limits.gauge",
+   "name": "GO and NO GO gauge",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "met.measure.geometry",
+   "name": "Angle, taper or diameter by balls, rollers or sine bar",
+   "chance": 0.25,
+   "seen": 8
+  },
+  {
+   "id": "met.measure.roughness",
+   "name": "Surface roughness",
+   "chance": 0.1324,
+   "seen": 4
+  },
+  {
+   "id": "met.measure.instrument",
+   "name": "Choice of measuring instrument or optical method",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "cam.cnc.codes",
+   "name": "G and M codes or part program",
+   "chance": 0.25,
+   "seen": 8
+  },
+  {
+   "id": "cam.cnc.drive",
+   "name": "CNC drives, stepper motors and interpolators",
+   "chance": 0.3088,
+   "seen": 10
+  },
+  {
+   "id": "cam.cnc.transform",
+   "name": "Rotate, reflect or translate a point",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "cam.cnc.model",
+   "name": "Solid modelling, surfaces and process planning",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "cam.additive.match",
+   "name": "Additive processes and their feedstock",
+   "chance": 0.1029,
+   "seen": 3
+  },
+  {
+   "id": "ie.lp.solve",
+   "name": "Optimum of a linear programme",
+   "chance": 0.3382,
+   "seen": 11
+  },
+  {
+   "id": "ie.lp.nature",
+   "name": "Nature of the solution of a linear programme",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "ie.lp.dual",
+   "name": "Dual or shadow price",
+   "chance": 0.1324,
+   "seen": 4
+  },
+  {
+   "id": "ie.lp.transport",
+   "name": "Transportation or assignment problem",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "ie.network.path",
+   "name": "Critical path or project duration",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "ie.network.float",
+   "name": "Float or slack of an activity",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "ie.network.pert",
+   "name": "PERT time, variance or probability",
+   "chance": 0.1912,
+   "seen": 6
+  },
+  {
+   "id": "ie.network.crash",
+   "name": "Project crashing",
+   "chance": 0.0735,
+   "seen": 2
+  },
+  {
+   "id": "ie.network.graph",
+   "name": "Shortest path or spanning tree",
+   "chance": 0.1029,
+   "seen": 3
+  },
+  {
+   "id": "ie.queue.single",
+   "name": "Waiting time or number in a single server queue",
+   "chance": 0.25,
+   "seen": 8
+  },
+  {
+   "id": "ie.queue.concept",
+   "name": "Little's law, arrivals and notation",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "ie.inventory.eoq",
+   "name": "Economic order quantity",
+   "chance": 0.3382,
+   "seen": 11
+  },
+  {
+   "id": "ie.inventory.variant",
+   "name": "Production, discount or backorder models",
+   "chance": 0.2206,
+   "seen": 7
+  },
+  {
+   "id": "ie.inventory.reorder",
+   "name": "Reorder level or safety stock",
+   "chance": 0.1029,
+   "seen": 3
+  },
+  {
+   "id": "ie.planning.forecast",
+   "name": "Demand forecast",
+   "chance": 0.4853,
+   "seen": 16
+  },
+  {
+   "id": "ie.planning.sequence",
+   "name": "Job sequencing",
+   "chance": 0.2794,
+   "seen": 9
+  },
+  {
+   "id": "ie.planning.mrp",
+   "name": "Material requirements and lot sizing",
+   "chance": 0.1618,
+   "seen": 5
+  },
+  {
+   "id": "ie.planning.aggregate",
+   "name": "Aggregate planning, break-even and layout",
+   "chance": 0.1912,
+   "seen": 6
+  }
+ ],
+ "notes": [
+  "Each chance is for one paper containing at least one such question. It does not predict wording or numbers.",
+  "Use this to decide what to revise first, not to skip a topic.",
+  "These chances are simply how often each type appeared before.",
+  "Fair test on 2023-2026: the method did not pass. Its error was 176.2 (lower is better), against 174.3 for how often each type appeared before, 178.9 for knowing only the topic, 180.0 for the same chance for every type. It did not beat how often each type appeared before.",
+  "In that test, 11.8 of the plain count's 30 likeliest types appeared per paper; 30 picked at random would give 7.0. Its chances of 40% or more came true 35% of the time, so read high numbers with care.",
+  "New topics have no past questions, so they are missing here: Control systems, Combustion basics, Automation, Work study, quality and reliability."
+ ],
+ "sealed": "2026-12-26",
+ "commit": "647b06a483b7cabd073c97eff58609c14ebe8039"
+}
