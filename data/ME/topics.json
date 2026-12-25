@@ -1,0 +1,456 @@
+{
+ "judged_by": "topic",
+ "subjects": {
+  "em": "Engineering Mathematics",
+  "mech": "Engineering Mechanics",
+  "som": "Mechanics of Materials",
+  "tom": "Theory of Machines",
+  "vib": "Vibrations and Control",
+  "md": "Machine Design",
+  "fm": "Fluid Mechanics",
+  "ht": "Heat Transfer",
+  "th": "Thermodynamics",
+  "app": "Power, Refrigeration and Turbomachinery",
+  "mat": "Engineering Materials",
+  "mfg": "Casting, Forming and Joining",
+  "mach": "Machining",
+  "met": "Metrology and Inspection",
+  "cam": "Computer Aided Manufacturing and Automation",
+  "ie": "Industrial Engineering and Operations Research",
+  "other": "Outside the topic list"
+ },
+ "topics": [
+  {
+   "id": "em.linear",
+   "name": "Linear algebra",
+   "definition": "Matrices, determinants, linear systems, rank, eigenvalues and eigenvectors.",
+   "status": "kept"
+  },
+  {
+   "id": "em.calculus",
+   "name": "Calculus",
+   "definition": "Limits, continuity, derivatives, maxima and minima, definite and multiple integrals, areas and volumes, Taylor and Fourier series. Gradient, divergence, curl and line or surface integrals go to em.vector.",
+   "status": "kept"
+  },
+  {
+   "id": "em.vector",
+   "name": "Vector calculus",
+   "definition": "Gradient, divergence, curl, directional derivatives, line, surface and volume integrals of vector fields, Gauss, Stokes and Green theorems. Plain dot and cross products too.",
+   "status": "kept"
+  },
+  {
+   "id": "em.ode",
+   "name": "Differential equations",
+   "definition": "Ordinary and partial differential equations posed as maths, Laplace transforms and inverses. Numerical stepping goes to em.numerical.",
+   "status": "kept"
+  },
+  {
+   "id": "em.complex",
+   "name": "Complex variables",
+   "definition": "Complex numbers, analytic functions, Cauchy-Riemann, contour integrals, residues.",
+   "status": "kept"
+  },
+  {
+   "id": "em.probability",
+   "name": "Probability and statistics",
+   "definition": "Probability, distributions, mean, median, mode, standard deviation. Queues go to ie.queue; process control charts and reliability go to ie.quality.",
+   "status": "kept"
+  },
+  {
+   "id": "em.numerical",
+   "name": "Numerical methods",
+   "definition": "Newton-Raphson, bisection, trapezoidal and Simpson rules, Gauss elimination as an algorithm, Euler and Runge-Kutta steps.",
+   "status": "kept"
+  },
+  {
+   "id": "mech.statics",
+   "name": "Statics",
+   "definition": "Free-body equilibrium, trusses, frames, virtual work, centroids. If friction is what decides the answer, use mech.friction.",
+   "status": "kept"
+  },
+  {
+   "id": "mech.friction",
+   "name": "Friction",
+   "definition": "Dry friction on blocks and wedges, ladders, rolling resistance, screw jacks, rope or belt friction treated as mechanics. Brakes and clutches go to md.clutch.",
+   "status": "kept"
+  },
+  {
+   "id": "mech.dynamics",
+   "name": "Dynamics",
+   "definition": "Kinematics and dynamics of particles and rigid bodies, impulse and momentum, collisions, work and energy, Lagrange's equation. Bodies oscillating go to vib; linkages go to tom.mechanisms.",
+   "status": "kept"
+  },
+  {
+   "id": "som.stress",
+   "name": "Axial stress, strain and elastic constants",
+   "definition": "Bars under axial load, statically indeterminate bars, elastic constants, thermal stress, strain energy of bars, impact loads on bars.",
+   "status": "kept"
+  },
+  {
+   "id": "som.mohr",
+   "name": "Stress and strain transformation",
+   "definition": "Principal stresses, Mohr's circle, maximum shear stress, plane stress and strain, strain rosettes. If a failure theory gives the answer, use md.failure.",
+   "status": "kept"
+  },
+  {
+   "id": "som.vessel",
+   "name": "Thin pressure vessels",
+   "definition": "Hoop and axial stress or strain in thin cylinders and spheres.",
+   "status": "kept"
+  },
+  {
+   "id": "som.bending",
+   "name": "Beams: forces and stresses",
+   "definition": "Shear force and bending moment, support reactions of beams, bending and shear stress in beams, shear centre, combined bending and axial stress.",
+   "status": "kept"
+  },
+  {
+   "id": "som.deflection",
+   "name": "Beam deflection",
+   "definition": "Slope and deflection of beams and frames, stiffness, Castigliano and other energy methods for bending, statically indeterminate beams.",
+   "status": "kept"
+  },
+  {
+   "id": "som.torsion",
+   "name": "Torsion",
+   "definition": "Shafts in pure torsion, twist, torsional shear stress. Shafts sized for combined bending and torsion go to md.elements.",
+   "status": "kept"
+  },
+  {
+   "id": "som.columns",
+   "name": "Columns",
+   "definition": "Euler buckling.",
+   "status": "kept"
+  },
+  {
+   "id": "tom.mechanisms",
+   "name": "Mechanisms",
+   "definition": "Degrees of freedom, inversions, Grashof, position, velocity and acceleration of linkages, instantaneous centres, cams, Coriolis.",
+   "status": "kept"
+  },
+  {
+   "id": "tom.gears",
+   "name": "Gears and gear trains",
+   "definition": "Gear geometry, interference, contact ratio, speed ratios, epicyclic trains, torque in gear trains. Gear tooth strength goes to md.elements.",
+   "status": "kept"
+  },
+  {
+   "id": "tom.dynamics",
+   "name": "Flywheels, governors, gyroscopes and linkage forces",
+   "definition": "Flywheels, turning moment diagrams, governors, gyroscopic couple, forces and torques in moving linkages.",
+   "status": "kept"
+  },
+  {
+   "id": "tom.balancing",
+   "name": "Balancing",
+   "definition": "Balancing of rotating and reciprocating masses.",
+   "status": "kept"
+  },
+  {
+   "id": "vib.free",
+   "name": "Free vibration",
+   "definition": "Natural frequency of undamped systems with any number of degrees of freedom, equivalent stiffness when used for vibration.",
+   "status": "kept"
+  },
+  {
+   "id": "vib.damped",
+   "name": "Damped and forced vibration",
+   "definition": "Damping ratio, logarithmic decrement, forced response, resonance, isolation, transmissibility, critical speed of shafts.",
+   "status": "kept"
+  },
+  {
+   "id": "vib.control",
+   "name": "Control systems",
+   "definition": "Transfer functions, stability, PID controllers.",
+   "status": "new"
+  },
+  {
+   "id": "md.failure",
+   "name": "Static failure theories",
+   "definition": "Tresca, von Mises, maximum principal stress and similar, factor of safety under static load, stress concentration.",
+   "status": "kept"
+  },
+  {
+   "id": "md.fatigue",
+   "name": "Fatigue",
+   "definition": "Endurance limit, S-N diagram, Goodman, Soderberg, cumulative damage.",
+   "status": "kept"
+  },
+  {
+   "id": "md.joints",
+   "name": "Bolted, riveted and welded joints",
+   "definition": "Strength of bolts, rivets, welds, keys and cotters.",
+   "status": "kept"
+  },
+  {
+   "id": "md.bearings",
+   "name": "Bearings",
+   "definition": "Rolling bearing life and load rating, sliding bearings, lubrication.",
+   "status": "kept"
+  },
+  {
+   "id": "md.clutch",
+   "name": "Brakes and clutches",
+   "definition": "Torque, force and heat in brakes and clutches.",
+   "status": "kept"
+  },
+  {
+   "id": "md.elements",
+   "name": "Shafts, gears, belts and springs",
+   "definition": "Design of shafts under combined loads, gear tooth forces and strength, belt drives, springs.",
+   "status": "kept"
+  },
+  {
+   "id": "fm.statics",
+   "name": "Fluid properties and statics",
+   "definition": "Viscosity as a property, surface tension, manometers, pressure on submerged bodies, buoyancy, stability of floating bodies.",
+   "status": "kept"
+  },
+  {
+   "id": "fm.kinematics",
+   "name": "Flow kinematics",
+   "definition": "Velocity fields, streamlines, acceleration, vorticity, stream function, velocity potential, differential continuity equation.",
+   "status": "kept"
+  },
+  {
+   "id": "fm.control",
+   "name": "Bernoulli and control volumes",
+   "definition": "Bernoulli, flow measurement, mass, momentum and energy balances, jets on plates and vanes that are not turbines.",
+   "status": "kept"
+  },
+  {
+   "id": "fm.viscous",
+   "name": "Viscous flow in pipes and channels",
+   "definition": "Laminar flow between plates and in pipes, friction factor, head losses, Navier-Stokes, turbulent pipe flow.",
+   "status": "kept"
+  },
+  {
+   "id": "fm.boundary",
+   "name": "Boundary layer and drag",
+   "definition": "Boundary layers over plates, displacement thickness, separation, drag, lift, terminal velocity.",
+   "status": "kept"
+  },
+  {
+   "id": "fm.dimensional",
+   "name": "Dimensional analysis",
+   "definition": "Dimensionless groups, similarity, model testing. Similarity of pumps and turbines goes to app.turbo.",
+   "status": "kept"
+  },
+  {
+   "id": "fm.compressible",
+   "name": "Compressible flow",
+   "definition": "Mach number, isentropic flow, nozzles, shocks.",
+   "status": "kept"
+  },
+  {
+   "id": "ht.conduction",
+   "name": "Steady conduction and fins",
+   "definition": "One-dimensional conduction, thermal resistance, heat generation, critical radius, fins, two-dimensional conduction.",
+   "status": "kept"
+  },
+  {
+   "id": "ht.transient",
+   "name": "Unsteady conduction",
+   "definition": "Lumped systems, Biot and Fourier numbers, Heisler charts.",
+   "status": "kept"
+  },
+  {
+   "id": "ht.convection",
+   "name": "Convection",
+   "definition": "Thermal boundary layers, Nusselt, Prandtl and similar numbers, correlations, pipe flow heating, boiling, condensation.",
+   "status": "kept"
+  },
+  {
+   "id": "ht.exchangers",
+   "name": "Heat exchangers",
+   "definition": "LMTD, effectiveness, NTU.",
+   "status": "kept"
+  },
+  {
+   "id": "ht.radiation",
+   "name": "Radiation",
+   "definition": "Black and grey surfaces, view factors, shields, radiation networks.",
+   "status": "kept"
+  },
+  {
+   "id": "th.first",
+   "name": "First law and processes",
+   "definition": "Work, heat, internal energy and enthalpy in closed and open systems, steady flow energy equation, zeroth law, mixing of gases.",
+   "status": "kept"
+  },
+  {
+   "id": "th.second",
+   "name": "Second law and entropy",
+   "definition": "Carnot limits for general engines, entropy change, irreversibility, availability, exergy.",
+   "status": "kept"
+  },
+  {
+   "id": "th.properties",
+   "name": "Properties and relations",
+   "definition": "Pure substances, dryness fraction, steam tables read for a state, ideal and real gas behaviour, Maxwell and other relations, property charts.",
+   "status": "kept"
+  },
+  {
+   "id": "app.power",
+   "name": "Vapour and gas power cycles",
+   "definition": "Rankine and Brayton cycles, reheat, regeneration, combined cycles, boilers.",
+   "status": "kept"
+  },
+  {
+   "id": "app.ic",
+   "name": "Internal combustion engines",
+   "definition": "Otto, Diesel and dual cycles, engine performance.",
+   "status": "kept"
+  },
+  {
+   "id": "app.combustion",
+   "name": "Combustion basics",
+   "definition": "Air-fuel ratio, equivalence ratio, stoichiometry, heating value from reactions.",
+   "status": "new"
+  },
+  {
+   "id": "app.ref",
+   "name": "Refrigeration and heat pumps",
+   "definition": "Vapour compression, absorption and gas refrigeration cycles, coefficient of performance, refrigerants.",
+   "status": "kept"
+  },
+  {
+   "id": "app.psych",
+   "name": "Psychrometry",
+   "definition": "Moist air, humidity, psychrometric processes, air conditioning loads.",
+   "status": "kept"
+  },
+  {
+   "id": "app.turbo",
+   "name": "Turbines, pumps and compressors",
+   "definition": "Velocity diagrams, Pelton, Francis and Kaplan turbines, steam and gas turbine stages, pumps, cavitation, specific speed, reciprocating and rotary compressors.",
+   "status": "kept"
+  },
+  {
+   "id": "mat.structure",
+   "name": "Structure, phase diagrams and heat treatment",
+   "definition": "Crystal structure, defects, iron-carbon and other phase diagrams, microstructures, heat treatment, strengthening.",
+   "status": "kept"
+  },
+  {
+   "id": "mat.properties",
+   "name": "Material properties and testing",
+   "definition": "Stress-strain curves, true stress and strain, ductility, toughness, hardness and impact tests, creep, classes and uses of materials. Strain hardening used to find a forming load goes to mfg.forming.",
+   "status": "kept"
+  },
+  {
+   "id": "mfg.casting",
+   "name": "Casting",
+   "definition": "Patterns, moulds, risers, gating, solidification time, casting processes and defects.",
+   "status": "kept"
+  },
+  {
+   "id": "mfg.forming",
+   "name": "Bulk forming and powder metallurgy",
+   "definition": "Rolling, forging, extrusion, wire drawing, hot and cold working, powder metallurgy.",
+   "status": "kept"
+  },
+  {
+   "id": "mfg.sheet",
+   "name": "Sheet metal",
+   "definition": "Blanking, punching, shearing, bending, deep drawing, springback.",
+   "status": "kept"
+  },
+  {
+   "id": "mfg.joining",
+   "name": "Welding and joining",
+   "definition": "Arc, resistance, gas and solid-state welding, brazing, soldering, adhesives, weld defects, non-destructive testing.",
+   "status": "kept"
+  },
+  {
+   "id": "mach.cutting",
+   "name": "Metal cutting",
+   "definition": "Chip formation, cutting forces, shear angle, tool geometry, tool materials, tool wear, tool life, machining economics.",
+   "status": "kept"
+  },
+  {
+   "id": "mach.tools",
+   "name": "Machine tools and work holding",
+   "definition": "Turning, drilling, milling, shaping and other operations, machining time, material removal rate, screw cutting, jigs and fixtures.",
+   "status": "kept"
+  },
+  {
+   "id": "mach.advanced",
+   "name": "Abrasive and non-traditional machining",
+   "definition": "Grinding, honing, lapping, EDM, ECM, ultrasonic, laser, water jet and similar.",
+   "status": "kept"
+  },
+  {
+   "id": "met.limits",
+   "name": "Limits, fits and tolerances",
+   "definition": "Fits, tolerances, gauges designed from limits, tolerance stacks, geometric tolerances.",
+   "status": "kept"
+  },
+  {
+   "id": "met.measure",
+   "name": "Measurement",
+   "definition": "Linear and angular measurement, sine bar, comparators, interferometry, screw threads, surface finish, alignment tests, CMM.",
+   "status": "kept"
+  },
+  {
+   "id": "cam.cnc",
+   "name": "CAD/CAM and CNC",
+   "definition": "NC and CNC programming, interpolation, drives and resolution, geometric transformations and curves, group technology, flexible manufacturing.",
+   "status": "kept"
+  },
+  {
+   "id": "cam.additive",
+   "name": "Additive manufacturing",
+   "definition": "Additive and rapid prototyping processes.",
+   "status": "kept"
+  },
+  {
+   "id": "cam.automation",
+   "name": "Automation",
+   "definition": "Pneumatic, electro-pneumatic and hydraulic actuators, programmable logic controllers, robots.",
+   "status": "new"
+  },
+  {
+   "id": "ie.lp",
+   "name": "Linear programming",
+   "definition": "Linear programming, simplex, duality, transportation, assignment.",
+   "status": "kept"
+  },
+  {
+   "id": "ie.network",
+   "name": "Project and flow networks",
+   "definition": "PERT, CPM, crashing, shortest path, maximum flow.",
+   "status": "kept"
+  },
+  {
+   "id": "ie.queue",
+   "name": "Queuing",
+   "definition": "Arrival and service rates, waiting time and queue length.",
+   "status": "kept"
+  },
+  {
+   "id": "ie.inventory",
+   "name": "Inventory",
+   "definition": "Economic order and production quantity, safety stock, reorder point, ABC analysis.",
+   "status": "kept"
+  },
+  {
+   "id": "ie.planning",
+   "name": "Planning and scheduling",
+   "definition": "Forecasting, aggregate planning, job sequencing, material requirement planning, line balancing, lean manufacturing, break-even analysis, plant layout.",
+   "status": "kept"
+  },
+  {
+   "id": "ie.quality",
+   "name": "Work study, quality and reliability",
+   "definition": "Time and motion study, standard time, productivity, control charts, sampling, six sigma, reliability.",
+   "status": "new"
+  },
+  {
+   "id": "other",
+   "name": "Outside the topic list",
+   "definition": "Nothing above fits at all.",
+   "status": "removed"
+  }
+ ]
+}

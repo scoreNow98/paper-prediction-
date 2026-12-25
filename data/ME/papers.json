@@ -1,0 +1,1221 @@
+{
+ "2007-1": {
+  "file": "ME2007.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "de50b6f9c3d70dbf7769c420b5e3a3240445aa01efffbf27692dd7bbb7bfabc5",
+  "pages": [
+   1,
+   19
+  ],
+  "questions": 85,
+  "total_marks": 150,
+  "ga_marks": 0,
+  "mark_ranges": [
+   [
+    "",
+    1,
+    20,
+    1
+   ],
+   [
+    "",
+    21,
+    85,
+    2
+   ]
+  ]
+ },
+ "2008-1": {
+  "file": "ME2008.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "9f66392629dc1796d3646eb208bd87907f87e101b2e7f9a330d39bff5bf7a308",
+  "pages": [
+   1,
+   21
+  ],
+  "questions": 85,
+  "total_marks": 150,
+  "ga_marks": 0,
+  "mark_ranges": [
+   [
+    "",
+    1,
+    20,
+    1
+   ],
+   [
+    "",
+    21,
+    85,
+    2
+   ]
+  ]
+ },
+ "2009-1": {
+  "file": "ME2009.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "853a6663fdf69862afca453fe2d5d50351954d02d082b3b0c57fede8d587b287",
+  "pages": [
+   1,
+   12
+  ],
+  "questions": 60,
+  "total_marks": 100,
+  "ga_marks": 0,
+  "mark_ranges": [
+   [
+    "",
+    1,
+    20,
+    1
+   ],
+   [
+    "",
+    21,
+    60,
+    2
+   ]
+  ]
+ },
+ "2010-1": {
+  "file": "ME2010.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "c1bb5e8a7ef0bdc3f302daf1caf4f829ab5fcc74992eaf3d9acfcc19cc8a08e0",
+  "pages": [
+   1,
+   16
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "",
+    1,
+    25,
+    1
+   ],
+   [
+    "",
+    26,
+    55,
+    2
+   ],
+   [
+    "",
+    56,
+    60,
+    1
+   ],
+   [
+    "",
+    61,
+    65,
+    2
+   ]
+  ]
+ },
+ "2011-1": {
+  "file": "ME2011.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "ca57b58490bf20429f5a06f7b8fead5f97ffec86dd9ef25c5e4d77646f3de7fb",
+  "pages": [
+   1,
+   14
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "",
+    1,
+    25,
+    1
+   ],
+   [
+    "",
+    26,
+    55,
+    2
+   ],
+   [
+    "",
+    56,
+    60,
+    1
+   ],
+   [
+    "",
+    61,
+    65,
+    2
+   ]
+  ]
+ },
+ "2012-1": {
+  "file": "ME2012.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "930fcb249ce0c9b3eb124450e020c61f7cf3534e96648e5a407907a72fef4cc4",
+  "pages": [
+   1,
+   15
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "",
+    1,
+    25,
+    1
+   ],
+   [
+    "",
+    26,
+    55,
+    2
+   ],
+   [
+    "",
+    56,
+    60,
+    1
+   ],
+   [
+    "",
+    61,
+    65,
+    2
+   ]
+  ]
+ },
+ "2013-1": {
+  "file": "ME2013.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "b13c7a9ada3e9202aa6a8a784c9f57b8f0bfebae583f54a9d3eac721ecfbbd36",
+  "pages": [
+   2,
+   14
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "",
+    1,
+    25,
+    1
+   ],
+   [
+    "",
+    26,
+    55,
+    2
+   ],
+   [
+    "",
+    56,
+    60,
+    1
+   ],
+   [
+    "",
+    61,
+    65,
+    2
+   ]
+  ],
+  "note": "The file holds four sessions; they are one paper with the questions reordered, so only session 1 is used."
+ },
+ "2014-1": {
+  "file": "ME2014.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "0d72885cf5ed0ac2365d25bc729c24836322b26ff46edc0fe4e4981ef9ed1432",
+  "pages": [
+   6,
+   18
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "GA",
+    1,
+    5,
+    1
+   ],
+   [
+    "GA",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    1,
+    25,
+    1
+   ],
+   [
+    "",
+    26,
+    55,
+    2
+   ]
+  ]
+ },
+ "2014-2": {
+  "file": "ME2014.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "0d72885cf5ed0ac2365d25bc729c24836322b26ff46edc0fe4e4981ef9ed1432",
+  "pages": [
+   24,
+   37
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "GA",
+    1,
+    5,
+    1
+   ],
+   [
+    "GA",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    1,
+    25,
+    1
+   ],
+   [
+    "",
+    26,
+    55,
+    2
+   ]
+  ]
+ },
+ "2014-3": {
+  "file": "ME2014.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "0d72885cf5ed0ac2365d25bc729c24836322b26ff46edc0fe4e4981ef9ed1432",
+  "pages": [
+   43,
+   58
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "GA",
+    1,
+    5,
+    1
+   ],
+   [
+    "GA",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    1,
+    25,
+    1
+   ],
+   [
+    "",
+    26,
+    55,
+    2
+   ]
+  ]
+ },
+ "2014-4": {
+  "file": "ME2014.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "0d72885cf5ed0ac2365d25bc729c24836322b26ff46edc0fe4e4981ef9ed1432",
+  "pages": [
+   64,
+   75
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "GA",
+    1,
+    5,
+    1
+   ],
+   [
+    "GA",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    1,
+    25,
+    1
+   ],
+   [
+    "",
+    26,
+    55,
+    2
+   ]
+  ]
+ },
+ "2015-1": {
+  "file": "ME2015.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "45ea185ee73eef3541cfcaf87d33bee23ccae7923d511c8d60f4d69bf10625f7",
+  "pages": [
+   2,
+   25
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "",
+    1,
+    5,
+    1
+   ],
+   [
+    "",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    11,
+    35,
+    1
+   ],
+   [
+    "",
+    36,
+    65,
+    2
+   ]
+  ]
+ },
+ "2015-2": {
+  "file": "ME2015.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "45ea185ee73eef3541cfcaf87d33bee23ccae7923d511c8d60f4d69bf10625f7",
+  "pages": [
+   27,
+   46
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "",
+    1,
+    5,
+    1
+   ],
+   [
+    "",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    11,
+    35,
+    1
+   ],
+   [
+    "",
+    36,
+    65,
+    2
+   ]
+  ]
+ },
+ "2015-3": {
+  "file": "ME2015.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "45ea185ee73eef3541cfcaf87d33bee23ccae7923d511c8d60f4d69bf10625f7",
+  "pages": [
+   48,
+   70
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "",
+    1,
+    5,
+    1
+   ],
+   [
+    "",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    11,
+    35,
+    1
+   ],
+   [
+    "",
+    36,
+    65,
+    2
+   ]
+  ]
+ },
+ "2016-1": {
+  "file": "ME2016.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "58a95accc3df105aee34586994cdcab399f16a87199e7e2f18fe44a3ef145622",
+  "pages": [
+   1,
+   15
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "GA",
+    1,
+    5,
+    1
+   ],
+   [
+    "GA",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    1,
+    25,
+    1
+   ],
+   [
+    "",
+    26,
+    55,
+    2
+   ]
+  ]
+ },
+ "2016-2": {
+  "file": "ME2016.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "58a95accc3df105aee34586994cdcab399f16a87199e7e2f18fe44a3ef145622",
+  "pages": [
+   16,
+   34
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "GA",
+    1,
+    5,
+    1
+   ],
+   [
+    "GA",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    1,
+    25,
+    1
+   ],
+   [
+    "",
+    26,
+    55,
+    2
+   ]
+  ]
+ },
+ "2016-3": {
+  "file": "ME2016.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "58a95accc3df105aee34586994cdcab399f16a87199e7e2f18fe44a3ef145622",
+  "pages": [
+   35,
+   52
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "GA",
+    1,
+    5,
+    1
+   ],
+   [
+    "GA",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    1,
+    25,
+    1
+   ],
+   [
+    "",
+    26,
+    55,
+    2
+   ]
+  ]
+ },
+ "2017-1": {
+  "file": "ME2017_1.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "e052eeae0ad2722c347893237fa54aaa831426892b3dbf1d99abb80c0ac7fd52",
+  "pages": [
+   1,
+   19
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "",
+    1,
+    25,
+    1
+   ],
+   [
+    "",
+    26,
+    55,
+    2
+   ],
+   [
+    "",
+    56,
+    60,
+    1
+   ],
+   [
+    "",
+    61,
+    65,
+    2
+   ]
+  ]
+ },
+ "2017-2": {
+  "file": "ME2017_2.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "313e623a128349d79925eb467866e3d063e011f7f24191cdcb6e3770af6e1ebc",
+  "pages": [
+   1,
+   21
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "",
+    1,
+    25,
+    1
+   ],
+   [
+    "",
+    26,
+    55,
+    2
+   ],
+   [
+    "",
+    56,
+    60,
+    1
+   ],
+   [
+    "",
+    61,
+    65,
+    2
+   ]
+  ]
+ },
+ "2018-1": {
+  "file": "ME2018_1.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "58f5fefe6bf92e9182b805a1099b95dce9052bb64714cd92d04ae0474ae05fe1",
+  "pages": [
+   1,
+   20
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "GA",
+    1,
+    5,
+    1
+   ],
+   [
+    "GA",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    1,
+    25,
+    1
+   ],
+   [
+    "",
+    26,
+    55,
+    2
+   ]
+  ]
+ },
+ "2018-2": {
+  "file": "ME2018_2.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "48ec8f69fb29208b92d7db63db1e2c21b75488baf2d7ed5a14900f34935a2828",
+  "pages": [
+   1,
+   21
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "GA",
+    1,
+    5,
+    1
+   ],
+   [
+    "GA",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    1,
+    25,
+    1
+   ],
+   [
+    "",
+    26,
+    55,
+    2
+   ]
+  ]
+ },
+ "2019-1": {
+  "file": "ME2019_1.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "52ad9c6a27b611d9e387d3fac84c5aab3cb8c7fcc5f7b538cd7543017015868e",
+  "pages": [
+   1,
+   25
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "GA",
+    1,
+    5,
+    1
+   ],
+   [
+    "GA",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    1,
+    25,
+    1
+   ],
+   [
+    "",
+    26,
+    55,
+    2
+   ]
+  ]
+ },
+ "2019-2": {
+  "file": "ME2019_2.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "c030353b3b2f78f23d68f0c2437bd9eb12870b0432bef16917f31416cf8f0093",
+  "pages": [
+   1,
+   25
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "GA",
+    1,
+    5,
+    1
+   ],
+   [
+    "GA",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    1,
+    25,
+    1
+   ],
+   [
+    "",
+    26,
+    55,
+    2
+   ]
+  ]
+ },
+ "2020-1": {
+  "file": "ME2020_1.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "7ca9ceb79eb138244a2cbc5edf5484f28e0a5b65d513878c4f5aa80a448641a2",
+  "pages": [
+   1,
+   19
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "GA",
+    1,
+    5,
+    1
+   ],
+   [
+    "GA",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    1,
+    25,
+    1
+   ],
+   [
+    "",
+    26,
+    55,
+    2
+   ]
+  ]
+ },
+ "2020-2": {
+  "file": "ME2020_2.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "017af7bfa4b7b86476452df20ff7bacbbc64aed3b1f9e8514b33cab73656bfd3",
+  "pages": [
+   1,
+   20
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "GA",
+    1,
+    5,
+    1
+   ],
+   [
+    "GA",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    1,
+    25,
+    1
+   ],
+   [
+    "",
+    26,
+    55,
+    2
+   ]
+  ]
+ },
+ "2021-1": {
+  "file": "ME2021_1.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "af8e6cd8b30b2bac02d5dc44a9bbe4dfdf7996840a46b11a41f6324ddfaeba25",
+  "pages": [
+   1,
+   35
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "GA",
+    1,
+    5,
+    1
+   ],
+   [
+    "GA",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    1,
+    25,
+    1
+   ],
+   [
+    "",
+    26,
+    55,
+    2
+   ]
+  ]
+ },
+ "2021-2": {
+  "file": "ME2021_2.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "657944735219bf7f4c0335a0bb2e0803e3356bad3b6a9b382af0a1d66bb627a4",
+  "pages": [
+   1,
+   33
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "GA",
+    1,
+    5,
+    1
+   ],
+   [
+    "GA",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    1,
+    25,
+    1
+   ],
+   [
+    "",
+    26,
+    55,
+    2
+   ]
+  ]
+ },
+ "2022-1": {
+  "file": "ME2022_1.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "0f38d61f4707f20b6220b034abd4b2699b905a0e783ec579f1a2940c6b098f90",
+  "pages": [
+   1,
+   46
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "",
+    1,
+    5,
+    1
+   ],
+   [
+    "",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    11,
+    35,
+    1
+   ],
+   [
+    "",
+    36,
+    65,
+    2
+   ]
+  ]
+ },
+ "2022-2": {
+  "file": "ME2022_2.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "d87d3ba3c0d50068db0adc7875ace066b56b476753a8f5db61cef7ce9ba0f17f",
+  "pages": [
+   1,
+   49
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "",
+    1,
+    5,
+    1
+   ],
+   [
+    "",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    11,
+    35,
+    1
+   ],
+   [
+    "",
+    36,
+    65,
+    2
+   ]
+  ]
+ },
+ "2023-1": {
+  "file": "ME2023.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "54f982bf5fa5bf279636f7b29dd8bc0ff630844bd285a1e003a483d999f56129",
+  "pages": [
+   1,
+   56
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "",
+    1,
+    5,
+    1
+   ],
+   [
+    "",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    11,
+    35,
+    1
+   ],
+   [
+    "",
+    36,
+    65,
+    2
+   ]
+  ]
+ },
+ "2024-1": {
+  "file": "ME2024.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "6e0c5afa1868ba57f1e6f350df48eee12a6c3073a84a78ea982c0d97b747527c",
+  "pages": [
+   1,
+   35
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "",
+    1,
+    5,
+    1
+   ],
+   [
+    "",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    11,
+    35,
+    1
+   ],
+   [
+    "",
+    36,
+    65,
+    2
+   ]
+  ]
+ },
+ "2025-1": {
+  "file": "ME2025.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "8ebeee660dfd0d312e30a1b91cfc9052cbdbb89ff474d329425e77b2e13e200f",
+  "pages": [
+   1,
+   41
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "",
+    1,
+    5,
+    1
+   ],
+   [
+    "",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    11,
+    35,
+    1
+   ],
+   [
+    "",
+    36,
+    65,
+    2
+   ]
+  ]
+ },
+ "2026-1": {
+  "file": "ME2026.pdf",
+  "source": "ME.zip in the \"QPs 2007-2026\" Google Drive folder linked from https://gate2027.iitm.ac.in/download",
+  "sha256": "54a1f58a5f7a50c6ece61bac0c6897d23f5bbbfe5d95655ad67272f41fb8a3af",
+  "pages": [
+   1,
+   44
+  ],
+  "questions": 65,
+  "total_marks": 100,
+  "ga_marks": 15,
+  "mark_ranges": [
+   [
+    "",
+    1,
+    5,
+    1
+   ],
+   [
+    "",
+    6,
+    10,
+    2
+   ],
+   [
+    "",
+    11,
+    35,
+    1
+   ],
+   [
+    "",
+    36,
+    65,
+    2
+   ]
+  ]
+ }
+}
