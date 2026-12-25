@@ -1,0 +1,108 @@
+import json
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+import numpy as np
+
+import predict
+from evaluate import score_forecast
+from gate.rules import run_final_check
+from predict import apply_syllabus, build_forecast, render, seal, split_topics, verify_seal
+from tests.fixtures import make_exam
+
+REPO = Path(predict.__file__).parent
+KEPT, REMOVED, NEW = ({"id": s, "status": s} for s in ("kept", "removed", "new"))
+
+
+class Shares(unittest.TestCase):
+    def test_removed_topic_gets_zero_new_topic_gets_one(self):
+        np.testing.assert_allclose(apply_syllabus(np.array([40., 60., 0.]), [KEPT, REMOVED, NEW]), [99, 0, 1])
+
+    def test_topics_add_up_to_their_subject(self):
+        out = split_topics(np.array([30., 70.]), np.array([10., 10., 0.]), [0, 0, 1])
+        np.testing.assert_allclose(out, [15, 15, 70])
+
+
+class Sealing(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.path = Path(tmp.name) / "forecasts" / "X-2027.json"
+
+    def test_sealed_forecast_cannot_be_replaced(self):
+        seal({"a": 1}, self.path)
+        with self.assertRaises(FileExistsError):
+            seal({"a": 2}, self.path)
+        self.assertEqual(verify_seal(self.path), {"a": 1})
+
+    def test_forecast_changed_after_sealing_is_refused(self):
+        seal({"a": 1}, self.path)
+        self.path.write_text(self.path.read_text().replace("1", "2"))
+        with self.assertRaisesRegex(SystemExit, "changed after it was sealed"):
+            verify_seal(self.path)
+
+    def test_deleting_the_forecast_does_not_allow_a_new_seal(self):
+        seal({"a": 1}, self.path)
+        self.path.unlink()
+        with self.assertRaises(FileExistsError):
+            seal({"a": 2}, self.path)
+
+
+class Forecast(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        make_exam(self.root / "data")
+
+    def test_forecast_fills_85_marks_and_topics_match_subjects(self):
+        f = build_forecast("FIXTURE", 2027, self.root)
+        self.assertAlmostEqual(sum(s["marks"] for s in f["subjects"]), 85, places=1)
+        for s in f["subjects"]:
+            self.assertAlmostEqual(s["marks"], sum(t["marks"] for t in f["topics"] if t["id"].split(".")[0] == s["id"]), places=1)
+            self.assertTrue(s["low"] <= s["marks"] <= s["high"])
+        self.assertEqual(next(t for t in f["topics"] if t["id"] == "a.two")["marks"], 0)
+
+    def test_locked_years_are_used_only_after_the_final_check(self):
+        self.assertEqual(build_forecast("FIXTURE", 2027, self.root)["years_used"], [2007, 2022])
+        run_final_check("FIXTURE", self.root)
+        self.assertEqual(build_forecast("FIXTURE", 2027, self.root)["years_used"], [2007, 2026])
+
+    def test_failed_stage_1_is_said_out_loud(self):
+        run_final_check("FIXTURE", self.root)
+        path = self.root / "log/final_check.json"
+        saved = json.loads(path.read_text())
+        saved["stage1"]["passed"], saved["method"] = False, "simple"
+        path.write_text(json.dumps(saved))
+        f = build_forecast("FIXTURE", 2027, self.root)
+        self.assertEqual((f["status"], f["method"]), ("did not pass", saved["simple"]))
+        self.assertIn("did not pass", render(f))
+
+    def test_score_compares_a_forecast_with_the_real_paper(self):
+        run_final_check("FIXTURE", self.root)
+        f = build_forecast("FIXTURE", 2027, self.root)
+        make_exam(self.root / "data", range(2007, 2028))  # 2027 is now out: a 40, b 60
+        a = sum(s["marks"] for s in f["subjects"] if s["id"] == "a") / 85 * 100
+        self.assertAlmostEqual(score_forecast(f, "FIXTURE", 2027, self.root), abs(a - 40), places=1)
+
+
+class CommandLine(unittest.TestCase):
+    def cli(self, *args):
+        return subprocess.run([sys.executable, REPO / "predict.py", *args], capture_output=True, text=True)
+
+    def test_unknown_exam_or_year_is_refused(self):
+        for args in (["EC", "2027"], ["NEET", "2027"], ["CS", "2031"], ["CS", "soon"], ["../CS", "2027"]):
+            run = self.cli(*args)
+            self.assertNotEqual(run.returncode, 0)
+            self.assertIn("I can't forecast this yet", run.stdout)
+            self.assertEqual(run.stderr, "")
+
+    def test_no_arguments_shows_usage(self):
+        self.assertIn("predict.py CS 2027", self.cli().stdout)
+
+
+if __name__ == "__main__":
+    unittest.main()

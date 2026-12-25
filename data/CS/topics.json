@@ -35,13 +35,13 @@
   {
    "id": "dm.graphs",
    "name": "Graph theory",
-   "definition": "Graph properties: degree, connectivity, matching, colouring, planarity, counting graphs. Not running or analysing an algorithm on a graph (algo.graph).",
+   "definition": "Graph properties: degree, connectivity, matching, colouring, planarity, counting graphs. Anything naming traversal, spanning trees of least weight, shortest paths, topological order or strongly connected components goes to algo.graph.",
    "status": "kept"
   },
   {
    "id": "dm.counting",
    "name": "Combinatorics",
-   "definition": "Counting, pigeonhole, generating functions, recurrences that count objects. Running-time recurrences go to algo.complexity.",
+   "definition": "Counting, pigeonhole, generating functions, recurrences that count objects, plain sums and series. Anything posed as a probability goes to em.probability; running-time recurrences go to algo.complexity.",
    "status": "kept"
   },
   {
@@ -57,21 +57,27 @@
    "status": "kept"
   },
   {
+   "id": "em.numerical",
+   "name": "Numerical methods",
+   "definition": "Trapezoidal and Simpson's rules, Newton-Raphson, bisection, and their errors.",
+   "status": "removed"
+  },
+  {
    "id": "em.probability",
    "name": "Probability and statistics",
-   "definition": "Random variables, distributions, expectation, conditional probability, Bayes, mean and deviation.",
+   "definition": "Random variables, distributions, expectation, conditional probability, Bayes, mean and deviation, and every question posed as a probability, even if only counting is left to do.",
    "status": "kept"
   },
   {
    "id": "dl.boolean",
    "name": "Boolean algebra and minimization",
-   "definition": "Boolean expressions, identities, functional completeness, K-maps, prime implicants, gate counts for an expression.",
+   "definition": "Boolean expressions, identities, functional completeness, K-maps, prime implicants, minterms, and plain networks of gates.",
    "status": "kept"
   },
   {
    "id": "dl.combinational",
    "name": "Combinational circuits",
-   "definition": "Multiplexers, decoders, adders, their delay and design.",
+   "definition": "Any question built on a named block: multiplexer, decoder, encoder, adder, comparator. Includes the expression such a block produces, and its delay.",
    "status": "kept"
   },
   {
@@ -89,7 +95,7 @@
   {
    "id": "coa.instructions",
    "name": "Instructions and addressing",
-   "definition": "Instruction formats, encoding, addressing modes, machine or assembly programs, register use, byte order.",
+   "definition": "Instruction formats, encoding, addressing modes, machine or assembly programs, register use and register windows, byte order.",
    "status": "kept"
   },
   {
@@ -105,45 +111,51 @@
    "status": "kept"
   },
   {
+   "id": "coa.performance",
+   "name": "Processor performance",
+   "definition": "Execution time from clock rate, CPI and instruction count, or Amdahl's law, when no pipeline is involved.",
+   "status": "kept"
+  },
+  {
    "id": "coa.memory",
    "name": "Cache and main memory",
-   "definition": "Cache mapping, hit rate, write policy, access time, memory chips, interleaving, refresh. Address translation goes to os.memory.",
+   "definition": "Cache mapping, hit rate, write policy, access time, memory chips, interleaving, refresh. Anything about virtual-to-physical translation or the TLB goes to os.memory, even inside a pipeline or cache question.",
    "status": "kept"
   },
   {
    "id": "coa.io",
    "name": "I/O and secondary storage",
-   "definition": "Interrupts, DMA, programmed I/O, disk capacity, disk access and transfer time. Disk head scheduling goes to os.files.",
+   "definition": "Interrupts, exceptions and returning from them, DMA, programmed, synchronous and asynchronous I/O, disk capacity, disk access and transfer time. Disk head scheduling goes to os.files.",
    "status": "kept"
   },
   {
    "id": "pds.c",
    "name": "Programming in C",
-   "definition": "Output, meaning or correctness of a program or pseudocode, recursion, pointers, scope and parameter passing in C, loop invariants.",
+   "definition": "What a shown program or pseudocode prints, returns or means, whether it is correct, recursion, pointers, scope and parameter passing in C, loop invariants. If the code works on a linked list, tree or heap, use that structure's topic.",
    "status": "kept"
   },
   {
    "id": "pds.linear",
    "name": "Arrays, stacks, queues, lists",
-   "definition": "Arrays and array addressing, stacks, queues, linked lists, expression evaluation with a stack.",
+   "definition": "Arrays and array addressing, stacks, queues, linked lists, expression evaluation with a stack, and the cost of operations on them.",
    "status": "kept"
   },
   {
    "id": "pds.trees",
    "name": "Trees",
-   "definition": "Binary trees, traversals, binary search trees, AVL trees, counting trees.",
+   "definition": "Binary trees, traversals, binary search trees, AVL trees, counting trees, and the cost of operations on them.",
    "status": "kept"
   },
   {
    "id": "pds.heaps",
    "name": "Heaps",
-   "definition": "Binary heaps and priority queues as a data structure. Heapsort as a sorting method goes to algo.sorting.",
+   "definition": "Binary heaps and priority queues, and the cost of operations on them. Heapsort as a sorting method goes to algo.sorting.",
    "status": "kept"
   },
   {
    "id": "algo.sorting",
    "name": "Searching and sorting",
-   "definition": "Sorting and searching algorithms, their comparisons, passes, stability and behaviour; selection of the k-th element.",
+   "definition": "Named sorting and searching algorithms: their comparisons, passes, swaps, stability, known running times; selection, minimum and maximum.",
    "status": "kept"
   },
   {
@@ -155,7 +167,7 @@
   {
    "id": "algo.complexity",
    "name": "Asymptotic analysis",
-   "definition": "Asymptotic notation, comparing growth, running-time recurrences, time or space of a given code fragment, NP-completeness.",
+   "definition": "Asymptotic notation, comparing growth, writing or solving any running-time recurrence (also for a named sort), time, space or exact operation count of a given code fragment, NP-completeness.",
    "status": "kept"
   },
   {
@@ -167,13 +179,13 @@
   {
    "id": "algo.graph",
    "name": "Graph algorithms",
-   "definition": "BFS, DFS, topological order, minimum spanning trees, shortest paths, strongly connected components.",
+   "definition": "BFS, DFS, topological order, minimum spanning trees, shortest paths, strongly connected components, including properties of their results.",
    "status": "kept"
   },
   {
    "id": "toc.regular",
    "name": "Regular languages and automata",
-   "definition": "Regular expressions, DFA, NFA, state minimization, languages of a given automaton.",
+   "definition": "Regular expressions, DFA, NFA, state minimization, the language of a given automaton or expression, number of states needed.",
    "status": "kept"
   },
   {
@@ -185,7 +197,7 @@
   {
    "id": "toc.classes",
    "name": "Language classes and closure",
-   "definition": "Deciding which class a language belongs to, closure properties, pumping lemma, relations between classes.",
+   "definition": "Deciding which class a language belongs to (regular, context-free, deterministic, LL(k), context-sensitive), closure properties, pumping lemma, relations between classes.",
    "status": "kept"
   },
   {
@@ -197,7 +209,7 @@
   {
    "id": "cd.lexical",
    "name": "Lexical analysis and phases",
-   "definition": "Tokens, lexical analyser, matching compiler phases to tasks, symbol table.",
+   "definition": "Tokens, lexical analyser, symbol table, matching compiler phases to tasks or to formal models.",
    "status": "kept"
   },
   {
@@ -257,7 +269,7 @@
   {
    "id": "os.memory",
    "name": "Memory management and virtual memory",
-   "definition": "Paging, segmentation, page tables, TLB, page replacement, allocation, demand paging, thrashing.",
+   "definition": "Paging, segmentation, page tables, TLB, address translation, page replacement, allocation, demand paging, thrashing.",
    "status": "kept"
   },
   {
@@ -323,7 +335,7 @@
   {
    "id": "cn.ip",
    "name": "IPv4 addressing and fragmentation",
-   "definition": "IPv4 header, subnetting, CIDR, forwarding by longest prefix, fragmentation, NAT.",
+   "definition": "IPv4 header, subnetting, CIDR, what a router does to a packet, forwarding by longest prefix, fragmentation, NAT.",
    "status": "kept"
   },
   {

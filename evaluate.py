@@ -4,14 +4,20 @@ evaluate.py check CS                                     are all labels complete
 evaluate.py backtest CS                                  score every practice year
 evaluate.py try-idea CS NAME FAILED_YEAR "CAUSE"         test and log one new predictor
 evaluate.py final-check CS                               score the locked years, once
+evaluate.py score CS 2027                                score sealed forecasts against the real papers
 """
 import json
 import sys
+from pathlib import Path
+
+import numpy as np
 
 from gate.contest import walk_forward
-from gate.data import DATA, check_folder, load_papers, load_topics
+from gate.data import DATA, check_folder, load_papers, load_topics, load_years
 from gate.ideas import IDEAS
-from gate.rules import current_predictors, run_final_check, stage1, try_idea
+from gate.rules import ROOT, current_predictors, run_final_check, stage1, try_idea
+from gate.score import misplaced
+from predict import verify_seal
 
 
 def check(exam: str) -> int:
@@ -53,7 +59,23 @@ def final_check(exam: str) -> int:
     return 0
 
 
-COMMANDS = {"check": (check, 1), "backtest": (backtest, 1), "try-idea": (idea, 4), "final-check": (final_check, 1)}
+def score_forecast(forecast: dict, exam: str, year: int, root: Path = ROOT) -> float:
+    names, papers = load_years(exam, "subject", year, year, root / "data")
+    marks = {s["id"]: s["marks"] for s in forecast["subjects"]}
+    f = np.array([marks[n] for n in names])
+    return float(np.mean([misplaced(100 * f / f.sum(), paper) for paper in papers[year]]))
+
+
+def score(exam: str, year: str) -> int:
+    for path in sorted((ROOT / "forecasts").glob(f"{exam}-{year}*.json")):
+        print(f"{path.stem}: {score_forecast(verify_seal(path), exam, int(year)):.1f} of 100 marks misplaced")
+    names, last = load_years(exam, "subject", int(year) - 1, int(year) - 1)
+    copy = {"subjects": [{"id": n, "marks": m} for n, m in zip(names, np.mean(last[int(year) - 1], axis=0))]}
+    print(f"copying {int(year) - 1}: {score_forecast(copy, exam, int(year)):.1f}")
+    return 0
+
+
+COMMANDS = {"check": (check, 1), "backtest": (backtest, 1), "try-idea": (idea, 4), "final-check": (final_check, 1), "score": (score, 2)}
 
 if __name__ == "__main__":
     name, args = sys.argv[1] if len(sys.argv) > 1 else "", sys.argv[2:]

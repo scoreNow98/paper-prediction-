@@ -17,7 +17,7 @@ Read nothing else. Do not open any other file in `labels/`, any other paper, any
 A CSV with the header `q,page,marks,topic,note` and one row per question in `key.csv`, in the same order.
 
 - `q`: exactly as in `key.csv`. `GA1` to `GA10` are aptitude questions in papers whose core numbering restarts at 1.
-- `page`: the PDF page where the question starts, from the image name or the `PDF page` line.
+- `page`: the PDF page where the question's number is printed, from the image name or the `PDF page` line.
 - `marks`: read from the paper itself (its instructions, section heading or answer key).
 - `topic`: an `id` from `topics.json`, or `ga` for every General Aptitude question.
 - `note`: 3 to 8 of your own words on what is asked, such as "page faults under LRU". No commas, and no copied text.
@@ -28,6 +28,9 @@ A CSV with the header `q,page,marks,topic,note` and one row per question in `key
 2. If it needs two topics, choose the one needed for the **final step** of the solution.
 3. If the definitions say where a borderline case goes, follow them.
 4. Linked or common-data questions are labelled one by one. They can have different topics.
-5. Use `other` only if no topic fits at all.
+5. **Several statements in one question:** choose the topic most statements belong to. If tied, choose the topic of the first statement.
+6. **Puzzles:** choose the topic of the idea that solves them.
+7. Topics with status `removed` are for past papers, so use them whenever they fit.
+8. Use `other` only if no topic fits at all, such as software engineering.
 
 Before finishing, check that your row count equals `key.csv` and that every topic id exists.
