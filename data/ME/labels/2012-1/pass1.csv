@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,2,1,mach.advanced,Abrasive jet removal versus standoff distance
+2,2,1,mfg.forming,Match forming processes to stress types
+3,2,1,met.limits,Maximum interference of shaft and hole
+4,2,1,mat.structure,Heating and cooling in normalizing
+5,2,1,fm.viscous,Friction head loss in oil pipe
+6,2,1,ht.radiation,Surface property relation for opaque body
+7,2,1,th.first,Adiabatic steam turbine power from enthalpies
+8,3,1,tom.gears,Output speed of crossed helical gears
+9,3,1,mech.dynamics,Contact point acceleration of rolling disc
+10,3,1,som.vessel,Hoop stress change in thin sphere
+11,3,1,em.calculus,Area between line and parabola
+12,3,1,em.calculus,Continuity and differentiability of modulus function
+13,3,1,ie.planning,Decisions outside aggregate production planning
+14,3,1,em.calculus,Limit of cosine expression at zero
+15,3,1,mach.tools,Milling time for diagonal slot
+16,3,1,mfg.forming,Diameter change in frictionless upset forging
+17,4,1,app.turbo,Degree of reaction from velocity triangles
+18,4,1,ht.conduction,Fin arrangement with highest effectiveness
+19,4,1,th.second,Entropy change in isothermal gas process
+20,4,1,tom.mechanisms,Follower speed driven by eccentric disc
+21,5,1,tom.dynamics,Kinetic energy of disc flywheel
+22,5,1,som.deflection,Cantilever deflection under end moment
+23,5,1,som.columns,Buckling load ratio for end conditions
+24,5,1,em.calculus,Nature of cubic function at zero
+25,5,1,em.vector,Unit normal to spherical surface
+26,6,2,md.failure,Shear yield stress by von Mises
+27,6,2,mach.cutting,Shear strain rate in orthogonal cutting
+28,6,2,mach.tools,Drilling time through steel plate
+29,6,2,ht.radiation,Self view factor for concentric tubes
+30,7,2,fm.boundary,Boundary layer thickness after velocity rise
+31,7,2,app.psych,Relative humidity from vapour mass
+32,7,2,md.joints,Allowable transverse load on fillet weld
+33,7,2,vib.free,Natural frequency of hinged rod with spring
+34,7,2,som.mohr,Mohr circle radius for plane stress
+35,7,2,em.ode,Inverse Laplace transform of simple function
+36,8,2,em.linear,Normalized eigenvector of small matrix
+37,8,2,mfg.sheet,Punch size for circular blanking
+38,8,2,mfg.forming,Bite angle in strip rolling
+39,8,2,mfg.joining,Arc welding power source characteristic
+40,8,2,fm.control,Tank discharge velocity with layered fluids
+41,9,2,ht.exchangers,Counterflow LMTD from effectiveness
+42,9,2,som.stress,Thermal stress in fully constrained cube
+43,9,2,som.torsion,Shaft diameter for given torque
+44,9,2,md.clutch,Braking torque of band brake
+45,9,2,em.probability,Drawing coloured balls without replacement
+46,9,2,em.ode,Euler type equation with boundary values
+47,9,2,em.linear,Number of solutions of linear system
+48,10,2,mech.statics,Vertical reaction in two-bar truss
+49,10,2,som.stress,Maximum load from member axial stress
+50,10,2,app.ref,Refrigeration capacity of vapour compression cycle
+51,10,2,app.ref,Compressor power in vapour compression cycle
+52,11,2,th.first,Nozzle exit temperature by energy balance
+53,11,2,fm.compressible,Nozzle exit area with varying density
+54,11,2,ie.network,Critical path of project activities
+55,11,2,ie.network,Effect of longer activity on path
+56,12,1,ga,Fill blank with relative pronoun
+57,12,1,ga,Output maximising profit
+58,12,1,ga,Fill blank with suitable word
+59,12,1,ga,Word closest in meaning
+60,12,1,ga,Find incorrect sentence
+61,12,2,ga,Next term of letter series
+62,12,2,ga,Inference from job advertisement
+63,13,2,ga,Maximum height of parabolic arch
+64,13,2,ga,Bayes probability for supplier parts
+65,13,2,ga,Mean and deviation after changing list

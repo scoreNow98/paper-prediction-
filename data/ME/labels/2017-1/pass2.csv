@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,2,1,em.linear,determinant as product of eigenvalues
+2,2,1,em.calculus,limit of ratio at zero
+3,2,1,em.ode,general solution of first order PDE
+4,2,1,em.ode,boundary value problem solution count
+5,3,1,em.probability,mean of fair die outcomes
+6,3,1,fm.viscous,average velocity in developing pipe flow
+7,3,1,fm.kinematics,incompressibility condition for velocity field
+8,3,1,fm.viscous,pumping power from pipe pressure drop
+9,3,1,app.turbo,identify non rotating pump type
+10,4,1,ht.exchangers,LMTD with condensing steam
+11,4,1,th.first,ideal gas enthalpy change
+12,4,1,app.ref,heat pump coefficient of performance
+13,4,1,som.stress,Poisson ratio of incompressible solid
+14,4,1,mech.dynamics,kinetic energy in polar coordinates
+15,4,1,som.torsion,shear stress from transmitted power
+16,5,1,som.bending,second moment to section modulus ratio
+17,5,1,mech.dynamics,distance from velocity time graph
+18,5,1,vib.damped,expression for damping ratio
+19,6,1,md.joints,plate thickness in riveted lap joint
+20,6,1,ie.quality,process capability index
+21,6,1,md.failure,von Mises yield stress
+22,7,1,mach.advanced,match non traditional processes to features
+23,7,1,mfg.joining,weld bead area with doubled speed
+24,7,1,mach.tools,lead screw speed for thread cutting
+25,7,1,mat.properties,meaning of ultimate tensile strength
+26,8,2,em.linear,properties of orthogonal matrix
+27,8,2,em.vector,divergence of curl
+28,8,2,em.calculus,surface area of revolution
+29,8,2,em.numerical,trapezoidal versus Simpson results
+30,9,2,fm.boundary,displacement thickness for sine profile
+31,9,2,fm.viscous,turbulent pressure drop ratio of pipes
+32,9,2,fm.kinematics,fluid particle acceleration magnitude
+33,9,2,th.second,entropy rise from stirring
+34,9,2,app.power,gas turbine exit temperature with efficiency
+35,10,2,app.psych,humidity ratio from relative humidity
+36,10,2,app.combustion,nitrogen share with excess air
+37,10,2,ht.radiation,heat from surface to surroundings
+38,11,2,ht.conduction,temperature rise in rod with generation
+39,11,2,som.columns,thermal buckling of fixed beam
+40,11,2,som.stress,impact compression of elastic bar
+41,12,2,mech.dynamics,rolling speed of ring and disk
+42,12,2,som.mohr,deformed diagonal under plane strain
+43,12,2,md.fatigue,finite life stress from SN curve
+44,13,2,som.stress,elongation of bar with varying modulus
+45,13,2,tom.gears,planet to carrier speed ratio
+46,14,2,vib.free,natural frequency of hinged bar with springs
+47,14,2,tom.mechanisms,crank speed in slider crank
+48,14,2,mfg.sheet,blank diameter for drawn cup
+49,15,2,cam.cnc,arc centre from part program
+50,15,2,met.measure,average roughness of triangular profile
+51,15,2,ie.lp,product mix for maximum profit
+52,15,2,ie.planning,minimum mean flow time sequencing
+53,16,2,mach.tools,slab milling time per pass
+54,16,2,mfg.casting,metal velocity at sprue base
+55,16,2,mach.cutting,breakeven speed of two tool lives
+56,17,1,ga,grammar fill in blanks
+57,17,1,ga,vocabulary fill in blank
+58,17,1,ga,angle swept by rolling cone
+59,17,1,ga,median of salary data
+60,18,1,ga,logic on car count
+61,18,2,ga,inference from reading passage
+62,18,2,ga,missing digits in subtraction
+63,18,2,ga,area of union of regions
+64,19,2,ga,inference from conversation
+65,19,2,ga,reading bacterial growth graph

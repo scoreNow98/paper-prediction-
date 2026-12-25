@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,2,1,mach.advanced,nozzle distance effect in abrasive jet
+2,2,1,mfg.forming,match forming processes to stresses
+3,2,1,met.limits,maximum interference of assembly
+4,2,1,mat.structure,normalizing heating and cooling of steel
+5,2,1,fm.viscous,friction head loss in pipe
+6,2,1,ht.radiation,radiative property relation for opaque surface
+7,2,1,th.first,adiabatic turbine power from enthalpy
+8,3,1,tom.gears,crossed helical gear output speed
+9,3,1,mech.dynamics,contact point acceleration of rolling disc
+10,3,1,som.vessel,hoop stress change of spherical shell
+11,3,1,em.calculus,area between line and parabola
+12,3,1,em.calculus,continuity and differentiability of modulus
+13,3,1,ie.planning,decision outside aggregate planning
+14,3,1,em.calculus,limit of cosine expression
+15,3,1,mach.tools,milling time for straight slot
+16,3,1,mfg.forming,diameter change in frictionless forging
+17,4,1,app.turbo,degree of reaction from velocity triangles
+18,4,1,ht.conduction,fin arrangement with highest effectiveness
+19,4,1,th.second,entropy change in isothermal gas process
+20,4,1,tom.mechanisms,follower angular velocity of eccentric disc
+21,5,1,tom.dynamics,kinetic energy of disc flywheel
+22,5,1,som.deflection,cantilever deflection under end moment
+23,5,1,som.columns,buckling load ratio for end conditions
+24,5,1,em.calculus,nature of cubic function at origin
+25,5,1,em.vector,unit normal to sphere
+26,6,2,md.failure,shear yield stress by von Mises
+27,6,2,mach.cutting,shear strain rate in orthogonal cutting
+28,6,2,mach.tools,drilling time for through hole
+29,6,2,ht.radiation,view factor of concentric cylinder
+30,7,2,fm.boundary,boundary layer thickness versus velocity
+31,7,2,app.psych,relative humidity of room air
+32,7,2,md.joints,allowable load on fillet weld
+33,7,2,vib.free,natural frequency of spring supported rod
+34,7,2,som.mohr,Mohr circle radius
+35,7,2,em.ode,inverse Laplace transform
+36,8,2,em.linear,normalized eigenvector of matrix
+37,8,2,mfg.sheet,punch size for blanking
+38,8,2,mfg.forming,angle of bite in rolling
+39,8,2,mfg.joining,arc source open circuit and short circuit
+40,8,2,fm.control,discharge velocity from layered fluid tank
+41,9,2,ht.exchangers,LMTD from effectiveness of counterflow exchanger
+42,9,2,som.stress,thermal stress in constrained cube
+43,9,2,som.torsion,shaft diameter for transmitted torque
+44,9,2,md.clutch,band brake torque
+45,9,2,em.probability,drawing balls without replacement
+46,9,2,em.ode,solve Euler type boundary value problem
+47,9,2,em.linear,solution nature of linear system
+48,10,2,mech.statics,support reaction of two member truss
+49,10,2,som.stress,maximum load from truss member stress
+50,10,2,app.ref,refrigeration effect in vapour compression cycle
+51,10,2,app.ref,compressor power of refrigerator
+52,11,2,th.first,nozzle exit temperature from energy balance
+53,11,2,th.first,nozzle exit area from mass balance
+54,11,2,ie.network,identify critical path of project
+55,11,2,ie.network,effect of activity duration increase
+56,12,1,ga,aptitude question
+57,12,1,ga,aptitude question
+58,12,1,ga,aptitude question
+59,12,1,ga,aptitude question
+60,12,1,ga,aptitude question
+61,12,2,ga,aptitude question
+62,12,2,ga,aptitude question
+63,13,2,ga,aptitude question
+64,13,2,ga,aptitude question
+65,13,2,ga,aptitude question

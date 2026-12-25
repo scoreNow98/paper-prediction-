@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,48,1,ga,word to complete the sentence
+2,48,1,ga,idiom to fill the blank
+3,48,1,ga,correct use of confusable words
+4,49,1,ga,age ordering truth of statement
+5,49,1,ga,number of league matches
+6,49,2,ga,replace underlined part of sentence
+7,50,2,ga,syllogism about managers and leaders
+8,50,2,ga,triangle area from side ratios
+9,51,2,ga,count right triangles on grid
+10,51,2,ga,independence of coin toss events
+11,51,1,md.fatigue,stress amplitude and ratio from cycle
+12,52,1,tom.dynamics,flywheel shape with maximum inertia
+13,52,1,tom.gears,identify idler in gear train
+14,53,1,tom.mechanisms,Coriolis acceleration of slider on link
+15,53,1,mat.properties,range of strain hardening exponent
+16,54,1,mach.tools,surface from straight generatrix and directrix
+17,54,1,mfg.casting,pattern material in full mould casting
+18,54,1,ie.queue,meaning of queue notation letters
+19,55,1,fm.viscous,definition of Couette flow
+20,55,1,app.ref,identify cycle on T-s diagram
+21,55,1,ht.convection,ratio of momentum to thermal diffusivity
+22,56,1,ht.exchangers,effectiveness of condenser
+23,56,1,em.numerical,trapezoidal rule with one step
+24,56,1,em.probability,conditional probability of two events
+25,56,1,em.linear,lowest eigenvalue of small matrix
+26,57,1,em.calculus,limit of trigonometric ratio
+27,57,1,som.vessel,in-plane shear stress in closed cylinder
+28,57,1,mech.statics,tensions in two ropes holding weight
+29,58,1,vib.damped,true statements on damped vibration
+30,58,1,cam.cnc,incremental coordinates of drill target
+31,58,1,mfg.joining,identify autogenous joining processes
+32,59,1,fm.viscous,flow and head loss in parallel pipes
+33,59,1,th.properties,state of water from specific volume
+34,59,1,em.vector,identify vector calculus identity
+35,60,1,app.ic,efficiency expression of Diesel cycle
+36,60,2,som.bending,second moment of area with holes
+37,61,2,mech.dynamics,wheel diameter from two point speeds
+38,61,2,vib.free,natural frequency of hinged bar with mass
+39,62,2,tom.mechanisms,degrees of freedom of linkage
+40,62,2,md.bearings,ball bearing load for given life
+41,63,2,mfg.forming,friction coefficient from maximum rolling draft
+42,63,2,mfg.casting,solidification time ratio cylinder to cube
+43,63,2,ie.inventory,order cycle length from economic quantity
+44,63,2,mach.cutting,shear angle and shear strain
+45,64,2,cam.cnc,circular interpolation block in incremental mode
+46,64,2,fm.control,water velocity from Pitot tube reading
+47,64,2,app.ref,COP of vapour compression cycle
+48,65,2,th.first,turbine work from steady flow energy
+49,65,2,app.psych,humidity ratio from relative humidity
+50,65,2,ht.radiation,view factor of sphere inside hemisphere
+51,65,2,em.vector,line integral around triangle boundary
+52,66,2,em.linear,inverse of complex matrix
+53,66,2,em.numerical,two Newton Raphson iterations
+54,66,2,em.ode,Laplace transform of rectangular pulse
+55,67,2,mech.dynamics,bullet spin rate from helix pitch
+56,67,2,som.bending,maximum moment in overhanging beam
+57,67,2,tom.dynamics,engine power from turning moment equation
+58,68,2,md.joints,bolt shear stress under eccentric load
+59,68,2,mach.tools,taper angle and tailstock set over
+60,68,2,mfg.casting,riser diameter from shape factor table
+61,69,2,ie.lp,nature of linear programme solution
+62,69,2,app.turbo,meaning of zero cavitation parameter
+63,69,2,th.second,irreversibility of conduction through wall
+64,69,2,ht.conduction,heat loss through wall with convection
+65,70,2,th.properties,gas constant of ideal gas mixture

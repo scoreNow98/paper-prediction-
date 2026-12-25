@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,1,1,ga,Fill blanks with homophones
+2,2,1,ga,Inequality on number line
+3,3,1,ga,Area under logarithmic function
+4,4,1,ga,Calendar reasoning on February
+5,5,1,ga,Assemble pieces into given shape
+6,6,2,ga,Inference from fish passage
+7,7,2,ga,Average production days count
+8,8,2,ga,Compare repeated power functions
+9,9,2,ga,Train timings minimum travel time
+10,10,2,ga,Unshaded area ratio of squares
+11,11,1,em.calculus,Fourier constant term of square wave
+12,12,1,em.vector,Flux through cube by divergence
+13,12,1,em.numerical,Simpson rule error for quadratic
+14,13,1,em.calculus,Shifted scaled Gaussian integral
+15,13,1,em.calculus,Derivative conditions for triple root
+16,14,1,mat.properties,Definition of ultimate tensile strength
+17,15,1,tom.dynamics,Gyroscopic precession after string cut
+18,16,1,md.failure,Yield load by distortion energy
+19,17,1,mat.structure,Freezing range from binary phase diagram
+20,18,1,met.limits,Allowance and maximum clearance matching
+21,19,1,cam.additive,Match additive processes with feedstock
+22,20,1,cam.cnc,Drives giving linear motion in CNC
+23,20,1,th.properties,Identify intensive property
+24,21,1,fm.compressible,Pressure rise in supersonic divergent channel
+25,22,1,ht.convection,Meaning of Nusselt number
+26,23,1,mech.statics,Plate support configurations resisting couple
+27,24,1,mfg.casting,Insulated top riser radius
+28,24,1,mach.advanced,Processes that melt the workpiece
+29,25,1,fm.kinematics,Incompressible and irrotational velocity field checks
+30,26,1,mech.friction,Rope over fixed pulley holding weight
+31,26,1,vib.damped,Next peak from logarithmic decrement
+32,27,1,ie.planning,Exponential smoothing sales forecast
+33,27,1,ie.inventory,Reorder level with lead time
+34,27,1,th.first,Stirrer work on gas in rigid tank
+35,28,1,ht.radiation,Temperature for highest total emissivity
+36,29,2,em.ode,Exact differential equation solution
+37,30,2,mech.dynamics,Impulse needed to topple block
+38,31,2,som.mohr,Superpose two rotated plane stress states
+39,32,2,tom.balancing,Balance rod length for two masses
+40,33,2,vib.damped,Match forced responses with damping conditions
+41,34,2,ie.planning,Two machine sequencing completion time
+42,35,2,ie.lp,Product mix maximum profit
+43,36,2,fm.control,Bernoulli flow through immersed tube
+44,37,2,fm.kinematics,Pressure gradient from fluid acceleration
+45,37,2,app.ref,Dryness fraction from cycle COP
+46,38,2,em.linear,Solutions of rank deficient homogeneous system
+47,39,2,mech.statics,Unloaded members in a frame
+48,40,2,em.linear,Matrix entry from eigenvalue sum product
+49,40,2,em.complex,Contour integral with one enclosed pole
+50,40,2,som.torsion,Composite shaft shear stress ratio
+51,41,2,som.stress,Indeterminate rigid beam on strings
+52,41,2,tom.mechanisms,Four bar output link angular velocity
+53,42,2,md.elements,Shaft diameter for bending and torsion
+54,43,2,mach.cutting,Peak slab milling force per tooth
+55,43,2,mach.cutting,Cutting force from shear strength
+56,44,2,met.measure,Best wire size for thread
+57,44,2,mfg.joining,Maximum arc power from source characteristic
+58,45,2,mfg.forming,Extrusion force for L section
+59,46,2,ie.network,Expected PERT project duration
+60,46,2,th.first,Tank filling final temperature
+61,47,2,th.first,Steam turbine work with heat loss
+62,47,2,fm.statics,Buoyancy moment balance of hinged rod
+63,48,2,ht.conduction,Slab generation with temperature dependent conductivity
+64,48,2,ht.exchangers,Condenser tube flow rate from effectiveness
+65,49,2,ht.convection,Pipe exit surface temperature constant flux

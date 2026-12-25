@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,1,1,ga,general aptitude question
+2,1,1,ga,general aptitude question
+3,2,1,ga,general aptitude question
+4,3,1,ga,general aptitude question
+5,4,1,ga,general aptitude question
+6,5,2,ga,general aptitude question
+7,6,2,ga,general aptitude question
+8,7,2,ga,general aptitude question
+9,8,2,ga,general aptitude question
+10,9,2,ga,general aptitude question
+11,10,1,em.calculus,limit and unknown constant
+12,10,1,em.ode,Laplace equation square boundary solution
+13,11,1,em.vector,flux of gradient over sphere
+14,11,1,em.calculus,Fourier series terms of cubic
+15,13,1,em.linear,unknown for symmetric matrix
+16,14,1,som.columns,buckling limit of cable held beam
+17,15,1,tom.dynamics,Watt governor height versus speed
+18,16,1,mech.friction,definition of screw efficiency
+19,16,1,cam.cnc,pulse rate for stepper drive
+20,17,1,met.limits,identify fit type shaft hole
+21,17,1,ie.lp,shadow price of slack resource
+22,18,1,ie.inventory,identify what is not inventory
+23,18,1,th.second,validity of Clausius inequality
+24,19,1,fm.kinematics,material derivative of temperature
+25,19,1,ht.convection,meaning of buoyancy term
+26,20,1,som.mohr,statements on stress and deformation
+27,20,1,mat.structure,surface hardening heat treatments
+28,21,1,cam.additive,wire feedstock additive processes
+29,21,1,md.fatigue,ways to raise fatigue strength
+30,23,1,fm.compressible,choked convergent nozzle inlet pressure rise
+31,24,1,mech.dynamics,impact of mass on pivoted rod
+32,25,1,vib.free,period of annular disc pendulum
+33,25,1,mach.advanced,ECM removal rate comparison
+34,26,1,th.first,polytropic compression work
+35,26,1,ht.radiation,radiation equilibrium plate temperature
+36,27,2,em.complex,contour integral by residue
+37,28,2,som.deflection,slot reaction on L shaped frame
+38,29,2,tom.mechanisms,Grashof check with slider linkage
+39,30,2,vib.damped,peak frequency of forced response
+40,31,2,md.joints,rivet area under eccentric load
+41,32,2,mat.structure,proeutectoid ferrite fraction by lever
+42,33,2,ie.network,latest finish time of activity
+43,35,2,fm.boundary,terminal velocity of sinking bead
+44,35,2,fm.control,force on pipe by momentum balance
+45,36,2,ht.conduction,rod with varying heat generation
+46,37,2,em.linear,nontrivial solutions of homogeneous system
+47,37,2,em.probability,Poisson probability from equality
+48,38,2,em.vector,orthogonal component of vector
+49,38,2,mech.statics,force in frame member
+50,39,2,mech.friction,friction coefficient ratio two rods
+51,40,2,mech.dynamics,spinning disc reaching pure rolling
+52,40,2,som.vessel,wall thickness change in thin cylinder
+53,41,2,tom.gears,epicyclic arm speed
+54,41,2,mach.cutting,cutting force in orthogonal turning
+55,41,2,mach.cutting,turning power from specific energy
+56,42,2,mfg.forming,roll force at maximum draft
+57,42,2,mfg.joining,filler wire feed rate in GTAW
+58,42,2,ie.lp,assignment cost after constant addition
+59,43,2,ie.planning,net component requirement from product tree
+60,43,2,th.second,entropy generation in conducting slab
+61,44,2,app.power,condenser heat in reheat Rankine
+62,44,2,app.ic,Otto cycle peak pressure
+63,44,2,fm.kinematics,acceleration from stream function
+64,45,2,ht.conduction,slab face temperature with convection radiation
+65,46,2,ht.exchangers,effectiveness of blood cooler

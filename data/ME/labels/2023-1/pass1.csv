@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,1,1,ga,Fill blank with verb phrase
+2,1,1,ga,Complete the word analogy
+3,2,1,ga,Percentage from pie charts
+4,3,1,ga,Clock hands crossing count
+5,4,1,ga,Symbol grid puzzle
+6,5,2,ga,Inference from short passage
+7,6,2,ga,Integer solutions of inequalities
+8,7,2,ga,Order sentences into narrative
+9,8,2,ga,Count subset pairs
+10,9,2,ga,Impossible shadow of pyramid
+11,10,1,em.probability,Poisson mean and variance of defects
+12,11,1,em.calculus,Identify modulus function from plot
+13,12,1,ie.inventory,Label EOQ cost curves
+14,13,1,ie.lp,Identify feasible region graphically
+15,14,1,mach.tools,Locating pins arresting fixture freedoms
+16,15,1,som.deflection,Cantilever tip stiffness
+17,16,1,tom.mechanisms,Find non rigid pin jointed frame
+18,17,1,md.fatigue,Endurance limit from SN curve
+19,18,1,fm.boundary,Laminar plate wall shear variation
+20,19,1,fm.compressible,Supersonic flow in diverging duct
+21,20,1,ht.convection,Fully developed laminar Nusselt dependence
+22,21,1,th.second,Allowed heat engine energy combinations
+23,22,1,mfg.joining,Joining without melting the surfaces
+24,23,1,som.bending,Bending stress distribution after yielding
+25,24,1,mfg.casting,Roles of mould and pattern walls
+26,25,1,md.failure,Compare normal and shear stress theories
+27,26,1,som.mohr,Valid plane stress Mohr circles
+28,27,1,ht.conduction,Rod temperature profiles without generation
+29,28,1,tom.gears,Driver teeth from centre distance
+30,29,1,vib.free,Block on parallel springs oscillation time
+31,30,1,em.vector,Flux through curved cone surface
+32,31,1,em.linear,Area scaling under linear map
+33,31,1,em.complex,Constant making function analytic
+34,32,1,md.clutch,Band brake tension ratio
+35,32,1,ht.exchangers,Actual heat transfer from effectiveness
+36,33,2,em.ode,Inverse Laplace transform by partial fractions
+37,34,2,mech.dynamics,Elastic bounce off inclined block
+38,35,2,tom.mechanisms,Bar velocity pinned to rolling wheel
+39,36,2,som.bending,Moment diagrams for biaxially loaded cantilever
+40,37,2,som.vessel,Wall stresses in hanging liquid vessel
+41,38,2,th.properties,False statement on ideal and real gases
+42,39,2,th.first,Piston work against the atmosphere
+43,40,2,ht.radiation,Enclosure self view factor with rod
+44,41,2,mach.cutting,Shear strain rate in orthogonal cutting
+45,42,2,cam.cnc,Positions available on stepper driven axis
+46,43,2,som.stress,Thermal stress in constrained bonded bars
+47,44,2,ht.transient,When lumped model is valid
+48,45,2,em.calculus,Minimum perimeter for fixed area
+49,45,2,em.ode,Cauchy Euler initial value problem
+50,46,2,em.numerical,Forward Euler stability step limit
+51,46,2,mat.structure,FCC density from atomic radius
+52,47,2,mat.structure,Proeutectoid to total cementite ratio
+53,48,2,ie.quality,Six sigma upper limit of dimension
+54,49,2,met.measure,CMM distance between fitted planes
+55,50,2,cam.additive,Build time for layered part
+56,51,2,met.measure,Optical flat gauge height difference
+57,52,2,mat.properties,Engineering UTS from hardening law
+58,52,2,mech.statics,Second moment of tapered area
+59,53,2,som.stress,Strain energy of self weight bar
+60,53,2,som.torsion,Shaft power from twist angle
+61,54,2,th.properties,Partial pressures of ideal gas mixture
+62,54,2,fm.control,Bernoulli pressure from velocity field
+63,54,2,fm.kinematics,Continuity with time varying density
+64,55,2,fm.statics,Hydrostatic moment on hinged gate
+65,56,2,fm.dimensional,Blast radius time exponent

@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,16,1,ga,comparative word for smaller volume
+GA2,16,1,ga,verb form for execution by hanging
+GA3,16,1,ga,correct usage of word prone
+GA4,16,1,ga,logically impossible conditional statement
+GA5,16,1,ga,window area from fixed perimeter
+GA6,17,2,ga,compare score spreads of two groups
+GA7,17,2,ga,inference from smart city passage
+GA8,17,2,ga,next term in letter series
+GA9,17,2,ga,identity element of binary operation
+GA10,18,2,ga,identify graph of composite function
+1,19,1,em.linear,parameter range for positive eigenvalues
+2,19,1,em.calculus,points of discontinuity of rational function
+3,19,1,em.ode,Laplace transform of cosine
+4,19,1,em.complex,constant making function analytic
+5,19,1,em.numerical,function type best for trapezoidal rule
+6,19,1,mech.dynamics,momentum change in elastic wall collision
+7,20,1,som.mohr,shear to principal stress in torsion
+8,20,1,som.vessel,hoop to longitudinal stress ratio
+9,20,1,md.clutch,band brake torque from tension ratio
+10,20,1,vib.damped,critical damping coefficient relation
+11,20,1,som.bending,most stressed point under combined loads
+12,21,1,md.clutch,self energizing direction of shoe brake
+13,21,1,fm.kinematics,flow rate between two streamlines
+14,21,1,fm.statics,isothermal atmosphere pressure with height
+15,21,1,ht.conduction,radial conduction resistance of cylinder
+16,21,1,ht.radiation,self view factor of outer cylinder
+17,21,1,th.properties,ideal gas internal energy dependence
+18,21,1,app.ref,refrigerator coefficient of performance
+19,22,1,app.power,simple versus regenerative Brayton efficiency
+20,22,1,ie.queue,expected waiting time in queue
+21,22,1,mat.structure,fastest solutionizing temperature on phase diagram
+22,22,1,mfg.joining,welding process using granular flux
+23,22,1,mat.properties,true strain in compression
+24,22,1,mach.tools,turning machining time
+25,23,1,mach.advanced,feed force effect in ultrasonic machining
+26,23,2,em.vector,line integral of gradient field
+27,23,2,em.complex,contour choice for given integral value
+28,23,2,em.probability,binomial chance of defective packet
+29,24,2,em.numerical,trapezoidal rule integration error
+30,24,2,mech.dynamics,energy absorbed stopping lowered mass
+31,24,2,mech.dynamics,angular momentum rate about mass center
+32,25,2,som.torsion,end deflection from shaft twist
+33,25,2,som.deflection,beam slope under central moment
+34,26,2,som.stress,axial stress in pinned link
+35,26,2,som.stress,thermal stress with end gap
+36,27,2,mech.dynamics,midpoint velocity of sliding rod
+37,27,2,vib.free,natural frequency of pulley spring mass
+38,27,2,md.fatigue,Goodman factor of safety
+39,28,2,fm.statics,density of body at liquid interface
+40,28,2,fm.viscous,shear stress in Couette flow
+41,29,2,fm.statics,force holding semicylindrical plug
+42,29,2,ht.exchangers,counter to parallel flow area ratio
+43,29,2,ht.transient,heating time scaling between cylinders
+44,29,2,th.first,isothermal compression work
+45,29,2,th.second,heat rejected by reversible cycle
+46,30,2,app.ref,condenser heat rejection rate
+47,30,2,app.psych,dry bulb temperature from humidity
+48,30,2,mat.structure,solid fraction by lever rule
+49,30,2,mfg.casting,pattern to casting volume ratio
+50,30,2,mfg.joining,short circuit current of power source
+51,30,2,mach.cutting,cutting speed for minimum cost
+52,31,2,mach.advanced,maximum feed rate in electrochemical machining
+53,31,2,met.measure,height over two balls in bore
+54,31,2,ie.inventory,order quantity with price discounts
+55,32,2,ie.network,latest finish time of node

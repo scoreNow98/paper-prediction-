@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,1,1,ga,word intensity analogy
+2,1,1,ga,odd number out of set
+3,2,1,ga,wrong term in Fibonacci series
+4,2,1,ga,value from equal ratios identity
+5,3,1,ga,dice sum probability
+6,4,2,ga,fill blanks in sentences
+7,4,2,ga,count nested nonempty subsets
+8,5,2,ga,read batting average bar chart
+9,6,2,ga,folds needed to form solid
+10,7,2,ga,angle between tetrahedron faces
+11,8,1,em.numerical,oscillation limit of time stepping scheme
+12,8,1,em.vector,flux integral over sphere surface
+13,9,1,em.complex,analytic function from real part
+14,9,1,em.linear,values giving infinitely many solutions
+15,10,1,em.calculus,optimality conditions from Taylor expansion
+16,10,1,fm.kinematics,velocity component from continuity
+17,11,1,ht.conduction,temperature profile with varying conductivity
+18,12,1,ht.convection,Nusselt ratio when velocity doubles
+19,12,1,ht.convection,true statement on developed pipe heating
+20,13,1,th.second,maximum power from furnace heat
+21,13,1,app.power,false statement on Rankine cycle
+22,14,1,md.bearings,ball bearing life exponent
+23,14,1,tom.dynamics,flywheel inertia from energy fluctuation
+24,15,1,mech.dynamics,release angle of suspended ram
+25,16,1,vib.damped,damping coefficient from amplitude decay
+26,16,1,md.fatigue,most conservative fatigue criterion
+27,17,1,mech.statics,direction of third equilibrium force
+28,17,1,mat.structure,phases present in pearlite
+29,18,1,mfg.sheet,process associated with earing
+30,18,1,mach.advanced,grinding wheel for best finish
+31,19,1,mfg.casting,pattern allowance for withdrawal
+32,19,1,mfg.joining,electrode material for GMAW
+33,20,1,cam.cnc,letter for preparatory functions
+34,20,1,ie.planning,two machine sequence for makespan
+35,21,1,ie.queue,probability server is idle
+36,22,2,em.linear,condition for negative eigenvalue
+37,23,2,fm.viscous,flow split in pipe network
+38,24,2,ie.inventory,cost change with non optimal order
+39,24,2,ie.lp,objective after one simplex pivot
+40,25,2,fm.compressible,property changes across normal shock
+41,26,2,som.deflection,identify statically indeterminate beams
+42,26,2,em.calculus,evaluate double integral
+43,26,2,em.ode,solve first order linear equation
+44,27,2,em.probability,expected value of log variable
+45,27,2,app.power,regenerative Brayton cycle efficiency
+46,27,2,th.first,work in cooling piston with stops
+47,28,2,th.second,heat from engine driven heat pump
+48,28,2,ht.conduction,peak temperature location with generation
+49,29,2,ht.exchangers,effectiveness of steam condenser
+50,29,2,ht.radiation,radiation from hemispherical dome to base
+51,29,2,fm.dimensional,exponent in capillary filling law
+52,30,2,tom.gears,arm speed of epicyclic train
+53,30,2,som.bending,maximum moment under varying load
+54,31,2,tom.mechanisms,angular velocity of slotted link
+55,32,2,vib.damped,resonance frequency with base excitation
+56,32,2,md.failure,safety factor under axial and torsion
+57,33,2,som.mohr,normal stress on inclined vessel weld
+58,33,2,mech.statics,horizontal reaction of three hinged arch
+59,34,2,md.clutch,maximum force on band brake
+60,34,2,mach.cutting,tool life from Taylor equation
+61,34,2,mfg.casting,solidification time ratio cube sphere
+62,34,2,mfg.sheet,blanking punch size with allowance
+63,35,2,mfg.joining,heat loss percentage in arc welding
+64,35,2,mach.tools,slab milling machining time
+65,35,2,ie.lp,optimal transportation cost

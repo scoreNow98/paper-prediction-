@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,2,1,ga,subject verb agreement blank
+2,2,1,ga,synonym of a given word
+3,2,1,ga,adverb form of a word
+4,3,1,ga,lowest energy use stretch
+5,3,1,ga,probability exactly one selected
+6,4,2,ga,find the erroneous sentence part
+7,4,2,ga,syllogism about film stars
+8,4,2,ga,tiger chasing deer distance
+9,4,2,ga,range of pairwise product sum
+10,5,2,ga,inference from arts funding passage
+11,5,1,em.linear,effect of column swap on determinant
+12,6,1,em.probability,lowest variance from normal curves
+13,6,1,em.numerical,Simpson rule integral of quadratic
+14,7,1,em.calculus,limit of cosine expression
+15,7,1,em.complex,argument of complex number ratio
+16,7,1,fm.viscous,head loss change with pipe size
+17,7,1,fm.boundary,order and type of Blasius equation
+18,8,1,ht.convection,thermal boundary layer without temperature difference
+19,8,1,th.properties,variables needed for ideal gas enthalpy
+20,8,1,th.second,heat rejected by two series Carnot engines
+21,9,1,app.ic,mean effective pressure of diesel engine
+22,9,1,app.psych,humidity ratio after adding water vapour
+23,9,1,mech.dynamics,top point velocity of rolling wheel
+24,9,1,tom.dynamics,crank angle history under constant torque
+25,10,1,som.torsion,twist angle of stepped shaft
+26,11,1,mech.statics,member force in two bar truss
+27,11,1,som.columns,Euler load of hinged column
+28,11,1,mech.dynamics,swimmer speed from river travel times
+29,12,1,md.fatigue,most conservative fatigue failure criterion
+30,12,1,mat.properties,stress strain curve of brittle material
+31,13,1,mfg.forming,match products with manufacturing processes
+32,13,1,met.limits,minimum clearance between hole and pin
+33,13,1,mach.cutting,Taylor exponent from tool life change
+34,14,1,mfg.joining,arc welding heat input per length
+35,14,1,cam.cnc,function of CNC interpolator
+36,14,2,em.calculus,arc length of helical curve
+37,14,2,mech.dynamics,time for ant along circular path
+38,15,2,em.ode,second order equation with boundary points
+39,15,2,em.probability,at least two sixes in four throws
+40,15,2,met.limits,statistical tolerance of assembly gap
+41,16,2,mfg.joining,current for maximum arc power
+42,16,2,em.vector,triangle area from three vertices
+43,17,2,ie.network,critical path of project activities
+44,17,2,ie.planning,exponential smoothing demand forecast
+45,17,2,mach.cutting,shear angle in orthogonal turning
+46,18,2,mfg.casting,solidification time with insulated face
+47,18,2,mfg.forming,bite angle in slab rolling
+48,18,2,vib.free,natural frequency of pivoted rod system
+49,19,2,mech.statics,truss member force and support reaction
+50,19,2,mech.dynamics,rebound height after velocity loss
+51,19,2,tom.gears,torque and force relations in gear pair
+52,20,2,tom.balancing,motor speed lifting phone by eccentric mass
+53,21,2,md.failure,Tresca safety factor for biaxial stress
+54,21,2,som.deflection,cantilever tip deflection from mid load
+55,21,2,vib.damped,isolator stiffness for low transmissibility
+56,21,2,md.joints,worst loaded rivet under eccentric load
+57,22,2,ht.convection,bulk mean temperature from profiles
+58,22,2,fm.kinematics,match flow equations with meanings
+59,23,2,fm.kinematics,velocity coefficient from incompressible continuity
+60,23,2,ht.conduction,effect of added insulation on wire
+61,24,2,th.properties,nitrogen mass from manometer and gas law
+62,24,2,fm.boundary,drag force on flat plate
+63,24,2,fm.control,venturimeter inlet velocity from pressures
+64,25,2,th.first,gas temperature after stirring in rigid tank
+65,25,2,app.power,steam turbine output with extraction

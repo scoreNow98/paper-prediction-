@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,1,1,ga,complete a common idiom
+GA2,1,1,ga,correct comparative form
+GA3,1,1,ga,word analogy of verb noun
+GA4,1,1,ga,meaning of a phrase
+GA5,1,1,ga,area under step function
+GA6,1,2,ga,inference on crowd funding
+GA7,2,2,ga,unique codes from two symbols
+GA8,2,2,ga,sum of repeated digit series
+GA9,2,2,ga,graphs of power and root
+GA10,3,2,ga,average success rate from bars
+1,3,1,em.linear,property of matrix multiplication
+2,3,1,em.calculus,limit of exponential ratio
+3,3,1,em.ode,inverse Laplace transform
+4,4,1,em.complex,function that is not analytic
+5,4,1,mech.statics,zero force members of truss
+6,4,1,vib.damped,frequency for unit transmissibility
+7,5,1,som.mohr,Mohr circle for equal biaxial tension
+8,5,1,tom.mechanisms,crank length for crank rocker
+9,5,1,md.elements,shaft stresses from helical gear
+10,5,1,mat.structure,crystal structure of austenite
+11,5,1,mat.structure,match heat treatments with effects
+12,6,1,mach.advanced,grinding wheel choice for brass
+13,6,1,ie.network,crashing cost slope formula
+14,6,1,fm.dimensional,meaning of Froude number
+15,6,1,ht.convection,match dimensionless numbers with definitions
+16,7,1,fm.kinematics,velocity component satisfying continuity
+17,7,1,th.properties,Joule-Thomson coefficient of ideal gas
+18,7,1,th.properties,slope ratio on T-s chart
+19,8,1,em.vector,scalar triple product value
+20,8,1,tom.dynamics,flywheel inertia from energy fluctuation
+21,8,1,tom.balancing,unbalance after losing one mass
+22,8,1,mfg.sheet,shearing clearance versus sheet strength
+23,8,1,em.probability,chance of selecting a woman
+24,8,1,app.power,intercooling pressure in Brayton cycle
+25,8,1,ht.exchangers,counterflow exchanger mean temperature difference
+26,9,2,em.numerical,Simpson rule integral estimate
+27,9,2,em.vector,flux through spherical shell surfaces
+28,9,2,md.failure,maximum shear theory on specimens
+29,9,2,mech.dynamics,block speed by energy conservation
+30,10,2,som.columns,buckling load of truss members
+31,10,2,vib.free,natural frequency of rod pulley system
+32,11,2,mfg.forming,rolling friction and contact length
+33,11,2,ie.queue,work in process by Little law
+34,11,2,ht.transient,lumped cooling of metal bead
+35,12,2,em.probability,correlation from variance of sum
+36,12,2,em.complex,harmonic conjugate value
+37,12,2,md.clutch,clutch force ratio pressure versus wear
+38,12,2,tom.mechanisms,cam base circle radius
+39,12,2,md.joints,eccentric load on bolt group
+40,13,2,som.bending,root moment from water load
+41,13,2,som.bending,support reaction of hinged beam
+42,14,2,mach.tools,slot milling time
+43,14,2,met.limits,maximum hole in shaft basis
+44,14,2,other,electroplated coating thickness
+45,14,2,mach.cutting,shear angle from chip length
+46,14,2,mfg.forming,rolling force with strain hardening
+47,15,2,ie.lp,optimal revenue difference of owners
+48,15,2,ie.inventory,annual cost of two vendors
+49,15,2,fm.control,kinetic energy flux versus diameter
+50,16,2,fm.control,stagnation pressure of nozzle jet
+51,16,2,app.turbo,compressor enthalpy rise with efficiency
+52,16,2,th.first,constant pressure expansion work
+53,16,2,app.power,specific steam consumption of Rankine
+54,16,2,app.turbo,Kaplan outlet blade angle
+55,17,2,app.ic,brake power from Otto cycle

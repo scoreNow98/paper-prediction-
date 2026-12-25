@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,27,1,ga,Conditional sentence verb form
+2,27,1,ga,One word substitute choice
+3,27,1,ga,Choose the verb for blank
+4,28,1,ga,Missing term in letter series
+5,28,1,ga,True inequalities for ordered numbers
+6,28,2,ga,Correct pronoun usage in sentence
+7,29,2,ga,Arrange sentences into a passage
+8,29,2,ga,Cone dimensions from cut sheet
+9,29,2,ga,Sum of logarithms of tangents
+10,29,2,ga,Inference from travel dates
+11,30,1,em.linear,Eigenvalue of a singular matrix
+12,30,1,em.calculus,Modulus function extremum at zero
+13,30,1,em.vector,Curl of a vector at point
+14,31,1,em.ode,Laplace transform of complex exponential
+15,31,1,em.probability,At least one vendor meets specification
+16,31,1,mech.dynamics,Elastic collision of two balls
+17,31,1,som.stress,Shear modulus from Young modulus
+18,32,1,som.vessel,Maximum shear stress in cylindrical tank
+19,32,1,tom.mechanisms,Degrees of freedom of planetary train
+20,32,1,vib.damped,Critical damping after mass stiffness change
+21,33,1,md.failure,Shear yield from von Mises
+22,33,1,fm.kinematics,Slope of a potential line
+23,33,1,app.power,Effects of reheat on Rankine cycle
+24,34,1,fm.control,Bernoulli validity inside boundary layer
+25,34,1,ht.conduction,Critical radius of foam insulation
+26,34,1,ht.convection,Thermal versus velocity layer for air
+27,35,1,app.ref,Carnot heat pump performance coefficient
+28,35,1,th.properties,Units of van der Waals constant
+29,35,1,app.ic,Engine torque from brake power
+30,35,1,mat.structure,Packing factor of BCC crystal
+31,35,1,mach.advanced,Material removal mechanism in ECM
+32,36,1,met.limits,GO and NO GO gauge roles
+33,36,1,cam.cnc,Computer aided process planning type
+34,36,1,ie.inventory,Annual holding cost at economic order
+35,37,1,ie.planning,Compare forecasting methods on rising sales
+36,37,2,em.probability,Conditional probability of high marks
+37,37,2,em.vector,Surface integral over sphere by divergence
+38,38,2,em.ode,First order decay equation solution
+39,38,2,em.numerical,Trapezoidal rule from tabulated values
+40,38,2,mech.dynamics,Velocity under velocity dependent deceleration
+41,38,2,som.bending,Fixed end moment of hinged beams
+42,39,2,mech.statics,Truss member force under point load
+43,39,2,som.deflection,Slope of cantilever near fixed end
+44,40,2,som.mohr,Maximum shear in plane stress
+45,40,2,tom.mechanisms,Slider acceleration with equal links
+46,40,2,vib.damped,Steady amplitude under harmonic force
+47,41,2,som.torsion,Hollow shaft diameter from twist limit
+48,41,2,som.torsion,Hollow shaft diameter from shear limit
+49,41,2,ht.radiation,Temperature ratio from emissive powers
+50,42,2,fm.viscous,Laminar pipe head loss ratio
+51,42,2,fm.viscous,Laminar pipe velocity at a radius
+52,42,2,ht.exchangers,Balanced counterflow exchanger outlet temperature
+53,42,2,ht.conduction,Surface temperature of heat generating rod
+54,43,2,th.first,Total work on adiabatic system
+55,43,2,th.second,Entropy change of air between states
+56,43,2,app.ic,Rank Otto dual and Diesel efficiencies
+57,43,2,app.power,Specific steam consumption of Rankine cycle
+58,44,2,mfg.casting,Solidification time of sphere versus cube
+59,44,2,mfg.forming,Overall reduction in two stage drawing
+60,44,2,mat.properties,Final thickness after elastic recovery
+61,45,2,mfg.joining,TIG current for equal heat input
+62,45,2,mach.cutting,Cutting power from thrust and friction
+63,45,2,mach.advanced,Capacitance in EDM relaxation circuit
+64,45,2,ie.network,Minimum project time from network
+65,46,2,ie.planning,Monthly profit at partial capacity

@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,1,1,ga,choose sentence completing word pair
+GA2,1,1,ga,word for unshaken standing
+GA3,1,1,ga,next group in letter series
+GA4,1,1,ga,largest area for equal perimeters
+GA5,1,1,ga,sum of logarithm reciprocals
+GA6,1,2,ga,students who watched every film
+GA7,2,2,ga,areas from a cut wire
+GA8,2,2,ga,extra robots to finish contract
+GA9,2,2,ga,house number from logical clues
+GA10,3,2,ga,likely outcome of two tosses
+1,4,1,em.calculus,Fourier cosine coefficient of squared cosine
+2,4,1,em.vector,divergence of plane vector field
+3,4,1,em.ode,identify the heat equation type
+4,4,1,em.ode,first order separable equation value
+5,4,1,som.columns,Euler load for pinned column
+6,5,1,tom.gears,output torque of compound train
+7,5,1,vib.damped,effect of adding a parallel damper
+8,5,1,md.joints,purpose of bolt preload
+9,5,1,ht.radiation,Wien displacement law temperature
+10,6,1,th.second,ideal gas entropy change formula
+11,6,1,app.turbo,velocity angles at half reaction
+12,6,1,mat.structure,definition of eutectoid reaction
+13,6,1,mfg.casting,grain structure near mould wall
+14,6,1,mfg.forming,match products with making processes
+15,7,1,mach.tools,milling feed rate expression
+16,7,1,mach.advanced,spark erosion removal mechanism
+17,7,1,mach.tools,lathe holding of irregular work
+18,7,1,ie.inventory,economic order quantity for tyres
+19,7,1,em.linear,determinant of a matrix inverse
+20,7,1,som.torsion,torsional stiffness of hollow shaft
+21,7,1,md.fatigue,stress amplitude from life equation
+22,8,1,fm.boundary,laminar layer thickness versus length
+23,8,1,th.first,cycle work from pV area
+24,8,1,em.probability,exponential gap between Poisson arrivals
+25,9,1,mech.dynamics,ball travel in frictionless tube
+26,10,2,em.complex,contour integral with simple pole
+27,10,2,em.probability,minimum of two exponential variables
+28,10,2,em.vector,gradient of log radius
+29,10,2,mech.dynamics,relative acceleration in rigid body
+30,11,2,mech.dynamics,sliding rod end velocity
+31,11,2,som.torsion,end torques of clamped bar
+32,12,2,tom.mechanisms,peak follower velocity parabolic motion
+33,12,2,som.stress,force on clamped bimetal bar
+34,12,2,fm.control,Bernoulli pressure change in reducer
+35,13,2,ie.lp,number of optimal solutions
+36,13,2,em.ode,second order initial value problem
+37,13,2,som.vessel,pressure for equal wall stresses
+38,13,2,md.fatigue,Goodman sizing of square bar
+39,14,2,mech.dynamics,rolling disc centre acceleration
+40,14,2,fm.control,piston speed from draining container
+41,15,2,ht.radiation,flux from black plate surface
+42,15,2,th.properties,gas temperature when piston moves
+43,16,2,app.ref,compressor power with isentropic efficiency
+44,16,2,app.psych,specific humidity from relative humidity
+45,16,2,app.turbo,prototype turbine power from model
+46,17,2,mat.properties,area at necking from hardening
+47,17,2,mfg.forming,wire drawing stress from formula
+48,17,2,mach.cutting,shear angle from chip thickness
+49,17,2,mach.cutting,Taylor life for drilled holes
+50,17,2,mfg.casting,riser diameter by Chvorinov rule
+51,18,2,ie.network,shortest path through directed graph
+52,18,2,mach.advanced,EDM time for a hole
+53,18,2,mfg.joining,welding speed from heat balance
+54,18,2,ht.exchangers,condenser heat duty using LMTD
+55,18,2,app.ic,Otto compression ratio from fuel

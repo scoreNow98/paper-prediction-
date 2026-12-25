@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,1,1,ga,collective noun analogy
+2,2,1,ga,grammatically correct sentence
+3,3,1,ga,stop time of travelling car
+4,4,1,ga,ceiling and floor function statement
+5,5,1,ga,probability of two wins in three
+6,6,2,ga,order sentences into paragraph
+7,7,2,ga,letter to number coding
+8,8,2,ga,reflect then rotate figure
+9,9,2,ga,order shapes by symmetry lines
+10,9,2,ga,bounds on joint offer probability
+11,10,1,em.linear,property of symmetric matrices
+12,10,1,em.ode,which function satisfies Laplace equation
+13,11,1,em.vector,divergence of a curl
+14,11,1,em.probability,at least one head
+15,12,1,ht.convection,air flow direction around ice sphere
+16,13,1,fm.control,efflux velocity of two liquids
+17,14,1,fm.dimensional,prototype velocity by Froude similarity
+18,15,1,th.second,stirred insulated tank property changes
+19,15,1,app.psych,second axis of psychrometric chart
+20,16,1,mat.structure,lowest temperature hardening process
+21,16,1,mfg.joining,welding process for tailored blanks
+22,17,1,md.failure,shear yield by von Mises
+23,17,1,cam.cnc,solid modelling representation method
+24,18,1,mach.advanced,process for ceramics and glass
+25,18,1,met.limits,type of hole shaft fit
+26,19,1,mech.dynamics,point velocities of rolling disc
+27,20,1,mech.statics,zero force truss member
+28,21,1,som.mohr,Mohr circle for hydrostatic pressure
+29,22,1,tom.balancing,true statement about balancing
+30,22,1,md.bearings,bearing unsuitable for helical gear shaft
+31,23,1,em.numerical,Simpson rule integration
+32,23,1,app.ic,compression ratio from Otto efficiency
+33,23,1,mfg.joining,power density in annular heated area
+34,24,1,mfg.casting,final cube size after shrinkage
+35,24,1,vib.damped,damping ratio equal to frequency ratio
+36,25,2,em.calculus,minimum of cubic on interval
+37,25,2,ie.planning,forecast error and mean deviation
+38,26,2,mfg.casting,match mould elements to functions
+39,27,2,mfg.forming,maximum wire drawing reduction
+40,28,2,cam.additive,match additive processes and materials
+41,29,2,mfg.forming,rolling feasibility and maximum draft
+42,30,2,vib.free,natural frequency of beam with spring
+43,31,2,md.fatigue,allowable stress by Soderberg line
+44,31,2,fm.viscous,true statements on pipe flow
+45,32,2,em.complex,contour integral on unit circle
+46,32,2,em.vector,directional derivative at point
+47,32,2,em.ode,solve Euler Cauchy equation
+48,33,2,ht.radiation,exchange inside black cylindrical furnace
+49,34,2,fm.control,air speed from pitot manometer
+50,34,2,fm.kinematics,constant for irrotational velocity field
+51,35,2,ht.convection,tube length for heating water
+52,35,2,app.power,steam turbine power from isentropic efficiency
+53,36,2,app.turbo,Pelton wheel speed for maximum power
+54,36,2,th.first,heat transfer in polytropic process
+55,36,2,app.ref,Carnot heat pump power input
+56,37,2,som.stress,thickness strain under plane stress
+57,37,2,som.bending,moment under distributed couple loading
+58,38,2,mat.properties,strain energy from bilinear stress curve
+59,38,2,tom.gears,minimum pinion teeth without interference
+60,39,2,tom.mechanisms,stroke of offset slider crank
+61,39,2,md.joints,minimum fillet weld length
+62,40,2,mfg.casting,solidification ratio cube to cylinder
+63,40,2,mach.cutting,tool changing cost per piece
+64,40,2,ie.inventory,minimum cost with price breaks
+65,41,2,ie.network,slack of project activity

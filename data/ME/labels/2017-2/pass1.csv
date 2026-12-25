@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,2,1,em.probability,At least one head in two tosses
+2,2,1,em.vector,Divergence of a plane vector field
+3,2,1,em.linear,Second eigenvalue from determinant
+4,2,1,em.probability,Mode of sample data
+5,2,1,em.ode,Laplace transform of t times exponential
+6,3,1,vib.free,Natural frequency with two parallel springs
+7,3,1,som.mohr,Maximum normal stress under pure shear
+8,3,1,som.bending,Shear force from bending moment expression
+9,3,1,som.deflection,Bending strain energy of tip loaded cantilever
+10,4,1,som.stress,Thermal stress in fully restrained bar
+11,4,1,md.fatigue,Safety factor under fully reversed stress
+12,4,1,tom.mechanisms,Piston velocity with crank perpendicular
+13,5,1,app.turbo,Classify Pelton Francis and Kaplan turbines
+14,5,1,th.first,Isothermal work with sign convention
+15,5,1,app.psych,Heating moist air in closed vessel
+16,5,1,fm.statics,Stability condition of floating body
+17,6,1,fm.boundary,Wall shear variation along flat plate
+18,6,1,ht.conduction,Ideal fin heat loss from efficiency
+19,6,1,ht.radiation,Black body emissive power at doubled temperature
+20,6,1,mach.advanced,True statement about ultrasonic machining
+21,6,1,mat.structure,Crystal structure of aluminium
+22,7,1,mat.structure,Carbon weight percentage in cementite
+23,7,1,ie.queue,Service rate for finite queue
+24,7,1,em.probability,Standard deviation of summed dimensions
+25,7,1,mfg.forming,Process giving strongest T section
+26,7,2,em.vector,Flux through sphere by divergence theorem
+27,8,2,em.ode,Second order initial value problem
+28,8,2,em.linear,Orthogonal eigenvectors of symmetric matrix
+29,8,2,em.complex,Constants making a function analytic
+30,8,2,tom.mechanisms,Coriolis and centripetal acceleration of sliding block
+31,9,2,vib.free,Compound pendulum natural frequency
+32,9,2,tom.gears,Output speed of compound gear train
+33,9,2,md.elements,Spring shear stress after doubling dimensions
+34,10,2,tom.balancing,Bearing reaction with three rotating masses
+35,10,2,md.joints,Shear on eccentrically loaded bolt
+36,11,2,md.clutch,Clutch pressure with radially varying friction
+37,11,2,md.failure,Safety factor by maximum shear stress theory
+38,11,2,mech.dynamics,Angular acceleration of rod sliding on walls
+39,12,2,fm.control,Pitot tube manometer head from velocity
+40,12,2,fm.control,Force on holed plate from jet
+41,13,2,fm.dimensional,Sphere drag force under dynamic similarity
+42,13,2,app.power,Rankine cycle specific steam consumption
+43,13,2,th.first,Turbine mass flow by steady energy balance
+44,13,2,th.second,Ideal gas entropy change at equal temperature
+45,14,2,th.properties,Air mass in vessel from gauge pressure
+46,14,2,ht.exchangers,Counterflow exchanger area by LMTD
+47,14,2,ht.transient,Lumped cooling of metal ball
+48,14,2,ie.lp,Transportation cost northwest corner versus optimum
+49,15,2,ie.network,Project completion time from precedence table
+50,15,2,mat.properties,Total true strain after stretch and compression
+51,15,2,ie.lp,Objective value after one simplex iteration
+52,16,2,mfg.forming,Rolling power for strip reduction
+53,16,2,met.limits,GO ring gauge size for plated pin
+54,16,2,mach.cutting,Tool life at intermediate speed by Taylor
+55,16,2,mach.cutting,Shear angle ratio from chip thickness range
+56,17,1,ga,Subject verb agreement blank
+57,17,1,ga,Vocabulary fill in the blanks
+58,17,1,ga,Parity of integer expressions
+59,17,1,ga,Conditional probability of two boys
+60,17,1,ga,Logic puzzle on married pairs
+61,18,2,ga,Word meaning in a passage
+62,18,2,ga,Work rate of bullocks and tractors
+63,18,2,ga,Counting constrained pairs of people
+64,18,2,ga,Knights and knaves logic puzzle
+65,19,2,ga,Reading pollutant concentration graph

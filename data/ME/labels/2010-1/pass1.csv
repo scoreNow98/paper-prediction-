@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,2,1,em.calculus,volume of revolution of a parabolic arc
+2,2,1,em.ode,classify the order and linearity of ODE
+3,2,1,em.calculus,improper integral giving inverse tangent
+4,2,1,em.complex,modulus of a complex quotient
+5,2,1,em.calculus,continuity and differentiability of modulus function
+6,2,1,tom.mechanisms,mobility value for statically indeterminate structure
+7,2,1,mech.dynamics,relative velocity direction within rigid body
+8,2,1,som.mohr,maximum shear from plane stress components
+9,2,1,tom.mechanisms,find wrong statement on linkages and inversions
+10,3,1,vib.free,spring mass frequency under lower gravity
+11,3,1,tom.gears,ways to reduce tooth interference
+12,3,1,fm.statics,metacentre condition for floating stability
+13,3,1,fm.viscous,mean from peak velocity between plates
+14,3,1,fm.dimensional,number of groups by Buckingham theorem
+15,3,1,app.ic,mean effective pressure of diesel engine
+16,3,1,th.second,universe entropy change on heating water
+17,3,1,app.turbo,hydraulic turbine power at reduced head
+18,3,1,mat.properties,property governed only by crystal structure
+19,3,1,mfg.casting,meaning of gating ratio
+20,4,1,met.limits,fundamental deviation and tolerance of shaft
+21,4,1,cam.cnc,meaning of two G codes
+22,4,1,ie.planning,exponential smoothing forecast for next month
+23,4,1,ie.queue,what Little's law relates
+24,4,1,ie.planning,layout type of vehicle assembly line
+25,4,1,ie.lp,points examined by simplex method
+26,4,2,em.numerical,flywheel energy by Simpson integration
+27,4,2,em.linear,eigenvector of two by two matrix
+28,4,2,fm.kinematics,vorticity vector from velocity field
+29,5,2,em.ode,inverse Laplace transform with repeated root
+30,5,2,em.probability,ordered draws without replacement
+31,5,2,md.clutch,maximum band tension in band brake
+32,5,2,md.joints,direct shear stress in bracket rivets
+33,5,2,vib.damped,mass from undamped forced amplitude
+34,6,2,tom.gears,output speed of compound epicyclic train
+35,6,2,md.bearings,friction power loss in journal bearing
+36,6,2,tom.mechanisms,sliding velocity of slider on link
+37,6,2,fm.control,flow direction and head loss between sections
+38,7,2,fm.dimensional,match flow types with dimensionless numbers
+39,7,2,th.first,adiabatic compression work of monatomic gas
+40,7,2,th.second,compare irreversibility of two heat transfers
+41,7,2,ht.conduction,heat loss from a pin fin
+42,7,2,app.psych,relative humidity from specific humidity
+43,7,2,mfg.joining,flash butt welding time from melt energy
+44,7,2,mach.cutting,break-even cutting speed of two tools
+45,8,2,met.measure,taper hole diameter from CMM probe data
+46,8,2,ie.inventory,order quantity with price discounts
+47,8,2,ie.network,critical path from precedence table
+48,9,2,app.power,Rankine net work with turbine efficiency
+49,9,2,app.power,Rankine cycle heat supplied
+50,9,2,ie.planning,late jobs under earliest due date
+51,9,2,ie.planning,total tardiness under shortest processing rule
+52,10,2,som.bending,location of maximum moment in loaded beam
+53,10,2,som.bending,peak bending stress in rectangular beam
+54,10,2,mfg.sheet,work done in straight blade shearing
+55,10,2,mfg.sheet,shearing force with inclined blade
+56,11,1,ga,set counting with two sports
+57,11,1,ga,vocabulary sentence completion
+58,11,1,ga,word pair analogy
+59,11,1,ga,closest meaning of a word
+60,11,1,ga,vocabulary sentence completion
+61,11,2,ga,birth order puzzle
+62,12,2,ga,work rate of mixed team
+63,12,2,ga,best summary of a passage
+64,12,2,ga,counting distinct four digit numbers
+65,12,2,ga,addition in another number base

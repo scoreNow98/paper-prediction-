@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,2,1,em.calculus,volume of solid of revolution
+2,2,1,em.ode,classify Blasius equation
+3,2,1,em.calculus,improper integral value
+4,2,1,em.complex,modulus of complex quotient
+5,2,1,em.calculus,continuity and differentiability of modulus
+6,2,1,tom.mechanisms,mobility of indeterminate structure
+7,2,1,mech.dynamics,direction of relative velocity on body
+8,2,1,som.mohr,maximum shear in plane stress
+9,2,1,tom.mechanisms,incorrect statement about mechanisms
+10,3,1,vib.free,natural frequency under lunar gravity
+11,3,1,tom.gears,reducing gear tooth interference
+12,3,1,fm.statics,floating body stability condition
+13,3,1,fm.viscous,mean velocity between parallel plates
+14,3,1,fm.dimensional,count of dimensionless groups
+15,3,1,app.ic,diesel mean effective pressure
+16,3,1,th.second,entropy change of universe
+17,3,1,app.turbo,turbine power at reduced head
+18,3,1,mat.structure,property set by crystal structure
+19,3,1,mfg.casting,meaning of gating ratio
+20,4,1,met.limits,fundamental deviation and tolerance of shaft
+21,4,1,cam.cnc,meaning of CNC codes
+22,4,1,ie.planning,exponential smoothing forecast
+23,4,1,ie.queue,quantities related by Little law
+24,4,1,ie.planning,layout type of assembly line
+25,4,1,ie.lp,points examined by simplex
+26,4,2,em.numerical,Simpson rule on torque data
+27,4,2,em.linear,eigenvector of two by two
+28,4,2,fm.kinematics,vorticity of velocity field
+29,5,2,em.ode,inverse Laplace transform
+30,5,2,em.probability,sequential draws without replacement
+31,5,2,md.clutch,maximum band brake tension
+32,5,2,md.joints,direct shear in bracket rivet
+33,5,2,vib.damped,mass from forced amplitude
+34,6,2,tom.gears,epicyclic gear angular velocity
+35,6,2,md.bearings,power loss in journal bearing
+36,6,2,tom.mechanisms,sliding velocity of slider on link
+37,6,2,fm.viscous,flow direction and head loss
+38,7,2,fm.dimensional,match flows with dimensionless numbers
+39,7,2,th.first,adiabatic compression work
+40,7,2,th.second,compare irreversibility of heat transfers
+41,7,2,ht.conduction,heat loss from pin fin
+42,7,2,app.psych,relative humidity from specific humidity
+43,7,2,mfg.joining,flash butt welding time
+44,7,2,mach.cutting,crossover speed of two tools
+45,8,2,met.measure,taper hole diameter from CMM
+46,8,2,ie.inventory,order quantity with price discounts
+47,8,2,ie.network,identify critical path
+48,9,2,app.power,Rankine net work
+49,9,2,app.power,Rankine heat supplied
+50,9,2,ie.planning,late jobs under due date rule
+51,9,2,ie.planning,total tardiness under SPT
+52,10,2,som.bending,location of maximum moment
+53,10,2,som.bending,maximum bending stress
+54,10,2,mfg.sheet,work done in shear cutting
+55,10,2,mfg.sheet,shearing force with inclined blade
+56,11,1,ga,set overlap counting
+57,11,1,ga,complete sentence with word
+58,11,1,ga,word pair analogy
+59,11,1,ga,closest meaning word
+60,11,1,ga,complete sentence with word
+61,11,2,ga,sibling age ordering
+62,12,2,ga,combined work rate
+63,12,2,ga,summary of short passage
+64,12,2,ga,counting four digit numbers
+65,12,2,ga,coded addition puzzle

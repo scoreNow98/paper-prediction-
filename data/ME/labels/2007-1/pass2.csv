@@ -1,0 +1,86 @@
+q,page,marks,topic,note
+1,2,1,em.calculus,minimum of square function on interval
+2,2,1,em.linear,eigenvalues of real symmetric matrix
+3,2,1,em.complex,conditions for analytic function
+4,2,1,em.ode,order and degree of PDE
+5,2,1,th.first,relation valid only for reversible process
+6,2,1,th.properties,liquid level in heated rigid tank
+7,3,1,fm.boundary,drag ratio of plate halves
+8,3,1,fm.kinematics,particle travel time through nozzle
+9,3,1,fm.viscous,inertia to viscous force in pipe
+10,3,1,som.bending,maximum moment with offset load
+11,3,1,md.bearings,ball bearing life at doubled load
+12,3,1,mech.dynamics,conservation in inelastic collision
+13,3,1,som.stress,thermal stress in fixed rod
+14,4,1,vib.damped,resonance frequency of underdamped oscillator
+15,4,1,mat.structure,name of low carbon iron alloy
+16,4,1,mfg.casting,material for hot chamber die casting
+17,4,1,mfg.joining,identify solid state welding process
+18,4,1,mach.cutting,shear angle from chip thickness
+19,4,1,cam.cnc,motor not used in CNC drives
+20,4,1,mfg.casting,solidification time ratio of cube and sphere
+21,5,2,em.calculus,value of infinitely nested root function
+22,5,2,em.vector,triangle area from position vectors
+23,5,2,em.ode,interval of bounded solution
+24,5,2,em.ode,Laplace transform of an integral
+25,5,2,em.numerical,trapezoidal integration of sine
+26,5,2,em.probability,false relation for independent variables
+27,5,2,em.calculus,limit of exponential expression
+28,6,2,em.linear,number of independent eigenvectors
+29,6,2,app.turbo,Francis runner blade efficiency
+30,6,2,ht.convection,Nusselt number from temperature profile
+31,6,2,ht.exchangers,LMTD of counterflow exchanger
+32,6,2,ht.transient,heat transfer coefficient from cooling rate
+33,6,2,app.turbo,model turbine speed by similarity
+34,7,2,app.ic,Otto efficiency from engine dimensions
+35,7,2,ht.conduction,wall thickness to prevent condensation
+36,7,2,app.psych,cooling coil capacity with condensate
+37,7,2,th.second,maximum heat from heat transformer
+38,7,2,app.power,effects of reheat on steam plant
+39,8,2,th.properties,statements on thermodynamic behaviour
+40,8,2,fm.kinematics,statements about forced vortex flow
+41,8,2,app.turbo,match turbomachines with features
+42,8,2,som.deflection,reactions of propped cantilever
+43,9,2,mech.friction,sliding time down rough incline
+44,9,2,som.stress,volume change under hydrostatic pressure
+45,9,2,som.torsion,strain energy of stepped shaft
+46,9,2,md.fatigue,Goodman safety factor of spherical vessel
+47,10,2,md.bearings,Sommerfeld number of journal bearing
+48,10,2,md.joints,bolt shear in eccentric joint
+49,10,2,md.clutch,braking torque of block brake
+50,11,2,tom.mechanisms,coupler angular velocity of four bar
+51,11,2,tom.dynamics,flywheel inertia from energy change
+52,11,2,vib.free,natural frequency with combined springs
+53,11,2,vib.damped,amplitude decay after several cycles
+54,12,2,som.columns,buckling safety factor of piston rod
+55,12,2,mach.advanced,EDM wear and removal rate trends
+56,12,2,mach.cutting,cutting force from specific energy
+57,12,2,mfg.joining,arc voltage versus length relation
+58,12,2,met.limits,maximum clearance of hole shaft fit
+59,12,2,mach.cutting,friction to normal force ratio
+60,13,2,mfg.joining,melting efficiency of spot weld
+61,13,2,ie.planning,overtime level in aggregate plan
+62,13,2,mfg.forming,true strain in disc forging
+63,13,2,mfg.forming,bite angle in rolling
+64,13,2,mfg.sheet,match forming processes with stress states
+65,14,2,mfg.casting,exit area of tapered sprue
+66,14,2,mfg.sheet,blanking force with changed dimensions
+67,14,2,mach.advanced,match parts with nontraditional processes
+68,15,2,ie.inventory,annual ordering and holding cost
+69,15,2,ie.inventory,maximum inventory with finite production rate
+70,15,2,ie.planning,lot sizing by least unit cost
+71,15,2,tom.gears,centre distance of gear pair
+72,15,2,tom.gears,contact ratio of gear pair
+73,15,2,md.elements,resultant force on gear tooth
+74,16,2,th.properties,map PV cycle to TS diagram
+75,16,2,app.power,efficiency of three process gas cycle
+76,17,2,fm.viscous,core velocity from mass conservation (changed after audit)
+77,17,2,fm.viscous,pressure drop coefficient in developing channel (changed after audit)
+78,18,2,ht.conduction,location of peak temperature with generation
+79,18,2,ht.conduction,peak temperature in heat generating plate
+80,18,2,som.bending,normal and shear stress in frame
+81,18,2,som.mohr,maximum principal stress and its plane
+82,19,2,tom.mechanisms,crank length from quick return ratio
+83,19,2,tom.mechanisms,lever speed in quick return motion
+84,19,2,mach.cutting,cutting speed for given tool life
+85,19,2,mach.tools,turning time for single pass

@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,1,1,ga,constrained seating arrangements in row
+GA2,1,1,ga,subject verb agreement in sentences
+GA3,2,1,ga,next simultaneous beep of watches
+GA4,2,1,ga,solve for values of symbols
+GA5,2,1,ga,final direction after walking turns
+GA6,3,2,ga,syllogism on entrepreneurs and risk
+GA7,3,2,ga,probability of drawing coloured balls
+GA8,4,2,ga,inscribed to circumscribed circle area ratio
+GA9,4,2,ga,area after folding square sheet
+GA10,5,2,ga,relation between two sentences
+1,6,1,em.linear,eigenvalue of squared matrix
+2,6,1,em.ode,initial value from Laplace transform
+3,7,1,em.probability,mean and variance of binomial distribution
+4,7,1,mat.structure,cast iron with all carbon as cementite
+5,7,1,mfg.forming,measuring metal powder size distribution
+6,8,1,cam.cnc,role of interpolator in CNC
+7,8,1,mach.advanced,machining process based on ablation
+8,8,1,ie.network,critical path standard deviation in PERT
+9,9,1,met.limits,allowance defined from hole and shaft limits
+10,9,1,ht.convection,Stanton number in other dimensionless numbers
+11,10,1,fm.kinematics,simplify convective term using continuity
+12,10,1,fm.boundary,origin of eddy viscosity over plate
+13,11,1,fm.kinematics,streamline through point in unsteady field
+14,11,1,mech.statics,member forces in plane truss
+15,12,1,tom.mechanisms,instantaneous centres of rolling disc linkage
+16,13,1,tom.dynamics,governor stability from controlling force curves
+17,13,1,md.failure,von Mises stress and distortion energy
+18,14,1,em.numerical,Simpson rule value of log integral
+19,14,1,em.complex,power of a complex number
+20,15,1,fm.compressible,stagnation temperature of moving air
+21,15,1,app.ref,condenser heat rejection from COP
+22,15,1,th.properties,mass of saturated mixture in tank
+23,15,1,fm.compressible,object speed from Mach number
+24,15,1,som.columns,buckling load after end condition change
+25,16,1,som.stress,cube side reduction under hydrostatic pressure
+26,17,2,em.calculus,double integral in polar form
+27,17,2,em.calculus,stationary point of quadratic form
+28,17,2,em.ode,separable first order ODE solution
+29,18,2,ie.planning,constraints of aggregate planning model
+30,19,2,app.psych,specific humidity from relative humidity
+31,19,2,som.deflection,horizontal tip deflection of L frame
+32,20,2,tom.gears,output speed of belt and gear train
+33,21,2,vib.damped,rank isolators by transmitted force
+34,22,2,vib.free,natural frequency of mass pulley spring
+35,23,2,em.numerical,two Newton-Raphson iterations for cubic
+36,23,2,ie.inventory,economic batch quantity with finite production
+37,23,2,mfg.casting,solidification time after shape change
+38,23,2,mfg.joining,spot welding power from nugget size
+39,24,2,mach.advanced,specific energy in surface grinding
+40,24,2,mach.cutting,shear strength from orthogonal turning
+41,24,2,mfg.forming,rolled slab length by volume constancy
+42,24,2,met.measure,gauge block height for sine bar
+43,25,2,ie.planning,mean absolute percent error of forecast
+44,25,2,ht.exchangers,condenser coolant outlet temperature by NTU
+45,25,2,ht.convection,slab gradient from thermal boundary layer
+46,26,2,fm.control,tank draining time through orifice
+47,26,2,app.power,bleed steam flow to open feedwater heater
+48,27,2,fm.control,entrained flow by mass balance
+49,27,2,app.turbo,hydraulic efficiency of Francis turbine
+50,28,2,th.second,entropy generation rate in vortex tube
+51,28,2,mech.friction,friction coefficient of block on incline
+52,29,2,mech.dynamics,acceleration of rolling wheel and axle
+53,29,2,som.deflection,cantilever end slope by moment area
+54,29,2,tom.dynamics,flywheel inertia from engine torque function
+55,30,2,md.fatigue,cycles to failure from S-N line

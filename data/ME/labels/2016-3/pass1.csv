@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,35,1,ga,Comparative adjective for height
+GA2,35,1,ga,Correct verb for honouring teacher
+GA3,35,1,ga,Meaning of rest is history
+GA4,35,1,ga,Convert inches to yards
+GA5,35,1,ga,Work contribution ratio of team members
+GA6,36,2,ga,Students reading or playing from Venn
+GA7,36,2,ga,Inference about social science disciplines
+GA8,36,2,ga,Mirror clock current time
+GA9,36,2,ga,Distance between two travellers
+GA10,37,2,ga,Minimise combined area of cut wire
+1,38,1,em.linear,Definition of skew-symmetric matrix
+2,38,1,em.calculus,Limit of logarithm over exponential
+3,38,1,em.ode,Name for solutions of Laplace equation
+4,38,1,em.probability,Normal area within three sigma
+5,38,1,em.numerical,One Newton-Raphson step for cubic
+6,39,1,mech.statics,Correct free body diagram of bent bar
+7,39,1,som.bending,Flexural rigidity ratio square to circle
+8,40,1,som.mohr,Stress components after axis rotation
+9,40,1,mech.dynamics,Relative velocity direction in rigid link
+10,40,1,tom.mechanisms,Mobility formula for planar mechanism
+11,40,1,vib.free,Natural frequency from static deflection
+12,40,1,md.bearings,Bearing unsuited to thrust load
+13,41,1,fm.control,Continuity in branching channel
+14,41,1,fm.kinematics,Streamlines from velocity field
+15,41,1,ht.conduction,Interface temperature of composite slab
+16,41,1,ht.convection,Force ratio in Grashof number
+17,42,1,th.properties,False statement about critical point
+18,42,1,ht.exchangers,Maximum possible heat transfer expression
+19,42,1,app.turbo,Axial turbine work from velocity triangles
+20,42,1,mat.properties,True strain from engineering strain
+21,42,1,mfg.casting,Solidification order in different metal moulds
+22,43,1,mach.advanced,Conductivity needs in wire EDM
+23,43,1,mach.tools,Process for making internal gears
+24,43,1,cam.cnc,Match G and M codes
+25,43,1,ie.network,PERT activity time distribution
+26,43,2,em.linear,Count independent eigenvectors
+27,43,2,em.vector,Line integral around circle
+28,44,2,em.calculus,Limit at infinity with square root
+29,44,2,em.probability,Chance of king queen and jack
+30,44,2,mech.dynamics,String tension with two hanging weights
+31,44,2,mech.dynamics,Speed of disc rolling down curve
+32,45,2,mech.dynamics,End velocity of constrained rod
+33,45,2,som.stress,Poisson ratio from biaxially squeezed plate
+34,45,2,som.torsion,Twist and shear of solid versus hollow
+35,46,2,som.deflection,Propped cantilever support reaction
+36,46,2,tom.balancing,Dynamic balancing mass on shaft
+37,46,2,vib.damped,Magnification ratio under harmonic force
+38,47,2,md.joints,Bolt shear stress from torque
+39,47,2,fm.viscous,Wall shear in laminar pipe flow
+40,47,2,fm.control,Force of tank jet on wall
+41,48,2,fm.kinematics,Incompressibility and acceleration of velocity field
+42,48,2,ht.radiation,Exchange between grey parallel plates
+43,48,2,ht.transient,Lumped cooling time of steel rod
+44,48,2,th.first,Nozzle exit enthalpy by energy balance
+45,48,2,app.psych,Humidity ratio from partial pressure
+46,48,2,app.turbo,Intermediate pressure of three stage compressor
+47,49,2,app.ref,Enthalpy difference in vapour compression cycle
+48,49,2,mfg.joining,Spot weld nugget thickness from heat
+49,49,2,mach.cutting,Shear angle from chip ratio
+50,49,2,mfg.sheet,Punching force for hole
+51,49,2,mach.cutting,Tool life change at half speed
+52,50,2,met.measure,Light wavelength from fringe spacing
+53,50,2,cam.cnc,Translate then rotate a point
+54,50,2,ie.planning,Exponential smoothing demand forecast
+55,50,2,ie.lp,Maximum profit from product mix

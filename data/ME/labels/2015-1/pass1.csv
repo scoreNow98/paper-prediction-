@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,2,1,ga,Subject verb agreement completion
+2,2,1,ga,Synonym of a given word
+3,2,1,ga,Adverb form of a word
+4,3,1,ga,Least electricity used per km stretch
+5,3,1,ga,Probability exactly one candidate selected
+6,4,2,ga,Spot the erroneous sentence part
+7,4,2,ga,Syllogism with film stars
+8,4,2,ga,Pursuit distance from leap rates
+9,4,2,ga,Range of pairwise product sum
+10,5,2,ga,Inference from passage on arts funding
+11,5,1,em.linear,Determinant after swapping two columns
+12,6,1,em.probability,Lowest variance among normal curves
+13,6,1,em.numerical,Simpson rule on a quadratic
+14,7,1,em.calculus,Limit of cosine expression at zero
+15,7,1,em.complex,Argument of a complex quotient
+16,7,1,fm.viscous,Pipe friction head loss scaling
+17,7,1,fm.boundary,Type of the Blasius equation
+18,8,1,ht.convection,Thermal boundary layer without temperature difference
+19,8,1,th.properties,Ideal gas enthalpy depends on temperature
+20,8,1,th.second,Heat rejected by Carnot engines in series
+21,9,1,app.ic,Diesel engine mean effective pressure
+22,9,1,app.psych,Humidity ratio after adding vapour
+23,9,1,mech.dynamics,Top point velocity of rolling wheel
+24,9,1,tom.dynamics,Crank motion under constant torque
+25,10,1,som.torsion,Twist of stepped shaft end
+26,11,1,mech.statics,Force in two bar hanging frame
+27,11,1,som.columns,Euler load of pinned column
+28,11,1,mech.dynamics,Swimmer speed relative to river
+29,12,1,md.fatigue,Most conservative fatigue criterion
+30,12,1,mat.properties,Stress-strain curve of brittle materials
+31,13,1,mfg.forming,Match products with forming processes
+32,13,1,met.limits,Minimum clearance of hole and pin
+33,13,1,mach.cutting,Taylor exponent from tool life ratio
+34,14,1,mfg.joining,Arc heat input versus welding speed
+35,14,1,cam.cnc,Role of interpolator in CNC controller
+36,14,2,em.calculus,Arc length of a helix
+37,14,2,em.calculus,Travel time along circular arc
+38,15,2,em.ode,Second order equation with two points
+39,15,2,em.probability,At least two sixes in four throws
+40,15,2,met.limits,Statistical tolerance stack of assembly
+41,16,2,mfg.joining,Current for maximum arc power
+42,16,2,em.vector,Triangle area from three vertices
+43,17,2,ie.network,Critical path from activity table
+44,17,2,ie.planning,Exponential smoothing forecast for March
+45,17,2,mach.cutting,Shear angle from chip thickness
+46,18,2,mfg.casting,Solidification time with insulated top face
+47,18,2,mfg.forming,Maximum bite angle in rolling
+48,18,2,vib.free,Natural frequency of pivoted rod system
+49,19,2,mech.statics,Truss member force and reaction
+50,19,2,mech.dynamics,Rebound height after velocity loss
+51,19,2,tom.gears,Torque and force in gear pair
+52,20,2,mech.dynamics,Motor speed lifting phone end
+53,21,2,md.failure,Tresca safety factor for biaxial stress
+54,21,2,som.deflection,Cantilever tip deflection from midspan load
+55,21,2,vib.damped,Isolator stiffness for given transmissibility
+56,21,2,md.joints,Worst rivet load in eccentric joint
+57,22,2,ht.convection,Bulk mean temperature in pipe flow
+58,22,2,fm.kinematics,Match flow equations with meanings
+59,23,2,fm.kinematics,Continuity condition on linear velocity field
+60,23,2,ht.conduction,Critical insulation radius on conductor
+61,24,2,th.properties,Nitrogen mass from manometer reading
+62,24,2,fm.boundary,Flat plate drag from friction coefficient
+63,24,2,fm.control,Venturimeter inlet velocity from pressures
+64,25,2,th.first,Gas temperature after stirring work
+65,25,2,app.power,Steam turbine work with extraction

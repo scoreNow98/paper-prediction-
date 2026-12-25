@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,64,1,ga,closest meaning of a word
+GA2,64,1,ga,meaning of word in conversation
+GA3,64,1,ga,closest meaning of quoted word
+GA4,64,1,ga,function value after scaling variables
+GA5,64,1,ga,sum of consecutive odd numbers
+GA6,64,2,ga,next term in number-letter sequence
+GA7,64,2,ga,decode phrase from letter code
+GA8,64,2,ga,annual growth rate for doubled consumption
+GA9,65,2,ga,total cost increase from pie chart
+GA10,65,2,ga,sum of all five digit permutations
+1,66,1,em.linear,valid identity for square matrices
+2,66,1,em.calculus,definite integral by odd symmetry
+3,66,1,em.ode,first order separable initial value problem
+4,66,1,em.probability,normal distribution share above the mean
+5,66,1,em.ode,Laplace transform with exponential shift
+6,66,1,mech.statics,joints and members of determinate truss
+7,66,1,som.stress,rigidity to Young modulus ratio
+8,66,1,tom.gears,gear type converting rotation to translation
+9,67,1,som.stress,number of isotropic elastic constants
+10,67,1,vib.free,maximum acceleration in simple harmonic motion
+11,67,1,md.bearings,ball bearing life from load rating
+12,67,1,ht.conduction,gas thermal conductivity versus temperature
+13,67,1,app.ref,power for reversed Carnot refrigerator
+14,67,1,fm.kinematics,flow type with only convective acceleration
+15,67,1,ht.convection,match dimensionless numbers with meanings
+16,67,1,app.turbo,flow and head range of Kaplan turbine
+17,68,1,app.psych,name device cooling saturated air
+18,68,1,ie.lp,variable count in assignment problem
+19,68,1,em.probability,expected demand from discrete probabilities
+20,68,1,mfg.joining,changes within weld heat affected zone
+21,68,1,mach.tools,slab milling chip thickness versus depth
+22,68,1,mach.advanced,governing law of electrochemical machining
+23,68,1,mach.cutting,why large rake improves finish
+24,69,1,mat.structure,match heat treatments with effects
+25,69,1,mfg.forming,parameters governing maximum rolling draft
+26,69,2,em.complex,integral of reciprocal complex variable
+27,69,2,em.calculus,double integral of exponential function
+28,69,2,em.probability,Poisson probability of few accidents
+29,70,2,em.numerical,Runge-Kutta fourth order single step
+30,70,2,md.failure,von Mises safety factor in torsion
+31,70,2,som.vessel,thin cylinder thickness from hoop stress
+32,70,2,mech.statics,member force in loaded truss
+33,70,2,tom.gears,minimum pinion teeth against interference
+34,71,2,mech.dynamics,angular acceleration of pivoted rod
+35,71,2,md.joints,effective stiffness of clamped bolt
+36,71,2,som.deflection,tip deflection of L-shaped frame
+37,71,2,mech.friction,tipping force and friction for wardrobe
+38,72,2,tom.dynamics,flywheel inertia from torque diagram
+39,72,2,vib.damped,magnification factor under harmonic excitation
+40,72,2,mech.statics,horizontal force holding smooth ladder
+41,72,2,th.second,saturated vapour entropy from heat added
+42,72,2,ht.conduction,plane wall thickness for given flux
+43,73,2,fm.kinematics,true statements about streamlines
+44,73,2,fm.kinematics,vorticity component of velocity field
+45,73,2,ht.convection,tube coefficient from Nusselt correlation
+46,73,2,th.second,final block temperature with reversible refrigerator
+47,73,2,th.first,turbine power with steam extraction
+48,73,2,ht.radiation,effect of one radiation shield
+49,73,2,app.ic,Diesel efficiency from compression and expansion
+50,74,2,ie.network,total float of two activities
+51,74,2,ie.queue,mean number of jobs in system
+52,74,2,met.limits,GO plug gauge size and tolerance
+53,74,2,mfg.casting,riser solidification time by Chvorinov
+54,74,2,mach.tools,shaping power from removal rate
+55,74,2,md.joints,butt weld load capacity with undercut

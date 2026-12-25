@@ -1,0 +1,61 @@
+q,page,marks,topic,note
+1,2,1,em.linear,unknown entry of an orthogonal matrix
+2,2,1,em.vector,divergence of vector field at a point
+3,2,1,em.ode,inverse Laplace transform by partial fractions
+4,2,1,em.probability,at least one head from three coins
+5,2,1,th.second,entropy change of closed system when irreversible
+6,2,1,ht.convection,heat transfer coefficient from boundary layer temperature
+7,2,1,th.first,isothermal expansion work of a gas
+8,2,1,app.ref,vapour compression COP from enthalpies
+9,3,1,th.first,reversible steady flow compression work expression
+10,3,1,mech.friction,cable tension so block just slides
+11,3,1,som.mohr,maximum shear stress from principal stresses
+12,3,1,tom.mechanisms,centre distance from quick return ratio
+13,3,1,vib.damped,shaft critical speed from static deflection
+14,3,1,md.elements,strength property for combined load shaft design
+15,4,1,mat.structure,lattice points per cubic unit cell
+16,4,1,mach.cutting,how to lower tool chip friction
+17,4,1,mfg.casting,name defect from unfused metal streams
+18,4,1,ie.network,expected activity time formula in PERT
+19,4,1,cam.cnc,solid model data structure hierarchy
+20,4,1,ie.planning,forecasting method that uses past error
+21,4,2,em.complex,harmonic conjugate of given real part
+22,4,2,em.ode,first order linear ODE with initial condition
+23,5,2,em.vector,line integral along a circular arc
+24,5,2,em.calculus,shortest distance from origin to surface
+25,5,2,em.calculus,area between two parabolas
+26,5,2,em.probability,standard deviation of uniform variable
+27,5,2,fm.control,cavitation limited discharge through a reducer
+28,5,2,ht.exchangers,cold outlet temperature by effectiveness
+29,5,2,app.ic,mean effective pressure of Otto cycle
+30,6,2,th.second,heat delivered by reversible engine driven pump
+31,6,2,fm.kinematics,check incompressible and irrotational velocity fields
+32,6,2,fm.viscous,pumping power from Darcy friction factor
+33,6,2,ht.conduction,interface temperature in composite wall
+34,6,2,fm.viscous,mean velocity of laminar pipe flow
+35,7,2,som.torsion,maximum shear in shaft fixed both ends
+36,7,2,tom.gears,arm speed of epicyclic gear train
+37,7,2,md.fatigue,Soderberg safety factor under fluctuating axial load
+38,7,2,vib.free,engine resonance speed on four parallel springs
+39,7,2,vib.damped,damping factor and damped frequency of suspension
+40,8,2,som.deflection,load point deflection of two arm frame
+41,8,2,mech.dynamics,hinge reaction of rod struck by force
+42,8,2,tom.mechanisms,match machine analyses with their principles
+43,8,2,ie.inventory,reorder point from lead time demand
+44,9,2,ie.lp,nature of optimum for two variable problem
+45,9,2,ie.planning,average flow time under shortest processing rule
+46,9,2,mach.cutting,minimum shear strain with zero rake
+47,9,2,mach.advanced,ECM material removal rate
+48,9,2,cam.cnc,match NC codes with functions
+49,10,2,met.limits,shaft limits from tolerance grade and deviation
+50,10,2,mfg.casting,match casting aids with their purposes
+51,10,2,th.first,steam turbine output by steady flow energy
+52,10,2,app.power,pump work in simple Rankine cycle
+53,11,2,ht.radiation,irradiation on black plate facing grey plate
+54,11,2,ht.radiation,net exchange between two grey plates
+55,11,2,ie.network,critical path duration of PERT network
+56,11,2,ie.network,critical path standard deviation
+57,12,2,mach.cutting,Taylor exponent and constant from two tests
+58,12,2,mach.cutting,tool life gain when speed is halved
+59,12,2,md.elements,tangential tooth force from power and speed
+60,12,2,md.elements,gear tooth bending stress with geometry factor

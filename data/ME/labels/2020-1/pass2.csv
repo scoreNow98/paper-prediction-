@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,1,1,ga,idiom completion about tears
+GA2,1,1,ga,comparative form in sentence
+GA3,1,1,ga,complete the word analogy
+GA4,1,1,ga,meaning of a phrase
+GA5,1,1,ga,area under step function
+GA6,1,2,ga,inference about crowd funding
+GA7,2,2,ga,coding four letters with two symbols
+GA8,2,2,ga,sum of repeated digit series
+GA9,2,2,ga,graph of power and root curves
+GA10,3,2,ga,average pass rate from bar chart
+1,3,1,em.linear,property of matrix multiplication
+2,3,1,em.calculus,limit of exponential ratio
+3,3,1,em.ode,inverse Laplace transform
+4,4,1,em.complex,function not analytic everywhere
+5,4,1,mech.statics,identify zero force truss members
+6,4,1,vib.damped,frequency where transmitted force equals applied
+7,5,1,som.mohr,Mohr circle of equal biaxial tension
+8,5,1,tom.mechanisms,link length for crank rocker
+9,5,1,md.elements,stresses in shaft carrying helical gear
+10,5,1,mat.structure,crystal structure of austenite
+11,5,1,mat.structure,match heat treatments with effects
+12,6,1,mach.advanced,grinding wheel specification for brass
+13,6,1,ie.network,crashing cost time slope
+14,6,1,fm.dimensional,meaning of Froude number
+15,6,1,ht.convection,match dimensionless numbers with definitions
+16,7,1,fm.kinematics,velocity component satisfying continuity
+17,7,1,th.properties,Joule Thomson coefficient of ideal gas
+18,7,1,th.properties,slope ratio of lines on T-s diagram
+19,8,1,em.vector,scalar triple product value
+20,8,1,tom.dynamics,flywheel inertia from energy fluctuation
+21,8,1,tom.balancing,unbalance force after one mass detaches
+22,8,1,mfg.sheet,punch die clearance for harder stock
+23,8,1,em.probability,probability of selecting at least one woman
+24,8,1,app.power,optimum intercooling pressure in Brayton cycle
+25,8,1,ht.exchangers,LMTD of counter flow exchanger
+26,9,2,em.numerical,Simpson rule integral estimate
+27,9,2,em.vector,flux of radial field through shell
+28,9,2,md.failure,which bar fails by maximum shear
+29,9,2,mech.dynamics,speed of block on elastic cord
+30,10,2,som.columns,buckling load of loaded square truss
+31,10,2,vib.free,natural frequency of rod disc spring system
+32,11,2,mfg.forming,friction coefficient and contact arc in rolling
+33,11,2,ie.planning,WIP change with shorter processing time
+34,11,2,ht.transient,convection coefficient from lumped cooling
+35,12,2,em.probability,correlation coefficient for zero variance sum
+36,12,2,em.complex,imaginary part of analytic function
+37,12,2,md.clutch,force ratio new versus worn clutch
+38,12,2,tom.mechanisms,base circle radius from curvature limit
+39,12,2,md.joints,resultant shear on eccentrically loaded bolt
+40,13,2,som.bending,maximum moment on water barrier cantilever
+41,13,2,som.bending,support reaction of hinged beam
+42,14,2,mach.tools,slot milling time
+43,14,2,met.limits,maximum hole size in shaft basis
+44,14,2,mach.advanced,chrome plating thickness from current
+45,14,2,mach.cutting,shear angle from chip length ratio
+46,14,2,mfg.forming,rolling force with strain hardening
+47,15,2,ie.lp,revenue difference of two LP optima
+48,15,2,ie.inventory,annual cost reduction with new vendor
+49,15,2,fm.control,exponent of kinetic energy flux with diameter
+50,16,2,fm.control,stagnation gauge pressure on plate
+51,16,2,app.turbo,compressor enthalpy rise with isentropic efficiency
+52,16,2,th.first,work in constant pressure expansion
+53,16,2,app.power,specific steam consumption of Rankine cycle
+54,16,2,app.turbo,Kaplan turbine blade outlet angle
+55,17,2,app.ic,brake power from Otto efficiency

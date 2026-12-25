@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,1,1,ga,prepositions after agree
+GA2,1,1,ga,verb choice completing sentence
+GA3,1,1,ga,word analogy completion
+GA4,1,1,ga,word meanings from passage
+GA5,1,1,ga,compounded price through supply chain
+GA6,2,2,ga,inference on mitigation and adaptation
+GA7,2,2,ga,missing letter in star figure
+GA8,2,2,ga,extra days with fewer workers
+GA9,2,2,ga,proportionality from product graph
+GA10,3,2,ga,ratio from two pie charts
+1,3,1,em.probability,sum of two normal random variables
+2,3,1,em.linear,matrix from symmetric and skew parts
+3,4,1,em.calculus,change order of double integral
+4,4,1,em.ode,Laplace domain solution of linear ODE
+5,4,1,mech.statics,free body diagram of roller at step
+6,5,1,mech.dynamics,angular velocity of disk between plates
+7,5,1,vib.damped,damping factor from equation of motion
+8,5,1,tom.mechanisms,distinct inversions of Grashof four-bar chain
+9,5,1,mach.advanced,ultrasonic process identified by tapered horn
+10,6,1,mfg.joining,welding processes ranked by heat affected zone
+11,6,1,mat.structure,false statement on phase diagrams
+12,6,1,met.measure,surface texture symbol specifications matched
+13,6,1,ie.planning,lot sizing rule in MRP
+14,7,1,fm.statics,stability of floating bodies by metacentre
+15,7,1,fm.statics,gauge pressure above barometer mercury column
+16,7,1,th.properties,saturation pressure versus atmosphere on valve opening
+17,7,1,app.ic,heat addition and rejection in Diesel cycle
+18,7,1,app.turbo,degree of reaction from stage enthalpies
+19,8,1,em.linear,distinct eigenvalues of identity matrix
+20,8,1,som.bending,support reaction of L-shaped beam
+21,8,1,md.fatigue,allowable reversed stress from endurance limit
+22,8,1,mfg.forming,die diameter limit in upset forging
+23,8,1,ie.network,activity slack in project network
+24,9,1,ht.conduction,insulation conductivity in composite wall
+25,9,1,app.ref,reversed Carnot refrigerator and heat pump COP
+26,9,2,em.vector,directional derivative of scalar function
+27,10,2,em.complex,harmonic conjugate for analytic function
+28,10,2,som.deflection,cantilever tip deflection with spring support
+29,10,2,tom.gears,arm speed in epicyclic train
+30,10,2,som.vessel,temperature rise sealing pressurised open cylinder
+31,11,2,md.elements,helical spring stiffness after scaling
+32,11,2,met.measure,V-groove angle using two rollers
+33,12,2,ie.planning,smoothing constant from forecast data
+34,12,2,th.second,entropy change of air between states
+35,12,2,em.numerical,trapezoidal rule percentage error
+36,12,2,em.probability,binomial coin tosses in two sets
+37,12,2,vib.free,natural frequency of floating sphere
+38,12,2,som.columns,minimum bar diameter to avoid buckling
+39,13,2,tom.dynamics,flywheel inertia from turning moment diagram
+40,13,2,mech.dynamics,plastic collision then spring compression
+41,14,2,md.elements,gear power from Lewis bending stress
+42,14,2,mfg.casting,mould filling time through sprue
+43,14,2,mach.cutting,cutting force change with tool angle
+44,14,2,mach.tools,shaping time ratio for two machines
+45,15,2,mach.cutting,optimum tool cost for maximum production
+46,15,2,cam.cnc,rapid positioning time with stepper leadscrews
+47,15,2,ie.inventory,maximum inventory with planned backorders
+48,16,2,fm.control,nozzle pressure difference by Bernoulli
+49,16,2,fm.control,pipe head loss from energy balance
+50,16,2,ht.radiation,black body temperature by Wien's law
+51,16,2,ht.convection,tube wall temperature under uniform flux
+52,16,2,th.first,piston work against atmosphere and spring
+53,17,2,app.psych,water condensed over cooling coil
+54,17,2,app.power,total turbine work in reheat cycle
+55,17,2,app.ic,Diesel efficiency change with compression ratio

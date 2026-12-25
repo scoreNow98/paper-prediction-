@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,2,1,fm.kinematics,streamline and equipotential line angle
+2,2,1,app.psych,humidity change on closed vessel heating
+3,2,1,ht.exchangers,condenser log mean temperature difference
+4,2,1,som.bending,support reactions under applied moment
+5,2,1,tom.mechanisms,mobility of double parallelogram linkage
+6,2,1,mfg.forming,maximum draft dependence in rolling
+7,3,1,mfg.forming,oil filling of sintered pores
+8,3,1,met.limits,fit type of hole and shaft
+9,3,1,th.first,nature of heat and work
+10,3,1,som.columns,slenderness ratio of rectangular column
+11,3,1,em.calculus,series expansion of sine
+12,3,1,mfg.casting,meaning of green sand mould
+13,3,1,em.calculus,limit of sine over angle
+14,3,1,em.linear,eigenvalues of real symmetric matrix
+15,3,1,ht.conduction,critical radius of pipe insulation
+16,4,1,th.first,heat work energy signs for resistor heating
+17,4,1,md.failure,match failure criteria to yield envelopes
+18,4,1,em.complex,product of two complex numbers
+19,4,1,ie.queue,average waiting time in queue
+20,4,1,ie.planning,concept associated with kanban
+21,4,1,em.calculus,integral of even function
+22,5,1,mech.dynamics,restitution coefficient for plastic impact
+23,5,1,som.vessel,hoop stress in thin cylinder
+24,5,1,mfg.joining,welding with non consumable electrode
+25,5,1,mat.structure,crystal structure of austenite
+26,6,2,som.torsion,diameter of stepped shaft for twist
+27,6,2,fm.control,air velocity from pitot manometer
+28,6,2,app.power,specific steam consumption of Rankine cycle
+29,7,2,em.numerical,Simpson rule estimate of integral
+30,7,2,md.bearings,life ratio of ball bearings
+31,7,2,tom.mechanisms,output angular velocity of four bar
+32,7,2,mech.dynamics,energy stored by nonlinear elastic band
+33,8,2,em.ode,solve separable first order equation
+34,8,2,em.probability,at least one head in tosses
+35,8,2,vib.free,natural frequency with parallel springs
+36,8,2,mfg.sheet,blanking force for circular blank
+37,8,2,ht.convection,Prandtl and Nusselt from boundary layers
+38,8,2,app.ic,swept volume from crank and bore
+39,8,2,app.turbo,isentropic pump specific work
+40,9,2,ht.transient,internal temperature gradient of cooling sphere
+41,9,2,app.power,Brayton cycle end temperatures
+42,9,2,vib.free,natural frequency of rolling disc spring
+43,9,2,mech.friction,friction force on resting block
+44,9,2,em.linear,solution count of homogeneous system
+45,10,2,mach.cutting,shear angle from chip thickness
+46,10,2,mach.advanced,match nontraditional processes to removal mechanism
+47,10,2,mfg.casting,cube side after shrinkage and contraction
+48,11,2,th.second,limiting pressure for adiabatic flow
+49,11,2,th.second,entropy change between two stations
+50,11,2,ie.lp,dual price of a resource
+51,11,2,ie.lp,maximum profit of product mix
+52,12,2,som.bending,area moment of tapered beam section
+53,12,2,som.deflection,tip deflection of triangular cantilever
+54,12,2,fm.compressible,exit density of supersonic nozzle
+55,12,2,fm.compressible,mass flow through nozzle
+56,13,1,ga,aptitude question
+57,13,1,ga,aptitude question
+58,13,1,ga,aptitude question
+59,13,1,ga,aptitude question
+60,13,1,ga,aptitude question
+61,13,2,ga,aptitude question
+62,13,2,ga,aptitude question
+63,14,2,ga,aptitude question
+64,14,2,ga,aptitude question
+65,14,2,ga,aptitude question

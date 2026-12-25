@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,6,1,ga,correct verb phrase for sentence
+GA2,6,1,ga,syllogism inference from two statements
+GA3,6,1,ga,vocabulary word to complete sentence
+GA4,6,1,ga,most consistent batsman from deviation
+GA5,6,1,ga,next number in given series
+GA6,6,2,ga,odd letter group out
+GA7,7,2,ga,tax form rules logical deduction
+GA8,7,2,ga,platform length from train crossing times
+GA9,7,2,ga,trade deficit year from bar chart
+GA10,7,2,ga,conditional probability with three coins
+1,8,1,em.linear,determinant after scaling a matrix
+2,8,1,em.calculus,limit of trigonometric quotient at zero
+3,8,1,em.complex,argument of a complex quotient
+4,8,1,em.linear,matrix form of coupled linear equations
+5,8,1,em.linear,linear dependence of three vectors
+6,8,1,som.stress,free thermal expansion stress and strain
+7,9,1,som.stress,Poisson ratio from tensile test dimensions
+8,9,1,vib.damped,meaning of critical damping
+9,9,1,mech.dynamics,contact point velocity in pure rolling
+10,9,1,tom.mechanisms,classify higher and lower kinematic pairs
+11,9,1,mech.dynamics,end velocity of single rigid link
+12,9,1,ht.transient,physical meaning of Biot number
+13,10,1,th.second,name for maximum theoretical work
+14,10,1,ht.convection,minimum local coefficient around heated cylinder
+15,10,1,fm.statics,stability condition of submerged body
+16,10,1,app.turbo,pump specific work with isentropic efficiency
+17,10,1,app.ref,identify CFC refrigerant by number
+18,10,1,ie.queue,distribution of random job arrivals
+19,10,1,ie.planning,smoothing constant choice in forecasting
+20,11,1,cam.cnc,cutter centre path around rectangular island
+21,11,1,met.measure,instrument for machine tool geometric calibration
+22,11,1,mfg.joining,main difficulty in welding aluminium
+23,11,1,mach.cutting,specific cutting pressure in turning
+24,11,1,mat.structure,heat treatment reducing martensite brittleness
+25,11,1,mfg.joining,contamination layer removal in solid-state welding
+26,12,2,em.vector,closed line integral around a circle
+27,12,2,em.ode,second order boundary value problem
+28,12,2,em.probability,standard deviation of discrete variable
+29,12,2,em.numerical,trapezoidal integration of absolute value function
+30,12,2,som.mohr,maximum principal stress from plane stress
+31,12,2,mech.friction,force to pull block under tied block
+32,13,2,tom.gears,pinion teeth from centre distance and ratio
+33,13,2,vib.free,cantilever rigidity from tip mass frequency
+34,13,2,fm.control,jet diameter from force on plate
+35,13,2,mech.dynamics,block velocity under time-varying force
+36,13,2,tom.balancing,unbalanced normal force in partial balancing
+37,13,2,tom.mechanisms,quick return ratio of offset slider-crank
+38,14,2,vib.free,natural frequency of hinged rod on springs
+39,14,2,md.bearings,Sommerfeld number of journal bearing
+40,14,2,som.stress,thermal stress in fully constrained rod
+41,14,2,th.first,constant pressure heat addition to water
+42,15,2,ht.conduction,wall surface temperature with flux and convection
+43,15,2,fm.viscous,Reynolds number of water in pipe
+44,15,2,fm.viscous,Darcy friction factor for laminar pipe flow
+45,15,2,fm.viscous,Couette flow friction force in bearing
+46,15,2,ht.convection,Nusselt number from wall temperature profile
+47,16,2,app.ic,Otto cycle heat supplied per kg
+48,16,2,th.second,reversible engine work with three reservoirs
+49,16,2,app.power,ideal reheat Rankine cycle efficiency
+50,16,2,ie.queue,facility idle time per shift
+51,16,2,mat.properties,true strain rate of elongating rod
+52,16,2,mach.cutting,shear strain from chip thickness ratio
+53,17,2,met.limits,match parts of fit designation
+54,17,2,mach.cutting,optimum tool life for maximum production
+55,17,2,mfg.casting,net buoyancy force on sand core

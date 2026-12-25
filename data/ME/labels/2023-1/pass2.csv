@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,1,1,ga,general aptitude question
+2,1,1,ga,general aptitude question
+3,2,1,ga,general aptitude question
+4,3,1,ga,general aptitude question
+5,4,1,ga,general aptitude question
+6,5,2,ga,general aptitude question
+7,6,2,ga,general aptitude question
+8,7,2,ga,general aptitude question
+9,8,2,ga,general aptitude question
+10,9,2,ga,general aptitude question
+11,10,1,em.probability,Poisson mean and variance
+12,11,1,em.calculus,identify function from graph
+13,12,1,ie.inventory,identify EOQ cost curves
+14,13,1,ie.lp,identify feasible region
+15,14,1,mach.tools,locating pin arrangement in fixture
+16,15,1,som.deflection,tip stiffness of cantilever
+17,16,1,mech.statics,identify non rigid frame
+18,17,1,md.fatigue,endurance limit from curve
+19,18,1,fm.boundary,wall shear along flat plate
+20,19,1,fm.compressible,area change effect on flow
+21,20,1,ht.convection,Nusselt dependence in developed laminar flow
+22,21,1,th.second,feasible heat engine values
+23,22,1,mfg.joining,joining without melting base
+24,23,1,som.bending,stress distribution after yielding in bending
+25,24,1,mfg.casting,roles of pattern and mould
+26,25,1,md.failure,failure prediction by two theories
+27,26,1,som.mohr,valid Mohr circles
+28,27,1,ht.conduction,possible steady temperature profiles
+29,28,1,tom.gears,driver teeth from centre distance
+30,29,1,vib.free,oscillation time of spring mass
+31,30,1,em.vector,flux over cone surface
+32,31,1,em.linear,area of transformed disc
+33,31,1,em.complex,constant for analytic function
+34,32,1,md.clutch,band brake tension ratio
+35,32,1,ht.exchangers,heat rate from effectiveness
+36,33,2,em.ode,inverse Laplace transform
+37,34,2,mech.dynamics,momentum after elastic impact
+38,35,2,tom.mechanisms,bar velocity on rolling wheel
+39,36,2,som.bending,bending moment diagrams two planes
+40,37,2,som.vessel,wall stresses in liquid filled vessel
+41,38,2,th.properties,false statement on gas behaviour
+42,39,2,th.first,work on atmosphere by piston
+43,40,2,ht.radiation,enclosure self view factor
+44,41,2,mach.cutting,shear strain rate in cutting
+45,42,2,cam.cnc,number of positions on CNC axis
+46,43,2,som.stress,thermal stress in bonded bars
+47,44,2,ht.transient,applicability of lumped model
+48,45,2,em.calculus,minimum rectangle perimeter
+49,45,2,em.ode,Euler Cauchy initial value problem
+50,46,2,em.numerical,stable Euler step limit
+51,46,2,mat.structure,density of FCC metal
+52,47,2,mat.structure,cementite ratio by lever rule
+53,48,2,ie.quality,six sigma limit of dimension
+54,49,2,met.measure,distance between CMM fitted planes
+55,50,2,cam.additive,build time of layered part
+56,51,2,met.measure,height difference by optical flat
+57,52,2,mat.properties,tensile strength from power law
+58,52,2,mech.statics,second moment of tapered area
+59,53,2,som.stress,strain energy under self weight
+60,53,2,som.torsion,power from shaft twist angle
+61,54,2,th.properties,mass of gas in mixture
+62,54,2,fm.control,pressure from velocity field
+63,54,2,fm.kinematics,velocity from continuity with varying density
+64,55,2,fm.statics,moment on gate with two fluids
+65,56,2,fm.dimensional,blast radius time exponent

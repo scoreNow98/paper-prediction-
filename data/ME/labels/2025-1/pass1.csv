@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,1,1,ga,animal group name analogy
+2,2,1,ga,grammatically correct sentence choice
+3,3,1,ga,car stopping time from distances
+4,4,1,ga,floor and ceiling function statements
+5,5,1,ga,probability of exactly two wins
+6,6,2,ga,order sentences into a paragraph
+7,7,2,ga,letter coding with prime numbers
+8,8,2,ga,figure after reflection and rotation
+9,9,2,ga,shapes ordered by symmetry lines
+10,9,2,ga,bounds on joint offer probability
+11,10,1,em.linear,transpose identity for symmetric matrices
+12,10,1,em.ode,function satisfying Laplace equation
+13,11,1,em.vector,divergence of a curl
+14,11,1,em.probability,at least one head in tosses
+15,12,1,ht.convection,natural convection direction around cold sphere
+16,13,1,fm.control,tank efflux velocity for two fluids
+17,14,1,fm.dimensional,Froude scaling of model velocity
+18,15,1,th.second,entropy and enthalpy change on stirring
+19,15,1,app.psych,vertical axis of psychrometric chart
+20,16,1,mat.structure,lowest temperature case hardening process
+21,16,1,mfg.joining,welding process for tailored blanks
+22,17,1,md.failure,von Mises shear yield from tension
+23,17,1,cam.cnc,representation scheme for solid models
+24,18,1,mach.advanced,process for machining ceramics and glass
+25,18,1,met.limits,fit type from hole and shaft
+26,19,1,mech.dynamics,point velocities on rolling disc
+27,20,1,mech.statics,zero-force member in truss
+28,21,1,som.mohr,Mohr circle for hydrostatic pressure
+29,22,1,tom.balancing,true statement on rotor and engine balance
+30,22,1,md.bearings,bearing unsuitable for helical gear thrust
+31,23,1,em.numerical,Simpson rule on tabulated values
+32,23,1,app.ic,Otto compression ratio from efficiency
+33,23,1,mfg.joining,power density in annular weld zone
+34,24,1,mfg.casting,cube edge after shrinkage and contraction
+35,24,1,vib.damped,damping ratio equal to frequency ratio
+36,25,2,em.calculus,minimum of cubic on closed interval
+37,25,2,ie.planning,forecast error and mean absolute deviation
+38,26,2,mfg.casting,match mould elements with functions
+39,27,2,mfg.forming,maximum wire drawing reduction per pass
+40,28,2,cam.additive,match processes with layering and material
+41,29,2,mfg.forming,rolling feasibility and maximum draft
+42,30,2,vib.free,natural frequency of cantilever plus spring
+43,31,2,md.fatigue,Soderberg limit for repeated tension
+44,31,2,fm.viscous,true statements on developed pipe flow
+45,32,2,em.complex,contour integral on the unit circle
+46,32,2,em.vector,directional derivative at a point
+47,32,2,em.ode,Cauchy-Euler equation initial value
+48,33,2,ht.radiation,black furnace exchange using view factors
+49,34,2,fm.control,pitot tube air speed
+50,34,2,fm.kinematics,constant making velocity field irrotational
+51,35,2,ht.convection,heated tube length at uniform flux
+52,35,2,app.power,steam turbine output with isentropic efficiency
+53,36,2,app.turbo,Pelton wheel speed for maximum power
+54,36,2,th.first,heat transfer in polytropic process
+55,36,2,app.ref,reversed Carnot heat pump power
+56,37,2,som.mohr,thickness strain under plane stress
+57,37,2,som.bending,midspan moment under distributed couple
+58,38,2,mat.properties,energy density under bilinear stress-strain curve
+59,38,2,tom.gears,minimum pinion teeth avoiding interference
+60,39,2,tom.mechanisms,stroke of offset slider-crank
+61,39,2,md.joints,transverse fillet weld length
+62,40,2,mfg.casting,Chvorinov time ratio cube to cylinder
+63,40,2,mach.cutting,tool changing cost per piece
+64,40,2,ie.inventory,lowest annual cost with price breaks
+65,41,2,ie.network,slack of one project activity

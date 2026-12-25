@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,1,1,ga,verb and preposition blanks
+2,2,1,ga,solve logarithm equation
+3,3,1,ga,next figure in sequence
+4,4,1,ga,negation of universal statement
+5,5,1,ga,implications about four numbers
+6,6,2,ga,article and preposition blanks
+7,7,2,ga,quantity sold from average price
+8,8,2,ga,string shortening ratio
+9,9,2,ga,identify best orator from seating
+10,10,2,ga,pattern generating a figure
+11,11,1,em.calculus,double integral under parabola
+12,11,1,em.vector,direction of scalar gradient
+13,12,1,em.ode,order and degree of equation
+14,12,1,em.numerical,basis of Newton Raphson method
+15,13,1,em.numerical,trapezoidal rule error
+16,13,1,tom.mechanisms,Coriolis acceleration of sliding block
+17,14,1,tom.gears,identify idler gear in train
+18,15,1,vib.damped,logarithmic decrement from damping values
+19,15,1,md.elements,maximum shear stress in helical spring
+20,16,1,tom.dynamics,gyroscopic couple on aircraft
+21,17,1,md.joints,load capacity of parallel fillet welds
+22,18,1,tom.gears,shaft arrangement for worm gears
+23,18,1,th.properties,enthalpy of states on isotherm
+24,19,1,fm.control,wall pressures in pipe bend
+25,19,1,fm.compressible,velocity change in isothermal gas pipe
+26,20,1,fm.control,where Bernoulli cannot apply
+27,21,1,ht.convection,natural convection between vertical plates
+28,22,1,th.first,feasibility of isothermal expansion
+29,23,1,cam.automation,gage pressure in hydraulic crane actuator
+30,24,1,mfg.casting,match casting defects to descriptions
+31,25,1,cam.additive,error not linked to STL
+32,26,1,mach.tools,fixture height for slab milling
+33,27,1,met.measure,ten point height roughness
+34,28,1,md.failure,permissible stress by distortion energy
+35,28,1,ht.transient,lumped cooling time of sphere
+36,29,2,em.complex,analyticity of complex logarithm
+37,29,2,em.ode,solve first order partial equation
+38,30,2,em.ode,Laplace transform of sine product
+39,31,2,em.probability,probability two from same school
+40,32,2,som.bending,shear and moment diagrams of cantilever
+41,33,2,som.bending,support reaction in hinged beam
+42,34,2,vib.free,natural frequency of overhanging beam
+43,35,2,ht.conduction,heat ratio of square and round fins
+44,36,2,app.power,T-s diagram of regenerative Rankine
+45,37,2,cam.cnc,Euler law check for polyhedra
+46,38,2,ie.lp,form the dual problem
+47,39,2,ie.planning,jobs with low critical ratio
+48,40,2,mech.friction,mass to move block up incline
+49,40,2,som.bending,load from beam shear stress
+50,41,2,mech.dynamics,midpoint velocity of sliding bar
+51,41,2,som.vessel,permissible pressure from hoop strain
+52,41,2,som.mohr,normal to shear stress on weld
+53,42,2,fm.control,force on diffuser flange
+54,42,2,ht.radiation,radiation resistance with insulated surface
+55,42,2,ht.exchangers,heat rate in counterflow tube exchanger
+56,43,2,th.second,exergy rate of hot liquid
+57,43,2,th.properties,liquid level drop on heating vessel
+58,43,2,app.turbo,inlet vane angle of reaction turbine
+59,43,2,mfg.sheet,normal anisotropy in deep drawing
+60,43,2,ie.planning,exponential smoothing forecast
+61,44,2,ie.inventory,economic order quantity
+62,44,2,mat.structure,atomic radius of FCC metal
+63,44,2,mach.cutting,shear force in orthogonal cutting
+64,44,2,mach.cutting,Taylor exponent from drilled holes
+65,44,2,ie.network,expected PERT project length

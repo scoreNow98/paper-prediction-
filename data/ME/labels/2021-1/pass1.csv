@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,1,1,ga,correct placement of adverbs
+GA2,1,1,ga,building direction from morning shadow
+GA3,2,1,ga,circle area from triangle area
+GA4,2,1,ga,evaluate expression with redefined symbols
+GA5,3,1,ga,logical inference on healthy eating
+GA6,4,2,ga,benefits in symbiosis passage
+GA7,5,2,ga,fitting jigsaw piece into rectangle
+GA8,6,2,ga,combined ratio of farm animals
+GA9,6,2,ga,pie chart and ratio table count
+GA10,7,2,ga,constrained seating arrangements in row
+1,8,1,em.ode,first order linear ODE value
+2,8,1,em.calculus,limit of trigonometric fraction
+3,9,1,em.ode,Laplace transform of shifted impulse
+4,9,1,em.numerical,stable step size for explicit Euler
+5,10,1,em.probability,large sample sum tends to normal
+6,10,1,mat.properties,elastic and plastic strain from unloading
+7,11,1,mach.tools,surface formed by generatrix and directrix
+8,11,1,mach.tools,operation sequence for large finished hole
+9,11,1,cam.cnc,backlash removal in CNC drives
+10,12,1,met.measure,centre line average of square profile
+11,12,1,app.power,cycles containing an isothermal process
+12,13,1,th.properties,steam temperature using compressibility factor
+13,13,1,ht.transient,dimensionless numbers for Heisler chart
+14,13,1,ht.conduction,long fin heat with doubled conductivity
+15,14,1,app.psych,vapour pressure from relative humidity
+16,14,1,tom.balancing,virtual crank for secondary unbalance
+17,15,1,som.deflection,cantilever midpoint deflection under end moment
+18,15,1,som.stress,axial stress extremes in stepped loading
+19,16,1,md.elements,shear stress distribution in spring wire
+20,17,1,ie.inventory,safety stock for normal lead time demand
+21,17,1,fm.statics,submarine depth from absolute pressure
+22,17,1,fm.viscous,shear stress in Couette flow
+23,17,1,th.first,final temperature filling evacuated tank
+24,18,1,tom.dynamics,gyroscopic moment during ship rolling
+25,18,1,vib.damped,damping ratio from amplitude decay
+26,19,2,em.linear,geometric effect of matrix on eigenvector
+27,19,2,em.complex,contour integral with pole at origin
+28,20,2,ie.planning,two machine job sequence for makespan
+29,20,2,th.properties,Maxwell type relation for rubber band
+30,21,2,mech.dynamics,Lagrangian of cart with hanging rod
+31,22,2,som.stress,cone deflection under own weight
+32,23,2,vib.free,resonant cam speed of rocker system
+33,24,2,em.probability,Poisson arrival chance in next interval
+34,24,2,em.calculus,mean value theorem point for parabola
+35,25,2,ie.network,project completion probability from PERT
+36,25,2,mfg.casting,centrifugal casting speed from G-factor
+37,25,2,mfg.joining,spot welding thermal efficiency
+38,25,2,mach.cutting,shear force in orthogonal cutting
+39,26,2,mach.advanced,grinding tangential force from specific energy
+40,26,2,mfg.forming,roll force with strain hardening
+41,26,2,cam.cnc,table backlash from leadscrew play
+42,26,2,ie.queue,expected jobs in single server system
+43,27,2,ht.conduction,coating conductivity on heated wire
+44,27,2,ht.radiation,cube self view factor around sphere
+45,27,2,app.power,turbine exit quality in reheat Rankine
+46,27,2,th.properties,triple point from two phase boundaries
+47,28,2,fm.control,jet speed from plate spring deflection
+48,28,2,app.turbo,power developed by Pelton wheel
+49,29,2,th.first,heat gained by mixed air streams
+50,29,2,mech.statics,contact force between stacked spheres
+51,30,2,som.bending,maximum bending stress in overhanging beam
+52,30,2,tom.mechanisms,quick return ratio of Whitworth mechanism
+53,31,2,md.clutch,torque of short shoe brake
+54,31,2,md.fatigue,Goodman safety factor for cantilever
+55,32,2,md.joints,fillet weld size under eccentric load

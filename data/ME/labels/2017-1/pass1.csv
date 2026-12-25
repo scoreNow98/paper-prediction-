@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,2,1,em.linear,Eigenvalue product via matrix determinant
+2,2,1,em.calculus,Limit of trigonometric quotient at zero
+3,2,1,em.ode,First order wave equation general solution
+4,2,1,em.ode,Boundary value problem number of solutions
+5,3,1,em.probability,Expected value of die outcome
+6,3,1,fm.control,Mean velocity constant in developing pipe flow
+7,3,1,fm.kinematics,Incompressibility condition on velocity field constants
+8,3,1,fm.control,Pumping power from pipe pressure drop
+9,3,1,app.turbo,Identify pump without rotating parts
+10,4,1,ht.exchangers,LMTD with condensing steam
+11,4,1,th.properties,Ideal gas molar enthalpy change from cv
+12,4,1,app.ref,Heat pump COP from heat and work
+13,4,1,som.stress,Poisson ratio of incompressible material
+14,4,1,mech.dynamics,Particle kinetic energy in polar coordinates
+15,4,1,som.torsion,Shaft shear stress from power and speed
+16,5,1,som.bending,Inertia to section modulus ratio for circle
+17,5,1,mech.dynamics,Distance from velocity time graph
+18,5,1,vib.damped,Damping ratio formula for spring mass damper
+19,6,1,md.joints,Riveted lap joint plate tearing thickness
+20,6,1,ie.quality,Process capability index of pin production
+21,6,1,md.failure,Yield stress from von Mises criterion
+22,7,1,mach.advanced,Match non-traditional processes with characteristics
+23,7,1,mfg.joining,Weld bead area when speed doubles
+24,7,1,mach.tools,Lead screw speed for thread cutting
+25,7,1,mat.properties,Meaning of UTS on stress-strain curve
+26,8,2,em.linear,False property of an orthogonal matrix
+27,8,2,em.vector,Divergence of curl of vector field
+28,8,2,em.calculus,Surface area of revolved quarter circle
+29,8,2,em.numerical,Trapezoidal versus Simpson result difference
+30,9,2,fm.boundary,Displacement thickness for sine velocity profile
+31,9,2,fm.viscous,Friction pressure drop ratio in series pipes
+32,9,2,fm.kinematics,Particle acceleration from steady velocity field
+33,9,2,th.second,Entropy rise from adiabatic stirring of gas
+34,9,2,app.turbo,Gas turbine exit temperature with isentropic efficiency
+35,10,2,app.psych,Humidity ratio from relative humidity
+36,10,2,app.combustion,Nitrogen share in methane excess air products
+37,10,2,ht.radiation,Net radiation from black surface to surroundings
+38,11,2,ht.conduction,Centre to surface temperature drop with generation
+39,11,2,som.columns,Temperature rise causing thermal buckling
+40,11,2,som.stress,Bar compression under falling mass impact
+41,12,2,mech.dynamics,Speeds of ring and disc rolling downhill
+42,12,2,som.mohr,Diagonal elongation from plane strain components
+43,12,2,md.fatigue,Finite life stress from log-log S-N curve
+44,13,2,som.stress,Axial extension of bar with varying modulus
+45,13,2,tom.gears,Epicyclic planet to carrier speed ratio
+46,14,2,vib.free,Natural frequency of hinged bar with springs
+47,14,2,tom.mechanisms,Crank speed from slider velocity
+48,14,2,mfg.sheet,Blank diameter for drawn cup
+49,15,2,cam.cnc,Arc centre from CNC part program
+50,15,2,met.measure,Average roughness of triangular profile
+51,15,2,ie.lp,Product mix to maximise profit
+52,15,2,ie.planning,Shortest average flow time of jobs
+53,16,2,mach.tools,Slab milling time per pass
+54,16,2,mfg.casting,Metal velocity at sprue bottom
+55,16,2,mach.cutting,Breakeven cutting speed of two tools
+56,17,1,ga,Grammar fill in the blanks
+57,17,1,ga,Vocabulary fill in the blank
+58,17,1,ga,Angle travelled by a rolling cone
+59,17,1,ga,Median of employee salaries
+60,18,1,ga,Logic puzzle on number of cars
+61,18,2,ga,Reading comprehension of historical passage
+62,18,2,ga,Missing digits in a subtraction
+63,18,2,ga,Area of union of plane regions
+64,19,2,ga,Inference from a conversation
+65,19,2,ga,Reading bacteria growth graph

@@ -1,0 +1,61 @@
+q,page,marks,topic,note
+1,2,1,em.linear,entry making matrix orthogonal
+2,2,1,em.vector,divergence at a point
+3,2,1,em.ode,inverse Laplace transform
+4,2,1,em.probability,at least one head
+5,2,1,th.second,entropy change in irreversible process
+6,2,1,ht.convection,coefficient from boundary layer profile
+7,2,1,th.first,isothermal expansion work
+8,2,1,app.ref,COP from cycle enthalpies
+9,3,1,th.first,reversible steady flow compression work
+10,3,1,mech.friction,cable tension for impending sliding
+11,3,1,som.mohr,maximum shear stress from principal stresses
+12,3,1,tom.mechanisms,centre distance of quick return
+13,3,1,vib.damped,critical speed from static deflection
+14,3,1,md.elements,strength property in shaft design relation
+15,4,1,mat.structure,lattice points in cubic cells
+16,4,1,mach.cutting,reducing tool chip friction
+17,4,1,mfg.casting,defect from streams not fusing
+18,4,1,ie.network,PERT expected activity time
+19,4,1,cam.cnc,data structure for solid models
+20,4,1,ie.planning,forecasting method using forecast error
+21,4,2,em.complex,harmonic conjugate of given function
+22,4,2,em.ode,first order linear equation solution
+23,5,2,em.vector,line integral along quarter circle
+24,5,2,em.calculus,shortest distance from origin to surface
+25,5,2,em.calculus,area between two parabolas
+26,5,2,em.probability,standard deviation of uniform variable
+27,5,2,fm.control,maximum discharge without cavitation in reducer
+28,5,2,ht.exchangers,cold outlet temperature by effectiveness
+29,5,2,app.ic,Otto cycle mean effective pressure
+30,6,2,th.second,heat pump driven by heat engine
+31,6,2,fm.kinematics,identify incompressible irrotational velocity field
+32,6,2,fm.viscous,pumping power for pipe friction
+33,6,2,ht.conduction,interface temperature of composite wall
+34,6,2,fm.viscous,average velocity in laminar pipe
+35,7,2,som.torsion,shear stress in doubly fixed shaft
+36,7,2,tom.gears,epicyclic arm speed
+37,7,2,md.fatigue,Soderberg safety factor under axial load
+38,7,2,vib.free,resonance speed of spring mounted engine
+39,7,2,vib.damped,damping ratio and damped frequency
+40,8,2,som.deflection,deflection of L shaped frame
+41,8,2,mech.dynamics,hinge reaction of struck rod
+42,8,2,tom.mechanisms,match kinematic analyses with methods
+43,8,2,ie.inventory,reorder point from lead time
+44,9,2,ie.lp,nature of LP solution
+45,9,2,ie.planning,mean flow time with SPT
+46,9,2,mach.cutting,minimum shear strain at zero rake
+47,9,2,mach.advanced,ECM material removal rate
+48,9,2,cam.cnc,match NC codes with functions
+49,10,2,met.limits,shaft limits from tolerance formula
+50,10,2,mfg.casting,match casting elements with roles
+51,10,2,th.first,steam turbine power by energy equation
+52,10,2,app.power,Rankine pump work
+53,11,2,ht.radiation,irradiation between parallel plates
+54,11,2,ht.radiation,net exchange between gray plates
+55,11,2,ie.network,critical path duration
+56,11,2,ie.network,standard deviation of critical path
+57,12,2,mach.cutting,Taylor exponent and constant
+58,12,2,mach.cutting,tool life gain at half speed
+59,12,2,md.elements,tangential gear tooth force
+60,12,2,md.elements,allowable stress for gear tooth

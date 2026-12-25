@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,1,1,ga,fill blanks in cricket sentence
+2,2,1,ga,logarithm equation with two bases
+3,3,1,ga,next figure in a sequence
+4,4,1,ga,negation of a universal statement
+5,5,1,ga,implications about average and bounds
+6,6,2,ga,articles and prepositions in passage
+7,7,2,ga,quantity sold from average price
+8,8,2,ga,string shortening to form circle
+9,9,2,ga,seating logic for best orator
+10,10,2,ga,pattern that generates a figure
+11,11,1,em.calculus,double integral over parabolic region
+12,11,1,em.vector,geometric meaning of gradient
+13,12,1,em.ode,order and degree of partial equation
+14,12,1,em.numerical,series behind Newton-Raphson method
+15,13,1,em.numerical,trapezoidal rule error for integral
+16,13,1,tom.mechanisms,Coriolis acceleration of block in slot
+17,14,1,tom.gears,identify idler in gear train
+18,15,1,vib.damped,logarithmic decrement from damping coefficients
+19,15,1,md.elements,maximum shear stress in helical spring
+20,16,1,tom.dynamics,gyroscopic couple on turning aeroplane
+21,17,1,md.joints,parallel fillet weld critical load
+22,18,1,tom.gears,shaft arrangement for worm gearing
+23,18,1,th.properties,ideal gas enthalpy along an isotherm
+24,19,1,fm.control,pressure difference across pipe bend
+25,19,1,fm.compressible,velocity change in isothermal gas pipe flow
+26,20,1,fm.control,where Bernoulli equation is invalid
+27,21,1,ht.convection,plate temperatures from natural convection profile
+28,22,1,th.second,feasibility of isothermal heat to work
+29,23,1,fm.statics,gauge pressure under inclined piston
+30,24,1,mfg.casting,match casting defects with descriptions
+31,25,1,cam.additive,error not belonging to STL file
+32,26,1,mach.tools,suitable fixture height for slab milling
+33,27,1,met.measure,ten-point height surface roughness
+34,28,1,md.failure,distortion energy permissible biaxial stress
+35,28,1,ht.transient,sphere cooling time in water bath
+36,29,2,em.complex,analyticity of the complex logarithm
+37,29,2,em.ode,first-order partial equation solution
+38,30,2,em.ode,Laplace transform of sine product
+39,31,2,em.probability,chance two selected share a school
+40,32,2,som.bending,shear and moment diagrams for cantilever
+41,33,2,som.bending,support reaction of hinged beam
+42,34,2,vib.free,natural frequency of overhanging beam mass
+43,35,2,ht.conduction,long fin heat ratio square to round
+44,36,2,app.power,T-s diagram of regenerative Rankine cycle
+45,37,2,cam.cnc,Euler validity check of polyhedra
+46,38,2,ie.lp,write dual of minimisation problem
+47,39,2,ie.planning,jobs with critical ratio below one
+48,40,2,mech.friction,hanging mass to move block up incline
+49,40,2,som.bending,load from neutral axis shear stress
+50,41,2,mech.dynamics,midpoint velocity of sliding bar
+51,41,2,som.vessel,allowable pressure from hoop strain
+52,41,2,som.mohr,normal to shear stress ratio on weld
+53,42,2,fm.control,diffuser force on flange by momentum
+54,42,2,ht.radiation,network resistance with insulated surface
+55,42,2,ht.exchangers,counterflow double pipe heat rate
+56,43,2,th.second,exergy rate of hot liquid stream
+57,43,2,th.properties,liquid level change in heated rigid vessel
+58,43,2,app.turbo,runner inlet vane angle
+59,43,2,mfg.sheet,normal anisotropy from sheet strains
+60,43,2,ie.planning,exponential smoothing demand forecast
+61,44,2,ie.inventory,economic order quantity
+62,44,2,mat.structure,FCC atomic radius from density
+63,44,2,mach.cutting,shear force from cutting force components
+64,44,2,mach.cutting,Taylor exponent from drilled hole counts
+65,44,2,ie.network,PERT expected project length

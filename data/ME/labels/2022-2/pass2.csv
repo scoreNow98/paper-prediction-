@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,1,1,ga,general aptitude question
+2,2,1,ga,general aptitude question
+3,3,1,ga,general aptitude question
+4,4,1,ga,general aptitude question
+5,5,1,ga,general aptitude question
+6,6,2,ga,general aptitude question
+7,7,2,ga,general aptitude question
+8,8,2,ga,general aptitude question
+9,9,2,ga,general aptitude question
+10,10,2,ga,general aptitude question
+11,11,1,em.calculus,Fourier constant term of square wave
+12,12,1,em.vector,flux through cube by divergence
+13,12,1,em.numerical,Simpson rule error on quadratic
+14,13,1,em.calculus,shifted Gaussian integral value
+15,13,1,em.calculus,derivative conditions for triple root
+16,14,1,mat.properties,definition of ultimate tensile strength
+17,15,1,tom.dynamics,gyroscopic precession after string cut
+18,16,1,md.failure,distortion energy yield load
+19,17,1,mat.structure,solidification range from phase diagram
+20,18,1,met.limits,match allowance and limit values
+21,19,1,cam.additive,match processes with feed materials
+22,20,1,cam.cnc,drive unable to give linear motion
+23,20,1,th.properties,identify intensive property
+24,21,1,fm.compressible,pressure rise in supersonic duct
+25,22,1,ht.convection,physical meaning of Nusselt number
+26,23,1,mech.statics,supports resisting a couple
+27,24,1,mfg.casting,acceptable riser radius
+28,24,1,mach.advanced,processes that melt workpiece
+29,25,1,fm.kinematics,properties of given velocity field
+30,26,1,mech.friction,rope over pulley holding discs
+31,26,1,vib.damped,next peak by logarithmic decrement
+32,27,1,ie.planning,exponential smoothing forecast
+33,27,1,ie.inventory,reorder point with lead time
+34,27,1,th.first,stirring gas in rigid container
+35,28,1,ht.radiation,temperature for highest total emissivity
+36,29,2,em.ode,solve exact differential equation
+37,30,2,mech.dynamics,impulse needed to topple block
+38,31,2,som.mohr,superpose and transform stress states
+39,32,2,tom.balancing,radius of balancing mass
+40,33,2,vib.damped,match response plots to conditions
+41,34,2,ie.planning,two machine sequencing makespan
+42,35,2,ie.lp,maximum profit product mix
+43,36,2,fm.control,flow through immersed bent tube
+44,37,2,fm.control,pressure gradient from inviscid velocity
+45,37,2,app.ref,evaporator inlet dryness from COP
+46,38,2,em.linear,solutions of rank deficient system
+47,39,2,mech.statics,zero force members in frame
+48,40,2,em.linear,matrix entry from eigenvalue data
+49,40,2,em.complex,contour integral with one pole
+50,40,2,som.torsion,shear stress ratio composite shaft
+51,41,2,som.stress,string tension on hinged rigid beam
+52,41,2,tom.mechanisms,angular velocity in four bar
+53,42,2,md.elements,shaft diameter for belt loading
+54,43,2,mach.cutting,peak force in slab milling
+55,43,2,mach.cutting,cutting force from shear strength
+56,44,2,met.measure,best wire size for thread
+57,44,2,mfg.joining,maximum arc power from source line
+58,45,2,mfg.forming,extrusion force at start
+59,46,2,ie.network,expected project duration PERT
+60,46,2,th.first,temperature after filling evacuated tank
+61,47,2,th.first,turbine work with reversible heat loss
+62,47,2,fm.statics,ball size for submerged rod equilibrium
+63,48,2,ht.conduction,variable conductivity slab with generation
+64,48,2,ht.exchangers,tube flow rate from effectiveness
+65,49,2,ht.convection,exit wall temperature heated pipe

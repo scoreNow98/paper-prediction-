@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,1,1,ga,word intensity analogy
+2,1,1,ga,odd number not prime
+3,2,1,ga,wrong term in Fibonacci series
+4,2,1,ga,ratio algebra with cyclic terms
+5,3,1,ga,two long dice sum probability
+6,4,2,ga,fill blanks in humour passage
+7,4,2,ga,counting nested non-null subsets
+8,5,2,ga,batting averages from bar chart
+9,6,2,ga,folds needed to form solid
+10,7,2,ga,angle between regular tetrahedron faces
+11,8,1,em.numerical,time step limit for implicit averaging scheme
+12,8,1,em.vector,closed surface integral over sphere
+13,9,1,em.complex,analytic function from its real part
+14,9,1,em.linear,constants giving infinite solutions
+15,10,1,em.calculus,local minimum conditions from Taylor expansion
+16,10,1,fm.kinematics,velocity component from incompressible continuity
+17,11,1,ht.conduction,slab temperature profile with varying conductivity
+18,12,1,ht.convection,laminar plate Nusselt number versus velocity
+19,12,1,ht.convection,thermally developed laminar pipe flow facts
+20,13,1,th.second,Carnot limit on power from furnace
+21,13,1,app.power,false statement on Rankine efficiency
+22,14,1,md.bearings,ball bearing life exponent and race
+23,14,1,tom.dynamics,flywheel inertia from energy fluctuation
+24,15,1,mech.dynamics,swinging ram release angle by energy
+25,16,1,vib.damped,damping coefficient from successive amplitudes
+26,16,1,md.fatigue,most conservative fatigue design line
+27,17,1,mech.statics,three-force equilibrium of loaded tetrahedron
+28,17,1,mat.structure,phases that make up pearlite
+29,18,1,mfg.sheet,process where earing defect occurs
+30,18,1,mach.advanced,grinding wheel grade for best finish
+31,19,1,mfg.casting,pattern allowance for easy withdrawal
+32,19,1,mfg.joining,GMAW electrode for low alloy steel
+33,20,1,cam.cnc,letter code for preparatory functions
+34,20,1,ie.planning,two-machine job sequence for least makespan
+35,21,1,ie.queue,single server idle probability
+36,22,2,em.linear,parameter giving a negative eigenvalue
+37,23,2,fm.viscous,flow split in branched pipe network
+38,24,2,ie.inventory,cost rise from non-optimal order size
+39,24,2,ie.lp,objective after one simplex pivot
+40,25,2,fm.compressible,property changes across normal shock
+41,26,2,som.deflection,identify statically indeterminate beams
+42,26,2,em.calculus,evaluate double integral over rectangle
+43,26,2,em.ode,first-order linear equation initial value
+44,27,2,em.probability,expected value of log of uniform variable
+45,27,2,app.power,regenerative Brayton cycle efficiency
+46,27,2,th.first,piston cooling onto stops specific work
+47,28,2,th.second,reversible engine driving pump total heat
+48,28,2,ht.conduction,peak temperature position with heat generation
+49,29,2,ht.exchangers,condenser effectiveness from heat duty
+50,29,2,ht.radiation,grey dome to black base exchange
+51,29,2,fm.dimensional,surface tension exponent by dimensions
+52,30,2,tom.gears,epicyclic train arm speed
+53,30,2,som.bending,peak moment under triangular load
+54,31,2,tom.mechanisms,slotted link angular velocity at instant
+55,32,2,vib.damped,resonant drive frequency of spring-pulley system
+56,32,2,md.failure,distortion energy safety factor combined load
+57,33,2,som.mohr,normal stress on inclined vessel weld
+58,33,2,mech.statics,three-hinged arch horizontal hinge reaction
+59,34,2,md.clutch,band brake maximum lever force
+60,34,2,mach.cutting,Taylor tool life at new speed
+61,34,2,mfg.casting,solidification time ratio cube to sphere
+62,34,2,mfg.sheet,blanking punch size with clearance
+63,35,2,mfg.joining,percentage heat lost in arc welding
+64,35,2,mach.tools,slab milling machining time
+65,35,2,ie.lp,minimum cost supplier to retailer transport

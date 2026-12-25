@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,1,1,ga,sentence completion with two words
+GA2,1,1,ga,sentence completion single word
+GA3,1,1,ga,letter series pattern
+GA4,1,1,ga,compare areas for equal perimeter
+GA5,1,1,ga,simplify sum of logarithmic fractions
+GA6,1,2,ga,set counting of film viewers
+GA7,2,2,ga,area of pieces of cut wire
+GA8,2,2,ga,robots needed to finish contract
+GA9,2,2,ga,identify house number from conditions
+GA10,3,2,ga,most likely next coin tosses
+1,4,1,em.calculus,Fourier cosine coefficient of squared cosine
+2,4,1,em.vector,divergence of planar vector field
+3,4,1,em.ode,name of given partial differential equation
+4,4,1,em.ode,separable initial value problem solution
+5,4,1,som.columns,critical buckling load pinned column
+6,5,1,tom.gears,output torque of compound gear train
+7,5,1,vib.damped,effect of extra damper in parallel
+8,5,1,md.joints,purpose of bolt pre-tensioning
+9,5,1,ht.radiation,temperature from peak emission wavelength
+10,6,1,th.second,entropy change expression for ideal gas
+11,6,1,app.turbo,feature of half reaction turbine stage
+12,6,1,mat.structure,identify eutectoid reaction form
+13,6,1,mfg.casting,grain structure near mould wall
+14,6,1,mfg.forming,match products with manufacturing processes
+15,7,1,mach.tools,feed rate formula in slab milling
+16,7,1,mach.advanced,material removal mechanism in EDM
+17,7,1,mach.tools,holding odd shaped work on lathe
+18,7,1,ie.inventory,economic order quantity of tyres
+19,7,1,em.linear,determinant of inverse matrix
+20,7,1,som.torsion,torsional stiffness of hollow shaft
+21,7,1,md.fatigue,allowable stress amplitude from life equation
+22,8,1,fm.boundary,change in laminar boundary layer thickness
+23,8,1,th.first,work of triangular cycle on p-V diagram
+24,8,1,em.probability,probability of interarrival time in range
+25,9,1,mech.dynamics,distance travelled by ball in bent tube
+26,10,2,em.complex,contour integral around unit circle
+27,10,2,em.probability,distribution of minimum of exponential variables
+28,10,2,em.vector,gradient of log of position magnitude
+29,10,2,mech.dynamics,acceleration of point on rigid body
+30,11,2,mech.dynamics,velocity of sliding rod end
+31,11,2,som.torsion,end reactions of fixed torsion bar
+32,12,2,tom.mechanisms,maximum velocity of parabolic cam follower
+33,12,2,som.stress,axial force on bimetallic bar
+34,12,2,fm.control,pressure change in converging air pipe
+35,13,2,ie.lp,number of optimal solutions of LP
+36,13,2,em.ode,second order initial value problem value
+37,13,2,som.vessel,internal pressure for equal wall stresses
+38,13,2,md.fatigue,bar size by modified Goodman
+39,14,2,mech.dynamics,acceleration of rolling disc under force
+40,14,2,fm.control,piston velocity with water draining through hole
+41,15,2,ht.radiation,heat flux through plate between black surfaces
+42,15,2,th.properties,gas temperature when piston starts moving
+43,16,2,app.ref,compressor power with isentropic efficiency
+44,16,2,app.psych,specific humidity from relative humidity
+45,16,2,app.turbo,prototype turbine power from model test
+46,17,2,mat.properties,area at necking from true stress law
+47,17,2,mfg.forming,drawing stress in wire drawing
+48,17,2,mach.cutting,shear angle from chip thickness ratio
+49,17,2,mach.cutting,holes per drill from tool life
+50,17,2,mfg.casting,riser diameter using Chvorinov rule
+51,18,2,ie.network,shortest path in directed network
+52,18,2,mach.advanced,EDM time to machine hole
+53,18,2,mfg.joining,welding speed from melting energy
+54,18,2,ht.exchangers,condenser heat transfer with LMTD
+55,18,2,app.ic,Otto compression ratio from fuel data

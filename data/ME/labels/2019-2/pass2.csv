@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,1,1,ga,verb form that cannot fill blank
+GA2,1,1,ga,vocabulary sentence completion
+GA3,1,1,ga,letter shift coding
+GA4,1,1,ga,minimum average from fixed product
+GA5,1,1,ga,comparative word fill blank
+GA6,2,2,ga,percentage increase in fiscal deficit
+GA7,2,2,ga,pipes filling and emptying tank
+GA8,2,2,ga,inference from writing class passage
+GA9,2,2,ga,revenue share from ride table
+GA10,3,2,ga,inference from media subscription paragraph
+1,4,1,em.linear,eigenvalue of symmetric matrix
+2,4,1,em.vector,directional derivative along a line
+3,4,1,em.ode,first order linear equation solution
+4,5,1,em.complex,Cauchy Riemann conditions
+5,5,1,mech.dynamics,angular velocity of moving triangular body
+6,6,1,som.stress,principal strains under uniaxial stress
+7,6,1,tom.gears,circular pitch of spur gear
+8,6,1,md.fatigue,factors lowering endurance limit
+9,6,1,fm.control,pressure gradient of frictionless flow field
+10,7,1,ht.radiation,view factor between enclosed spheres
+11,7,1,ht.conduction,temperature profile with varying area
+12,7,1,th.properties,Maxwell relation for volume entropy derivative
+13,7,1,app.power,Rankine modification raising efficiency and dryness
+14,8,1,mat.structure,meaning of hardenability of steel
+15,8,1,mfg.casting,factor increasing molten metal fluidity
+16,8,1,mach.tools,process producing patterned roughened surface
+17,8,1,met.limits,limit gauge for hole diameter
+18,8,1,cam.cnc,mirror transformation matrix about diagonal line
+19,9,1,em.probability,mode of data given mean
+20,9,1,mech.statics,member force in plane truss
+21,9,1,som.mohr,shear stress from Mohr circle
+22,9,1,som.bending,bending stress in wire bent to arc
+23,9,1,fm.viscous,exit Reynolds number of developing pipe flow
+24,10,1,ht.convection,heat transfer coefficient ratio in natural convection
+25,10,1,mach.advanced,spark energy in RC EDM circuit
+26,11,2,em.vector,curl surface integral over hemisphere
+27,11,2,em.ode,Euler Cauchy equation general solution
+28,11,2,em.numerical,error of central difference derivative
+29,12,2,mech.dynamics,unknown mass from elastic impact energy
+30,12,2,som.vessel,interface conditions of compound cylinder
+31,12,2,som.deflection,cantilever deflection under triangular load
+32,13,2,vib.damped,critical damping of hinged bar system
+33,14,2,th.second,heat pump COP driven by heat engine
+34,15,2,mat.structure,lever rule phase fractions
+35,15,2,ie.network,critical path duration from activity table
+36,16,2,tom.mechanisms,slider acceleration in slider crank
+37,16,2,som.deflection,cantilever tip deflection under end moment
+38,17,2,tom.balancing,balancing mass for two rotating masses
+39,17,2,tom.mechanisms,output angular speed of four bar
+40,18,2,em.probability,probability of at least two defectives
+41,18,2,tom.dynamics,bearing reactions with gyroscopic couple
+42,19,2,md.clutch,braking torque of short shoe brake
+43,19,2,fm.viscous,flow rate ratio for equal head loss
+44,19,2,fm.boundary,car speed for same drag power
+45,20,2,ht.radiation,view factor between unequal parallel plates
+46,20,2,ht.exchangers,LMTD of parallel flow exchanger
+47,20,2,th.second,irreversibility rate of electrically heated water
+48,20,2,app.turbo,mass flow through centrifugal pump
+49,21,2,app.ic,Otto net work from mean effective pressure
+50,21,2,mfg.casting,mould filling time from sprue velocity
+51,21,2,mfg.joining,heat input per length in arc welding
+52,22,2,mfg.forming,minimum thickness by unaided rolling
+53,22,2,mach.tools,drilling power from specific energy
+54,22,2,mach.cutting,friction coefficient using Merchant relation
+55,22,2,ie.inventory,saving by ordering economic quantity

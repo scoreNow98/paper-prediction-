@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,3,1,em.ode,Order and linearity of partial equation
+2,3,1,em.linear,Eigenvalues of symmetric matrix
+3,3,1,em.numerical,Match integration rules to polynomial order
+4,3,1,som.stress,Axial stress in rod with varying modulus
+5,3,1,som.stress,Bolt diameter from strain energy ratio
+6,4,1,tom.mechanisms,Coriolis acceleration of sliding block
+7,4,1,fm.viscous,Wall shear and pressure drop in pipe
+8,4,1,app.psych,Specific humidity from relative humidity
+9,4,1,ht.conduction,Temperature gradient with variable conductivity
+10,4,1,mfg.forming,Stress state in rolling
+11,5,1,mfg.joining,Match welding processes to features
+12,5,1,met.measure,Best wire size for thread measurement
+13,5,1,ie.queue,Average queue wait at ticket counter
+14,5,1,ie.planning,Smoothing constant favouring recent demand
+15,5,1,mach.tools,Material removal rate in turning
+16,5,1,mfg.casting,Solidification time of heavier cube
+17,5,1,mat.properties,Meaning of toughness
+18,5,1,app.turbo,Pelton bucket speed for maximum power
+19,5,1,ht.conduction,Plane wall with uniform heat generation
+20,6,1,th.first,Isothermal compression work of ideal gas
+21,6,1,som.vessel,Hoop to longitudinal stress ratio
+22,6,1,vib.damped,First critical speed from whirling mode
+23,6,1,tom.mechanisms,Fixed link giving double rocker
+24,6,1,em.probability,Normal variable probability below zero
+25,6,1,em.linear,Identify linearly dependent functions
+26,7,2,em.vector,Surface integral over unit sphere
+27,7,2,em.ode,Laplace transform of equation solution
+28,7,2,th.first,Steam turbine power with heat loss
+29,7,2,fm.control,Falling water stream diameter
+30,7,2,ht.transient,Cooling time of steel ball
+31,8,2,tom.dynamics,Flywheel inertia for punching machine
+32,8,2,tom.gears,Centre distance in compound gear train
+33,8,2,mech.dynamics,Hinge reaction when rod support removed
+34,8,2,mach.cutting,Tool life comparison break-even speed
+35,8,2,cam.cnc,Mirror image of point about line
+36,9,2,ie.lp,Nature of optimum in linear programme
+37,9,2,met.limits,GO gauge size for plated pins
+38,9,2,mach.advanced,Electrochemical removal rate for titanium
+39,9,2,vib.free,Free vibration amplitude after impulse
+40,9,2,md.fatigue,Bar area by Soderberg criterion
+41,9,2,som.bending,Support reaction under sinusoidal load
+42,9,2,ht.radiation,Net exchange between grey parallel plates
+43,10,2,fm.statics,Gate mass balancing water pressure
+44,10,2,th.second,Available energy of flowing air
+45,10,2,em.probability,Conditional probability student knows answer
+46,10,2,em.ode,Second order boundary value solution
+47,10,2,em.calculus,Definite integral with logarithm
+48,11,2,md.joints,Rivet crushing load of lap joint
+49,11,2,md.joints,Plate tearing load of lap joint
+50,11,2,ht.convection,Water outlet temperature with varying flux
+51,11,2,ht.convection,Pipe wall temperature at outlet
+52,12,2,mach.cutting,Rake angle from force directions
+53,12,2,mach.cutting,Normal force at chip-tool interface
+54,12,2,app.power,Compressor power in Brayton cycle
+55,12,2,app.power,Brayton efficiency with component losses
+56,13,1,ga,Complete word analogy
+57,13,1,ga,Fill blank with verb form
+58,13,1,ga,Word closest in meaning
+59,13,1,ga,Find incorrect sentence
+60,13,1,ga,Maximum sum of decreasing series
+61,13,2,ga,Probability number not divisible by seven
+62,13,2,ga,Average speed over three legs
+63,13,2,ga,Telescoping sum with square roots
+64,13,2,ga,New cost after wage change
+65,14,2,ga,Moral supported by spider story

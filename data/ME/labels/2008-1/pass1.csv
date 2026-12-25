@@ -7,18 +7,18 @@ q,page,marks,topic,note
 6,2,1,em.vector,Divergence of linear vector field
 7,2,1,som.bending,Shear stress distribution in rectangular beam
 8,2,1,som.stress,Constants needed for lateral contraction
-9,2,1,mech.dynamics,Tip velocity of extending rotating rod
-10,2,1,mech.statics,Counterweight mass from moment balance
-11,2,1,tom.mechanisms,Gruebler mobility of eight link mechanism
-12,2,1,md.fatigue,Compressive residual stress effect on life
-13,2,1,th.second,Entropy change mixing the same gas
-14,2,1,ht.convection,Thermal boundary layer from Prandtl number
-15,2,1,fm.kinematics,Condition for zero velocity divergence
-16,2,1,app.ic,Air standard Otto cycle assumptions
-17,2,1,ie.queue,Interarrival time density for Poisson arrivals
-18,2,1,ie.planning,Shortest processing time job sequence
-19,2,1,cam.cnc,Inputs needed for Coons surface patch
-20,2,1,mach.tools,Process suitable for cutting internal gears
+9,3,1,mech.dynamics,Tip velocity of extending rotating rod
+10,3,1,mech.statics,Counterweight mass from moment balance
+11,3,1,tom.mechanisms,Gruebler mobility of eight link mechanism
+12,3,1,md.fatigue,Compressive residual stress effect on life
+13,3,1,th.second,Entropy change mixing the same gas
+14,3,1,ht.convection,Thermal boundary layer from Prandtl number
+15,4,1,fm.kinematics,Condition for zero velocity divergence
+16,4,1,app.ic,Air standard Otto cycle assumptions
+17,4,1,ie.queue,Interarrival time density for Poisson arrivals
+18,4,1,ie.planning,Shortest processing time job sequence
+19,4,1,cam.cnc,Inputs needed for Coons surface patch
+20,4,1,mach.tools,Process suitable for cutting internal gears
 21,5,2,em.calculus,Double integral over triangular region
 22,5,2,em.vector,Directional derivative of scalar function
 23,5,2,em.linear,Consistency of three linear equations

@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,1,1,ga,prepositions used with agree
+GA2,1,1,ga,verb choice for production level
+GA3,1,1,ga,word analogy for light
+GA4,1,1,ga,meaning mismatch in cricket passage
+GA5,1,1,ga,compounded markup along supply chain
+GA6,2,2,ga,inference on climate change terms
+GA7,2,2,ga,missing element in star figure
+GA8,2,2,ga,extra days with fewer workers
+GA9,2,2,ga,proportionality among three measured quantities
+GA10,3,2,ga,ratio from two pie charts
+1,3,1,em.probability,distribution of sum of normals
+2,3,1,em.linear,matrix from symmetric and skew parts
+3,4,1,em.calculus,change order of double integration
+4,4,1,em.ode,Laplace domain solution of ODE
+5,4,1,mech.statics,free body diagram of roller at step
+6,5,1,mech.dynamics,angular velocity of disk between plates
+7,5,1,vib.damped,damping factor from motion equation
+8,5,1,tom.mechanisms,distinct inversions of Grashof chain
+9,5,1,mach.advanced,identify ultrasonic machining process
+10,6,1,mfg.joining,heat affected zone size ordering
+11,6,1,mat.structure,incorrect statement about phase diagrams
+12,6,1,met.measure,surface texture symbol specifications
+13,6,1,ie.planning,lot sizing rule in MRP
+14,7,1,fm.statics,stability condition for floating bodies
+15,7,1,fm.statics,gauge pressure above barometer mercury
+16,7,1,th.properties,heated water vapour vessel opened
+17,7,1,app.ic,heat transfer processes in Diesel cycle
+18,7,1,app.turbo,degree of reaction from enthalpies
+19,8,1,em.linear,distinct eigenvalues of identity matrix
+20,8,1,mech.statics,roller reaction of L shaped beam
+21,8,1,md.fatigue,allowable amplitude from endurance limit
+22,8,1,mfg.forming,maximum die diameter in upsetting
+23,8,1,ie.network,slack of an activity in network
+24,9,1,ht.conduction,insulation conductivity in composite wall
+25,9,1,app.ref,COP ratio of reversed Carnot
+26,9,2,em.vector,directional derivative of scalar function
+27,10,2,em.complex,imaginary part of analytic function
+28,10,2,som.deflection,deflection of spring supported cantilever
+29,10,2,tom.gears,arm speed of epicyclic train
+30,10,2,som.vessel,temperature rise to prevent cylinder leakage
+31,11,2,md.elements,helical spring stiffness after scaling
+32,11,2,met.measure,taper angle from two rollers
+33,12,2,ie.planning,exponential smoothing coefficient from data
+34,12,2,th.second,entropy change of air
+35,12,2,em.numerical,trapezoidal rule percentage error
+36,12,2,em.probability,binomial coin toss probability
+37,12,2,vib.free,natural frequency of floating sphere
+38,12,2,som.columns,minimum diameter to avoid buckling
+39,13,2,tom.dynamics,flywheel inertia from turning moment diagram
+40,13,2,mech.dynamics,spring compression after plastic collision
+41,14,2,md.elements,gear power from Lewis bending stress
+42,14,2,mfg.casting,mould filling time through sprue
+43,14,2,mach.cutting,cutting force change with tool angle
+44,14,2,mach.tools,shaping time ratio of two machines
+45,15,2,mach.cutting,tool cost at maximum production rate
+46,15,2,cam.cnc,rapid positioning time with stepper motors
+47,15,2,ie.inventory,maximum inventory with backorders allowed
+48,16,2,fm.control,nozzle inlet pressure by Bernoulli
+49,16,2,fm.viscous,friction head loss in inclined pipe
+50,16,2,ht.radiation,temperature from Wien displacement law
+51,16,2,ht.convection,wall temperature with uniform heat flux
+52,16,2,th.first,expansion work against spring and atmosphere
+53,17,2,app.psych,water condensed over cooling coil
+54,17,2,app.power,turbine work in reheat Rankine
+55,17,2,app.ic,Diesel efficiency change with compression ratio

@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,1,1,ga,principle and principal usage
+GA2,1,1,ga,vocabulary fill in blank
+GA3,1,1,ga,machines and toys rate
+GA4,1,1,ga,rectangle reduced to square area
+GA5,1,1,ga,two digit number puzzle
+GA6,2,2,ga,sum bounds from log condition
+GA7,2,2,ga,parity of integer expression
+GA8,2,2,ga,train length and platform length
+GA9,2,2,ga,identify function from graph
+GA10,2,2,ga,logical inference about roses
+1,3,1,em.probability,drawing three red balls
+2,3,1,em.linear,rank of a matrix
+3,3,1,em.calculus,mean value theorem for integrals
+4,3,1,em.complex,constant satisfying Cauchy Riemann
+5,3,1,mech.statics,string tensions holding a bar
+6,4,1,som.mohr,maximum shear from principal stresses
+7,4,1,vib.damped,resonance frequency of spring mass
+8,4,1,tom.mechanisms,features of Oldham coupling
+9,4,1,fm.kinematics,properties of given velocity field
+10,4,1,th.properties,features of superheated vapour
+11,5,1,mat.properties,linear hardening true stress behaviour
+12,5,1,mfg.joining,identify weld type from figure
+13,5,1,mach.cutting,tool life change with speed
+14,5,1,mach.advanced,meaning of grinding ratio
+15,5,1,cam.cnc,function of CNC interpolator
+16,5,1,ie.planning,forecasting with equal recent weights
+17,6,1,mat.structure,FCC atoms and slip systems
+18,6,1,em.probability,binomial chance with dice
+19,6,1,som.columns,buckling load of pinned column
+20,6,1,tom.mechanisms,full rotating links in four bar
+21,6,1,md.elements,spring stiffness change with wire
+22,6,1,fm.control,drainage velocity under descending plate
+23,7,1,th.second,entropy change of ideal gas
+24,7,1,app.turbo,Pelton bucket to jet speed ratio
+25,7,1,met.measure,sine bar height for taper
+26,8,2,em.probability,difference of two normal variables
+27,8,2,em.vector,surface integral of position vector
+28,8,2,mech.dynamics,total time of bouncing mass
+29,9,2,som.mohr,normal stress from principal stress
+30,9,2,tom.gears,speed in compound epicyclic train
+31,10,2,som.mohr,stresses on inclined glued joint
+32,10,2,md.bearings,ball bearing life under load
+33,10,2,fm.control,jet distance from tank hole
+34,11,2,fm.kinematics,classify flow from Lagrangian paths
+35,11,2,mfg.forming,maximum reduction in wire drawing
+36,11,2,mfg.sheet,scrap percentage in strip blanking
+37,11,2,em.numerical,forward Euler integration value
+38,11,2,em.ode,Laplace transform evaluated at point
+39,12,2,som.bending,maximum bending stress in beam
+40,12,2,vib.damped,transmitted force through two mounts
+41,12,2,tom.dynamics,crank torque for slider force
+42,13,2,fm.control,angular speed of free sprinkler
+43,13,2,fm.statics,sliding block speed on oil film
+44,13,2,th.properties,entropy of water steam mixture
+45,14,2,th.first,nozzle exit velocity with heat loss
+46,14,2,app.ic,Otto cycle maximum temperature
+47,14,2,ht.conduction,surface temperature of convecting slab
+48,15,2,mat.properties,true strain after unloading
+49,15,2,mach.cutting,friction energy fraction in orthogonal cutting
+50,15,2,mat.properties,true strain of compressed bar
+51,15,2,ie.lp,minimum of linear objective
+52,16,2,ie.planning,average tardiness with shortest processing
+53,16,2,md.clutch,short shoe brake torque
+54,17,2,mech.dynamics,normal force at curve bottom
+55,17,2,mach.advanced,ECM current for rectangular hole

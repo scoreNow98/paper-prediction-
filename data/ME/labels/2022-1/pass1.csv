@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,1,1,ga,Fill blanks with homophones
+2,1,1,ga,Salary ratio from averages
+3,2,1,ga,Distance share from two speeds
+4,3,1,ga,Ordering language difficulty
+5,4,1,ga,View of stacked 3D blocks
+6,5,2,ga,Inference from wallet passage
+7,6,2,ga,Circle inscribed in rhombus
+8,7,2,ga,Perimeter ratio at equal areas
+9,8,2,ga,Syllogism on three statements
+10,9,2,ga,Clock hands coinciding count
+11,10,1,em.calculus,Finite limit with unknown constant
+12,10,1,em.ode,Laplace equation solution on square
+13,11,1,em.vector,Flux of gradient through sphere
+14,11,1,em.calculus,Fourier series terms for cubic
+15,13,1,em.linear,Symmetric matrix unknown entry
+16,14,1,som.columns,Buckling load of pinned strut
+17,15,1,tom.dynamics,Watt governor height versus speed
+18,16,1,mech.friction,Definition of screw lifting efficiency
+19,16,1,cam.cnc,Stepper pulse rate for table feed
+20,17,1,met.limits,Fit type from shaft hole limits
+21,17,1,ie.lp,Shadow price of slack resource
+22,18,1,ie.inventory,Identify what is not inventory
+23,18,1,th.second,Where Clausius inequality applies
+24,19,1,fm.kinematics,Material derivative of temperature field
+25,19,1,ht.convection,Buoyancy term in natural convection equation
+26,20,1,som.mohr,Mixed elasticity statements hydrostatic stress first
+27,20,1,mat.structure,Surface hardening heat treatments
+28,21,1,cam.additive,Additive processes using wire feedstock
+29,21,1,md.fatigue,Ways to raise shaft fatigue strength
+30,23,1,fm.compressible,Choked convergent nozzle raised inlet pressure
+31,24,1,mech.dynamics,Angular momentum of mass striking rod
+32,25,1,vib.free,Annular disc pendulum period
+33,25,1,mach.advanced,ECM removal rate of two metals
+34,26,1,th.first,Polytropic compression work
+35,26,1,ht.radiation,Plate equilibrium temperature under solar flux
+36,27,2,em.complex,Contour integral residue at one pole
+37,28,2,som.deflection,Slot reaction on indeterminate L member
+38,29,2,tom.mechanisms,Grashof check of slider linkage
+39,30,2,vib.damped,Peak response frequency versus damped frequency
+40,31,2,md.joints,Rivet area under eccentric load
+41,32,2,mat.structure,Proeutectoid ferrite fraction by lever rule
+42,33,2,ie.network,Latest finish time of activity
+43,35,2,fm.boundary,Terminal velocity of sinking bead
+44,35,2,fm.control,Momentum balance force on pipe
+45,36,2,ht.conduction,Rod with varying generation midpoint temperature
+46,37,2,em.linear,Nontrivial solutions of homogeneous system
+47,37,2,em.probability,Poisson probability from equal terms
+48,38,2,em.vector,Orthogonal component of a vector
+49,38,2,mech.statics,Member force in pin jointed structure
+50,39,2,mech.friction,Friction coefficient ratio for two rods
+51,40,2,mech.dynamics,Spinning disc speed at pure rolling
+52,40,2,som.vessel,Thickness change of pressurised thin cylinder
+53,41,2,tom.gears,Epicyclic train arm speed
+54,41,2,mach.cutting,Cutting force from shear plane data
+55,41,2,mach.cutting,Turning power from specific cutting energy
+56,42,2,mfg.forming,Rolling force at maximum draft
+57,42,2,mfg.joining,Filler wire feed in GTAW
+58,42,2,ie.lp,Assignment optimum after constant addition
+59,43,2,ie.planning,Component requirement from product structure
+60,43,2,th.second,Entropy generation in conducting slab
+61,44,2,app.power,Reheat Rankine condenser heat rejection
+62,44,2,app.ic,Otto cycle peak pressure
+63,44,2,fm.kinematics,Acceleration from stream function
+64,45,2,ht.conduction,Slab temperature with convection radiation boundary
+65,46,2,ht.exchangers,Counterflow blood cooler effectiveness

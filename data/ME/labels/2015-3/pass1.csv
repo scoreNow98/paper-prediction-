@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+1,48,1,ga,Choose word to complete sentence
+2,48,1,ga,Idiom to fill the blank
+3,48,1,ga,Correct usage of confusable words
+4,49,1,ga,Truth of age ordering statement
+5,49,1,ga,Number of matches in round robin
+6,49,2,ga,Replace the underlined phrase
+7,50,2,ga,Syllogism about managers and leaders
+8,50,2,ga,Triangle area from side ratios
+9,51,2,ga,Count right triangles on integer grid
+10,51,2,ga,Independence of coin toss events
+11,51,1,md.fatigue,Stress amplitude and ratio from plot
+12,52,1,tom.dynamics,Flywheel shape with largest inertia
+13,52,1,tom.gears,Identify idler in gear train
+14,53,1,tom.mechanisms,Coriolis acceleration of slider on link
+15,53,1,mat.properties,Range of strain hardening exponent
+16,54,1,mach.tools,Surface from straight generatrix and directrix
+17,54,1,mfg.casting,Pattern material in full mould process
+18,54,1,ie.queue,Meaning of queue notation letters
+19,55,1,fm.viscous,Definition of Couette flow
+20,55,1,app.ref,Identify reversed Brayton cycle diagram
+21,55,1,ht.convection,Name of diffusivity ratio number
+22,56,1,ht.exchangers,Condenser effectiveness in NTU terms
+23,56,1,em.numerical,Trapezoidal rule with unit step
+24,56,1,em.probability,Conditional probability from joint probability
+25,56,1,em.linear,Lowest eigenvalue of small matrix
+26,57,1,em.calculus,Trigonometric limit at zero
+27,57,1,som.vessel,In plane shear in closed tank
+28,57,1,mech.statics,Tensions in two supporting ropes
+29,58,1,vib.damped,True statements on damping
+30,58,1,cam.cnc,Incremental coordinates for drill move
+31,58,1,mfg.joining,Pick the autogenous joining processes
+32,59,1,fm.viscous,Flow and head loss in parallel pipes
+33,59,1,th.properties,State of water from specific volume
+34,59,1,em.vector,Identify valid divergence curl identity
+35,60,1,app.ic,Diesel cycle efficiency in temperatures
+36,60,2,som.bending,Second moment of hollow section
+37,61,2,mech.dynamics,Wheel diameter from two point speeds
+38,61,2,vib.free,Natural frequency of hinged bar mass
+39,62,2,tom.mechanisms,Degrees of freedom of linkage
+40,62,2,md.bearings,Ball bearing load for given life
+41,63,2,mfg.forming,Rolling friction from maximum draft
+42,63,2,mfg.casting,Solidification time cylinder versus cube
+43,63,2,ie.inventory,Order cycle length from economic quantity
+44,63,2,mach.cutting,Shear angle and shear strain
+45,64,2,cam.cnc,Circular interpolation block in incremental mode
+46,64,2,fm.control,Water velocity from Pitot static tube
+47,64,2,app.ref,Vapour compression COP from enthalpies
+48,65,2,th.first,Turbine work with heat loss
+49,65,2,app.psych,Humidity ratio from relative humidity
+50,65,2,ht.radiation,View factor of hemisphere to sphere
+51,65,2,em.vector,Closed line integral using Green
+52,66,2,em.linear,Inverse of a complex matrix
+53,66,2,em.numerical,Newton Raphson second iterate of cubic
+54,66,2,em.ode,Laplace transform of rectangular pulse
+55,67,2,mech.dynamics,Bullet spin from helix pitch
+56,67,2,som.bending,Maximum moment of overhanging beam
+57,67,2,tom.dynamics,Engine power from turning moment
+58,68,2,md.joints,Shear stress in eccentric bolt group
+59,68,2,mach.tools,Taper turning by tailstock offset
+60,68,2,mfg.casting,Side riser size from shape factor
+61,69,2,ie.lp,Nature of linear programme solution
+62,69,2,app.turbo,Meaning of zero cavitation parameter
+63,69,2,th.second,Irreversibility of conduction through wall
+64,69,2,ht.conduction,Wall heat loss with outside convection
+65,70,2,th.properties,Gas constant of a mixture
