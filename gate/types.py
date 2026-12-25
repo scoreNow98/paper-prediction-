@@ -168,24 +168,51 @@ def sized(past: dict, ids: list[str]) -> np.ndarray:
     return (hits + s * centre) / (papers + s)
 
 
-def learned(past: dict, ids: list[str]) -> np.ndarray:
-    """Learn from earlier years' forecasts how far to trust topic history and type history."""
-    def parts(p):
-        _, _, rate, topic = _rates(p, ids)
-        return rate.mean(), np.column_stack([topic - rate.mean(), rate - topic])
+def _learn(past: dict, ids: list[str], parts) -> np.ndarray:
+    """Average rate plus each part, trusted as far as it helped in earlier years' forecasts."""
     years, xs, ys = list(past), [], []
     for i in range(1, len(years)):
-        average, x = parts({y: past[y] for y in years[:i]})
+        average, x = parts({y: past[y] for y in years[:i]}, ids)
         xs.append(x)
         ys.append(past[years[i]].mean(axis=0) - average)
     if not xs:
         return sized(past, ids)
     trust = np.clip(np.linalg.lstsq(np.vstack(xs), np.concatenate(ys), rcond=None)[0], 0, 1)
-    average, x = parts(past)
+    average, x = parts(past, ids)
     return np.clip(average + x @ trust, 0, 1)
 
 
-IDEAS = {"shrunk": shrunk, "sized": sized, "learned": learned}
+def learned(past: dict, ids: list[str]) -> np.ndarray:
+    """Learn from earlier years' forecasts how far to trust topic history and type history."""
+    def parts(p, ids):
+        _, _, rate, topic = _rates(p, ids)
+        return rate.mean(), np.column_stack([topic - rate.mean(), rate - topic])
+    return _learn(past, ids, parts)
+
+
+GRID = np.linspace(0.01, 0.99, 50)
+
+
+def _likely_rates(hits: np.ndarray, papers: float) -> np.ndarray:
+    """Each type's expected rate, once the spread of true rates is itself estimated from all types."""
+    fit = GRID ** hits[:, None] * (1 - GRID) ** (papers - hits[:, None])
+    share = np.full(len(GRID), 1 / len(GRID))
+    for _ in range(200):
+        belong = fit * share
+        belong /= belong.sum(axis=1, keepdims=True)
+        share = belong.mean(axis=0)
+    return belong @ GRID
+
+
+def standouts(past: dict, ids: list[str]) -> np.ndarray:
+    """Like learned, but lets a few types be truly common instead of pulling all back equally."""
+    def parts(p, ids):
+        hits, papers, rate, topic = _rates(p, ids)
+        return rate.mean(), np.column_stack([topic - rate.mean(), _likely_rates(hits, papers) - rate.mean()])
+    return _learn(past, ids, parts)
+
+
+IDEAS = {"shrunk": shrunk, "sized": sized, "learned": learned, "standouts": standouts}
 
 
 def method(name: str):
@@ -211,6 +238,23 @@ def walk(seen: dict, ids: list[str], predict) -> list[tuple[int, np.ndarray, flo
         p = _chances(predict, {y: seen[y] for y in years[:i]}, ids)
         out.append((year, p, brier(p, seen[year])))
     return out
+
+
+def track_record(run: list, seen: dict, shown: int = 30) -> dict:
+    """How many of the likeliest types appeared per paper, and whether stated chances held (in steps of 10%)."""
+    hits, expected, chance, said, happened = [], [], [], [], []
+    for year, p, _ in run:
+        top = np.argsort(-p, kind="stable")[:shown]
+        hits.append(seen[year][:, top].sum(axis=1).mean())
+        expected.append(p[top].sum())
+        chance.append(shown * seen[year].mean())
+        said.append(np.tile(p, len(seen[year])))
+        happened.append(seen[year].ravel())
+    said, happened = np.concatenate(said), np.concatenate(happened)
+    step = np.minimum((said * 10 + 1e-9).astype(int), 9)
+    return {"shown": shown, "appeared": float(np.mean(hits)), "expected": float(np.mean(expected)), "by_chance": float(np.mean(chance)),
+            "stated": [{"said": round(float(said[step == n].mean()), 3), "happened": round(float(happened[step == n].mean()), 3),
+                        "cases": int((step == n).sum())} for n in np.unique(step)]}
 
 
 def passes(new: list[float], old: list[float]) -> bool:
@@ -249,10 +293,12 @@ def try_type_idea(exam: str, name: str, failed_year: int, cause: str, root: Path
 def practice(exam: str, root: Path = ROOT) -> dict:
     ids, seen = load_seen(exam, root=root / "data")
     name = current(exam, root)
-    mine, base = _scores(seen, ids, method(name)), _scores(seen, ids, how_often)
+    runs = {"mine": walk(seen, ids, method(name)), "how_often": walk(seen, ids, how_often)}
+    mine, base = ([r[2] for r in run] for run in runs.values())
     return {"method": name, "passed": passes(mine, base), "wins": wins(mine, base), "years": len(mine), "score": float(np.mean(mine)),
             "how_often": float(np.mean(base)), "topic_only": float(np.mean(_scores(seen, ids, topic_only))),
-            "same_for_all": float(np.mean(_scores(seen, ids, same_for_all)))}
+            "same_for_all": float(np.mean(_scores(seen, ids, same_for_all))),
+            "record": {k: track_record(run, seen) for k, run in runs.items()}}
 
 
 def run_type_check(exam: str, root: Path = ROOT) -> dict:
@@ -263,10 +309,12 @@ def run_type_check(exam: str, root: Path = ROOT) -> dict:
     before = practice(exam, root)
     ids, seen = load_seen(exam, LAST_LOCKED_YEAR, root / "data")
     names = {"mine": method(before["method"]), "how_often": how_often, "topic_only": topic_only, "same_for_all": same_for_all}
-    by_year = {name: {r[0]: r[2] for r in walk(seen, ids, m) if r[0] > LAST_PRACTICE_YEAR} for name, m in names.items()}
+    runs = {name: [r for r in walk(seen, ids, m) if r[0] > LAST_PRACTICE_YEAR] for name, m in names.items()}
+    by_year = {name: {r[0]: r[2] for r in run} for name, run in runs.items()}
     mean = {name: float(np.mean(list(years.values()))) for name, years in by_year.items()}
     good = before["passed"] and mean["mine"] <= mean["how_often"]
-    out = {"exam": exam, "date": str(date.today()), "practice": before, "locked": mean, "by_year": by_year, "passed": good,
+    out = {"exam": exam, "date": str(date.today()), "practice": before, "locked": mean, "by_year": by_year,
+           "locked_record": {k: track_record(runs[k], seen) for k in ("mine", "how_often")}, "passed": good,
            "method": before["method"] if good else "how_often"}
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("x") as f:

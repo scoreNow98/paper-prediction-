@@ -11,7 +11,7 @@ import numpy as np
 import likely
 from gate import types
 from gate.rules import run_final_check
-from gate.types import brier, check_types, how_often, load_seen, merge_types, passes, run_type_check, learned, same_for_all, shrunk, sized, topic_only, try_type_idea, walk
+from gate.types import brier, check_types, how_often, load_seen, merge_types, passes, run_type_check, learned, same_for_all, shrunk, sized, standouts, track_record, topic_only, try_type_idea, walk
 from tests.fixtures import make_exam, write
 
 TYPES = ["a.one.x", "a.one.y", "a.two.x", "b.one.x"]
@@ -76,9 +76,24 @@ class Scores(unittest.TestCase):
         self.assertGreater(np.ptp(learned(holds, ids)), 0.5)
         self.assertLess(np.ptp(learned(luck, ids)), 0.2)
 
+    def test_standouts_keeps_one_truly_common_type_high(self):
+        ids, rng = [f"a.one.{n}" for n in range(60)], np.random.default_rng(5)
+        rates = np.array([0.8] + [0.2] * 59)
+        past = {y: (rng.random((2, 60)) < rates).astype(int) for y in range(2007, 2019)}
+        p = standouts(past, ids)
+        self.assertGreater(p[0], 0.6)
+        self.assertLess(np.ptp(p[1:]), 0.2)
+
     def test_learned_starts_as_sized(self):
         ids = ["a.one.x", "a.one.y", "b.one.x"]
         np.testing.assert_allclose(learned({2007: self.PAST[2007]}, ids), sized({2007: self.PAST[2007]}, ids))
+
+    def test_track_record_counts_likeliest_types_and_checks_stated_chances(self):
+        run = [(2008, np.array([0.9, 0.2, 0.2]), 0.0)]
+        out = track_record(run, {2008: np.array([[1, 0, 1], [1, 0, 0]])}, shown=1)
+        self.assertEqual((out["appeared"], out["expected"]), (1.0, 0.9))
+        self.assertAlmostEqual(out["by_chance"], 0.5)
+        self.assertEqual(out["stated"], [{"said": 0.2, "happened": 0.25, "cases": 4}, {"said": 0.9, "happened": 1.0, "cases": 2}])
 
     def test_brier_averages_types_and_papers(self):
         self.assertAlmostEqual(brier(np.array([0.5, 0.0]), np.array([[1, 0], [1, 1]])), 1000 * (0.25 + 0 + 0.25 + 1) / 4)
@@ -145,7 +160,9 @@ class OnDisk(unittest.TestCase):
             self.assertFalse(try_type_idea("FIXTURE", "bad", 2009, "c", self.root, date(2027, 1, 1)))
             self.assertTrue(try_type_idea("FIXTURE", "clever", 2009, "c", self.root, date(2027, 1, 1)))
             self.assertEqual(types.current("FIXTURE", self.root), "clever")
-            self.assertTrue(run_type_check("FIXTURE", self.root)["passed"])
+            out = run_type_check("FIXTURE", self.root)
+            self.assertTrue(out["passed"])
+            self.assertEqual(set(out["locked_record"]), {"mine", "how_often"})
             with self.assertRaises(SystemExit):
                 run_type_check("FIXTURE", self.root)
             with self.assertRaises(SystemExit):
@@ -178,6 +195,10 @@ class OnDisk(unittest.TestCase):
     def test_compare_counts_what_really_appeared(self):
         out = likely.compare(likely.build("FIXTURE", 2020, self.root), self.root)
         self.assertEqual(out["appeared"], {"a.one.x": 0, "a.one.y": 1, "a.two.x": 1, "b.one.x": 1})
+
+    def test_small_differences_are_said(self):
+        notes = " ".join(likely.build("FIXTURE", 2020, self.root)["notes"])
+        self.assertIn("not to skip", notes)
 
     def test_failed_method_is_said(self):
         run_type_check("FIXTURE", self.root)

@@ -46,7 +46,8 @@ def build(exam: str, year: int, root: Path = ROOT) -> dict:
         p = np.where([types.topic_of(t) in gone for t in ids], 0, p)
     papers = np.vstack(list(past.values()))
     kinds = types.load_types(exam, data)
-    notes = ["Each chance is for one paper containing at least one such question. It does not predict wording or numbers."]
+    notes = ["Each chance is for one paper containing at least one such question. It does not predict wording or numbers.",
+             "Most types have similar chances, so use this to decide what to revise first, not to skip a topic."]
     if replay:
         notes.append(f"No {year} question was used, but the list of types was written from the 2007-{LAST_PRACTICE_YEAR} papers.")
         if year <= LAST_PRACTICE_YEAR:
