@@ -7,10 +7,10 @@ from pathlib import Path
 
 import numpy as np
 
-from gate.data import DATA, LAST_PRACTICE_YEAR, read_rows
+from gate.data import DATA, LAST_PRACTICE_YEAR, load_topics, read_rows
 from gate.types import _papers as _papers_of
 from gate.rules import ROOT
-from gate.types import how_often, learned, load_seen
+from gate.types import how_often, learned, load_seen, load_types, removed_topics, topic_of
 
 BETS, STRONGEST, NAMED, SHOWN, FIRST_JUDGED = 15, 5, 4, 50, 2014
 
@@ -202,22 +202,20 @@ def both(past: dict) -> dict[str, float]:
 
 
 QUESTION_IDEAS = {"count": count, "type_share": type_share, "repeaters": repeaters, "both": both}
-STEPS = (10, 25, 50, 100, 200)
 
 
-def chances(method, past: dict) -> dict[str, float]:
-    """Each pattern's chance of being in a paper: how often patterns ranked about as high came back in earlier years."""
-    def bands(scores):
-        order = sorted(scores, key=lambda p: (-scores[p], p))
-        return {p: sum(i >= s for s in STEPS) for i, p in enumerate(order)}
-    years, back, asked = list(past), Counter(), Counter()
-    for i in range(1, len(years)):
-        band = bands(method({y: past[y] for y in years[:i]}))
-        for paper, _ in past[years[i]]:
-            for p, b in band.items():
-                asked[b] += 1
-                back[b] += p in paper
-    return {p: (back[b] + 0.1) / (asked[b] + 1) for p, b in bands(method(past)).items()}
+def listed(past: dict, gone: set[str], shown: int = SHOWN) -> list[tuple[str, int]]:
+    """The patterns seen in most papers. Ties at the cut go to the subject with the fewest on the list; the test shared them out."""
+    seen = {p: n for p, n in count(past).items() if topic_of(_type(p)) not in gone}
+    out, per_subject = [], Counter()
+    for n in sorted(set(seen.values()), reverse=True):
+        left = sorted(p for p in seen if seen[p] == n)
+        while left and len(out) < shown:
+            pick = min(left, key=lambda p: (per_subject[_subject(p)], p))
+            left.remove(pick)
+            out.append((pick, n))
+            per_subject[_subject(pick)] += 1
+    return out
 
 
 def hits(scores: dict[str, float], papers: list, shown: int = SHOWN) -> tuple[float, float]:
@@ -259,3 +257,49 @@ def run_final_check(exam: str, root: Path = ROOT) -> dict:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(out, indent=1) + "\n")
     return out
+
+
+def build(exam: str, year: int, root: Path = ROOT) -> dict:
+    data, path = root / "data", root / "log" / exam / "stage3_final_check.json"
+    if not path.exists():
+        raise ValueError(f"the one-time test of predicted questions for {exam} hasn't been run")
+    test = json.loads(path.read_text())
+    have = sorted({int(p[:4]) for p in _papers_of(exam, data)})
+    if not have[0] < year <= have[-1] + 1:
+        raise ValueError(f"pick a year from {have[0] + 1} to {have[-1] + 1}")
+    replay = year <= have[-1]
+    ids, past = load_seen(exam, year - 1, data)
+    gone = set() if replay else removed_topics(exam, data)[0]
+    keep = [i for i, t in enumerate(ids) if topic_of(t) not in gone]
+    ids, past = [ids[i] for i in keep], {y: v[:, keep] for y, v in past.items()}
+    kinds = {t["id"]: t["name"] for t in load_types(exam, data)}
+    names = {p["id"]: p["name"] for p in json.loads((data / exam / "patterns.json").read_text())["patterns"]}
+    subjects = load_topics(exam, data)["subjects"]
+    own = data / exam / f"examples-{year}.json"
+    examples = json.loads(own.read_text()) if own.exists() else {}
+    m, papers = test["mean"], sum(len(v) for v in past.values())
+    notes = [f"Strong bets: in the one-time test on the {min(test['years'])}-{max(test['years'])} papers {m['bets']:.0%} came true. " +
+             f"Random picks of the same size, from the same subjects, would give {m['bets_random']:.0%}. " +
+             ("That passed the 80% goal set beforehand." if test["bets"]["passed"] else "That did not pass the 80% goal set beforehand."),
+             f"Predicted questions: in the same test {m['hits']:.1f} of the {SHOWN} appeared per paper, against {m['hits_random']:.1f} for {SHOWN} random old questions. Most of this list will not appear.",
+             f"About {1 - m['ceiling']:.0%} of a paper's questions were of a kind not seen in earlier papers. No list made from old papers can name those.",
+             "Use this to decide what to practise first, not to skip a topic."]
+    if examples:
+        notes.insert(2, "The practice questions were newly written by Claude to show each kind. Their numbers and wording are not a prediction.")
+    if replay:
+        notes.append(f"No {year} question was used to choose these, but the kinds of question were described from the 2007-{LAST_PRACTICE_YEAR} papers, so this is not a fair test.")
+    return {"exam": exam, "year": year, "status": "replay" if replay else "upcoming", "years_used": [min(past), max(past)], "papers_used": papers,
+            "bets": [{"subject": subjects[_subject(t[0])], "types": [{"id": i, "name": kinds[i]} for i in t], "chance": round(c, 4), "strongest": n < STRONGEST}
+                     for n, (t, c) in enumerate(strong_bets(past, ids))],
+            "questions": [{"id": p, "name": names[p], "subject": subjects[_subject(p)], "seen": n, **({"example": examples[p]} if p in examples else {})}
+                          for p, n in listed(load_asked(exam, year - 1, data), gone)],
+            "notes": notes}
+
+
+def compare(f: dict, root: Path = ROOT) -> dict:
+    """For each bet and question, the share of that year's papers in which it really came up."""
+    ids, seen = load_seen(f["exam"], f["year"], root / "data", first=f["year"])
+    asked = load_asked(f["exam"], f["year"], root / "data", first=f["year"])[f["year"]]
+    bets = came_true([([t["id"] for t in b["types"]], 0) for b in f["bets"]], ids, seen[f["year"]])
+    return {"sets": len(asked), "bets": bets.mean(axis=0).tolist(),
+            "questions": [float(np.mean([q["id"] in paper for paper, _ in asked])) for q in f["questions"]]}

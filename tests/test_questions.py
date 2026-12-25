@@ -9,7 +9,7 @@ import numpy as np
 from gate import questions as q
 from gate.data import read_rows
 from tests.fixtures import write
-from tests.test_types import make_types
+from tests.test_types import TYPES, make_types
 
 IDS = ["a.one.x", "a.one.y", "a.two.x", "a.two.y", "a.two.z", "b.one.x", "b.one.y"]
 
@@ -88,12 +88,10 @@ class Patterns(unittest.TestCase):
         scores = q.repeaters(past)
         self.assertGreater(scores["a.one.x.z"], scores["b.one.x.z"])
 
-    def test_chance_says_how_often_equal_records_came_back(self):
-        # ten patterns come back every year, thirty others appear once each
-        past = {y: [(Counter({f"a.one.x.p{n}": 1 for n in range(10)} | {f"b.one.x.n{y}-{n}": 1 for n in range(30)}), 40)] for y in range(2007, 2015)}
-        chance = q.chances(q.count, past)
-        self.assertGreater(chance["a.one.x.p3"], 0.8)
-        self.assertLess(chance["b.one.x.n2007-3"], 0.05)
+    def test_the_list_takes_the_most_seen_and_spreads_ties_over_subjects(self):
+        past = {2007: [(Counter(["a.one.x.p", "a.one.x.q", "a.one.x.r", "b.one.x.s"]), 9)], 2008: [(Counter(["a.one.x.p"]), 9)]}
+        self.assertEqual([p for p, _ in q.listed(past, set(), 2)], ["a.one.x.p", "b.one.x.s"])
+        self.assertEqual(q.listed(past, {"a.one"}, 2), [("b.one.x.s", 1)])
 
     def test_new_patterns_cannot_be_predicted(self):
         self.assertNotIn("p.new", q.count({2007: [(Counter({"p.new": 4, "none": 1, "p": 1}), 6)]}))
@@ -145,6 +143,45 @@ class OnDisk(unittest.TestCase):
         self.assertIn("passed", first["bets"])
         with self.assertRaisesRegex(ValueError, "already"):
             q.run_final_check("FIXTURE", self.root)
+
+    def ready(self):
+        (self.root / "data/FIXTURE/patterns.json").write_text(json.dumps({"patterns": [{"id": t + ".p", "name": f"about {t}"} for t in TYPES]}))
+        q.run_final_check("FIXTURE", self.root)
+
+    def test_a_forecast_needs_the_test_and_uses_earlier_papers_only(self):
+        with self.assertRaisesRegex(ValueError, "test"):
+            q.build("FIXTURE", 2027, self.root)
+        self.ready()
+        out = q.build("FIXTURE", 2020, self.root)
+        self.assertEqual((out["status"], out["years_used"]), ("replay", [2007, 2019]))
+        self.assertTrue(all(p["seen"] <= out["papers_used"] and p["name"] for p in out["questions"]))
+        self.assertEqual(q.build("FIXTURE", 2027, self.root)["years_used"], [2007, 2026])
+
+    def test_examples_are_shown_only_for_their_own_year(self):
+        self.ready()
+        first = q.build("FIXTURE", 2027, self.root)["questions"][0]["id"]
+        (self.root / "data/FIXTURE/examples-2027.json").write_text(json.dumps({first: {"question": "Q", "answer": "4 m", "how": "H"}}))
+        self.assertEqual(q.build("FIXTURE", 2027, self.root)["questions"][0]["example"]["answer"], "4 m")
+        self.assertNotIn("example", q.build("FIXTURE", 2020, self.root)["questions"][0])
+
+    def test_notes_say_how_the_test_went(self):
+        self.ready()
+        path = self.root / "log/FIXTURE/stage3_final_check.json"
+        log = json.loads(path.read_text())
+        log["mean"] |= {"bets": 0.7667, "bets_random": 0.6664, "hits": 3.19, "hits_random": 0.73}
+        log["bets"]["passed"] = False
+        path.write_text(json.dumps(log))
+        notes = " ".join(q.build("FIXTURE", 2027, self.root)["notes"])
+        for text in ("77%", "67%", "did not pass", "3.2 of", "0.7"):
+            self.assertIn(text, notes)
+
+    def test_compare_says_what_really_appeared(self):
+        self.ready()
+        f = q.build("FIXTURE", 2020, self.root)
+        out = q.compare(f, self.root)
+        asked = q.load_asked("FIXTURE", root=self.root / "data")[2020][0][0]
+        self.assertEqual(out["questions"], [float(p["id"] in asked) for p in f["questions"]])
+        self.assertEqual(len(out["bets"]), len(f["bets"]))
 
 
 if __name__ == "__main__":
