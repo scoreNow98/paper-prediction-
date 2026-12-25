@@ -1,0 +1,474 @@
+{
+ "exam": "CS",
+ "year": 2027,
+ "status": "unproven",
+ "method": "Claude's own judgement",
+ "subjects": [
+  {
+   "id": "dm",
+   "name": "Discrete Mathematics",
+   "marks": 7.1,
+   "low": 4,
+   "high": 11
+  },
+  {
+   "id": "em",
+   "name": "Other Engineering Mathematics",
+   "marks": 8.2,
+   "low": 6,
+   "high": 10
+  },
+  {
+   "id": "dl",
+   "name": "Digital Logic",
+   "marks": 7.0,
+   "low": 5,
+   "high": 8
+  },
+  {
+   "id": "coa",
+   "name": "Computer Organization & Architecture",
+   "marks": 8.4,
+   "low": 5,
+   "high": 10
+  },
+  {
+   "id": "pds",
+   "name": "Programming & Data Structures",
+   "marks": 10.0,
+   "low": 7,
+   "high": 13
+  },
+  {
+   "id": "algo",
+   "name": "Algorithms",
+   "marks": 8.0,
+   "low": 5,
+   "high": 11
+  },
+  {
+   "id": "toc",
+   "name": "Theory of Computation",
+   "marks": 7.4,
+   "low": 5,
+   "high": 9
+  },
+  {
+   "id": "cd",
+   "name": "Compiler Design",
+   "marks": 6.2,
+   "low": 4,
+   "high": 8
+  },
+  {
+   "id": "os",
+   "name": "Operating Systems",
+   "marks": 8.1,
+   "low": 6,
+   "high": 10
+  },
+  {
+   "id": "db",
+   "name": "Databases",
+   "marks": 7.1,
+   "low": 5,
+   "high": 8
+  },
+  {
+   "id": "cn",
+   "name": "Computer Networks",
+   "marks": 7.4,
+   "low": 6,
+   "high": 9
+  },
+  {
+   "id": "other",
+   "name": "Outside the topic list",
+   "marks": 0.1,
+   "low": 0,
+   "high": 1
+  }
+ ],
+ "topics": [
+  {
+   "id": "dm.logic",
+   "name": "Logic",
+   "marks": 1.3,
+   "status": "kept"
+  },
+  {
+   "id": "dm.sets",
+   "name": "Sets, relations, functions",
+   "marks": 1.4,
+   "status": "kept"
+  },
+  {
+   "id": "dm.algebra",
+   "name": "Groups and monoids",
+   "marks": 1.0,
+   "status": "kept"
+  },
+  {
+   "id": "dm.graphs",
+   "name": "Graph theory",
+   "marks": 2.2,
+   "status": "kept"
+  },
+  {
+   "id": "dm.counting",
+   "name": "Combinatorics",
+   "marks": 1.2,
+   "status": "kept"
+  },
+  {
+   "id": "em.linear",
+   "name": "Linear algebra",
+   "marks": 2.85,
+   "status": "kept"
+  },
+  {
+   "id": "em.calculus",
+   "name": "Calculus",
+   "marks": 1.65,
+   "status": "kept"
+  },
+  {
+   "id": "em.numerical",
+   "name": "Numerical methods",
+   "marks": 0,
+   "status": "removed"
+  },
+  {
+   "id": "em.probability",
+   "name": "Probability and statistics",
+   "marks": 3.7,
+   "status": "kept"
+  },
+  {
+   "id": "dl.boolean",
+   "name": "Boolean algebra and minimization",
+   "marks": 2.5,
+   "status": "kept"
+  },
+  {
+   "id": "dl.combinational",
+   "name": "Combinational circuits",
+   "marks": 1.25,
+   "status": "kept"
+  },
+  {
+   "id": "dl.sequential",
+   "name": "Sequential circuits",
+   "marks": 1.4,
+   "status": "kept"
+  },
+  {
+   "id": "dl.numbers",
+   "name": "Number representation",
+   "marks": 1.85,
+   "status": "kept"
+  },
+  {
+   "id": "coa.instructions",
+   "name": "Instructions and addressing",
+   "marks": 1.75,
+   "status": "kept"
+  },
+  {
+   "id": "coa.control",
+   "name": "ALU, datapath and control",
+   "marks": 0.35,
+   "status": "kept"
+  },
+  {
+   "id": "coa.pipeline",
+   "name": "Pipelining",
+   "marks": 1.95,
+   "status": "kept"
+  },
+  {
+   "id": "coa.performance",
+   "name": "Processor performance",
+   "marks": 0.4,
+   "status": "kept"
+  },
+  {
+   "id": "coa.memory",
+   "name": "Cache and main memory",
+   "marks": 3.05,
+   "status": "kept"
+  },
+  {
+   "id": "coa.io",
+   "name": "I/O and secondary storage",
+   "marks": 0.9,
+   "status": "kept"
+  },
+  {
+   "id": "pds.c",
+   "name": "Programming in C",
+   "marks": 4.8,
+   "status": "kept"
+  },
+  {
+   "id": "pds.linear",
+   "name": "Arrays, stacks, queues, lists",
+   "marks": 1.9,
+   "status": "kept"
+  },
+  {
+   "id": "pds.trees",
+   "name": "Trees",
+   "marks": 2.1,
+   "status": "kept"
+  },
+  {
+   "id": "pds.heaps",
+   "name": "Heaps",
+   "marks": 1.2,
+   "status": "kept"
+  },
+  {
+   "id": "algo.sorting",
+   "name": "Searching and sorting",
+   "marks": 0.85,
+   "status": "kept"
+  },
+  {
+   "id": "algo.hashing",
+   "name": "Hashing",
+   "marks": 0.7,
+   "status": "kept"
+  },
+  {
+   "id": "algo.complexity",
+   "name": "Asymptotic analysis",
+   "marks": 2.0,
+   "status": "kept"
+  },
+  {
+   "id": "algo.design",
+   "name": "Design techniques",
+   "marks": 1.0,
+   "status": "kept"
+  },
+  {
+   "id": "algo.graph",
+   "name": "Graph algorithms",
+   "marks": 3.45,
+   "status": "kept"
+  },
+  {
+   "id": "toc.regular",
+   "name": "Regular languages and automata",
+   "marks": 2.75,
+   "status": "kept"
+  },
+  {
+   "id": "toc.contextfree",
+   "name": "Context-free languages",
+   "marks": 1.4,
+   "status": "kept"
+  },
+  {
+   "id": "toc.classes",
+   "name": "Language classes and closure",
+   "marks": 2.3,
+   "status": "kept"
+  },
+  {
+   "id": "toc.decidability",
+   "name": "Turing machines and decidability",
+   "marks": 0.95,
+   "status": "kept"
+  },
+  {
+   "id": "cd.lexical",
+   "name": "Lexical analysis and phases",
+   "marks": 0.65,
+   "status": "kept"
+  },
+  {
+   "id": "cd.parsing",
+   "name": "Parsing",
+   "marks": 2.4,
+   "status": "kept"
+  },
+  {
+   "id": "cd.translation",
+   "name": "Syntax-directed translation",
+   "marks": 1.1,
+   "status": "kept"
+  },
+  {
+   "id": "cd.runtime",
+   "name": "Runtime environments",
+   "marks": 0.4,
+   "status": "kept"
+  },
+  {
+   "id": "cd.intermediate",
+   "name": "Intermediate code",
+   "marks": 0.8,
+   "status": "kept"
+  },
+  {
+   "id": "cd.optimization",
+   "name": "Optimization and code generation",
+   "marks": 0.85,
+   "status": "kept"
+  },
+  {
+   "id": "os.processes",
+   "name": "Processes and threads",
+   "marks": 1.1,
+   "status": "kept"
+  },
+  {
+   "id": "os.sync",
+   "name": "Synchronization",
+   "marks": 1.25,
+   "status": "kept"
+  },
+  {
+   "id": "os.deadlock",
+   "name": "Deadlock",
+   "marks": 0.9,
+   "status": "kept"
+  },
+  {
+   "id": "os.scheduling",
+   "name": "CPU scheduling",
+   "marks": 1.45,
+   "status": "kept"
+  },
+  {
+   "id": "os.memory",
+   "name": "Memory management and virtual memory",
+   "marks": 2.65,
+   "status": "kept"
+  },
+  {
+   "id": "os.files",
+   "name": "File systems and disk scheduling",
+   "marks": 0.75,
+   "status": "kept"
+  },
+  {
+   "id": "db.er",
+   "name": "ER model",
+   "marks": 0.4,
+   "status": "kept"
+  },
+  {
+   "id": "db.queries",
+   "name": "Query languages",
+   "marks": 2.35,
+   "status": "kept"
+  },
+  {
+   "id": "db.normalization",
+   "name": "Keys, constraints and normal forms",
+   "marks": 1.75,
+   "status": "kept"
+  },
+  {
+   "id": "db.indexing",
+   "name": "File organization and indexing",
+   "marks": 1.05,
+   "status": "kept"
+  },
+  {
+   "id": "db.transactions",
+   "name": "Transactions and concurrency",
+   "marks": 1.55,
+   "status": "kept"
+  },
+  {
+   "id": "cn.layers",
+   "name": "Layering, switching and delay",
+   "marks": 0.75,
+   "status": "kept"
+  },
+  {
+   "id": "cn.datalink",
+   "name": "Framing, error detection, link flow control",
+   "marks": 1.2,
+   "status": "kept"
+  },
+  {
+   "id": "cn.mac",
+   "name": "Medium access and Ethernet",
+   "marks": 0.6,
+   "status": "kept"
+  },
+  {
+   "id": "cn.routing",
+   "name": "Routing",
+   "marks": 0.6,
+   "status": "kept"
+  },
+  {
+   "id": "cn.ip",
+   "name": "IPv4 addressing and fragmentation",
+   "marks": 2.25,
+   "status": "kept"
+  },
+  {
+   "id": "cn.support",
+   "name": "IP support protocols",
+   "marks": 0,
+   "status": "removed"
+  },
+  {
+   "id": "cn.transport",
+   "name": "Transport layer",
+   "marks": 1.5,
+   "status": "kept"
+  },
+  {
+   "id": "cn.web",
+   "name": "DNS and HTTP",
+   "marks": 0.5,
+   "status": "kept"
+  },
+  {
+   "id": "cn.mail",
+   "name": "Email and file transfer",
+   "marks": 0,
+   "status": "removed"
+  },
+  {
+   "id": "cn.security",
+   "name": "Network security",
+   "marks": 0,
+   "status": "removed"
+  },
+  {
+   "id": "other",
+   "name": "Outside the topic list",
+   "marks": 0.1,
+   "status": "kept"
+  }
+ ],
+ "reasons": [
+  "Papers from 2021 on count most, 2014-2020 count some, and older ones little, because the syllabus and question types have changed since then.",
+  "Compiler Design stays well above its older level, since every paper from 2023 on gave it at least 6 marks, but I pull it back a little.",
+  "Computer Organization stays above its 2014-2020 level because the 2024-2026 papers were all heavy on it, but I trim it because the new syllabus no longer names secondary storage.",
+  "Networks goes slightly below its past average because ARP, DHCP, ICMP, email, FTP, framing and flooding are no longer named; IPv4, TCP and layering get a little more than their long-run share, but not all of the freed marks.",
+  "Discrete Mathematics swings a lot from paper to paper, so I set it between its low recent papers and its higher older ones, with a wide range.",
+  "Logic and undecidability have been unusually rare since 2023; I expect both to come back part of the way because they are still core syllabus topics.",
+  "Graph algorithms have taken over from design techniques inside Algorithms, and I expect most of that shift to last.",
+  "The new syllabus names ALU design and hardwired and microprogrammed control, so I give that topic more than its near-zero record.",
+  "Outside-the-list questions have almost vanished since 2016, so I give them almost nothing."
+ ],
+ "notes": [
+  "I know nothing about the real 2027 questions: the papers had not been held when this was written on 25 December 2026, and I have no leaked or rumoured information.",
+  "The numbers are judgement guided by per-topic averages of the 30 labelled past papers; no formula or fitted model produced them.",
+  "I did not see the statistical forecast this competes with. Both draw on the same past papers, so similar numbers are to be expected.",
+  "I may remember some past papers from training, but the marks used here come from the project's label files, which I did not check against the page images.",
+  "Marks are averages over three papers, so they are fractions; low and high are for one single paper and are wider than the range for the average."
+ ],
+ "sealed": "2026-12-25",
+ "commit": "fbb1712c84cb1881df31513038c86e7d71d1d021"
+}

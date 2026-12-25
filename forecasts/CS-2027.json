@@ -1,0 +1,499 @@
+{
+ "exam": "CS",
+ "year": 2027,
+ "status": "passed",
+ "method": "recent",
+ "years_used": [
+  2007,
+  2026
+ ],
+ "subjects": [
+  {
+   "id": "dm",
+   "name": "Discrete Mathematics",
+   "marks": 7.68,
+   "low": 4.95,
+   "high": 10.41,
+   "past_error": 2.37
+  },
+  {
+   "id": "em",
+   "name": "Other Engineering Mathematics",
+   "marks": 7.82,
+   "low": 5.06,
+   "high": 10.59,
+   "past_error": 1.93
+  },
+  {
+   "id": "dl",
+   "name": "Digital Logic",
+   "marks": 6.93,
+   "low": 4.33,
+   "high": 9.54,
+   "past_error": 1.34
+  },
+  {
+   "id": "coa",
+   "name": "Computer Organization & Architecture",
+   "marks": 8.26,
+   "low": 5.44,
+   "high": 11.08,
+   "past_error": 2.12
+  },
+  {
+   "id": "pds",
+   "name": "Programming & Data Structures",
+   "marks": 9.84,
+   "low": 6.79,
+   "high": 12.9,
+   "past_error": 1.84
+  },
+  {
+   "id": "algo",
+   "name": "Algorithms",
+   "marks": 7.89,
+   "low": 5.13,
+   "high": 10.65,
+   "past_error": 2.02
+  },
+  {
+   "id": "toc",
+   "name": "Theory of Computation",
+   "marks": 7.5,
+   "low": 4.8,
+   "high": 10.2,
+   "past_error": 1.52
+  },
+  {
+   "id": "cd",
+   "name": "Compiler Design",
+   "marks": 6.06,
+   "low": 3.6,
+   "high": 8.51,
+   "past_error": 1.51
+  },
+  {
+   "id": "os",
+   "name": "Operating Systems",
+   "marks": 8.35,
+   "low": 5.52,
+   "high": 11.19,
+   "past_error": 1.58
+  },
+  {
+   "id": "db",
+   "name": "Databases",
+   "marks": 6.94,
+   "low": 4.33,
+   "high": 9.55,
+   "past_error": 1.29
+  },
+  {
+   "id": "cn",
+   "name": "Computer Networks",
+   "marks": 7.41,
+   "low": 4.65,
+   "high": 10.17,
+   "past_error": 1.22
+  },
+  {
+   "id": "other",
+   "name": "Outside the topic list",
+   "marks": 0.31,
+   "low": 0.0,
+   "high": 1.32,
+   "past_error": 1.6
+  }
+ ],
+ "topics": [
+  {
+   "id": "dm.logic",
+   "name": "Logic",
+   "marks": 1.15,
+   "status": "kept"
+  },
+  {
+   "id": "dm.sets",
+   "name": "Sets, relations, functions",
+   "marks": 1.23,
+   "status": "kept"
+  },
+  {
+   "id": "dm.algebra",
+   "name": "Groups and monoids",
+   "marks": 0.98,
+   "status": "kept"
+  },
+  {
+   "id": "dm.graphs",
+   "name": "Graph theory",
+   "marks": 2.85,
+   "status": "kept"
+  },
+  {
+   "id": "dm.counting",
+   "name": "Combinatorics",
+   "marks": 1.47,
+   "status": "kept"
+  },
+  {
+   "id": "em.linear",
+   "name": "Linear algebra",
+   "marks": 2.82,
+   "status": "kept"
+  },
+  {
+   "id": "em.calculus",
+   "name": "Calculus",
+   "marks": 1.6,
+   "status": "kept"
+  },
+  {
+   "id": "em.numerical",
+   "name": "Numerical methods",
+   "marks": 0.0,
+   "status": "removed"
+  },
+  {
+   "id": "em.probability",
+   "name": "Probability and statistics",
+   "marks": 3.4,
+   "status": "kept"
+  },
+  {
+   "id": "dl.boolean",
+   "name": "Boolean algebra and minimization",
+   "marks": 2.48,
+   "status": "kept"
+  },
+  {
+   "id": "dl.combinational",
+   "name": "Combinational circuits",
+   "marks": 1.09,
+   "status": "kept"
+  },
+  {
+   "id": "dl.sequential",
+   "name": "Sequential circuits",
+   "marks": 1.15,
+   "status": "kept"
+  },
+  {
+   "id": "dl.numbers",
+   "name": "Number representation",
+   "marks": 2.22,
+   "status": "kept"
+  },
+  {
+   "id": "coa.instructions",
+   "name": "Instructions and addressing",
+   "marks": 1.58,
+   "status": "kept"
+  },
+  {
+   "id": "coa.control",
+   "name": "ALU, datapath and control",
+   "marks": 0.16,
+   "status": "kept"
+  },
+  {
+   "id": "coa.pipeline",
+   "name": "Pipelining",
+   "marks": 1.76,
+   "status": "kept"
+  },
+  {
+   "id": "coa.performance",
+   "name": "Processor performance",
+   "marks": 0.43,
+   "status": "kept"
+  },
+  {
+   "id": "coa.memory",
+   "name": "Cache and main memory",
+   "marks": 3.1,
+   "status": "kept"
+  },
+  {
+   "id": "coa.io",
+   "name": "I/O and secondary storage",
+   "marks": 1.23,
+   "status": "kept"
+  },
+  {
+   "id": "pds.c",
+   "name": "Programming in C",
+   "marks": 4.7,
+   "status": "kept"
+  },
+  {
+   "id": "pds.linear",
+   "name": "Arrays, stacks, queues, lists",
+   "marks": 1.97,
+   "status": "kept"
+  },
+  {
+   "id": "pds.trees",
+   "name": "Trees",
+   "marks": 2.02,
+   "status": "kept"
+  },
+  {
+   "id": "pds.heaps",
+   "name": "Heaps",
+   "marks": 1.15,
+   "status": "kept"
+  },
+  {
+   "id": "algo.sorting",
+   "name": "Searching and sorting",
+   "marks": 0.67,
+   "status": "kept"
+  },
+  {
+   "id": "algo.hashing",
+   "name": "Hashing",
+   "marks": 0.74,
+   "status": "kept"
+  },
+  {
+   "id": "algo.complexity",
+   "name": "Asymptotic analysis",
+   "marks": 2.06,
+   "status": "kept"
+  },
+  {
+   "id": "algo.design",
+   "name": "Design techniques",
+   "marks": 0.76,
+   "status": "kept"
+  },
+  {
+   "id": "algo.graph",
+   "name": "Graph algorithms",
+   "marks": 3.66,
+   "status": "kept"
+  },
+  {
+   "id": "toc.regular",
+   "name": "Regular languages and automata",
+   "marks": 2.66,
+   "status": "kept"
+  },
+  {
+   "id": "toc.contextfree",
+   "name": "Context-free languages",
+   "marks": 1.39,
+   "status": "kept"
+  },
+  {
+   "id": "toc.classes",
+   "name": "Language classes and closure",
+   "marks": 2.47,
+   "status": "kept"
+  },
+  {
+   "id": "toc.decidability",
+   "name": "Turing machines and decidability",
+   "marks": 0.98,
+   "status": "kept"
+  },
+  {
+   "id": "cd.lexical",
+   "name": "Lexical analysis and phases",
+   "marks": 0.7,
+   "status": "kept"
+  },
+  {
+   "id": "cd.parsing",
+   "name": "Parsing",
+   "marks": 2.19,
+   "status": "kept"
+  },
+  {
+   "id": "cd.translation",
+   "name": "Syntax-directed translation",
+   "marks": 1.14,
+   "status": "kept"
+  },
+  {
+   "id": "cd.runtime",
+   "name": "Runtime environments",
+   "marks": 0.4,
+   "status": "kept"
+  },
+  {
+   "id": "cd.intermediate",
+   "name": "Intermediate code",
+   "marks": 0.67,
+   "status": "kept"
+  },
+  {
+   "id": "cd.optimization",
+   "name": "Optimization and code generation",
+   "marks": 0.95,
+   "status": "kept"
+  },
+  {
+   "id": "os.processes",
+   "name": "Processes and threads",
+   "marks": 1.09,
+   "status": "kept"
+  },
+  {
+   "id": "os.sync",
+   "name": "Synchronization",
+   "marks": 1.22,
+   "status": "kept"
+  },
+  {
+   "id": "os.deadlock",
+   "name": "Deadlock",
+   "marks": 0.83,
+   "status": "kept"
+  },
+  {
+   "id": "os.scheduling",
+   "name": "CPU scheduling",
+   "marks": 1.39,
+   "status": "kept"
+  },
+  {
+   "id": "os.memory",
+   "name": "Memory management and virtual memory",
+   "marks": 2.91,
+   "status": "kept"
+  },
+  {
+   "id": "os.files",
+   "name": "File systems and disk scheduling",
+   "marks": 0.91,
+   "status": "kept"
+  },
+  {
+   "id": "db.er",
+   "name": "ER model",
+   "marks": 0.26,
+   "status": "kept"
+  },
+  {
+   "id": "db.queries",
+   "name": "Query languages",
+   "marks": 2.28,
+   "status": "kept"
+  },
+  {
+   "id": "db.normalization",
+   "name": "Keys, constraints and normal forms",
+   "marks": 1.91,
+   "status": "kept"
+  },
+  {
+   "id": "db.indexing",
+   "name": "File organization and indexing",
+   "marks": 1.09,
+   "status": "kept"
+  },
+  {
+   "id": "db.transactions",
+   "name": "Transactions and concurrency",
+   "marks": 1.39,
+   "status": "kept"
+  },
+  {
+   "id": "cn.layers",
+   "name": "Layering, switching and delay",
+   "marks": 0.58,
+   "status": "kept"
+  },
+  {
+   "id": "cn.datalink",
+   "name": "Framing, error detection, link flow control",
+   "marks": 1.28,
+   "status": "kept"
+  },
+  {
+   "id": "cn.mac",
+   "name": "Medium access and Ethernet",
+   "marks": 0.45,
+   "status": "kept"
+  },
+  {
+   "id": "cn.routing",
+   "name": "Routing",
+   "marks": 0.33,
+   "status": "kept"
+  },
+  {
+   "id": "cn.ip",
+   "name": "IPv4 addressing and fragmentation",
+   "marks": 2.47,
+   "status": "kept"
+  },
+  {
+   "id": "cn.support",
+   "name": "IP support protocols",
+   "marks": 0.0,
+   "status": "removed"
+  },
+  {
+   "id": "cn.transport",
+   "name": "Transport layer",
+   "marks": 1.61,
+   "status": "kept"
+  },
+  {
+   "id": "cn.web",
+   "name": "DNS and HTTP",
+   "marks": 0.69,
+   "status": "kept"
+  },
+  {
+   "id": "cn.mail",
+   "name": "Email and file transfer",
+   "marks": 0.0,
+   "status": "removed"
+  },
+  {
+   "id": "cn.security",
+   "name": "Network security",
+   "marks": 0.0,
+   "status": "removed"
+  },
+  {
+   "id": "other",
+   "name": "Outside the topic list",
+   "marks": 0.31,
+   "status": "kept"
+  }
+ ],
+ "record": {
+  "years": 19,
+  "misplaced": 11.967295441815157,
+  "copy_last_year": 14.1265909872721,
+  "equal_marks": 11.961065766019328,
+  "best_realistic": 7.244378297450412,
+  "topics_misplaced": 35.16840202414061,
+  "topics_equal": 43.203249899424534,
+  "locked": {
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "blend_loss": 9.147536645681601,
+   "simple": "recent",
+   "simple_loss": 9.108147600517718,
+   "last_year_loss": 10.661764705882353
+  }
+ },
+ "notes": [
+  "The contest blend passed stage 1 but did not beat a simpler method on 2023-2026, so this forecast is an average of past years where recent ones count more.",
+  "By subject, this method's past forecasts were not reliably better than giving every subject equal marks, so don't read much into the order of subjects.",
+  "By topic, its past forecasts were better than giving every topic equal marks.",
+  "Mathematics comes to 15.5 marks here; the official pattern says 13."
+ ],
+ "sealed": "2026-12-25",
+ "commit": "fbb1712c84cb1881df31513038c86e7d71d1d021"
+}
