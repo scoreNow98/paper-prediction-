@@ -56,7 +56,7 @@ def build(exam: str, year: int, root: Path = ROOT) -> dict:
     if final and not replay:
         notes.append(f"Fair test on 2023-2026 (lower is better): this kind of forecast "
                      f"{final['locked']['mine' if passed else 'how_often']:.0f}, plain past frequency {final['locked']['how_often']:.0f}, "
-                     f"knowing only the topic {final['locked']['topic_only']:.0f}.")
+                     f"knowing only the topic {final['locked']['topic_only']:.0f}, the same chance for every type {final['locked']['same_for_all']:.0f}.")
     if not replay and new:
         notes.append(f"New topics have no past questions, so they are missing here: {', '.join(new)}.")
     return {"exam": exam, "year": year, "status": "replay" if replay else "passed" if passed else "did not pass", "method": name,
@@ -90,7 +90,7 @@ def render(f: dict) -> str:
 def backtest(exam: str) -> int:
     ids, seen = types.load_seen(exam)
     names = ["how_often", *types.IDEAS] if "all" in sys.argv else dict.fromkeys(["how_often", types.current(exam)])
-    runs = {"topic_only": types.walk(seen, ids, types.topic_only), **{n: types.walk(seen, ids, types.method(n)) for n in names}}
+    runs = {"same_for_all": types.walk(seen, ids, types.same_for_all), "topic_only": types.walk(seen, ids, types.topic_only), **{n: types.walk(seen, ids, types.method(n)) for n in names}}
     print("Squared gap between chance and outcome, x1000 (lower is better)\n\nyear  " + "  ".join(f"{n:>12}" for n in runs))
     for rows in zip(*runs.values()):
         print(f"{rows[0][0]}  " + "  ".join(f"{r[2]:12.1f}" for r in rows))

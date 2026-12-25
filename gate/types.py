@@ -4,6 +4,7 @@ import json
 import random
 import sys
 from datetime import date
+from math import lgamma
 from pathlib import Path
 
 import numpy as np
@@ -122,7 +123,31 @@ def topic_only(past: dict, ids: list[str]) -> np.ndarray:
     return np.array([p[topics == t].mean() for t in topics])
 
 
-IDEAS: dict = {}
+def same_for_all(past: dict, ids: list[str]) -> np.ndarray:
+    """What knowing nothing gives: every type has the average chance."""
+    return np.full(len(ids), how_often(past, ids).mean())
+
+
+STRENGTHS = 2.0 ** np.arange(-1, 11)  # how many imagined papers the wider average counts for
+
+
+def _strength(hits: np.ndarray, papers: float, centre: np.ndarray) -> float:
+    """The strength that best explains how much past counts differ (beta-binomial likelihood)."""
+    def fit(s):
+        a, b = s * centre, s * (1 - centre)
+        return sum(lgamma(h + x) + lgamma(papers - h + y) - lgamma(x) - lgamma(y) for h, x, y in zip(hits, a, b)) + \
+            len(hits) * (lgamma(s) - lgamma(papers + s))
+    return max(STRENGTHS, key=fit)
+
+
+def shrunk(past: dict, ids: list[str]) -> np.ndarray:
+    """Pull each type's past rate towards its topic's average, as far as past counts look like luck."""
+    papers, centre = np.vstack(list(past.values())), topic_only(past, ids)
+    s = _strength(papers.sum(axis=0), len(papers), centre)
+    return (papers.sum(axis=0) + s * centre) / (len(papers) + s)
+
+
+IDEAS = {"shrunk": shrunk}
 
 
 def method(name: str):
@@ -188,7 +213,8 @@ def practice(exam: str, root: Path = ROOT) -> dict:
     name = current(exam, root)
     mine, base = _scores(seen, ids, method(name)), _scores(seen, ids, how_often)
     return {"method": name, "passed": passes(mine, base), "wins": wins(mine, base), "years": len(mine), "score": float(np.mean(mine)),
-            "how_often": float(np.mean(base)), "topic_only": float(np.mean(_scores(seen, ids, topic_only)))}
+            "how_often": float(np.mean(base)), "topic_only": float(np.mean(_scores(seen, ids, topic_only))),
+            "same_for_all": float(np.mean(_scores(seen, ids, same_for_all)))}
 
 
 def run_type_check(exam: str, root: Path = ROOT) -> dict:
@@ -198,7 +224,7 @@ def run_type_check(exam: str, root: Path = ROOT) -> dict:
         sys.exit(f"The locked years were already scored; see {path}.")
     before = practice(exam, root)
     ids, seen = load_seen(exam, LAST_LOCKED_YEAR, root / "data")
-    names = {"mine": method(before["method"]), "how_often": how_often, "topic_only": topic_only}
+    names = {"mine": method(before["method"]), "how_often": how_often, "topic_only": topic_only, "same_for_all": same_for_all}
     by_year = {name: {r[0]: r[2] for r in walk(seen, ids, m) if r[0] > LAST_PRACTICE_YEAR} for name, m in names.items()}
     mean = {name: float(np.mean(list(years.values()))) for name, years in by_year.items()}
     good = before["passed"] and mean["mine"] <= mean["how_often"]

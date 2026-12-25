@@ -11,7 +11,7 @@ import numpy as np
 import likely
 from gate import types
 from gate.rules import run_final_check
-from gate.types import brier, check_types, how_often, load_seen, merge_types, passes, run_type_check, topic_only, try_type_idea, walk
+from gate.types import brier, check_types, how_often, load_seen, merge_types, passes, run_type_check, same_for_all, shrunk, topic_only, try_type_idea, walk
 from tests.fixtures import make_exam, write
 
 TYPES = ["a.one.x", "a.one.y", "a.two.x", "b.one.x"]
@@ -42,6 +42,22 @@ class Scores(unittest.TestCase):
 
     def test_topic_only_shares_a_topics_frequency(self):
         np.testing.assert_allclose(topic_only({2007: np.array([[1, 0, 0]])}, ["a.one.x", "a.one.y", "b.one.x"]), [0.5, 0.5, 0.25])
+
+    def test_same_for_all_gives_the_average_rate_everywhere(self):
+        np.testing.assert_allclose(same_for_all(self.PAST, ["a.x", "a.y", "b.x"]), [(2.5 + 2.5 + 0.5) / 12] * 3)
+
+    def test_shrunk_trusts_counts_only_when_types_really_differ(self):
+        ids, rng = [f"a.one.{n}" for n in range(40)], np.random.default_rng(1)
+        luck = {2007: (rng.random((20, 40)) < 0.3).astype(int)}
+        real = {2007: np.tile([1, 0], (20, 20))}
+        self.assertLess(np.ptp(shrunk(luck, ids)), np.ptp(how_often(luck, ids)) / 3)
+        self.assertGreater(np.ptp(shrunk(real, ids)), 0.9)
+
+    def test_shrunk_stays_between_the_count_and_the_topic(self):
+        ids = ["a.one.x", "a.one.y", "b.one.x", "b.one.y"]
+        past = {2007: np.array([[1, 0, 1, 1], [1, 0, 0, 1], [1, 1, 0, 1]])}
+        p, count, topic = shrunk(past, ids), how_often(past, ids), topic_only(past, ids)
+        self.assertTrue(((p >= np.minimum(count, topic) - 0.13) & (p <= np.maximum(count, topic) + 0.13)).all())
 
     def test_brier_averages_types_and_papers(self):
         self.assertAlmostEqual(brier(np.array([0.5, 0.0]), np.array([[1, 0], [1, 1]])), 1000 * (0.25 + 0 + 0.25 + 1) / 4)
