@@ -28,6 +28,11 @@ def load_topics(exam: str, root: Path = DATA) -> dict:
     return json.loads((root / exam / "topics.json").read_text())
 
 
+def owners(subjects: list[str], topic_ids: list[str]) -> list[int]:
+    """For each topic, the position of its subject."""
+    return [subjects.index(t.split(".")[0]) for t in topic_ids]
+
+
 def read_rows(path: Path) -> list[dict]:
     with path.open(newline="") as f:
         return list(csv.DictReader(f))

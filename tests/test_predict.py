@@ -14,7 +14,7 @@ import numpy as np
 import evaluate
 import predict
 from evaluate import score_forecast
-from gate.data import load_topics, load_years
+from gate.data import load_topics, load_years, read_labels
 from gate.rules import run_final_check
 from predict import apply_syllabus, build_forecast, check_forecast, equal_marks, render, seal, split_topics, verify_seal
 from tests.fixtures import make_exam
@@ -83,7 +83,7 @@ class Forecast(unittest.TestCase):
 
     def test_failed_stage_1_is_said_out_loud(self):
         run_final_check("FIXTURE", self.root)
-        path = self.root / "log/final_check.json"
+        path = self.root / "log/FIXTURE/final_check.json"
         saved = json.loads(path.read_text())
         saved["stage1"]["passed"], saved["method"] = False, "simple"
         path.write_text(json.dumps(saved))
@@ -93,7 +93,7 @@ class Forecast(unittest.TestCase):
 
     def test_forecast_says_when_the_simple_average_made_it(self):
         run_final_check("FIXTURE", self.root)
-        path = self.root / "log/final_check.json"
+        path = self.root / "log/FIXTURE/final_check.json"
         saved = json.loads(path.read_text())
         for method, said in (("simple", True), ("blend", False)):
             path.write_text(json.dumps({**saved, "method": method}))
@@ -133,7 +133,7 @@ class Forecast(unittest.TestCase):
 
     def test_pass_is_credited_to_the_blend_only(self):
         run_final_check("FIXTURE", self.root)
-        path = self.root / "log/final_check.json"
+        path = self.root / "log/FIXTURE/final_check.json"
         saved = json.loads(path.read_text())
         saved["stage1"]["passed"], saved["method"] = True, "simple"
         path.write_text(json.dumps(saved))
@@ -169,6 +169,58 @@ class Forecast(unittest.TestCase):
         make_exam(self.root / "data", range(2007, 2028))  # 2027 is now out: a 40, b 60
         a = sum(s["marks"] for s in f["subjects"] if s["id"] == "a") / 85 * 100
         self.assertAlmostEqual(score_forecast(f, "FIXTURE", 2027, self.root), abs(a - 40), places=1)
+
+
+class Replay(unittest.TestCase):
+    """Forecasts for years whose paper already exists."""
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        for exam, by in (("SUB", "subject"), ("TOP", "topic")):
+            make_exam(self.root / "data", exam=exam, judged_by=by)
+            run_final_check(exam, self.root)
+
+    def test_topic_exam_forecast_is_complete(self):
+        f = build_forecast("TOP", 2027, self.root)
+        self.assertEqual(check_forecast(f, load_topics("TOP", self.root / "data")), [])
+        self.assertIsNotNone(f["subjects"][0]["low"])
+
+    def test_the_year_itself_and_later_years_are_never_read(self):
+        for exam in ("SUB", "TOP"):
+            with patch("gate.data.read_labels", side_effect=read_labels) as reader:
+                f = build_forecast(exam, 2024, self.root)
+            years = {int(call.args[0].parent.name[:4]) for call in reader.call_args_list}
+            self.assertEqual((max(years), f["years_used"]), (2023, [2007, 2023]))
+            for later in (self.root / "data" / exam / "labels").glob("202[456]-1"):
+                shutil.rmtree(later)
+            self.assertEqual(build_forecast(exam, 2024, self.root), f)
+
+    def test_second_year_works_from_one_paper(self):
+        f = build_forecast("TOP", 2008, self.root)
+        self.assertEqual((f["years_used"], f["record"], f["subjects"][0]["low"]), ([2007, 2007], None, None))
+        self.assertIn("2008", render(f))
+
+    def test_tuning_years_are_called_unfair(self):
+        self.assertIn("not a fair test", render(build_forecast("TOP", 2020, self.root)))
+        self.assertNotIn("not a fair test", render(build_forecast("TOP", 2024, self.root)))
+
+    def test_locked_years_stay_locked_until_the_final_check(self):
+        (self.root / "log/TOP/final_check.json").unlink()
+        with self.assertRaisesRegex(ValueError, "locked"):
+            build_forecast("TOP", 2024, self.root)
+        self.assertEqual(build_forecast("TOP", 2020, self.root)["years_used"], [2007, 2019])
+
+    def test_first_year_and_far_future_are_refused(self):
+        for year in (2006, 2007, 2028):
+            with self.assertRaises(ValueError):
+                build_forecast("TOP", year, self.root)
+
+    def test_compare_shows_the_real_marks_and_simple_forecasts(self):
+        c = evaluate.compare(build_forecast("TOP", 2024, self.root), "TOP", 2024, self.root)
+        self.assertAlmostEqual(sum(c["subjects"].values()), 85)
+        self.assertEqual({m["name"] for m in c["missed"]}, {"this forecast", "copying last year", "equal marks for all"})
+        self.assertAlmostEqual(c["subjects"]["a"], 51)  # 6 of 10 marks, on an 85-mark scale
 
 
 class CommandLine(unittest.TestCase):

@@ -1,0 +1,86 @@
+q,page,marks,topic,note
+1,2,1,em.calculus,Taylor coefficient of exponential function
+2,2,1,em.ode,Second order initial value problem
+3,2,1,em.calculus,Limit of cube root expression
+4,2,1,em.probability,Three heads in four tosses
+5,2,1,em.linear,Remaining eigenvalue sum from trace
+6,2,1,em.vector,Divergence of linear vector field
+7,2,1,som.bending,Shear stress distribution in rectangular beam
+8,2,1,som.stress,Constants needed for lateral contraction
+9,2,1,mech.dynamics,Tip velocity of extending rotating rod
+10,2,1,mech.statics,Counterweight mass from moment balance
+11,2,1,tom.mechanisms,Gruebler mobility of eight link mechanism
+12,2,1,md.fatigue,Compressive residual stress effect on life
+13,2,1,th.second,Entropy change mixing the same gas
+14,2,1,ht.convection,Thermal boundary layer from Prandtl number
+15,2,1,fm.kinematics,Condition for zero velocity divergence
+16,2,1,app.ic,Air standard Otto cycle assumptions
+17,2,1,ie.queue,Interarrival time density for Poisson arrivals
+18,2,1,ie.planning,Shortest processing time job sequence
+19,2,1,cam.cnc,Inputs needed for Coons surface patch
+20,2,1,mach.tools,Process suitable for cutting internal gears
+21,5,2,em.calculus,Double integral over triangular region
+22,5,2,em.vector,Directional derivative of scalar function
+23,5,2,em.linear,Consistency of three linear equations
+24,5,2,em.calculus,Identify the divergent improper integral
+25,5,2,em.complex,Contour integral using residue at origin
+26,5,2,em.calculus,Arc length of power curve
+27,5,2,em.linear,Eigenvector components of triangular matrix
+28,6,2,em.calculus,Mixed partial derivative of power function
+29,6,2,em.ode,Homogeneous boundary value problem solution
+30,6,2,som.deflection,Bending strain energy with two loads
+31,6,2,som.bending,Combined axial and bending corner stress
+32,6,2,som.mohr,Principal stress under tension plus torque
+33,7,2,mech.dynamics,Point velocity on rolling disc
+34,7,2,mech.statics,Tie member force in simple truss
+35,7,2,vib.free,Natural frequency with two side springs
+36,8,2,som.columns,Buckling load of inclined hinged rod
+37,8,2,tom.mechanisms,Jerk of harmonic cam follower rise
+38,8,2,vib.free,Natural frequency of centre pivoted rod
+39,8,2,md.elements,Spring stiffness change with coil diameter
+40,8,2,md.bearings,Viscous torque loss in journal bearing
+41,8,2,md.clutch,Clutch torque under uniform pressure
+42,9,2,md.elements,Lewis bending stress in spur tooth
+43,9,2,tom.gears,Match gear types with shaft arrangement
+44,9,2,th.first,Useful expansion work against surrounding pressure
+45,9,2,ht.exchangers,Cold outlet temperature from given LMTD
+46,9,2,som.mohr,Mohr circle radius for hydrostatic state
+47,10,2,th.second,Clausius check of three reservoir device
+48,10,2,th.first,Free expansion energy in insulated room
+49,10,2,th.first,Final temperature charging an evacuated tank
+50,11,2,ht.conduction,Face temperature with uniform heat generation
+51,11,2,app.turbo,Pelton wheel torque from jet deflection
+52,11,2,app.power,Open feedwater heater outlet enthalpy balance
+53,12,2,app.psych,Vapour pressure before compression and aftercooling
+54,12,2,ht.radiation,Self view factor of outer cylinder
+55,12,2,app.psych,Air washer outlet dry bulb temperature
+56,12,2,ht.conduction,Boundary gradients in two dimensional conduction
+57,13,2,th.first,Validity of steady flow work expression
+58,13,2,ie.lp,Transportation solution maximum positive allocations
+59,13,2,ie.planning,Moving average response to demand step
+60,13,2,ie.network,Shortest path recursion at final node
+61,14,2,ie.planning,Component capacity from product structure demand
+62,14,2,tom.gears,Chordal tooth thickness and addendum
+63,14,2,mfg.casting,Shrinkage volume supplied by riser
+64,14,2,mach.cutting,Cutting edge angle from equal rakes
+65,14,2,mach.advanced,Alloy composition from ECM removal rate
+66,15,2,mfg.forming,Power needed for flat rolling pass
+67,15,2,mfg.joining,Arc welding speed from heat input
+68,15,2,mfg.sheet,Flange wrinkling cause and remedy
+69,15,2,mach.tools,Feed gearbox placement for thread cutting
+70,16,2,met.measure,Spindle alignment check with dial indicator
+71,17,2,th.properties,Final phase of heated two phase mixture
+72,17,2,th.first,Boundary work after piston lifts
+73,17,2,th.second,Entropy generation of system plus reservoir
+74,18,2,ie.lp,Interpret final simplex tableau optimality
+75,18,2,ie.lp,Write dual of linear programme
+76,19,2,som.vessel,Wall stresses in suspended water cylinder
+77,19,2,som.vessel,Axial strain in thin cylinder wall
+78,19,2,md.joints,Primary and secondary bolt shear loads
+79,19,2,md.joints,Resultant shear stress on eccentric bolt
+80,20,2,fm.control,Radial outflow velocity by mass balance
+81,20,2,fm.kinematics,Radial convective and local acceleration
+82,20,2,mach.cutting,Shear angle and shear force
+83,20,2,mach.cutting,Merchant circle cutting and friction forces
+84,21,2,cam.cnc,Table movement per stepper motor pulse
+85,21,2,cam.cnc,Change drive resolution keeping table speed

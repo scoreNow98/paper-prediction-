@@ -4,7 +4,7 @@ from pathlib import Path
 
 import numpy as np
 
-from gate.contest import BASE, average, last_year, next_forecast, recent, walk_forward
+from gate.contest import BASE, average, last_year, next_forecast, recent, roll_up, walk_forward
 from gate.data import History, load_papers
 from tests.fixtures import make_exam
 
@@ -126,6 +126,23 @@ class LoadPapers(unittest.TestCase):
         (self.root / "FIXTURE/labels/2010-1/audit.csv").unlink()
         with self.assertRaisesRegex(ValueError, "2010-1: missing audit.csv"):
             load_papers("FIXTURE", "subject", root=self.root)
+
+
+
+class RollUp(unittest.TestCase):
+    TOPICS = {y: [np.array([10. + y % 3, 30. - y % 3, 60.])] for y in range(2007, 2015)}
+    SUBJECTS = {y: [np.array([40., 60.])] for y in TOPICS}
+
+    def test_subject_forecast_is_the_sum_of_its_topics(self):
+        topics = walk_forward(self.TOPICS, BASE)
+        for r in roll_up(topics, self.SUBJECTS, [0, 0, 1]):
+            np.testing.assert_allclose(r.forecast, [40, 60])
+            self.assertAlmostEqual(r.loss, 0)
+
+    def test_ranges_start_after_three_scored_years_and_a_future_year_has_no_loss(self):
+        rolled = roll_up([*walk_forward(self.TOPICS, BASE), next_forecast(self.TOPICS, BASE)], self.SUBJECTS, [0, 0, 1])
+        self.assertEqual([r.low is None for r in rolled], [True] * 3 + [False] * 5)
+        self.assertEqual((rolled[-1].year, rolled[-1].loss), (2015, None))
 
 
 if __name__ == "__main__":

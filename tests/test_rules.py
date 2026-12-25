@@ -56,6 +56,14 @@ class Stage1(unittest.TestCase):
         self.assertEqual((out["passed"], out["coverage"]), (False, 1.0))
 
 
+    def test_losing_to_equal_marks_fails_when_that_rule_applies(self):
+        papers = {y: [np.array([50., 50.])] for y in range(2007, 2023)}  # equal marks are never wrong here
+        results = [result(y, 10., 20., [40, 40] if y % 5 else [60, 60], [60, 60] if y % 5 else [70, 70]) for y in range(2008, 2023)]
+        self.assertTrue(stage1(results, papers)["passed"])
+        self.assertFalse(stage1(results, papers, equal=[0.] * 15)["passed"])
+        self.assertTrue(stage1(results, papers, equal=[30.] * 15)["passed"])
+
+
 class Stopping(unittest.TestCase):
     def test_ideas_stop_after_ten_or_after_31_january(self):
         self.assertIsNone(may_try_idea([{}] * 9, date(2027, 1, 31)))
@@ -75,13 +83,32 @@ class OnDisk(unittest.TestCase):
         self.root = Path(tmp.name)
         make_exam(self.root / "data")
 
+    def test_one_exams_final_check_does_not_stop_another(self):
+        make_exam(self.root / "data", exam="OTHER")
+        run_final_check("OTHER", self.root)
+        with patch.dict(rules.IDEAS, {"useless": lambda h: np.array([0., 0., 100.])}):
+            try_idea("FIXTURE", "useless", 2012, "none", self.root, date(2027, 1, 1))
+        self.assertFalse((self.root / "log/OTHER/ideas.csv").exists())
+
+    def test_topic_exam_judges_ideas_by_topic(self):
+        make_exam(self.root / "data", judged_by="topic")
+        oracle = lambda h: np.array([20., 20., 60., 0.]) if len(h.years) % 2 == 0 else np.array([10., 50., 40., 0.])
+        with patch.dict(rules.IDEAS, {"oracle": oracle}):
+            self.assertTrue(try_idea("FIXTURE", "oracle", 2012, "years alternate", self.root, date(2027, 1, 1)))
+
+    def test_topic_exam_must_also_beat_equal_marks(self):
+        make_exam(self.root / "data", judged_by="topic")
+        practice = run_final_check("FIXTURE", self.root)["stage1"]
+        self.assertGreater(practice["equal_loss"], 0)
+        self.assertIn("equal_wins", practice)
+
     def test_final_check_runs_once(self):
         first = run_final_check("FIXTURE", self.root)
-        saved = (self.root / "log/final_check.json").read_text()
+        saved = (self.root / "log/FIXTURE/final_check.json").read_text()
         self.assertEqual(json.loads(saved)["method"], first["method"])
         with self.assertRaises(SystemExit):
             run_final_check("FIXTURE", self.root)
-        self.assertEqual((self.root / "log/final_check.json").read_text(), saved)
+        self.assertEqual((self.root / "log/FIXTURE/final_check.json").read_text(), saved)
 
     def test_final_check_scores_only_the_locked_years(self):
         self.assertEqual(run_final_check("FIXTURE", self.root)["years"], [2023, 2024, 2025, 2026])
@@ -90,17 +117,17 @@ class OnDisk(unittest.TestCase):
         oracle = lambda h: np.array([40., 60., 0.]) if len(h.years) % 2 == 0 else np.array([60., 40., 0.])  # the fixture alternates
         with patch.dict(rules.IDEAS, {"useless": lambda h: np.array([0., 0., 100.]), "oracle": oracle}):
             self.assertFalse(try_idea("FIXTURE", "useless", 2012, "none", self.root, date(2027, 1, 1)))
-            self.assertEqual(set(current_predictors(self.root)), set(BASE))
+            self.assertEqual(set(current_predictors("FIXTURE", self.root)), set(BASE))
             self.assertTrue(try_idea("FIXTURE", "oracle", 2012, "years alternate", self.root, date(2027, 1, 1)))
-            self.assertEqual(set(current_predictors(self.root)), {*BASE, "oracle"})
-            rows = read_rows(self.root / "log/ideas.csv")
+            self.assertEqual(set(current_predictors("FIXTURE", self.root)), {*BASE, "oracle"})
+            rows = read_rows(self.root / "log/FIXTURE/ideas.csv")
         self.assertEqual([(r["n"], r["idea"], r["kept"], r["years"]) for r in rows],
                          [("1", "useless", "no", "15"), ("2", "oracle", "yes", "15")])
 
     def test_copy_of_an_existing_predictor_is_refused_and_not_logged(self):
         with patch.dict(rules.IDEAS, {"copy": lambda h: average(h)}), self.assertRaisesRegex(SystemExit, "same forecasts as average"):
             try_idea("FIXTURE", "copy", 2012, "none", self.root, date(2027, 1, 1))
-        self.assertFalse((self.root / "log/ideas.csv").exists())
+        self.assertFalse((self.root / "log/FIXTURE/ideas.csv").exists())
 
     def test_idea_after_deadline_or_after_final_check_is_refused(self):
         with patch.dict(rules.IDEAS, {"x": average}):
@@ -109,7 +136,7 @@ class OnDisk(unittest.TestCase):
             run_final_check("FIXTURE", self.root)
             with self.assertRaises(SystemExit):
                 try_idea("FIXTURE", "x", 2012, "c", self.root, date(2027, 1, 1))
-        self.assertFalse((self.root / "log/ideas.csv").exists())
+        self.assertFalse((self.root / "log/FIXTURE/ideas.csv").exists())
 
 
 if __name__ == "__main__":

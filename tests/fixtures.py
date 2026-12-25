@@ -15,7 +15,7 @@ def write(path: Path, header, body):
         csv.writer(f).writerows([header, *body])
 
 
-def make_exam(root: Path, years=range(2007, 2027), exam="FIXTURE") -> Path:
+def make_exam(root: Path, years=range(2007, 2027), exam="FIXTURE", judged_by="subject") -> Path:
     papers = {}
     for n, year in enumerate(years):
         pid, topics = f"{year}-1", PATTERNS[n % 2]
@@ -27,6 +27,6 @@ def make_exam(root: Path, years=range(2007, 2027), exam="FIXTURE") -> Path:
         write(folder / "key.csv", ("q", "marks"), list(enumerate(MARKS, 1)))
         write(folder / "audit.csv", ("q", "confirmed_by", "ok"), [(q, "test", "yes") for q in range(10)])
     (root / exam / "papers.json").write_text(json.dumps(papers))
-    (root / exam / "topics.json").write_text(json.dumps({"subjects": SUBJECTS, "topics": [
+    (root / exam / "topics.json").write_text(json.dumps({"judged_by": judged_by, "subjects": SUBJECTS, "topics": [
         {"id": i, "name": i, "definition": "", "status": s} for i, s in TOPICS]}))
     return root

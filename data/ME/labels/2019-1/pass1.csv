@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,1,1,ga,Choose adjective describing a writer
+GA2,1,1,ga,Conditional grammar with question tag
+GA3,1,1,ga,Time from hour hand angle
+GA4,1,1,ga,Difference from sum and product
+GA5,1,1,ga,Choose word meaning avoiding
+GA6,1,2,ga,Logic puzzle about prisoner statement
+GA7,2,2,ga,Investment ratio from swapped profits
+GA8,2,2,ga,Inference from passage on naming
+GA9,3,2,ga,Employment count from pie chart
+GA10,3,2,ga,Family relations false statement
+1,4,1,em.linear,Distinct eigenvalues of triangular matrix
+2,4,1,em.calculus,Volume of revolution of parabola
+3,4,1,em.ode,First order separable initial value problem
+4,4,1,em.probability,Normal distribution percentage within limits
+5,5,1,tom.mechanisms,Flat follower displacement on eccentric cam
+6,6,1,vib.free,Frequency ratio series versus parallel springs
+7,6,1,md.elements,Radial tooth force on spur gear
+8,6,1,th.first,Process where heat equals work
+9,7,1,ht.convection,Compare Nusselt numbers for pipe conditions
+10,7,1,app.turbo,Order hydraulic turbines by flow rate
+11,7,1,ht.conduction,Effective conductivity of rods in series
+12,8,1,app.ref,Replace throttling with isentropic expansion
+13,8,1,mfg.casting,Name vertical channel in gating system
+14,8,1,mfg.joining,Welding method with highest heat flux
+15,8,1,mach.tools,Slab milling approach and time
+16,9,1,cam.cnc,Rotate point about the origin
+17,9,1,ie.planning,Three month moving average forecast
+18,9,1,em.numerical,Trapezoidal rule with two segments
+19,10,1,mech.friction,Static friction on unmoved block
+20,10,1,som.torsion,Maximum shear strain from twist angle
+21,10,1,som.stress,Thermal stress in fully constrained cube
+22,10,1,md.fatigue,Stress ratio from mean and minimum
+23,10,1,fm.kinematics,Total acceleration of unsteady velocity field
+24,10,1,th.second,Entropy change in isothermal expansion
+25,11,1,mat.properties,Yield stress after strain hardening reload
+26,12,2,em.linear,Parameter for infinitely many solutions
+27,12,2,em.complex,Conjugate harmonic function determination
+28,12,2,em.probability,Sum of two uniform variables
+29,13,2,mech.dynamics,Wheel reactions of accelerating car
+30,13,2,tom.mechanisms,Output link velocity in four bar
+31,14,2,tom.dynamics,Gyroscopic couple on turning aircraft
+32,14,2,ht.convection,Locate thermally developed region in pipe
+33,15,2,th.first,Duct heater exit temperature energy balance
+34,15,2,md.failure,Tresca yield stress in plane strain
+35,15,2,mach.cutting,Material shear strength from cutting forces
+36,16,2,met.limits,Minimum hole for coated shaft clearance
+37,16,2,mfg.casting,Match casting defects with causes
+38,16,2,mech.statics,Bottom member force in truss
+39,17,2,som.bending,Bending stress from beam curvature
+40,17,2,som.columns,Temperature rise that causes buckling
+41,17,2,mat.properties,Tensile failure strain correcting machine compliance
+42,17,2,md.failure,Safety factor by maximum shear theory
+43,18,2,vib.free,Rolling disc with two springs
+44,18,2,md.clutch,Block brake dimension from torque
+45,19,2,fm.viscous,Two layer Couette flow interface velocity
+46,19,2,fm.statics,Liquid depth to float a cube
+47,20,2,ht.conduction,Three slab heat balance with generation
+48,20,2,th.properties,Ideal gas pressure rise at constant volume
+49,21,2,app.power,Bleed fraction for open feedwater heater
+50,21,2,app.turbo,Turbine isentropic efficiency at new ratio
+51,21,2,em.calculus,Definite integral by parts
+52,22,2,mach.cutting,Turned surface roughness from tool angles
+53,22,2,mach.cutting,Equal tool life cutting speed
+54,22,2,ie.lp,Minimum time job machine assignment
+55,22,2,ie.network,Longest activity duration without project delay

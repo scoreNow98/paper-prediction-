@@ -1,0 +1,86 @@
+q,page,marks,topic,note
+1,2,1,em.calculus,Taylor series coefficient of exponential
+2,2,1,em.ode,second order initial value solution
+3,2,1,em.calculus,limit of cube root ratio
+4,2,1,em.probability,three heads in four tosses
+5,2,1,em.linear,eigenvalue sum from matrix trace
+6,2,1,em.vector,divergence of a vector field
+7,2,1,som.bending,shear stress distribution in rectangular beam
+8,2,1,som.stress,elastic constant giving lateral contraction
+9,3,1,mech.dynamics,tip speed of extending rotating rod
+10,3,1,mech.statics,counterweight mass by moment balance
+11,3,1,tom.mechanisms,degrees of freedom by Gruebler
+12,3,1,md.fatigue,residual compression effect on fatigue life
+13,3,1,th.second,entropy change mixing identical gas
+14,3,1,ht.convection,thermal boundary layer from Prandtl number
+15,4,1,fm.kinematics,condition for zero velocity divergence
+16,4,1,app.ic,assumptions of air standard Otto cycle
+17,4,1,ie.queue,inter arrival time density function
+18,4,1,ie.planning,job sequence minimising holding cost
+19,4,1,cam.cnc,data needed for Coons surface
+20,4,1,mach.tools,process for cutting internal gears
+21,5,2,em.calculus,double integral over triangle
+22,5,2,em.vector,directional derivative of scalar field
+23,5,2,em.linear,consistency of three linear equations
+24,5,2,em.calculus,identify unbounded improper integral
+25,5,2,em.complex,contour integral around simple pole
+26,5,2,em.calculus,arc length of a curve
+27,5,2,em.linear,eigenvector components of triangular matrix
+28,6,2,em.calculus,mixed partial derivative value
+29,6,2,em.ode,boundary value problem midpoint value
+30,6,2,som.deflection,bending strain energy of beam
+31,6,2,som.bending,combined axial and bending stress
+32,6,2,som.mohr,principal stress under axial and torsion
+33,7,2,mech.dynamics,point velocity on rolling disk
+34,7,2,mech.statics,truss member force
+35,7,2,vib.free,natural frequency with two springs
+36,8,2,som.columns,buckling load of inclined strut
+37,8,2,tom.mechanisms,jerk of harmonic cam motion
+38,8,2,vib.free,rod and spring natural frequency
+39,8,2,md.elements,coil spring stiffness versus diameter
+40,8,2,md.bearings,viscous torque in journal bearing
+41,8,2,md.clutch,clutch torque with uniform pressure
+42,9,2,md.elements,spur gear tooth bending stress
+43,9,2,tom.gears,match gear types and descriptions
+44,9,2,th.second,maximum useful work from expansion
+45,9,2,ht.exchangers,outlet temperature from LMTD
+46,9,2,som.mohr,Mohr circle radius for rotating fluid
+47,10,2,th.second,classify three reservoir cyclic device
+48,10,2,th.first,free expansion of ideal gas
+49,10,2,th.first,temperature after charging evacuated tank
+50,11,2,ht.conduction,surface temperature with heat generation
+51,11,2,app.turbo,Pelton wheel torque per mass flow
+52,11,2,app.power,enthalpy after open feedwater heater
+53,12,2,app.psych,vapour pressure before air compression
+54,12,2,ht.radiation,view factor of outer cylinder
+55,12,2,app.psych,exit dry bulb of air washer
+56,12,2,ht.conduction,temperature gradients in two dimensional body
+57,13,2,th.first,validity of steady flow work integral
+58,13,2,ie.lp,nonzero variables in transportation solution
+59,13,2,ie.planning,moving average response to step demand
+60,13,2,ie.network,shortest path recursion equation
+61,14,2,ie.planning,minimum capacity for component demand
+62,14,2,tom.gears,tooth thickness and addendum dimensions
+63,14,2,mfg.casting,riser volume for shrinkage
+64,14,2,mach.cutting,cutting edge angle from rake relation
+65,14,2,mach.advanced,alloy composition from ECM removal rate
+66,15,2,mfg.forming,power required in flat rolling
+67,15,2,mfg.joining,arc welding speed from power
+68,15,2,mfg.sheet,flange wrinkling cause in deep drawing
+69,15,2,mach.tools,lathe gearbox arrangement for threading
+70,16,2,met.measure,dial indicator test of drill spindle
+71,17,2,th.properties,final phase state of mixture
+72,17,2,th.first,boundary work of piston expansion
+73,17,2,th.second,entropy generation with thermal reservoir
+74,18,2,ie.lp,interpret final simplex tableau
+75,18,2,ie.lp,form dual of linear programme
+76,19,2,som.vessel,stresses in suspended water cylinder
+77,19,2,som.vessel,axial strain of cylinder wall
+78,19,2,md.joints,primary and secondary bolt shear
+79,19,2,md.joints,resultant shear stress in bolt
+80,20,2,fm.control,radial velocity between closing plates
+81,20,2,fm.kinematics,radial fluid acceleration between plates
+82,20,2,mach.cutting,shear angle and shear force
+83,20,2,mach.cutting,cutting and friction forces
+84,21,2,cam.cnc,basic length unit of drive
+85,21,2,cam.cnc,modify drive to change resolution

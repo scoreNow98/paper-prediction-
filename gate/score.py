@@ -9,6 +9,17 @@ def misplaced(forecast: np.ndarray, actual: np.ndarray) -> float:
     return float(np.abs(forecast - actual).sum() / 2)
 
 
+def yearly(papers: dict, forecasts: dict[int, np.ndarray]) -> list[float]:
+    """Marks misplaced per year, so a year with three papers counts once."""
+    return [float(np.mean([misplaced(f, p) for p in papers[y]])) for y, f in forecasts.items()]
+
+
+def equal_marks(names: list[str]) -> np.ndarray:
+    """The forecast anyone could make without past papers: the same marks for everything in the syllabus."""
+    core = np.array([n != "other" for n in names])
+    return 100 * core / core.sum()
+
+
 def best_realistic(papers_by_year: dict[int, list[np.ndarray]]) -> float | None:
     """What a perfect forecast would still miss: the gap between same-year papers holds two papers' luck, a forecast only one's."""
     gaps = [np.mean([misplaced(a, b) for a, b in combinations(papers, 2)])

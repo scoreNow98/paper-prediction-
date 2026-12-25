@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,1,1,ga,choose word describing writer
+GA2,1,1,ga,conditional sentence with tag question
+GA3,1,1,ga,hours from clock hand angle
+GA4,1,1,ga,difference of two integers
+GA5,1,1,ga,word for avoiding an issue
+GA6,1,2,ga,prisoner statement logic puzzle
+GA7,2,2,ga,investment split ratio
+GA8,2,2,ga,inference from passage on naming
+GA9,3,2,ga,employee count from pie chart
+GA10,3,2,ga,necessarily false family relation
+1,4,1,em.linear,distinct eigenvalues of triangular matrix
+2,4,1,em.calculus,volume of solid of revolution
+3,4,1,em.ode,first order equation value
+4,4,1,em.probability,normal distribution interval percentage
+5,5,1,tom.mechanisms,eccentric cam follower displacement
+6,6,1,vib.free,frequency ratio series and parallel springs
+7,6,1,md.elements,radial force on spur gear
+8,6,1,th.first,process with heat equal work
+9,7,1,ht.convection,compare laminar pipe Nusselt numbers
+10,7,1,app.turbo,order turbines by flow rate
+11,7,1,ht.conduction,effective conductivity of series rods
+12,8,1,app.ref,replace throttle with isentropic expander
+13,8,1,mfg.casting,name vertical gating channel
+14,8,1,mfg.joining,welding process with highest heat flux
+15,8,1,mach.tools,slab milling approach and time
+16,9,1,cam.cnc,rotate point coordinates
+17,9,1,ie.planning,three month moving average forecast
+18,9,1,em.numerical,trapezoidal rule with two segments
+19,10,1,mech.friction,friction force on stationary block
+20,10,1,som.torsion,maximum shear strain from twist
+21,10,1,som.stress,thermal stress in constrained cube
+22,10,1,md.fatigue,stress ratio from mean stress
+23,10,1,fm.kinematics,total acceleration in velocity field
+24,10,1,th.second,entropy change in isothermal expansion
+25,11,1,mat.properties,yield stress on reloading
+26,12,2,em.linear,parameter giving infinite solutions
+27,12,2,em.complex,harmonic conjugate function
+28,12,2,em.probability,sum of two uniform variables
+29,13,2,mech.dynamics,wheel reactions of accelerating car
+30,13,2,tom.mechanisms,angular velocity in four bar
+31,14,2,tom.dynamics,gyroscopic couple of turning aircraft
+32,14,2,ht.convection,thermally developed locations in pipe
+33,15,2,th.first,exit temperature of heated gas
+34,15,2,md.failure,Tresca yield stress in plane strain
+35,15,2,mach.cutting,shear strength from turning forces
+36,16,2,met.limits,hole size for coated shaft clearance
+37,16,2,mfg.casting,match casting defects with causes
+38,16,2,mech.statics,force in truss member
+39,17,2,som.bending,stress from bending beam into circle
+40,17,2,som.columns,temperature rise causing buckling
+41,17,2,mat.properties,failure strain with machine compliance
+42,17,2,md.failure,safety factor by maximum shear
+43,18,2,vib.free,rolling disk with two springs
+44,18,2,md.clutch,block brake drum radius
+45,19,2,fm.viscous,interface velocity of layered Couette flow
+46,19,2,fm.statics,liquid height to float cube
+47,20,2,ht.conduction,slab face temperature with generation
+48,20,2,th.properties,ideal gas pressure change
+49,21,2,app.power,bleed fraction in regenerative cycle
+50,21,2,app.turbo,turbine efficiency at higher pressure ratio
+51,21,2,em.calculus,definite integral by parts
+52,22,2,mach.cutting,surface roughness from tool angles
+53,22,2,mach.cutting,speed giving equal tool life
+54,22,2,ie.lp,minimum time job machine assignment
+55,22,2,ie.network,maximum activity duration without delay

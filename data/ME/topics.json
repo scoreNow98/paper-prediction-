@@ -125,7 +125,7 @@
   {
    "id": "tom.mechanisms",
    "name": "Mechanisms",
-   "definition": "Degrees of freedom, inversions, Grashof, position, velocity and acceleration of linkages, instantaneous centres, cams, Coriolis.",
+   "definition": "Degrees of freedom, inversions, Grashof, position, velocity and acceleration of linkages, instantaneous centres, cams, Coriolis. A single rotating link or rod goes to mech.dynamics.",
    "status": "kept"
   },
   {
@@ -137,7 +137,7 @@
   {
    "id": "tom.dynamics",
    "name": "Flywheels, governors, gyroscopes and linkage forces",
-   "definition": "Flywheels, turning moment diagrams, governors, gyroscopic couple, forces and torques in moving linkages.",
+   "definition": "Flywheels (including their inertia), turning moment diagrams, governors, gyroscopic couple, forces and torques in moving linkages.",
    "status": "kept"
   },
   {
@@ -281,7 +281,7 @@
   {
    "id": "th.second",
    "name": "Second law and entropy",
-   "definition": "Carnot limits for general engines, entropy change, irreversibility, availability, exergy.",
+   "definition": "Carnot limits for general engines, entropy change, irreversibility, availability, exergy, maximum or useful work against the surroundings.",
    "status": "kept"
   },
   {

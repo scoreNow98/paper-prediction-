@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,24,1,ga,Choose word completing a sentence
+GA2,24,1,ga,Correct verb form in conditional
+GA3,24,1,ga,Choose correct word pair
+GA4,24,1,ga,Interpret die throw frequencies
+GA5,24,1,ga,Missing number in a series
+GA6,24,2,ga,Odd letter group out
+GA7,24,2,ga,Logic about coloured light pairs
+GA8,24,2,ga,Consecutive odd and even numbers
+GA9,25,2,ga,Revenue per kilogram from pie charts
+GA10,25,2,ga,Tank filling and draining rates
+1,26,1,em.linear,Eigenvector of two by two matrix
+2,26,1,em.calculus,Limit of exponential over sine
+3,26,1,em.vector,Curl of given vector field
+4,26,1,em.probability,Drawing two good parts without replacement
+5,26,1,em.calculus,Minimum of rapidly oscillating decaying function
+6,26,1,som.stress,Thermal stress in unconstrained cube
+7,27,1,mech.statics,Member force in two bar truss
+8,27,1,tom.mechanisms,Grashof rotation of four bar links
+9,27,1,vib.damped,False statement about transmissibility
+10,27,1,md.fatigue,Stress amplitude from cycle extremes
+11,28,1,som.mohr,Plane stress condition in thin plate
+12,28,1,ht.convection,Laminar plate coefficient versus velocity
+13,28,1,app.power,Brayton efficiency in pressure ratio
+14,28,1,fm.kinematics,Continuity condition for incompressible field
+15,28,1,th.properties,Enthalpy from energy pressure and volume
+16,28,1,ht.exchangers,Flow arrangement with equal end differences
+17,28,1,fm.statics,Pressure jump across submerged air bubble
+18,29,1,ie.lp,Basic variable count in transportation problem
+19,29,1,ie.planning,Cheapest process by fixed variable cost
+20,29,1,met.measure,Instrument for machine bed flatness
+21,29,1,cam.cnc,Rotate end point by right angle
+22,29,1,mach.tools,Match machine tools with operations
+23,29,1,mach.advanced,Process for deep small square hole
+24,29,1,mat.properties,True strain from engineering strain
+25,30,1,mfg.forming,Match rolling and extrusion defects products
+26,30,2,em.complex,Harmonic conjugate of analytic function
+27,30,2,em.ode,Solve first order equation by substitution
+28,30,2,em.probability,Red face at least twice
+29,30,2,em.numerical,Trapezoidal integration of logarithm
+30,31,2,som.deflection,Cantilever end slope with load moment
+31,31,2,som.deflection,Cantilever maximum deflection under uniform load
+32,31,2,md.joints,Bolt size for shear loaded joint
+33,31,2,tom.dynamics,Flywheel inertia from rim and disc
+34,32,2,vib.free,Spring mass frequency on smooth incline
+35,32,2,md.clutch,Clutch torque with uniform wear
+36,32,2,mech.friction,Crate slip limit on accelerating truck
+37,32,2,tom.dynamics,Flywheel inertia for limited speed fluctuation
+38,32,2,md.failure,Compare two states by von Mises
+39,33,2,mech.dynamics,Resultant acceleration of rotating link end
+40,33,2,md.elements,Total tooth force on spur pinion
+41,33,2,fm.statics,Helium balloon net buoyant lift
+42,33,2,ht.radiation,Net exchange in hemispherical furnace
+43,33,2,fm.viscous,Laminar pressure drop in long pipe
+44,34,2,ht.conduction,Sandwiched layer conductivity from heat flux
+45,34,2,fm.boundary,Laminar boundary layer thickness growth
+46,34,2,app.power,Brayton cycle air mass flow
+47,34,2,app.turbo,Impulse turbine maximum blade efficiency
+48,34,2,ht.exchangers,Counterflow exchanger effectiveness from temperatures
+49,35,2,app.ref,Heat pump compressor discharge enthalpy
+50,35,2,ie.network,Total cost after crashing project
+51,35,2,ie.inventory,Number of economic orders per year
+52,35,2,cam.cnc,Match G codes with functions
+53,35,2,mfg.forming,Rolling exit speed with width spread
+54,36,2,mach.tools,Drilling time with approach and overrun
+55,36,2,mfg.sheet,Punching force for rectangular hole
