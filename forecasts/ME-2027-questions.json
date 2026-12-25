@@ -1,0 +1,920 @@
+{
+ "exam": "ME",
+ "year": 2027,
+ "status": "upcoming",
+ "years_used": [
+  2007,
+  2026
+ ],
+ "papers_used": 33,
+ "expected": 3.1946,
+ "bets_came_true": 0.7667,
+ "bets": [
+  {
+   "subject": "Engineering Mathematics",
+   "types": [
+    {
+     "id": "em.linear.eigen",
+     "name": "Eigenvalues or eigenvectors"
+    },
+    {
+     "id": "em.numerical.integration",
+     "name": "Trapezoidal or Simpson rule"
+    },
+    {
+     "id": "em.ode.laplace",
+     "name": "Laplace transform or its inverse"
+    },
+    {
+     "id": "em.complex.analytic",
+     "name": "Analytic functions and harmonic conjugates"
+    }
+   ],
+   "chance": 0.9025,
+   "strongest": true
+  },
+  {
+   "subject": "Vibrations and Control",
+   "types": [
+    {
+     "id": "vib.damped.damping",
+     "name": "Damping ratio, critical damping or decay"
+    },
+    {
+     "id": "vib.free.spring",
+     "name": "Natural frequency of a mass on springs"
+    },
+    {
+     "id": "vib.free.rod",
+     "name": "Natural frequency of a rotating or rolling body"
+    },
+    {
+     "id": "vib.damped.forced",
+     "name": "Amplitude or phase in forced vibration"
+    }
+   ],
+   "chance": 0.8414,
+   "strongest": true
+  },
+  {
+   "subject": "Engineering Mathematics",
+   "types": [
+    {
+     "id": "em.linear.matrix",
+     "name": "Matrix and determinant properties"
+    },
+    {
+     "id": "em.calculus.limit",
+     "name": "Limit of a function"
+    },
+    {
+     "id": "em.ode.first",
+     "name": "Solve a first order differential equation"
+    },
+    {
+     "id": "em.ode.second",
+     "name": "Solve a second order differential equation"
+    }
+   ],
+   "chance": 0.8142,
+   "strongest": true
+  },
+  {
+   "subject": "Heat Transfer",
+   "types": [
+    {
+     "id": "ht.conduction.wall",
+     "name": "Heat flow or temperature in a plane or composite wall"
+    },
+    {
+     "id": "ht.exchangers.lmtd",
+     "name": "Exchanger by log mean temperature difference"
+    },
+    {
+     "id": "ht.convection.plate",
+     "name": "Thermal boundary layer or coefficient on a surface"
+    },
+    {
+     "id": "ht.radiation.exchange",
+     "name": "Net radiation exchange between surfaces"
+    }
+   ],
+   "chance": 0.8026,
+   "strongest": true
+  },
+  {
+   "subject": "Thermodynamics",
+   "types": [
+    {
+     "id": "th.first.boundary",
+     "name": "Boundary work in a closed system"
+    },
+    {
+     "id": "th.second.entropy",
+     "name": "Entropy change of a gas or substance"
+    },
+    {
+     "id": "th.second.carnot",
+     "name": "Reversible engines and heat pumps"
+    },
+    {
+     "id": "th.first.flow",
+     "name": "Steady flow energy balance"
+    }
+   ],
+   "chance": 0.7951,
+   "strongest": true
+  },
+  {
+   "subject": "Theory of Machines",
+   "types": [
+    {
+     "id": "tom.mechanisms.mobility",
+     "name": "Degrees of freedom, inversions or Grashof condition"
+    },
+    {
+     "id": "tom.gears.train",
+     "name": "Simple or compound gear train"
+    },
+    {
+     "id": "tom.mechanisms.velocity",
+     "name": "Velocity in a linkage"
+    },
+    {
+     "id": "tom.dynamics.flywheel",
+     "name": "Flywheel inertia or energy fluctuation"
+    }
+   ],
+   "chance": 0.7897,
+   "strongest": false
+  },
+  {
+   "subject": "Machining",
+   "types": [
+    {
+     "id": "mach.cutting.force",
+     "name": "Cutting force, friction or shear strength"
+    },
+    {
+     "id": "mach.cutting.shear",
+     "name": "Shear angle or shear strain from chip thickness"
+    },
+    {
+     "id": "mach.advanced.match",
+     "name": "Choose or match non-traditional processes"
+    },
+    {
+     "id": "mach.cutting.life",
+     "name": "Tool life by Taylor's equation"
+    }
+   ],
+   "chance": 0.7845,
+   "strongest": false
+  },
+  {
+   "subject": "Fluid Mechanics",
+   "types": [
+    {
+     "id": "fm.kinematics.continuity",
+     "name": "Continuity or irrotationality of a velocity field"
+    },
+    {
+     "id": "fm.control.bernoulli",
+     "name": "Bernoulli flow in pipes, nozzles or tanks"
+    },
+    {
+     "id": "fm.viscous.laminar",
+     "name": "Laminar flow in a pipe or duct"
+    },
+    {
+     "id": "fm.statics.buoyancy",
+     "name": "Buoyancy and stability of floating bodies"
+    }
+   ],
+   "chance": 0.7835,
+   "strongest": false
+  },
+  {
+   "subject": "Engineering Mechanics",
+   "types": [
+    {
+     "id": "mech.statics.truss",
+     "name": "Member force in a truss or pin-jointed frame"
+    },
+    {
+     "id": "mech.dynamics.rolling",
+     "name": "Rolling wheel, disc or ring"
+    },
+    {
+     "id": "mech.dynamics.impact",
+     "name": "Impact and momentum"
+    },
+    {
+     "id": "mech.statics.balance",
+     "name": "Equilibrium of a body on supports, strings or contacts"
+    }
+   ],
+   "chance": 0.7786,
+   "strongest": false
+  },
+  {
+   "subject": "Power, Refrigeration and Turbomachinery",
+   "types": [
+    {
+     "id": "app.psych.humidity",
+     "name": "Relative or specific humidity"
+    },
+    {
+     "id": "app.power.rankine",
+     "name": "Rankine cycle work or efficiency"
+    },
+    {
+     "id": "app.ref.vapour",
+     "name": "Vapour compression cycle"
+    },
+    {
+     "id": "app.turbo.velocity",
+     "name": "Velocity triangles, degree of reaction or blade work"
+    }
+   ],
+   "chance": 0.7782,
+   "strongest": false
+  },
+  {
+   "subject": "Industrial Engineering and Operations Research",
+   "types": [
+    {
+     "id": "ie.planning.forecast",
+     "name": "Demand forecast"
+    },
+    {
+     "id": "ie.lp.solve",
+     "name": "Optimum of a linear programme"
+    },
+    {
+     "id": "ie.inventory.eoq",
+     "name": "Economic order quantity"
+    },
+    {
+     "id": "ie.planning.sequence",
+     "name": "Job sequencing"
+    }
+   ],
+   "chance": 0.7732,
+   "strongest": false
+  },
+  {
+   "subject": "Engineering Mathematics",
+   "types": [
+    {
+     "id": "em.probability.binomial",
+     "name": "Repeated trials and the binomial distribution"
+    },
+    {
+     "id": "em.linear.system",
+     "name": "Solutions of a linear system"
+    },
+    {
+     "id": "em.calculus.integral",
+     "name": "Definite, double or improper integral"
+    },
+    {
+     "id": "em.probability.draws",
+     "name": "Chance by counting or conditional probability"
+    }
+   ],
+   "chance": 0.7722,
+   "strongest": false
+  },
+  {
+   "subject": "Machine Design",
+   "types": [
+    {
+     "id": "md.failure.safety",
+     "name": "Safety factor or yield load by a failure theory"
+    },
+    {
+     "id": "md.fatigue.criterion",
+     "name": "Goodman or Soderberg design"
+    },
+    {
+     "id": "md.joints.eccentric",
+     "name": "Eccentrically loaded bolts or rivets"
+    },
+    {
+     "id": "md.bearings.rolling",
+     "name": "Life or load of a rolling bearing"
+    }
+   ],
+   "chance": 0.7375,
+   "strongest": false
+  },
+  {
+   "subject": "Engineering Mechanics",
+   "types": [
+    {
+     "id": "mech.friction.block",
+     "name": "Friction on a block or body about to slip or tip"
+    },
+    {
+     "id": "mech.dynamics.rigid",
+     "name": "Velocity or acceleration of a rigid link or rod"
+    },
+    {
+     "id": "mech.dynamics.energy",
+     "name": "Work and energy of a moving body"
+    },
+    {
+     "id": "mech.dynamics.particle",
+     "name": "Motion of a particle"
+    }
+   ],
+   "chance": 0.7072,
+   "strongest": false
+  },
+  {
+   "subject": "Engineering Materials",
+   "types": [
+    {
+     "id": "mat.structure.phase",
+     "name": "Phase diagram and lever rule"
+    },
+    {
+     "id": "mat.structure.crystal",
+     "name": "Crystal structure"
+    },
+    {
+     "id": "mat.properties.strain",
+     "name": "True stress and strain"
+    },
+    {
+     "id": "mat.properties.curve",
+     "name": "Stress-strain curve and its properties"
+    }
+   ],
+   "chance": 0.7059,
+   "strongest": false
+  }
+ ],
+ "questions": [
+  {
+   "id": "em.complex.analytic.conjugate",
+   "name": "harmonic conjugate of a given real or imaginary part",
+   "subject": "Engineering Mathematics",
+   "seen": 8,
+   "example": {
+    "question": "The function u(x, y) = x\u00b3 \u2212 3xy\u00b2 + 4y is the real part of an analytic function of z = x + iy. Its harmonic conjugate v satisfies v(0, 0) = 0. Find v(1, 2).",
+    "answer": "-6",
+    "how": "The Cauchy-Riemann equations give v = 3x\u00b2y \u2212 y\u00b3 \u2212 4x. At (1, 2) this is 6 \u2212 8 \u2212 4."
+   }
+  },
+  {
+   "id": "mech.statics.truss.member",
+   "name": "force in member of a loaded plane truss",
+   "subject": "Engineering Mechanics",
+   "seen": 7,
+   "example": {
+    "question": "A plane truss has three pin-jointed members AB, BC and CA. A (0, 0) is hinged and B (8 m, 0) rests on a horizontal roller. A vertical load of 20 kN acts downwards at C (3 m, 4 m). Find the force in member AB and say whether it is tension or compression.",
+    "answer": "9.375 kN, tension",
+    "how": "The reaction at A is 20 \u00d7 5/8 = 12.5 kN. At joint A, AC carries 12.5 \u00d7 5/4 = 15.625 kN in compression, and AB balances its horizontal part, 15.625 \u00d7 3/5."
+   }
+  },
+  {
+   "id": "em.calculus.limit.trig",
+   "name": "limit of a trigonometric quotient at zero",
+   "subject": "Engineering Mathematics",
+   "seen": 7,
+   "example": {
+    "question": "Find the limit of (1 \u2212 cos 6x) / (x sin 3x) as x tends to 0.",
+    "answer": "6",
+    "how": "For small x, 1 \u2212 cos 6x \u2248 18x\u00b2 and x sin 3x \u2248 3x\u00b2."
+   }
+  },
+  {
+   "id": "em.vector.flux.closed",
+   "name": "flux through closed surface by divergence theorem",
+   "subject": "Engineering Mathematics",
+   "seen": 7,
+   "example": {
+    "question": "Find the outward flux of F = (2x + y) i + (5y \u2212 z) j + (x \u2212 3z) k through the closed sphere of radius 3 centred at the origin.",
+    "answer": "452.39 (that is, 144\u03c0)",
+    "how": "The divergence is 2 + 5 \u2212 3 = 4. Multiply by the volume, 36\u03c0."
+   }
+  },
+  {
+   "id": "app.psych.humidity.specific",
+   "name": "specific humidity from relative humidity",
+   "subject": "Power, Refrigeration and Turbomachinery",
+   "seen": 6,
+   "example": {
+    "question": "Moist air at 35 \u00b0C and a total pressure of 100 kPa has a relative humidity of 40%. The saturation pressure of water at 35 \u00b0C is 5.63 kPa. Find the specific humidity in grams of water vapour per kg of dry air.",
+    "answer": "14.33 g/kg",
+    "how": "The vapour pressure is 0.4 \u00d7 5.63 = 2.252 kPa. Then \u03c9 = 0.622 \u00d7 2.252 / (100 \u2212 2.252)."
+   }
+  },
+  {
+   "id": "mfg.casting.solidification.shapes",
+   "name": "solidification time of one shape versus another by chvorinov",
+   "subject": "Casting, Forming and Joining",
+   "seen": 6,
+   "example": {
+    "question": "A cube of side 80 mm solidifies in 5 minutes. Find the solidification time of a 200 mm \u00d7 200 mm \u00d7 50 mm slab of the same metal in the same type of mould. Use Chvorinov's rule with exponent 2.",
+    "answer": "7.81 minutes",
+    "how": "Volume/area is 13.33 mm for the cube and 16.67 mm for the slab. The time is 5 \u00d7 (16.67/13.33)\u00b2."
+   }
+  },
+  {
+   "id": "em.complex.contour.pole",
+   "name": "contour integral around one enclosed simple pole",
+   "subject": "Engineering Mathematics",
+   "seen": 6,
+   "example": {
+    "question": "Evaluate the integral of (3z + 5) / ((z \u2212 1)(z + 4)) around the circle |z| = 2, taken counterclockwise. Give the coefficient of i.",
+    "answer": "10.05 (the integral is 3.2\u03c0i)",
+    "how": "Only z = 1 is inside. Its residue is 8/5, and the integral is 2\u03c0i \u00d7 8/5."
+   }
+  },
+  {
+   "id": "em.numerical.integration.trapezoidal",
+   "name": "trapezoidal rule value of integral of given function",
+   "subject": "Engineering Mathematics",
+   "seen": 6,
+   "example": {
+    "question": "Estimate the integral of x\u00b3 + 1 from x = 0 to x = 2 by the trapezoidal rule with four equal intervals.",
+    "answer": "6.25",
+    "how": "With h = 0.5 the ordinates are 1, 1.125, 2, 4.375 and 9. The rule gives 0.5 \u00d7 (5 + 7.5)."
+   }
+  },
+  {
+   "id": "em.ode.first.separable",
+   "name": "solve a separable first order equation",
+   "subject": "Engineering Mathematics",
+   "seen": 6,
+   "example": {
+    "question": "The function y(x) satisfies dy/dx = 2xy\u00b2 with y(0) = 0.25. Find y(1).",
+    "answer": "0.333 (that is, 1/3)",
+    "how": "Separating and integrating gives \u22121/y = x\u00b2 \u2212 4, so y = 1/(4 \u2212 x\u00b2)."
+   }
+  },
+  {
+   "id": "ht.radiation.view.outerself",
+   "name": "self view factor of outer surface enclosing inner body",
+   "subject": "Heat Transfer",
+   "seen": 5,
+   "example": {
+    "question": "A sphere of diameter 0.3 m is enclosed by a concentric spherical shell of inner diameter 0.5 m. Find the view factor of the shell's inner surface to itself.",
+    "answer": "0.64",
+    "how": "The view factor from shell to sphere is the area ratio (0.3/0.5)\u00b2 = 0.36. The rest goes to the shell itself."
+   }
+  },
+  {
+   "id": "ie.lp.nature.nature",
+   "name": "nature or number of optimal solutions of linear programme",
+   "subject": "Industrial Engineering and Operations Research",
+   "seen": 5,
+   "example": {
+    "question": "Maximise Z = 4x + 6y subject to 2x + 3y \u2264 12, x \u2264 3, x \u2265 0 and y \u2265 0. The problem has: (A) no feasible solution, (B) an unbounded solution, (C) exactly one optimal solution, (D) infinitely many optimal solutions.",
+    "answer": "(D) infinitely many optimal solutions",
+    "how": "The objective is parallel to 2x + 3y = 12, which is an edge of the feasible region. Every point on that edge gives Z = 24."
+   }
+  },
+  {
+   "id": "mach.cutting.shear.angle",
+   "name": "shear angle from chip thickness ratio",
+   "subject": "Machining",
+   "seen": 5,
+   "example": {
+    "question": "In orthogonal cutting with a tool of 12\u00b0 rake angle, the uncut chip thickness is 0.25 mm and the chip thickness is 0.60 mm. Find the shear angle in degrees.",
+    "answer": "24.05\u00b0",
+    "how": "With r = 0.25/0.60, tan \u03c6 = r cos 12\u00b0 / (1 \u2212 r sin 12\u00b0)."
+   }
+  },
+  {
+   "id": "md.clutch.shoe.torque",
+   "name": "braking torque of a short shoe or block brake",
+   "subject": "Machine Design",
+   "seen": 5,
+   "example": {
+    "question": "A short-shoe block brake acts on a drum of radius 150 mm. A force of 400 N is applied at right angles to the lever, 900 mm from its pivot, and the normal force on the shoe acts at 300 mm from the pivot. The line of the friction force passes through the pivot. The coefficient of friction is 0.3. Find the braking torque in N\u00b7m.",
+    "answer": "54 N\u00b7m",
+    "how": "Moments about the pivot give a normal force of 400 \u00d7 900/300 = 1200 N. The torque is 0.3 \u00d7 1200 \u00d7 0.15."
+   }
+  },
+  {
+   "id": "th.second.entropy.states",
+   "name": "entropy change of ideal gas between two states",
+   "subject": "Thermodynamics",
+   "seen": 5,
+   "example": {
+    "question": "Two kg of air, an ideal gas with cp = 1.005 kJ/kg\u00b7K and R = 0.287 kJ/kg\u00b7K, changes from 300 K and 100 kPa to 450 K and 200 kPa. Find its change in entropy in kJ/K.",
+    "answer": "0.417 kJ/K",
+    "how": "2 \u00d7 (1.005 ln(450/300) \u2212 0.287 ln(200/100))."
+   }
+  },
+  {
+   "id": "tom.gears.epicyclic.arm",
+   "name": "arm speed of epicyclic train from gear speeds",
+   "subject": "Theory of Machines",
+   "seen": 5,
+   "example": {
+    "question": "In an epicyclic gear train the sun has 30 teeth and the fixed ring gear has 90 teeth. The sun turns at 200 rpm. Find the speed of the arm in rpm.",
+    "answer": "50 rpm, in the same direction as the sun",
+    "how": "With the ring fixed, the arm speed is 200 \u00d7 30 / (30 + 90)."
+   }
+  },
+  {
+   "id": "vib.free.spring.parallel",
+   "name": "natural frequency of mass with two parallel acting springs",
+   "subject": "Vibrations and Control",
+   "seen": 5,
+   "example": {
+    "question": "A 5 kg mass is supported by two springs of stiffness 800 N/m and 1200 N/m acting in parallel. Find its natural frequency in rad/s.",
+    "answer": "20 rad/s",
+    "how": "\u221a((800 + 1200)/5)."
+   }
+  },
+  {
+   "id": "ie.planning.forecast.smoothing",
+   "name": "next period forecast by exponential smoothing",
+   "subject": "Industrial Engineering and Operations Research",
+   "seen": 5,
+   "example": {
+    "question": "The forecast for May was 240 units and the actual demand was 270 units. Find the forecast for June by simple exponential smoothing with a smoothing constant of 0.3.",
+    "answer": "249 units",
+    "how": "240 + 0.3 \u00d7 (270 \u2212 240)."
+   }
+  },
+  {
+   "id": "em.ode.second.bvp",
+   "name": "solve constant coefficient second order boundary value problem",
+   "subject": "Engineering Mathematics",
+   "seen": 5,
+   "example": {
+    "question": "The function y(x) satisfies y\u2033 + 4y = 0 with y(0) = 3 and y(\u03c0/4) = 5. Find y(\u03c0/8).",
+    "answer": "5.657 (that is, 4\u221a2)",
+    "how": "The solution is y = 3 cos 2x + 5 sin 2x. At x = \u03c0/8 both cosine and sine are 1/\u221a2."
+   }
+  },
+  {
+   "id": "em.probability.binomial.at-least-one",
+   "name": "probability of at least one success in repeated trials",
+   "subject": "Engineering Mathematics",
+   "seen": 5,
+   "example": {
+    "question": "Each bolt from a machine is defective with probability 0.1, independently of the others. Find the probability that a sample of 5 bolts has at least one defective bolt.",
+    "answer": "0.4095",
+    "how": "1 \u2212 0.9\u2075."
+   }
+  },
+  {
+   "id": "em.probability.draws.no-replacement",
+   "name": "probability of specified items drawn without replacement",
+   "subject": "Engineering Mathematics",
+   "seen": 5,
+   "example": {
+    "question": "A box holds 6 steel and 4 brass washers. Three washers are drawn at random without replacement. Find the probability that exactly two of them are steel.",
+    "answer": "0.5",
+    "how": "There are C(6, 2) \u00d7 C(4, 1) = 60 favourable draws out of C(10, 3) = 120."
+   }
+  },
+  {
+   "id": "em.vector.divcurl.divergence",
+   "name": "divergence of a given vector field",
+   "subject": "Engineering Mathematics",
+   "seen": 5,
+   "example": {
+    "question": "Find the divergence of F = x\u00b2y i + yz\u00b2 j \u2212 3xz k at the point (1, 2, 1).",
+    "answer": "2",
+    "how": "The divergence is 2xy + z\u00b2 \u2212 3x = 4 + 1 \u2212 3."
+   }
+  },
+  {
+   "id": "fm.kinematics.continuity.constants",
+   "name": "condition on velocity field coefficients for incompressible flow",
+   "subject": "Fluid Mechanics",
+   "seen": 4,
+   "example": {
+    "question": "The velocity field V = (ax + 3y \u2212 z) i + (2x \u2212 5y) j + (x + 2z) k describes an incompressible flow. Find the constant a.",
+    "answer": "3",
+    "how": "The divergence must be zero: a \u2212 5 + 2 = 0."
+   }
+  },
+  {
+   "id": "som.bending.stress.max",
+   "name": "bending stress in transversely loaded beam",
+   "subject": "Mechanics of Materials",
+   "seen": 4,
+   "example": {
+    "question": "A simply supported beam of 3 m span carries a central point load of 8 kN. Its rectangular section is 60 mm wide and 120 mm deep. Neglecting the beam's own weight, find the maximum bending stress in MPa.",
+    "answer": "41.67 MPa",
+    "how": "The maximum moment is 8 \u00d7 3/4 = 6 kN\u00b7m. The section modulus is 60 \u00d7 120\u00b2/6 = 144 000 mm\u00b3."
+   }
+  },
+  {
+   "id": "app.power.rankine.consumption",
+   "name": "specific steam consumption of rankine cycle",
+   "subject": "Power, Refrigeration and Turbomachinery",
+   "seen": 4,
+   "example": {
+    "question": "In a Rankine cycle, steam enters the turbine with an enthalpy of 3300 kJ/kg and leaves with 2250 kJ/kg. The pump work is 5 kJ/kg. Find the specific steam consumption in kg/kWh.",
+    "answer": "3.445 kg/kWh",
+    "how": "The net work is 3300 \u2212 2250 \u2212 5 = 1045 kJ/kg. One kWh is 3600 kJ."
+   }
+  },
+  {
+   "id": "ht.transient.lumped.time",
+   "name": "lumped cooling time of a solid body",
+   "subject": "Heat Transfer",
+   "seen": 4,
+   "example": {
+    "question": "A steel ball of diameter 12 mm at 430 \u00b0C is cooled in air at 30 \u00b0C with a heat transfer coefficient of 50 W/m\u00b2\u00b7K. The density is 7800 kg/m\u00b3 and the specific heat is 460 J/kg\u00b7K. Treating the ball as a lumped system, find the time in seconds to cool to 130 \u00b0C.",
+    "answer": "199 s",
+    "how": "The time constant is \u03c1cD/(6h) = 143.5 s. Multiply by ln((430 \u2212 30)/(130 \u2212 30)) = ln 4."
+   }
+  },
+  {
+   "id": "mach.cutting.economy.breakeven",
+   "name": "cutting speed giving equal life of two tools",
+   "subject": "Machining",
+   "seen": 4,
+   "example": {
+    "question": "Tool A follows VT^0.2 = 100 and tool B follows VT^0.4 = 200, with V in m/min and T in minutes. Find the cutting speed at which both tools have the same life.",
+    "answer": "50 m/min",
+    "how": "Equal speed and life means T^0.2 = 2, so T = 32 minutes. Then V = 100/2."
+   }
+  },
+  {
+   "id": "mech.dynamics.rolling.point-velocity",
+   "name": "velocity of a point on rim of rolling wheel",
+   "subject": "Engineering Mechanics",
+   "seen": 4,
+   "example": {
+    "question": "A wheel of radius 0.4 m rolls without slipping on a level road. Its centre moves at 3 m/s. Find the speed of a point on the rim that is level with the centre.",
+    "answer": "4.243 m/s",
+    "how": "The point has 3 m/s along the road plus 3 m/s of rotation at right angles, so its speed is 3\u221a2."
+   }
+  },
+  {
+   "id": "th.first.boundary.isothermal",
+   "name": "isothermal work of an ideal gas",
+   "subject": "Thermodynamics",
+   "seen": 4,
+   "example": {
+    "question": "Half a kg of air expands reversibly at a constant 350 K from 0.1 m\u00b3 to 0.3 m\u00b3. Taking air as an ideal gas with R = 0.287 kJ/kg\u00b7K, find the work done by the air in kJ.",
+    "answer": "55.18 kJ",
+    "how": "W = mRT ln(V\u2082/V\u2081) = 0.5 \u00d7 0.287 \u00d7 350 \u00d7 ln 3."
+   }
+  },
+  {
+   "id": "tom.dynamics.flywheel.fluctuation",
+   "name": "flywheel inertia from energy and speed fluctuation",
+   "subject": "Theory of Machines",
+   "seen": 4,
+   "example": {
+    "question": "A flywheel runs at a mean speed of 300 rpm. The maximum fluctuation of energy is 2500 J and the coefficient of fluctuation of speed is 0.04. Find its moment of inertia in kg\u00b7m\u00b2.",
+    "answer": "63.33 kg\u00b7m\u00b2",
+    "how": "I = \u0394E/(C \u03c9\u00b2) with \u03c9 = 2\u03c0 \u00d7 300/60 = 31.42 rad/s."
+   }
+  },
+  {
+   "id": "th.first.flow.turbinepower",
+   "name": "turbine power or work from steady flow energy",
+   "subject": "Thermodynamics",
+   "seen": 4,
+   "example": {
+    "question": "Steam flows steadily through a turbine at 4 kg/s. Its enthalpy falls from 3200 to 2500 kJ/kg and its speed rises from 50 to 150 m/s. The turbine loses heat at 20 kW. Neglecting changes in height, find the power output in kW.",
+    "answer": "2740 kW",
+    "how": "4 \u00d7 (700 \u2212 (150\u00b2 \u2212 50\u00b2)/2000) \u2212 20 = 4 \u00d7 690 \u2212 20."
+   }
+  },
+  {
+   "id": "tom.mechanisms.velocity.four-bar",
+   "name": "output link angular speed of four bar linkage",
+   "subject": "Theory of Machines",
+   "seen": 4,
+   "example": {
+    "question": "In a four-bar linkage the input crank is 60 mm long and the output link is 150 mm long. At one instant both are perpendicular to the fixed link and on the same side of it. The crank turns at 10 rad/s. Find the angular speed of the output link at that instant.",
+    "answer": "4 rad/s",
+    "how": "Both moving pins then have parallel velocities, so the coupler only translates and the pin speeds are equal: 10 \u00d7 60/150."
+   }
+  },
+  {
+   "id": "em.calculus.limit.exponential",
+   "name": "limit of indeterminate quotient with exponentials at zero",
+   "subject": "Engineering Mathematics",
+   "seen": 4,
+   "example": {
+    "question": "Find the limit of (e^(3x) \u2212 1 \u2212 3x) / x\u00b2 as x tends to 0.",
+    "answer": "4.5",
+    "how": "The first remaining term of the series is (3x)\u00b2/2."
+   }
+  },
+  {
+   "id": "em.complex.analytic.constants",
+   "name": "constants making a complex function analytic",
+   "subject": "Engineering Mathematics",
+   "seen": 4,
+   "example": {
+    "question": "The function f(z) = (ax\u00b2 \u2212 3y\u00b2) + i bxy, with z = x + iy and a and b real constants, is analytic everywhere. Find a + b.",
+    "answer": "9",
+    "how": "The Cauchy-Riemann equations give 2a = b and b = 6, so a = 3."
+   }
+  },
+  {
+   "id": "em.numerical.integration.simpson",
+   "name": "simpson rule value of integral of given function",
+   "subject": "Engineering Mathematics",
+   "seen": 4,
+   "example": {
+    "question": "Estimate the integral of 1/(1 + x) from x = 0 to x = 2 by Simpson's 1/3 rule with four equal intervals.",
+    "answer": "1.1",
+    "how": "(0.5/3) \u00d7 (1 + 4 \u00d7 (0.6667 + 0.4) + 2 \u00d7 0.5 + 0.3333)."
+   }
+  },
+  {
+   "id": "em.numerical.root.newton",
+   "name": "newton raphson iterate after one or two steps",
+   "subject": "Engineering Mathematics",
+   "seen": 4,
+   "example": {
+    "question": "The Newton-Raphson method is used to solve x\u00b3 + x \u2212 12 = 0, starting from x = 2. Find the value after one iteration.",
+    "answer": "2.154",
+    "how": "2 \u2212 f(2)/f\u2032(2) = 2 + 2/13."
+   }
+  },
+  {
+   "id": "em.ode.first.linear",
+   "name": "solve linear first order equation with a condition",
+   "subject": "Engineering Mathematics",
+   "seen": 4,
+   "example": {
+    "question": "The function y(x) satisfies dy/dx + 2y = 4 with y(0) = 5. Find y(1).",
+    "answer": "2.406",
+    "how": "The solution is y = 2 + 3e^(\u22122x)."
+   }
+  },
+  {
+   "id": "em.ode.laplace.inverse-fractions",
+   "name": "inverse laplace transform by partial fractions",
+   "subject": "Engineering Mathematics",
+   "seen": 4,
+   "example": {
+    "question": "The Laplace transform of f(t) is (5s + 7) / ((s + 1)(s + 2)). Find f(t) for t \u2265 0.",
+    "answer": "2e^(\u2212t) + 3e^(\u22122t)",
+    "how": "Partial fractions give 2/(s + 1) + 3/(s + 2)."
+   }
+  },
+  {
+   "id": "em.ode.second.euler",
+   "name": "solve an euler cauchy equation",
+   "subject": "Engineering Mathematics",
+   "seen": 4,
+   "example": {
+    "question": "The function y(x) satisfies x\u00b2y\u2033 + 2xy\u2032 \u2212 6y = 0 for x > 0. It stays finite as x tends to 0, and y(1) = 3. Find y(2).",
+    "answer": "12",
+    "how": "Trying y = x^m gives m = 2 or \u22123. Only x\u00b2 stays finite, so y = 3x\u00b2."
+   }
+  },
+  {
+   "id": "em.probability.binomial.at-least-k",
+   "name": "probability of at least several successes in repeated trials",
+   "subject": "Engineering Mathematics",
+   "seen": 4,
+   "example": {
+    "question": "A machine stops on any day with probability 0.2, independently of other days. Find the probability that it stops on at least 2 of 6 days.",
+    "answer": "0.3446",
+    "how": "1 \u2212 0.8\u2076 \u2212 6 \u00d7 0.2 \u00d7 0.8\u2075."
+   }
+  },
+  {
+   "id": "em.vector.gradient.directional",
+   "name": "directional derivative of scalar field at a point",
+   "subject": "Engineering Mathematics",
+   "seen": 4,
+   "example": {
+    "question": "Find the directional derivative of \u03c6 = x\u00b2y + z\u00b2 at the point (1, 2, 1) in the direction of i + 2j + 2k.",
+    "answer": "3.333 (that is, 10/3)",
+    "how": "The gradient at the point is 4i + j + 2k. Its dot product with (i + 2j + 2k)/3 is 10/3."
+   }
+  },
+  {
+   "id": "cam.cnc.codes.match",
+   "name": "match program codes with functions",
+   "subject": "Computer Aided Manufacturing and Automation",
+   "seen": 3,
+   "example": {
+    "question": "Match the CNC codes with their functions. Codes: P. G02, Q. G04, R. M03, S. M05. Functions: 1. dwell, 2. spindle stop, 3. clockwise circular interpolation, 4. spindle on, clockwise.",
+    "answer": "P-3, Q-1, R-4, S-2",
+    "how": "G codes prepare a motion or a pause. M codes switch machine functions such as the spindle."
+   }
+  },
+  {
+   "id": "mat.properties.strain.compression",
+   "name": "true strain of compressed cylinder from height change",
+   "subject": "Engineering Materials",
+   "seen": 3,
+   "example": {
+    "question": "A solid cylinder is compressed uniformly from a height of 50 mm to 30 mm. Find the true strain along its axis, taking compression as negative.",
+    "answer": "-0.511",
+    "how": "ln(30/50). It is negative because the height falls."
+   }
+  },
+  {
+   "id": "met.limits.fit.type",
+   "name": "fit type from hole and shaft limits",
+   "subject": "Metrology and Inspection",
+   "seen": 3,
+   "example": {
+    "question": "A hole is 40 mm with limits +0.025 and 0.000 mm, and its shaft is 40 mm with limits +0.042 and +0.026 mm. The fit is: (A) clearance, (B) transition, (C) interference. Also find the maximum interference.",
+    "answer": "(C) interference, at most 0.042 mm",
+    "how": "The smallest shaft, 40.026 mm, is larger than the largest hole, 40.025 mm. The largest shaft in the smallest hole gives 0.042 mm."
+   }
+  },
+  {
+   "id": "cam.cnc.drive.interpolator",
+   "name": "function of cnc interpolator",
+   "subject": "Computer Aided Manufacturing and Automation",
+   "seen": 3,
+   "example": {
+    "question": "The interpolator in a CNC system: (A) stores the part program, (B) generates the intermediate reference positions that coordinate the axes along the path, (C) measures the actual table position, (D) selects the cutting tool.",
+    "answer": "(B) generates the intermediate reference positions that coordinate the axes along the path",
+    "how": "The program gives only the end points and the kind of path. The interpolator fills in the steps between them for each axis."
+   }
+  },
+  {
+   "id": "fm.boundary.layer.thickness",
+   "name": "laminar layer thickness after changing distance or speed",
+   "subject": "Fluid Mechanics",
+   "seen": 3,
+   "example": {
+    "question": "The laminar boundary layer on a flat plate is 3 mm thick at 0.5 m from the leading edge. The free stream speed stays the same and the flow stays laminar. Find the thickness at 2 m from the leading edge.",
+    "answer": "6 mm",
+    "how": "Laminar thickness grows as \u221ax, so it is 3 \u00d7 \u221a(2/0.5)."
+   }
+  },
+  {
+   "id": "mat.structure.crystal.name",
+   "name": "crystal structure of a named metal or phase",
+   "subject": "Engineering Materials",
+   "seen": 3,
+   "example": {
+    "question": "Which of these metals has a hexagonal close-packed structure at room temperature? (A) copper, (B) aluminium, (C) magnesium, (D) iron",
+    "answer": "(C) magnesium",
+    "how": "Copper and aluminium are face-centred cubic, and iron at room temperature is body-centred cubic."
+   }
+  },
+  {
+   "id": "md.elements.spring.scaling",
+   "name": "spring stiffness change with wire or coil diameter",
+   "subject": "Machine Design",
+   "seen": 3,
+   "example": {
+    "question": "A close-coiled helical spring has a stiffness of 20 N/mm. A second spring of the same material and number of active coils has a wire diameter and a mean coil diameter that are both 1.5 times as large. Find its stiffness in N/mm.",
+    "answer": "30 N/mm",
+    "how": "Stiffness varies as d\u2074/D\u00b3, so it changes by 1.5\u2074/1.5\u00b3 = 1.5."
+   }
+  },
+  {
+   "id": "mfg.casting.defects.match",
+   "name": "match casting defects with causes",
+   "subject": "Casting, Forming and Joining",
+   "seen": 3,
+   "example": {
+    "question": "Match the casting defects with their causes. Defects: P. cold shut, Q. misrun, R. blowhole, S. mould shift. Causes: 1. trapped gas, 2. misaligned mould halves, 3. two metal streams meet but are too cold to fuse, 4. the metal freezes before it fills the cavity.",
+    "answer": "P-3, Q-4, R-1, S-2",
+    "how": "Cold shuts and misruns both come from metal that is too cold, but only a cold shut has two streams that meet."
+   }
+  },
+  {
+   "id": "som.columns.euler.pinned",
+   "name": "euler buckling load of a pinned column",
+   "subject": "Mechanics of Materials",
+   "seen": 3,
+   "example": {
+    "question": "A solid steel rod 30 mm in diameter and 2 m long is pinned at both ends. Taking E = 200 GPa, find its Euler buckling load in kN.",
+    "answer": "19.62 kN",
+    "how": "I = \u03c0 \u00d7 30\u2074/64 = 39 761 mm\u2074 and P = \u03c0\u00b2EI/L\u00b2."
+   }
+  },
+  {
+   "id": "vib.free.rod.massless",
+   "name": "natural frequency of hinged massless rod with mass and spring",
+   "subject": "Vibrations and Control",
+   "seen": 3,
+   "example": {
+    "question": "A massless rigid rod 0.6 m long is hinged at one end and carries a 2 kg point mass at the other. It is held horizontal in equilibrium by a vertical spring of stiffness 1800 N/m attached 0.2 m from the hinge. Find the natural frequency of small oscillations in rad/s.",
+    "answer": "10 rad/s",
+    "how": "The spring's stiffness about the hinge is 1800 \u00d7 0.2\u00b2 = 72 N\u00b7m/rad and the inertia is 2 \u00d7 0.6\u00b2 = 0.72 kg\u00b7m\u00b2. The frequency is \u221a(72/0.72)."
+   }
+  }
+ ],
+ "notes": [
+  "Strong bets: in the one-time test on the 2023-2026 papers 77% came true. Random picks of the same size, from the same subjects, would give 67%. That did not pass the 80% goal set beforehand.",
+  "Predicted questions: in the same test 3.2 of the 50 appeared per paper, against 0.7 for 50 random old questions. Most of this list will not appear.",
+  "The practice questions were newly written by Claude to show each kind. Their numbers and wording are not a prediction.",
+  "About 66% of a paper's questions were of a kind not seen in earlier papers. No list made from old papers can name those.",
+  "Use this to decide what to practise first, not to skip a topic."
+ ],
+ "sealed": "2026-12-26",
+ "commit": "77979074180c876039e8ec542ddbf7e79435e35b"
+}
