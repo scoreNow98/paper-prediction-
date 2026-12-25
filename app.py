@@ -47,8 +47,8 @@ def likely_questions(exam: str, year: int, root: Path) -> dict | None:
         return None
     sealed = root / f"forecasts/{exam}-{year}-likely.json"
     try:
-        return verify_seal(sealed) if sealed.exists() else likely.build(exam, year, root)
-    except ValueError as e:
+        return verify_seal(sealed) if sealed.with_suffix(".json.sha256").exists() or sealed.exists() else likely.build(exam, year, root)
+    except (ValueError, SystemExit, OSError) as e:
         return {"error": str(e)}
 
 

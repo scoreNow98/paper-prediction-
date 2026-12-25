@@ -93,6 +93,17 @@ class Page(unittest.TestCase):
         seal({**likely.build("KINDS", 2027, self.root), "notes": ["sealed list"]}, self.root / "forecasts/KINDS-2027-likely.json")
         self.assertEqual(json.loads(self.get("/api/forecast?exam=KINDS&year=2027")[1])["likely"]["notes"], ["sealed list"])
 
+    def test_a_damaged_sealed_list_does_not_hide_the_marks(self):
+        make_types(self.root, exam="KINDS")
+        path = self.root / "forecasts/KINDS-2027-likely.json"
+        seal(likely.build("KINDS", 2027, self.root), path)
+        text = path.read_text()
+        for damage in (lambda: path.write_text(text + " "), path.unlink):
+            damage()
+            status, body = self.get("/api/forecast?exam=KINDS&year=2027")
+            self.assertEqual(status, 200)
+            self.assertIn("error", json.loads(body)["likely"])
+
     def test_bad_requests_get_a_plain_reason(self):
         for path in ("/api/forecast?exam=TOP&year=2024", "/api/forecast?exam=TOP&year=soon", "/api/forecast?exam=../TOP&year=2020",
                      "/api/forecast", "/api/compare?exam=TOP&year=2027", "/api/compare?exam=TOP&year=2024"):

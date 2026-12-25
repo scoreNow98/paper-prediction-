@@ -109,6 +109,8 @@ def score(exam: str, year: str, root: Path = ROOT) -> int:
     print("Marks misplaced out of 100 (lower is better)")
     sealed = {}
     for path in sorted((root / "forecasts").glob(f"{exam}-{year}*.json")):
+        if path.stem.endswith("-likely"):  # question types, scored by likely.py
+            continue
         try:
             forecast = verify_seal(path)
             problems = check_forecast(forecast, load_topics(exam, root / "data"))

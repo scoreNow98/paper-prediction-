@@ -18,9 +18,9 @@ TYPES = ["a.one.x", "a.one.y", "a.two.x", "b.one.x"]
 BY_TOPIC = {"a.one": ("a.one.x", "a.one.y"), "a.two": ("a.two.x",) * 2, "b.one": ("b.one.x",) * 2}
 
 
-def make_types(root: Path, exam="FIXTURE") -> None:
+def make_types(root: Path, exam="FIXTURE", years=range(2007, 2027)) -> None:
     """Odd years ask a.one.x, even years a.one.y; one b.one question a paper has no type."""
-    make_exam(root / "data", exam=exam)
+    make_exam(root / "data", years, exam=exam)
     base = root / "data" / exam
     (base / "types.json").write_text(json.dumps({"types": [{"id": t, "name": f"Name {t}", "definition": ""} for t in TYPES]}))
     for pid in json.loads((base / "papers.json").read_text()):
@@ -204,9 +204,50 @@ class OnDisk(unittest.TestCase):
         notes = " ".join(likely.build("FIXTURE", 2020, self.root)["notes"])
         self.assertIn("not to skip", notes)
 
-    def test_failed_method_is_said(self):
-        run_type_check("FIXTURE", self.root)
-        self.assertIn("did not pass", likely.render(likely.build("FIXTURE", 2027, self.root)))
+    def test_untested_method_is_not_called_passed(self):
+        out = likely.build("FIXTURE", 2027, self.root)
+        self.assertEqual(out["status"], "not tested yet")
+        self.assertIn("hasn't been run", " ".join(out["notes"]))
+
+    def finished(self, mine, practice_passed=True):
+        """A made-up fair test result, with the tested method scoring `mine`."""
+        passed = practice_passed and mine <= 200
+        out = {"practice": {"method": "learned", "passed": practice_passed}, "passed": passed, "method": "learned" if passed else "how_often",
+               "locked": {"mine": mine, "how_often": 200, "topic_only": 190, "same_for_all": 185}}
+        path = self.root / "log/FIXTURE/type_final_check.json"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(out))
+
+    def test_a_failed_fair_test_shows_the_tested_methods_own_score(self):
+        self.finished(mine=625)
+        for year in (2024, 2027):
+            notes = " ".join(likely.build("FIXTURE", year, self.root)["notes"])
+            self.assertIn("625", notes)
+            self.assertIn("did not pass", notes)
+
+    def test_passing_does_not_hide_a_simple_guess_that_did_as_well(self):
+        self.finished(mine=188)
+        notes = " ".join(likely.build("FIXTURE", 2027, self.root)["notes"])
+        self.assertIn("did not beat the same chance for every type", notes)
+        self.finished(mine=180)
+        self.assertIn("beat all three", " ".join(likely.build("FIXTURE", 2027, self.root)["notes"]))
+
+    def test_a_sealed_list_can_be_scored_once_the_paper_is_added(self):
+        self.finished(mine=180)
+        sealed = likely.build("FIXTURE", 2027, self.root)
+        make_types(self.root, years=range(2007, 2028))
+        self.assertEqual(likely.compare(sealed, self.root)["sets"], 1)
+        self.assertEqual(set(likely.score(sealed, self.root)), {"this list", "how_often", "topic_only", "same_for_all"})
+        self.assertEqual(likely.build("FIXTURE", 2028, self.root)["years_used"], [2007, 2027])
+
+    def test_loose_audit_marks_and_repeated_rows_are_caught(self):
+        rows = [(r["q"], "none", "no") for r in types.read_rows(self.folder / "audit.csv")]
+        write(self.folder / "audit.csv", ("q", "type", "accepted"), rows)
+        self.assertIn("audit", " ".join(check_types("FIXTURE", self.root / "data")))
+        make_types(self.root)
+        with (self.folder / "final.csv").open("a") as f:
+            f.write("1,none\n")
+        self.assertIn("repeats", " ".join(check_types("FIXTURE", self.root / "data")))
 
 
 if __name__ == "__main__":

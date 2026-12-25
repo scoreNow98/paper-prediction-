@@ -2,6 +2,7 @@
 import csv
 import json
 import random
+import subprocess
 import sys
 from datetime import date
 from math import lgamma
@@ -42,6 +43,12 @@ def majority(folder: Path) -> tuple[dict[str, str], list[str]]:
     return settled, split
 
 
+def overruled(folder: Path) -> list[str]:
+    """Questions where the referee went against two readers who agreed."""
+    first, second, referee = (_labels(folder / f"{n}.csv") for n in ("pass1", "pass2", "referee"))
+    return [q for q, kind in referee.items() if first[q] == second[q] != kind]
+
+
 def merge_types(folder: Path) -> list[str]:
     settled, split = majority(folder)
     if not split:
@@ -68,6 +75,9 @@ def check_types_folder(folder: Path, known: set[str]) -> list[str]:
     sheet = {r["q"]: r["topic"] for r in read_rows(folder / "sheet.csv")}
     core = {r["q"]: r["topic"] for r in read_rows(folder.parent.parent / "labels" / folder.name / "final.csv") if r["topic"] != "ga"}
     final, problems = _labels(folder / "final.csv"), []
+    for name in ("sheet", "pass1", "pass2", "final", "audit"):
+        if len(rows := read_rows(folder / f"{name}.csv")) != len({r["q"] for r in rows}):
+            problems.append(f"{name}.csv repeats a question")
     if sheet != core:
         problems.append("the sheet differs from the settled topics")
     if not final.keys() == sheet.keys() == _labels(folder / "pass1.csv").keys() == _labels(folder / "pass2.csv").keys():
@@ -83,7 +93,7 @@ def check_types_folder(folder: Path, known: set[str]) -> list[str]:
         problems.append(f"passes agree on {agreement(folder):.1%}, need {MIN_AGREEMENT:.0%}")
     audit = {r["q"]: r for r in read_rows(folder / "audit.csv")}
     for q in audit_questions(folder):
-        if q not in audit or (audit[q]["type"] != final.get(q) and not audit[q].get("accepted")):
+        if q not in audit or (audit[q]["type"] != final.get(q) and not (audit[q].get("accepted") or "").startswith("referee: ")):
             problems.append(f"Q{q} failed its audit or was not audited")
     return problems
 
@@ -102,7 +112,7 @@ def load_seen(exam: str, last: int = LAST_PRACTICE_YEAR, root: Path = DATA, firs
     ids, seen = [t["id"] for t in load_types(exam, root)], {}
     for pid in _papers(exam, root):
         year = int(pid.split("-")[0])
-        if first <= year <= min(last, LAST_LOCKED_YEAR):
+        if first <= year <= last:
             folder = root / exam / "types" / pid
             if problems := check_types_folder(folder, set(ids)):
                 raise ValueError(f"{pid}: {'; '.join(problems)}")
@@ -313,7 +323,8 @@ def run_type_check(exam: str, root: Path = ROOT) -> dict:
     by_year = {name: {r[0]: r[2] for r in run} for name, run in runs.items()}
     mean = {name: float(np.mean(list(years.values()))) for name, years in by_year.items()}
     good = before["passed"] and mean["mine"] <= mean["how_often"]
-    out = {"exam": exam, "date": str(date.today()), "practice": before, "locked": mean, "by_year": by_year,
+    commit = subprocess.run(["git", "-C", str(root), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+    out = {"exam": exam, "date": str(date.today()), "commit": commit, "practice": before, "locked": mean, "by_year": by_year,
            "locked_record": {k: track_record(runs[k], seen) for k in ("mine", "how_often")}, "passed": good,
            "method": before["method"] if good else "how_often"}
     path.parent.mkdir(parents=True, exist_ok=True)

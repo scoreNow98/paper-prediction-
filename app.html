@@ -62,6 +62,7 @@ li { margin-bottom: 6px; max-width: 68ch; }
   .legend { display: none; }
   main { padding: 20px 12px 48px; }
   section { padding: 14px 8px; }
+  th, td { padding: 7px 4px; }
   section > p, section > ul, section > h3, section > h4 { margin-left: 8px; }
 }
 </style>
@@ -102,8 +103,9 @@ li { margin-bottom: 6px; max-width: 68ch; }
 
     <section id="likely" hidden>
       <h3 id="kindsTitle">Likeliest question types</h3>
+      <p id="kindsBasis" class="muted"></p>
       <p id="kindsSummary"></p>
-      <table id="kindsTable"><thead><tr><th scope="col">Question type</th><th scope="col">Chance</th><th scope="col">Seen before</th><th scope="col" class="realOnly">In the real paper</th></tr></thead><tbody id="kinds"></tbody></table>
+      <table id="kindsTable"><thead><tr><th scope="col">Question type</th><th scope="col">Chance</th><th scope="col">Seen before</th><th scope="col" class="realOnly">Real</th></tr></thead><tbody id="kinds"></tbody></table>
       <div class="actions"><button id="moreKinds" type="button">Show all question types</button></div>
       <h4>About these chances</h4>
       <ul id="kindsNotes"></ul>
@@ -141,7 +143,7 @@ function years() {
 function draw() {
   const f = shown, past = f.status === "replay";
   $("title").textContent = `GATE ${f.exam_name} ${f.year}`;
-  $("basis").textContent = `Predicted from the ${[...new Set(f.years_used)].join("–")} papers` +
+  $("basis").textContent = `Marks predicted from the ${[...new Set(f.years_used)].join("–")} papers` +
     (past ? `. The ${f.year} paper was not used.` : f.sealed ? `. Sealed on ${f.sealed}, so it can't be changed.` : ".");
   $("compare").hidden = !f.can_compare || !!real;
   $("verdict").hidden = !real;
@@ -205,7 +207,7 @@ function drawKinds(k, seen) {
   $("kindsTable").hidden = $("moreKinds").hidden = !ready;
   if (!ready) {
     $("kindsSummary").textContent = `Not available for this year yet: ${k.error}.`;
-    $("kinds").replaceChildren(); $("kindsNotes").replaceChildren(); $("kindsNotes").previousElementSibling.hidden = true;
+    $("kindsBasis").textContent = ""; $("kinds").replaceChildren(); $("kindsNotes").replaceChildren(); $("kindsNotes").previousElementSibling.hidden = true;
     return;
   }
   $("kindsNotes").previousElementSibling.hidden = false;
@@ -215,9 +217,10 @@ function drawKinds(k, seen) {
   const per = seen?.sets > 1 ? " per paper, on average" : "";
   $("kindsSummary").textContent = seen ? `${one(seen.hits)} of the ${seen.shown} likeliest types appeared${per}. The chances said to expect ${one(seen.expected)}, and ${seen.shown} types picked at random would give ${one(seen.by_chance)}.`
     : "The chance that the paper has at least one question of each type.";
+  $("kindsBasis").textContent = `Made from the ${[...new Set(k.years_used)].join("–")} papers. ` + (k.sealed ? `Sealed on ${k.sealed}, so it can't be changed.` : k.status === "replay" ? "" : "Not sealed yet, so it can still change.");
   $("kinds").replaceChildren(...(allKinds ? kinds : kinds.slice(0, 30)).map(t => {
     const tr = el("tr"); tr.append(head(t.name), strong(`${Math.round(100 * t.chance)}%`), el("td", `${t.seen} of ${k.papers_used}`));
-    if (seen) { const n = Math.round(seen.appeared[t.id] * seen.sets); tr.append(seen.sets > 1 ? strong(n ? `${n} of ${seen.sets} papers` : "No") : strong(n ? "Yes" : "No")); }
+    if (seen) { const n = Math.round(seen.appeared[t.id] * seen.sets); tr.append(seen.sets > 1 ? strong(n ? `${n} of ${seen.sets}` : "No") : strong(n ? "Yes" : "No")); }
     return tr;
   }));
   $("kindsNotes").replaceChildren(...k.notes.map(n => el("li", n)));
