@@ -11,7 +11,7 @@ import numpy as np
 import likely
 from gate import types
 from gate.rules import run_final_check
-from gate.types import brier, check_types, how_often, load_seen, merge_types, passes, run_type_check, same_for_all, shrunk, topic_only, try_type_idea, walk
+from gate.types import brier, check_types, how_often, load_seen, merge_types, passes, run_type_check, same_for_all, shrunk, sized, topic_only, try_type_idea, walk
 from tests.fixtures import make_exam, write
 
 TYPES = ["a.one.x", "a.one.y", "a.two.x", "b.one.x"]
@@ -58,6 +58,15 @@ class Scores(unittest.TestCase):
         past = {2007: np.array([[1, 0, 1, 1], [1, 0, 0, 1], [1, 1, 0, 1]])}
         p, count, topic = shrunk(past, ids), how_often(past, ids), topic_only(past, ids)
         self.assertTrue(((p >= np.minimum(count, topic) - 0.13) & (p <= np.maximum(count, topic) + 0.13)).all())
+
+    def test_sized_discounts_longer_papers(self):
+        ids = [f"a.one.{n}" for n in range(10)]
+        long, short = np.array([[1] * 8 + [0] * 2]), np.array([[1] * 2 + [0] * 8, [0] * 6 + [1] * 4])
+        past = {2007: long, 2008: long, 2009: short}
+        self.assertAlmostEqual(sized(past, ids).mean(), 0.3, delta=0.04)
+        self.assertGreater(shrunk(past, ids).mean(), 0.5)
+        same = {2007: short, 2008: short}
+        np.testing.assert_allclose(sized(same, ids).mean(), shrunk(same, ids).mean(), atol=0.02)
 
     def test_brier_averages_types_and_papers(self):
         self.assertAlmostEqual(brier(np.array([0.5, 0.0]), np.array([[1, 0], [1, 1]])), 1000 * (0.25 + 0 + 0.25 + 1) / 4)

@@ -147,7 +147,23 @@ def shrunk(past: dict, ids: list[str]) -> np.ndarray:
     return (papers.sum(axis=0) + s * centre) / (len(papers) + s)
 
 
-IDEAS = {"shrunk": shrunk}
+def _sizes(past: dict) -> np.ndarray:
+    """How many different types each paper asked, against the latest year's papers."""
+    counts = [papers.sum(axis=1) for papers in past.values()]
+    return np.concatenate(counts) / counts[-1].mean()
+
+
+def sized(past: dict, ids: list[str]) -> np.ndarray:
+    """Like shrunk, but a paper with more questions counts as more than one paper."""
+    hits, topics = np.vstack(list(past.values())).sum(axis=0), np.array([topic_of(t) for t in ids])
+    papers = max(_sizes(past).sum(), hits.max() + 0.5)
+    rate = (hits + 0.5) / (papers + 1)
+    centre = np.array([rate[topics == t].mean() for t in topics])
+    s = _strength(hits, papers, centre)
+    return (hits + s * centre) / (papers + s)
+
+
+IDEAS = {"shrunk": shrunk, "sized": sized}
 
 
 def method(name: str):
