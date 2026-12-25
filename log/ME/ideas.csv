@@ -1,0 +1,6 @@
+n,date,failed_year,cause,idea,mean_before,mean_after,wins,years,kept
+1,2026-12-25,2012,Single-paper years are luck; topics drew far more or less than the few earlier papers suggested,equal_start,38.622,38.505,8,15,no
+2,2026-12-25,2018,Years with one paper counted as much as the four papers of 2014; their luck lingered,by_paper,38.622,38.443,11,15,no
+3,2026-12-25,2011,Topics inside a subject swap places from paper to paper while the subject holds steady,subject_start,38.622,38.506,9,15,no
+4,2026-12-25,2012,Averages smear marks over topics that rarely appear; the lowest expected miss sits near the middle value,typical,38.622,38.465,9,15,no
+5,2026-12-25,2018,Paper counts and topic swaps and dropped topics each cost a little; alone each fix was too small,pooled,38.622,38.418,12,15,no

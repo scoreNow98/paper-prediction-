@@ -136,6 +136,7 @@ class History:
     years: tuple[int, ...]
     shares: np.ndarray
     names: tuple[str, ...] = ()  # what each column is
+    sets: tuple[int, ...] = ()  # how many papers each year had
 
 
 def load_years(exam: str, level: str, first: int, last: int, root: Path = DATA) -> tuple[list[str], dict[int, list[np.ndarray]]]:

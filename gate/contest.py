@@ -46,7 +46,7 @@ def _forecast(year: int, past: dict[int, list[np.ndarray]], predictors: dict, re
     """Blend for one year, built only from the years before it."""
     shares = np.array([np.mean(papers, axis=0) for papers in past.values()])
     shares.flags.writeable = False
-    h = History(tuple(past), shares, names)
+    h = History(tuple(past), shares, names, tuple(len(p) for p in past.values()))
     each = {name: predict(h) for name, predict in predictors.items()}
     for name, f in each.items():
         if not np.isclose(f.sum(), 100) or (f < 0).any():

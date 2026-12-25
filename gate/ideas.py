@@ -29,4 +29,36 @@ def steady(h: History) -> np.ndarray:
     return _drop_ghosts(equal_start(h), h)
 
 
-IDEAS: dict = {"equal_start": equal_start, "no_ghosts": no_ghosts, "steady": steady}
+def by_paper(h: History) -> np.ndarray:
+    """Average over papers, not years: a year with four papers says more than a year with one."""
+    return np.average(h.shares, axis=0, weights=h.sets or None)
+
+
+def _spread(mean: np.ndarray, h: History) -> np.ndarray:
+    """Each subject's marks split equally over its topics."""
+    subjects = np.array([n.split(".")[0] for n in h.names])
+    return np.array([mean[subjects == s].mean() for s in subjects])
+
+
+def subject_start(h: History) -> np.ndarray:
+    """Average plus one imaginary year that splits each subject's average marks equally over its topics."""
+    return (h.shares.sum(axis=0) + _spread(h.shares.mean(axis=0), h)) / (len(h.years) + 1)
+
+
+def typical(h: History) -> np.ndarray:
+    """The same rank for every topic, set so they add up to 100: near the middle value, so one-off topics count for nothing."""
+    low, high = 0.0, 1.0
+    for _ in range(50):
+        rank = (low + high) / 2
+        low, high = (rank, high) if np.quantile(h.shares, rank, axis=0).sum() < 100 else (low, rank)
+    f = np.quantile(h.shares, high, axis=0)
+    return 100 * f / f.sum()
+
+
+def pooled(h: History) -> np.ndarray:
+    """by_paper, subject_start (one imaginary paper) and no_ghosts at once."""
+    mean, papers = by_paper(h), sum(h.sets) or len(h.years)
+    return _drop_ghosts((papers * mean + _spread(mean, h)) / (papers + 1), h)
+
+
+IDEAS: dict = {f.__name__: f for f in (equal_start, no_ghosts, steady, by_paper, subject_start, typical, pooled)}

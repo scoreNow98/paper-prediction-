@@ -8,7 +8,7 @@ from unittest.mock import patch
 import numpy as np
 
 from gate import rules
-from gate.contest import BASE, YearResult, average
+from gate.contest import BASE, YearResult, average, recent
 from gate.data import read_rows
 from gate.rules import beats, choose_method, current_predictors, may_try_idea, min_wins, run_final_check, stage1, try_idea
 from tests.fixtures import make_exam
@@ -128,6 +128,13 @@ class OnDisk(unittest.TestCase):
         with patch.dict(rules.IDEAS, {"copy": lambda h: average(h)}), self.assertRaisesRegex(SystemExit, "same forecasts as average"):
             try_idea("FIXTURE", "copy", 2012, "none", self.root, date(2027, 1, 1))
         self.assertFalse((self.root / "log/FIXTURE/ideas.csv").exists())
+
+    def test_near_copy_that_only_adds_influence_to_its_twin_is_not_kept(self):
+        near = lambda h: 0.95 * average(h) + 0.05 * recent(h)  # a little worse than average, better than the blend
+        with patch.dict(rules.IDEAS, {"near": near}):
+            self.assertFalse(try_idea("FIXTURE", "near", 2012, "none", self.root, date(2027, 1, 1)))
+        row, = read_rows(self.root / "log/FIXTURE/ideas.csv")
+        self.assertGreaterEqual(int(row["wins"]), 11)  # it would have been kept without the twin test
 
     def test_idea_after_deadline_or_after_final_check_is_refused(self):
         with patch.dict(rules.IDEAS, {"x": average}):

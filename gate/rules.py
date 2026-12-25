@@ -101,12 +101,14 @@ def try_idea(exam: str, name: str, failed_year: int, cause: str, root: Path = RO
         sys.exit(f"No more ideas: {refusal}.")
     names, papers = load_papers(exam, judged_by(exam, root), root=root / "data")
     now = current_predictors(exam, root)
-    before, after = (walk_forward(papers, p, tuple(names)) for p in (now, now | {name: IDEAS[name]}))
+    before, after, *doubled = (walk_forward(papers, p, tuple(names)) for p in
+                               (now, now | {name: IDEAS[name]}, *(now | {"twin": other} for other in now.values())))
     for other in now:  # a copy only buys its twin more influence
         if np.allclose([r.losses[name] for r in after], [r.losses[other] for r in after]):
             sys.exit(f"{name} makes the same forecasts as {other}.")
     old, new = [r.loss for r in before], [r.loss for r in after]
-    kept = beats(new, old)
+    # a near-copy can win just by giving its twin more say, so it must also beat counting any predictor twice
+    kept = beats(new, old) and all(beats(new, [r.loss for r in d]) for d in doubled)
     log.parent.mkdir(parents=True, exist_ok=True)
     with log.open("a", newline="") as f:
         out = csv.writer(f)
