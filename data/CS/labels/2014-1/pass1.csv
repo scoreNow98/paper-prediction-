@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,6,1,ga,phrase closest in meaning
+GA2,6,1,ga,word completing a sentence
+GA3,6,1,ga,meaning of an idiom
+GA4,6,1,ga,algebraic identity with reciprocal squares
+GA5,6,1,ga,roots of quadratic in absolute value
+GA6,6,2,ga,inference from passage on mountain gap
+GA7,7,2,ga,assumption behind statement on genetics
+GA8,7,2,ga,group ticket price after discounts
+GA9,7,2,ga,percentage without scooter from survey table
+GA10,7,2,ga,internal planes formed in a tetrahedron
+1,8,1,dm.logic,translate negated universal sentence to predicates
+2,8,1,em.probability,expected shorter piece of broken stick
+3,8,1,algo.graph,graph preserving strongly connected components
+4,8,1,em.linear,number of solutions of linear system
+5,8,1,em.linear,eigenvector dot product for symmetric matrix
+6,9,1,em.calculus,Rolle's theorem on determinant function
+7,9,1,dl.boolean,minimal sum of products form
+8,9,1,dl.numbers,base satisfying a division equation
+9,9,1,coa.instructions,largest immediate operand in instruction word
+10,9,1,pds.c,reading an integer through a pointer
+11,10,1,algo.graph,DFS time with adjacency matrix
+12,10,1,pds.trees,time to count four-node subtrees
+13,10,1,algo.graph,valid topological orderings of a digraph
+14,10,1,algo.sorting,quicksort comparisons on two inputs
+15,10,1,toc.classes,which listed language is regular
+16,11,1,toc.regular,states reachable in NFA on string
+17,11,1,cd.optimization,false claim on data-flow and folding
+18,11,1,other,match software process models to features
+19,12,1,os.files,requests served before one under SSTF
+20,12,1,os.processes,false claim on user and kernel threads
+21,12,1,db.normalization,key from functional dependencies
+22,12,1,db.normalization,foreign key validity and check assertions
+23,13,1,cn.routing,compare link state and distance vector
+24,13,1,cn.security,algorithms producing message digests
+25,13,1,cn.web,order of DNS TCP and HTTP steps
+26,13,2,cn.mac,token loss timeout in token ring
+27,13,2,cn.transport,TCP window recovery time after timeout
+28,13,2,cn.datalink,selective repeat sequence number bits
+29,14,2,db.transactions,identify conflict serializable schedule
+30,14,2,db.normalization,two-attribute normal forms and minimal cover
+31,15,2,os.deadlock,safe requests under Banker's algorithm
+32,15,2,os.scheduling,average turnaround under shortest remaining time
+33,15,2,os.memory,page faults under optimal replacement
+34,15,2,cd.parsing,conflicts in a canonical item set
+35,16,2,toc.decidability,impossible enumerability of language and complement
+36,16,2,toc.regular,regular expressions matching a DFA
+37,16,2,dl.numbers,weighing puzzle solved by binary representation
+38,17,2,algo.complexity,class relations if clique is polynomial
+39,17,2,algo.sorting,comparisons for both minimum and maximum
+40,17,2,algo.hashing,chain lengths after inserting keys
+41,18,2,pds.c,what nested-loop subarray function returns
+42,18,2,algo.complexity,multiplication count in triple loop
+43,18,2,coa.pipeline,six-stage pipeline speedup with stalls
+44,19,2,coa.memory,miss ratio of LRU set-associative cache
+45,19,2,dl.combinational,minimal expression for multiplexer output
+46,19,2,em.calculus,constant from second derivative equation
+47,19,2,em.calculus,intermediate value property of continuous function
+48,19,2,em.probability,dice sum probability numerator
+49,20,2,dm.counting,compositions using ones and twos
+50,20,2,dm.sets,counting functions on set of functions
+51,20,2,dm.graphs,edges in king-move grid graph
+52,20,2,dm.graphs,degree sequence that is not graphic
+53,20,2,dm.logic,formula true when exactly two hold
+54,21,2,db.queries,result of nested SQL grouping query
+55,21,2,coa.performance,clock rate from time and CPI ratios

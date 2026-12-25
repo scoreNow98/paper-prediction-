@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,1,1,ga,choose prepositions for time phrases
+GA2,1,1,ga,fill blank with contrasting word
+GA3,1,1,ga,complete a word analogy
+GA4,1,1,ga,inference from climate passage
+GA5,1,1,ga,cheapest route with toll booths
+GA6,2,2,ga,inference from tax passage
+GA7,2,2,ga,find terms in number pattern
+GA8,2,2,ga,unpainted area of annular ring
+GA9,3,2,ga,angle sum of perpendicular lines
+GA10,3,2,ga,profit percentage from bar chart
+1,3,1,em.calculus,which functions increase on interval
+2,3,1,algo.complexity,solve a root shrinking recurrence
+3,4,1,coa.io,statements on interrupts polling and DMA
+4,4,1,coa.control,order datapath micro operations
+5,5,1,pds.trees,postorder from search tree preorder
+6,5,1,pds.trees,cost of many AVL insertions
+7,5,1,toc.regular,expression for odd count of ones
+8,5,1,toc.classes,closure claims about regular languages
+9,5,1,cd.lexical,claims about compiler phases and runtime
+10,5,1,toc.classes,determinism and LL status of language
+11,6,1,os.memory,compare holes from fit strategies
+12,6,1,os.processes,allowed process state transitions
+13,6,1,db.queries,rows returned by SQL subquery
+14,7,1,db.er,notation for weak entity relationship
+15,7,1,cn.ip,claims about IP router behaviour
+16,7,1,pds.linear,cost of sorted linked list insertion
+17,8,1,em.probability,chance random relation is reflexive
+18,8,1,dm.algebra,largest proper subgroup order
+19,8,1,dl.combinational,select lines for register multiplexer
+20,8,1,dl.combinational,decoder lines for small RAM
+21,8,1,coa.memory,average access time with block fill
+22,8,1,pds.c,output of two dimensional pointer arithmetic
+23,8,1,algo.hashing,second probe under double hashing
+24,8,1,cd.parsing,count reductions in bottom up parse
+25,9,1,cn.web,TCP connections for non persistent page
+26,9,2,toc.decidability,which machine languages are undecidable
+27,9,2,em.linear,true claims on rank and determinant
+28,9,2,dl.boolean,minterms of a gate circuit
+29,10,2,dl.numbers,divide two floating point values
+30,10,2,coa.memory,addresses mapping to same cache set
+31,10,2,algo.graph,recheck spanning tree after new edge
+32,11,2,toc.classes,classify two languages
+33,11,2,cd.translation,which rules are L attributed
+34,11,2,os.sync,purpose of semaphore barrier code
+35,11,2,os.files,false statement on disk service order
+36,12,2,db.normalization,violation allowed by 3NF not BCNF
+37,12,2,db.transactions,find conflict equivalent schedule
+38,12,2,cn.ip,choose CIDR blocks for organisation
+39,13,2,dm.logic,find invalid quantifier equivalence
+40,13,2,algo.graph,reweighting that preserves shortest paths
+41,13,2,pds.trees,cost of range query in tree
+42,13,2,dm.counting,derangements with a repeated letter
+43,14,2,coa.pipeline,speedup with memory and branch stalls
+44,14,2,coa.instructions,maximum opcodes under expanding format
+45,14,2,em.probability,chance random dot product is odd
+46,14,2,pds.c,return value with static variables
+47,14,2,pds.heaps,comparisons to find maximum in min heap
+48,14,2,pds.c,value of binary exponentiation code
+49,15,2,algo.graph,weight of spanning tree on complete graph
+50,15,2,os.scheduling,turnaround difference of two policies
+51,15,2,toc.regular,minimum DFA states for divisibility
+52,15,2,dm.graphs,edge colouring of augmented bipartite graph
+53,15,2,os.memory,access time with TLB and faults
+54,16,2,db.indexing,disk accesses through B plus tree
+55,16,2,cn.transport,congestion window after sixty milliseconds

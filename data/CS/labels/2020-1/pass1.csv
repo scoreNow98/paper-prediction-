@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,1,1,ga,prepositions completing a sentence
+GA2,1,1,ga,phrase completing a contrast sentence
+GA3,1,1,ga,word completing an analogy
+GA4,1,1,ga,inference from passage on glaciers
+GA5,1,1,ga,cheapest route through toll network
+GA6,2,2,ga,inference from passage on tax
+GA7,2,2,ga,sum of missing terms in sequence
+GA8,2,2,ga,unpainted area of annular ring
+GA9,3,2,ga,angles of perpendicular lines with axis
+GA10,3,2,ga,profit percentage from revenue bar chart
+1,3,1,em.calculus,which functions increase on unit interval
+2,3,1,algo.complexity,solve recurrence with root of n
+3,4,1,coa.io,true claims on interrupts polling and DMA
+4,4,1,coa.control,order of datapath steps for addition
+5,5,1,pds.trees,postorder of BST from preorder
+6,5,1,pds.trees,time for many AVL insertions
+7,5,1,toc.regular,expression for odd number of ones
+8,5,1,toc.classes,closure of regular languages under union
+9,5,1,cd.lexical,symbol table and compiler phase claims
+10,5,1,toc.classes,deterministic and LL(k) status of union
+11,6,1,os.memory,hole sizes left by allocation policies
+12,6,1,os.processes,valid process state transitions
+13,6,1,db.queries,rows returned by nested SQL query
+14,7,1,db.er,notation for weak entity relationship
+15,7,1,cn.ip,what an IP router must do
+16,7,1,pds.linear,cost of inserting into sorted linked list
+17,8,1,em.probability,probability that random relation is reflexive
+18,8,1,dm.algebra,largest proper subgroup by Lagrange
+19,8,1,dl.combinational,select lines of register multiplexer
+20,8,1,dl.combinational,decoder size for addressing RAM
+21,8,1,coa.memory,average access time with block transfer
+22,8,1,pds.c,output of 2D array pointer arithmetic
+23,8,1,algo.hashing,first probe address in double hashing
+24,8,1,cd.parsing,reduction count in bottom-up parse
+25,9,1,cn.web,TCP connections under non-persistent HTTP
+26,9,2,toc.decidability,undecidable Turing machine languages
+27,9,2,em.linear,rank and determinant identities
+28,9,2,dl.boolean,minterms of a small gate network
+29,10,2,dl.numbers,dividing two IEEE single precision values
+30,10,2,coa.memory,addresses mapping to same cache set
+31,10,2,algo.graph,checking MST after adding an edge
+32,11,2,toc.classes,regular or context-free status of languages
+33,11,2,cd.translation,which attribute rules are L-attributed
+34,11,2,os.sync,semaphore code acting as barrier
+35,11,2,os.files,service order under SSTF disk scheduling
+36,12,2,db.normalization,dependency in 3NF but not BCNF
+37,12,2,db.transactions,conflict equivalent schedule
+38,12,2,cn.ip,CIDR blocks for an organisation
+39,13,2,dm.logic,predicate equivalence that is not valid
+40,13,2,algo.graph,shortest paths preserved under reweighting
+41,13,2,pds.trees,range reporting time in balanced BST
+42,13,2,dm.counting,derangements with a repeated letter
+43,14,2,coa.pipeline,pipeline speedup with miss and branch stalls
+44,14,2,coa.instructions,opcode count with two instruction formats
+45,14,2,em.probability,probability that random binary sum is odd
+46,14,2,pds.c,recursion with static variables
+47,14,2,pds.heaps,comparisons for maximum in min-heap
+48,14,2,pds.c,value returned by binary exponentiation code
+49,15,2,algo.graph,MST weight with index-difference edges
+50,15,2,os.scheduling,turnaround difference of SJF and RR
+51,15,2,toc.regular,minimum DFA states for divisibility language
+52,15,2,dm.graphs,edge colouring of extended bipartite graph
+53,15,2,os.memory,access time with TLB and page faults
+54,16,2,db.indexing,disk accesses through B+ tree
+55,16,2,cn.transport,congestion window after ten round trips

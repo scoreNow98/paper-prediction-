@@ -1,0 +1,86 @@
+q,page,marks,topic,note
+1,2,1,em.calculus,limit of rational trigonometric expression at infinity
+2,2,1,dm.sets,simplify union of set intersections
+3,2,1,em.linear,parameter giving system a unique solution
+4,2,1,dl.numbers,meaning of all-zero IEEE float word
+5,2,1,dl.boolean,minimise K-map with don't cares
+6,2,1,dl.numbers,radix satisfying a square root equation
+7,2,1,algo.graph,best running time for counting components
+8,3,1,dl.boolean,find missing minterms in gate network
+9,3,1,toc.classes,class of unary prime-length language
+10,3,1,toc.decidability,which language problems are decidable
+11,3,1,cd.parsing,definition of handle in LR parsing
+12,3,1,cd.optimization,reason for optimising at intermediate level
+13,3,1,toc.decidability,language and complement both recursively enumerable
+14,4,1,cn.transport,data size application may give TCP
+15,4,1,db.queries,equivalent tuple calculus expressions
+16,4,1,db.indexing,field type used by clustering index
+17,4,1,cn.transport,socket call that triggers SYN
+18,4,1,pds.c,evaluate nested conditional operator expression
+19,4,1,algo.graph,valid BFS visiting order
+20,4,1,os.files,Unix block allocation for huge files
+21,5,2,em.numerical,subintervals for trapezoidal rule error bound
+22,5,2,em.numerical,what a Newton-Raphson iteration converges to
+23,5,2,dm.graphs,property true for all planar graphs
+24,5,2,dm.counting,compare sums of odd and even integers
+25,5,2,em.calculus,count extrema of a quartic curve
+26,5,2,dl.boolean,simplify product of Boolean sums
+27,5,2,em.probability,two-step conditional probability across days
+28,5,2,em.linear,count matrices having eigenvalue one
+29,6,2,em.probability,standard deviation from equal normal tails
+30,6,2,dm.logic,translate automata sentence to first-order logic
+31,6,2,dm.logic,equivalent propositional expressions
+32,6,2,coa.io,why disk seek time is nonlinear
+33,6,2,coa.instructions,true statements on auto-increment addressing
+34,6,2,coa.io,requirements of return-from-exception instruction
+35,6,2,coa.memory,conditions for inclusion between cache levels
+36,7,2,coa.pipeline,false claims on hazards and bypassing
+37,7,2,coa.instructions,memory accesses saved by register windows
+38,7,2,os.memory,earliest TLB access within a pipeline
+39,7,2,algo.complexity,compare growth of three functions
+40,7,2,algo.sorting,comparisons to detect majority in sorted array
+41,7,2,db.indexing,maximum B-tree node splits over insertions
+42,7,2,dm.graphs,graph formed by two edge-disjoint spanning trees
+43,7,2,algo.complexity,quicksort recurrence with one-fifth split pivot
+44,8,2,algo.complexity,subset-sum pseudo-polynomial time and NP-hardness
+45,8,2,algo.graph,Dijkstra correctness with negative edges
+46,8,2,pds.trees,time to rebuild BST from postorder
+47,8,2,pds.heaps,time to insert n items into heap
+48,8,2,toc.decidability,false claim on automata and enumerable sets
+49,9,2,toc.regular,product automaton of two finite automata
+50,9,2,toc.contextfree,true claims on grammar transformations
+51,9,2,cd.lexical,match compiler checks to formal languages
+52,10,2,toc.regular,match NFAs to regular expressions
+53,10,2,toc.classes,identify which languages are regular
+54,11,2,cd.runtime,storage allocation for recursion and nested procedures
+55,11,2,cd.parsing,when LALR parser has shift-reduce conflicts
+56,11,2,cn.transport,congestion window growth in slow start
+57,11,2,cn.ip,hosts per subnet from class B mask
+58,11,2,cn.transport,full-rate duration under token bucket
+59,11,2,cn.transport,connect outcome before server accepts
+60,12,2,pds.c,output with single and double pointers
+61,12,2,pds.c,complete recursive program reversing input
+62,12,2,pds.linear,linked list contents after swapping pairs
+63,13,2,os.sync,initial values of binary semaphores
+64,13,2,coa.io,false claim on synchronous and asynchronous I/O
+65,13,2,os.deadlock,false claim on deadlock prevention versus avoidance
+66,13,2,os.processes,child count from fork in loop
+67,14,2,os.memory,frame bits in three-level page tables
+68,14,2,db.queries,equivalent relational algebra projections and joins
+69,14,2,db.normalization,normal forms of two library relations
+70,14,2,db.indexing,block counts of multilevel secondary index
+71,15,2,coa.memory,total tag storage of associative cache
+72,15,2,coa.memory,array element sharing a cache index
+73,15,2,coa.memory,hit ratio of array initialisation loop
+74,16,2,algo.complexity,running times of recursive and iterative functions
+75,16,2,pds.c,values returned by two equivalent functions
+76,16,2,coa.pipeline,which instruction runs after delayed branch
+77,17,2,coa.pipeline,instruction that can fill delay slot
+78,17,2,dm.counting,recurrence for strings without adjacent zeros
+79,17,2,dm.counting,number of such strings of length five
+80,17,2,algo.design,dynamic programming recurrence for subset sum
+81,17,2,algo.design,table entry giving subset-sum answer
+82,18,2,db.er,minimum tables for ER diagram
+83,18,2,db.er,attributes of one converted ER table
+84,18,2,pds.c,input making faulty binary search fail
+85,18,2,pds.c,fix for faulty binary search code

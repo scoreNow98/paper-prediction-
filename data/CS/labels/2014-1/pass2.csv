@@ -1,0 +1,66 @@
+q,page,marks,topic,note
+GA1,6,1,ga,closest meaning of a phrase
+GA2,6,1,ga,fill blank with apt adjective
+GA3,6,1,ga,meaning of an idiom
+GA4,6,1,ga,evaluate algebraic identity
+GA5,6,1,ga,roots with absolute value variable
+GA6,7,2,ga,inference from passage on terrain
+GA7,7,2,ga,assumption behind genetics claim
+GA8,7,2,ga,discounted group ticket total
+GA9,7,2,ga,percentage without scooter from table
+GA10,7,2,ga,planes inside a tetrahedron
+1,8,1,dm.logic,formula for a negated quantified sentence
+2,8,1,em.probability,expected length of shorter piece
+3,8,1,algo.graph,transformation preserving strongly connected components
+4,8,1,em.linear,count solutions of linear system
+5,8,1,em.linear,eigenvector dot product of symmetric matrix
+6,9,1,em.calculus,derivative zero of a determinant function
+7,9,1,dl.boolean,minimise sum of products expression
+8,9,1,dl.numbers,find base satisfying division equation
+9,9,1,coa.instructions,largest immediate from instruction fields
+10,9,1,pds.c,behaviour of scanf through pointer
+11,10,1,algo.graph,DFS time with adjacency matrix
+12,10,1,pds.trees,time to count four node subtrees
+13,10,1,algo.graph,topological orderings of small graph
+14,10,1,algo.sorting,compare quicksort comparison counts
+15,10,1,toc.classes,which language is regular
+16,11,1,toc.regular,reachable states of an NFA
+17,11,1,cd.optimization,false statement about compiler analyses
+18,11,1,other,match software process models
+19,12,1,os.files,order under shortest seek first
+20,12,1,os.processes,false statement about thread types
+21,12,1,db.normalization,find key from dependencies
+22,12,1,db.normalization,statements about foreign key declarations
+23,13,1,cn.routing,compare link state and distance vector
+24,13,1,cn.security,algorithms producing message digests
+25,13,1,cn.web,order of web page retrieval steps
+26,13,2,cn.mac,token ring lost token timeout
+27,13,2,cn.transport,time to regrow congestion window
+28,13,2,cn.datalink,sequence bits for selective repeat
+29,14,2,db.transactions,pick conflict serializable schedule
+30,14,2,db.normalization,normal forms and minimal cover claims
+31,15,2,os.deadlock,which requests Banker algorithm grants
+32,15,2,os.scheduling,average turnaround under shortest remaining time
+33,15,2,os.memory,page faults under optimal replacement
+34,15,2,cd.parsing,conflicts in an item set
+35,16,2,toc.decidability,impossible combination for language and complement
+36,16,2,toc.regular,regular expressions matching a DFA
+37,16,2,dl.numbers,decode heavy bags from binary weights
+38,17,2,algo.complexity,class diagram if clique is polynomial
+39,17,2,algo.sorting,comparisons for minimum and maximum
+40,17,2,algo.hashing,chain lengths after inserting keys
+41,18,2,pds.c,meaning of value returned by function
+42,18,2,algo.complexity,count multiplications in nested loops
+43,18,2,coa.pipeline,pipeline speedup with stalls
+44,19,2,coa.memory,miss ratio under LRU associativity
+45,19,2,dl.combinational,expression of multiplexer output
+46,19,2,em.calculus,constant in a derivative identity
+47,19,2,em.calculus,consequence of continuity on interval
+48,19,2,em.probability,chance four dice give a sum
+49,20,2,dm.counting,count compositions using ones and twos
+50,20,2,dm.sets,count functions on a function set
+51,20,2,dm.graphs,edges in a grid neighbour graph
+52,20,2,dm.graphs,identify non graphic degree sequence
+53,20,2,dm.logic,formula true for exactly two
+54,21,2,db.queries,outcome of nested SQL query
+55,21,2,coa.performance,clock rate from time and CPI
